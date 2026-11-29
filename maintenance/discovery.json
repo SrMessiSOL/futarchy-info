@@ -311,22 +311,29 @@
       "sourceId": "01resolved",
       "discoveredAt": "2026-11-22",
       "status": "pending"
+    },
+    {
+      "url": "https://01resolved.com/research/rip-cars-announces-lego-gacha-and-credible-reports-229-6m-in-october-payments/",
+      "title": "Rip Cars Announces LEGO Gacha and Credible Reports $229.6M in October Payments",
+      "sourceId": "01resolved",
+      "discoveredAt": "2026-11-29",
+      "status": "pending"
     }
   ],
   "sources": {
     "01resolved": {
       "status": "ok",
-      "lastSuccess": "2026-11-28",
+      "lastSuccess": "2026-11-29",
       "links": 5
     },
     "metadao-decisions": {
       "status": "unavailable",
-      "lastAttempt": "2026-11-28",
+      "lastAttempt": "2026-11-29",
       "reason": "HTTP 429"
     },
     "metadao-blog": {
       "status": "unavailable",
-      "lastAttempt": "2026-11-28",
+      "lastAttempt": "2026-11-29",
       "reason": "HTTP 403"
     },
     "hanson": {
@@ -336,17 +343,17 @@
     },
     "01resolved-rss": {
       "status": "ok",
-      "lastSuccess": "2026-11-28",
+      "lastSuccess": "2026-11-29",
       "links": 15
     },
     "01resolved-archive": {
       "status": "ok",
-      "lastSuccess": "2026-11-28",
-      "links": 61
+      "lastSuccess": "2026-11-29",
+      "links": 62
     },
     "ownership-feed": {
       "status": "ok",
-      "lastSuccess": "2026-11-28",
+      "lastSuccess": "2026-11-29",
       "links": 19
     },
     "kleros-feed": {
@@ -376,17 +383,17 @@
     },
     "loyal-updates": {
       "status": "ok",
-      "lastSuccess": "2026-11-28",
+      "lastSuccess": "2026-11-29",
       "links": 9
     },
     "umbra-updates": {
       "status": "ok",
-      "lastSuccess": "2026-11-28",
+      "lastSuccess": "2026-11-29",
       "links": 7
     },
     "solomon-updates": {
       "status": "ok",
-      "lastSuccess": "2026-11-28",
+      "lastSuccess": "2026-11-29",
       "links": 14
     }
   }

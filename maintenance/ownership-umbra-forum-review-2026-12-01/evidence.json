@@ -1,0 +1,1038 @@
+{
+  "checkedAt": "2026-12-01",
+  "method": "Complete contextual reading of available published caption text for Umbra Report5 and Forum1 with Loyal/Umbra. Targeted spelling and terminology repairs, not manual audio listening or independent validation of guest claims.",
+  "previousRelease": {
+    "pr": 126,
+    "mergedSha": "a530c3ad607083b7164cb15f40bb694c61ba2964",
+    "deploymentRun": 46745714656,
+    "conclusion": "success",
+    "liveCheck": "Loyal and Jurassic readers, exact JSON and all104 corrected TXT download passages matched merged main."
+  },
+  "recordings": [
+    {
+      "resourceId": "ownership-report-5-recording",
+      "sourceUrl": "https://www.youtube.com/watch?v=psyQjog9-yQ",
+      "captionSourceSha256": "4e817248b86358417d34ef15a99cfee4c17a074ea72dc6e0d47967c56f7bf3cf",
+      "researchTranscriptSha256": "4e817248b86358417d34ef15a99cfee4c17a074ea72dc6e0d47967c56f7bf3cf",
+      "segmentCount": 1203,
+      "originalPublishedSegmentsSha256": "88f8227cb5f3741505745aa9e5607a6805561f0f7be75152e2701cc3325f2bab",
+      "publishedSegmentsSha256": "ca12ef6c7fa1e17eb074719fc204f8b84b8a873f261758e175cd51cba59c4010",
+      "previousReviewEvidencePath": null,
+      "publisherContext": {
+        "title": "Ownership Report #5: All of Umbra's Updates from May 2026 & Partnership w/ Streamflow",
+        "descriptionSha256": "5941f2f864db199aec3ffe52498627200b532d5ecb5194b7133a665eed4fab47",
+        "currentDuration": 3631,
+        "boundary": "Official publisher title/overview/chapter metadata provides spelling context, not audio confirmation or independent claim validation."
+      },
+      "corrections": [
+        {
+          "index": 112,
+          "start": 764,
+          "original": "on mainet for about like a month now. Um",
+          "replacement": "on mainnet for about like a month now. Um",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 119,
+          "start": 780,
+          "original": "66% about 2/3 and then USDT USDC soul",
+          "replacement": "66% about 2/3 and then USDT USDC SOL",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 137,
+          "start": 816,
+          "original": "much. But um the way I see it is Amra is",
+          "replacement": "much. But um the way I see it is Umbra is",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 284,
+          "start": 1139,
+          "original": "uh or weight list mode. Um and but I see",
+          "replacement": "uh or waitlist mode. Um and but I see",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 288,
+          "start": 1147,
+          "original": "umbra on test flight iOS you have umbra",
+          "replacement": "umbra on TestFlight iOS you have umbra",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 332,
+          "start": 1243,
+          "original": "connecting docs a little bit. uh how how",
+          "replacement": "connecting dots a little bit. uh how how",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 341,
+          "start": 1262,
+          "original": "the weight list is this something you've",
+          "replacement": "the waitlist is this something you've",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 424,
+          "start": 1455,
+          "original": "assets in Umbraool uh for whatever the",
+          "replacement": "assets in Umbra pool uh for whatever the",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 458,
+          "start": 1530,
+          "original": "peril. What can we hear about this? I",
+          "replacement": "payroll. What can we hear about this? I",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 469,
+          "start": 1552,
+          "original": "while. Um, alongside our streamflow",
+          "replacement": "while. Um, alongside our Streamflow",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 520,
+          "start": 1668,
+          "original": "ground doing GDM for them helping them",
+          "replacement": "ground doing GTM for them helping them",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 525,
+          "start": 1678,
+          "original": "strategy. So uh me Jay a crew a lot of",
+          "replacement": "strategy. So uh me Jay a Kru a lot of",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 580,
+          "start": 1793,
+          "original": "with Humber in the past month which is",
+          "replacement": "with Umbra in the past month which is",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 590,
+          "start": 1815,
+          "original": "Malisha, the founder of uh Streamfall",
+          "replacement": "Malisha, the founder of uh Streamflow",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 598,
+          "start": 1834,
+          "original": "down. Abos also I'll put you down. I can",
+          "replacement": "down. Abbas also I'll put you down. I can",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 601,
+          "start": 1840,
+          "original": "crew uh and then Malisha and then we can",
+          "replacement": "Kru uh and then Malisha and then we can",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 610,
+          "start": 1915,
+          "original": "are the media arm of inadaw and",
+          "replacement": "are the media arm of MetaDAO and",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 612,
+          "start": 1921,
+          "original": "we just had Vam and my friend Abas",
+          "replacement": "we just had Vukan and my friend Abbas",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 617,
+          "start": 1939,
+          "original": "great team member of Umbra uh, crew. How",
+          "replacement": "great team member of Umbra uh, Kru. How",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 624,
+          "start": 1956,
+          "original": ">> Nice. Um, so sorry I'm not doctor yet,",
+          "replacement": ">> Nice. Um, so sorry I'm not doxxed yet,",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 625,
+          "start": 1961,
+          "original": "but son, you are going to watch my face",
+          "replacement": "but soon, you are going to watch my face",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 630,
+          "start": 1978,
+          "original": ">> Umbra and Streamlow. What are you",
+          "replacement": ">> Umbra and Streamflow. What are you",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 633,
+          "start": 1988,
+          "original": "collaborating with the guys at Streaml.",
+          "replacement": "collaborating with the guys at Streamflow.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 647,
+          "start": 2032,
+          "original": "know streamflow.",
+          "replacement": "know Streamflow.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 649,
+          "start": 2037,
+          "original": "me introduce so to Malicia from Streaml.",
+          "replacement": "me introduce so to Malisha from Streamflow.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 674,
+          "start": 2112,
+          "original": "know that uh Arum and Umbra uh are uh",
+          "replacement": "know that uh Arcium and Umbra uh are uh",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 686,
+          "start": 2149,
+          "original": "Argume and and Umbra have been boiling",
+          "replacement": "Arcium and and Umbra have been boiling",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 693,
+          "start": 2173,
+          "original": "streamflow in the past. So I'm probably",
+          "replacement": "Streamflow in the past. So I'm probably",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 695,
+          "start": 2179,
+          "original": "this besting uh p private besting. It's",
+          "replacement": "this vesting uh p private vesting. It's",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 704,
+          "start": 2201,
+          "original": ">> Yeah. I mean I mean uh RQ mainet is uh",
+          "replacement": ">> Yeah. I mean I mean uh Arcium mainnet is uh",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 710,
+          "start": 2219,
+          "original": "Arum. Exactly. Exactly. Um",
+          "replacement": "Arcium. Exactly. Exactly. Um",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 727,
+          "start": 2270,
+          "original": "hundreds of millions of FTV at the",
+          "replacement": "hundreds of millions of FDV at the",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 728,
+          "start": 2272,
+          "original": "moment, sorry, at the at the TG. Um and",
+          "replacement": "moment, sorry, at the at the TGE. Um and",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 744,
+          "start": 2317,
+          "original": "be somehow hidden from the plain site.",
+          "replacement": "be somehow hidden from the plain sight.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 748,
+          "start": 2329,
+          "original": ">> uh right if it's done on chain on salana",
+          "replacement": ">> uh right if it's done on chain on Solana",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 757,
+          "start": 2349,
+          "original": "about the funds besting there about",
+          "replacement": "about the funds vesting there about",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 763,
+          "start": 2366,
+          "original": "about the people best in token or",
+          "replacement": "about the people vesting tokens or",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 765,
+          "start": 2373,
+          "original": "Crew, you want to take this one?",
+          "replacement": "Kru, you want to take this one?",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 772,
+          "start": 2393,
+          "original": "range uh to to scan every wallet that is",
+          "replacement": "Range uh to to scan every wallet that is",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 778,
+          "start": 2413,
+          "original": "blacklisted by tether or circle you are",
+          "replacement": "blacklisted by Tether or Circle you are",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 783,
+          "start": 2426,
+          "original": "Umbra and streamflow",
+          "replacement": "Umbra and Streamflow",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 798,
+          "start": 2472,
+          "original": "Yeah, I mean uh Malaysia would have his",
+          "replacement": "Yeah, I mean uh Malisha would have his",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 800,
+          "start": 2477,
+          "original": "I've always seen the the stream flow",
+          "replacement": "I've always seen the the Streamflow",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 807,
+          "start": 2495,
+          "original": "think it was Milos from from the screen",
+          "replacement": "think it was Milos from from the Streamflow",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 812,
+          "start": 2510,
+          "original": "streamflow. uh uh the thing that we you",
+          "replacement": "Streamflow. uh uh the thing that we you",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 819,
+          "start": 2530,
+          "original": "uh and streamflow is like the perfect",
+          "replacement": "uh and Streamflow is like the perfect",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 824,
+          "start": 2543,
+          "original": "streamflows and the engineers were so",
+          "replacement": "Streamflow’s and the engineers were so",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 834,
+          "start": 2571,
+          "original": "the story Malicia if if we can know?",
+          "replacement": "the story Malisha if if we can know?",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 835,
+          "start": 2574,
+          "original": ">> Yes, I think uh crew covered it pretty",
+          "replacement": ">> Yes, I think uh Kru covered it pretty",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 845,
+          "start": 2606,
+          "original": "partner up with Tumbra at this point",
+          "replacement": "partner up with Umbra at this point",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 858,
+          "start": 2640,
+          "original": "crew and and the world team of of",
+          "replacement": "Kru and and the world team of of",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 859,
+          "start": 2642,
+          "original": "Roomar. Um",
+          "replacement": "Umbra. Um",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 862,
+          "start": 2652,
+          "original": "bestining and logs the last year on 2025",
+          "replacement": "vesting and locks the last year on 2025",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 864,
+          "start": 2659,
+          "original": "stressable. Um",
+          "replacement": "traceable. Um",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 865,
+          "start": 2662,
+          "original": "I think this is more for crew but",
+          "replacement": "I think this is more for Kru but",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 881,
+          "start": 2713,
+          "original": "frontr run uh and creates information",
+          "replacement": "front-run uh and creates information",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 897,
+          "start": 2762,
+          "original": "propositions that streamflow offers is",
+          "replacement": "propositions that Streamflow offers is",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 921,
+          "start": 2829,
+          "original": "keeping someone's identity as crew said",
+          "replacement": "keeping someone's identity as Kru said",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 931,
+          "start": 2858,
+          "original": "for for you uh I think Malicia",
+          "replacement": "for for you uh I think Malisha",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 933,
+          "start": 2864,
+          "original": "we saw like streamflow",
+          "replacement": "we saw like Streamflow",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 939,
+          "start": 2885,
+          "original": "streamflow they need to do something new",
+          "replacement": "Streamflow they need to do something new",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 942,
+          "start": 2894,
+          "original": "the their existing logs or it's not",
+          "replacement": "the their existing locks or it's not",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 945,
+          "start": 2903,
+          "original": ">> Uh so no it's not like we don't maddle",
+          "replacement": ">> Uh so no it's not like we don't meddle",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 946,
+          "start": 2906,
+          "original": "streamflow doesn't model with what's",
+          "replacement": "Streamflow doesn't meddle with what's",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 976,
+          "start": 2983,
+          "original": "streamflow and and everything we are",
+          "replacement": "Streamflow and and everything we are",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 979,
+          "start": 2991,
+          "original": "team's already covered it crew and",
+          "replacement": "team's already covered it Kru and",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 980,
+          "start": 2992,
+          "original": "Malaysia both but uh this is I would say",
+          "replacement": "Malisha both but uh this is I would say",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 987,
+          "start": 3010,
+          "original": "privacy not just people that west tokens",
+          "replacement": "privacy not just people that vest tokens",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 989,
+          "start": 3014,
+          "original": "like if a team vests with streamflow and",
+          "replacement": "like if a team vests with Streamflow and",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 990,
+          "start": 3017,
+          "original": "umbra through private listing uh is",
+          "replacement": "umbra through private vesting uh is",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1004,
+          "start": 3051,
+          "original": "this to work with the teams besting uh",
+          "replacement": "this to work with the teams vesting uh",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1005,
+          "start": 3053,
+          "original": "with streamflow as well and so on. So",
+          "replacement": "with Streamflow as well and so on. So",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1010,
+          "start": 3067,
+          "original": "Yeah, I agree totally. And if crew or",
+          "replacement": "Yeah, I agree totally. And if Kru or",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1011,
+          "start": 3070,
+          "original": "Malicia want to add something more, uh I",
+          "replacement": "Malisha want to add something more, uh I",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1035,
+          "start": 3136,
+          "original": "the streamflow in the past. We can",
+          "replacement": "the Streamflow in the past. We can",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1037,
+          "start": 3141,
+          "original": "besting with the streamflow and privacy",
+          "replacement": "vesting with the Streamflow and privacy",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1042,
+          "start": 3158,
+          "original": "I I already use streamflow uh in the",
+          "replacement": "I I already use Streamflow uh in the",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1044,
+          "start": 3164,
+          "original": "not only besting I'm I'm right you have",
+          "replacement": "not only vesting I'm I'm right you have",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1049,
+          "start": 3174,
+          "original": "tools on on a streamfall or this is like",
+          "replacement": "tools on on a Streamflow or this is like",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1064,
+          "start": 3212,
+          "original": ">> To to to add to what Malaysia just said,",
+          "replacement": ">> To to to add to what Malisha just said,",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1075,
+          "start": 3244,
+          "original": "using umbra. Uh and streamflow is just",
+          "replacement": "using umbra. Uh and Streamflow is just",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1077,
+          "start": 3250,
+          "original": "so many other verticles to build upon.",
+          "replacement": "so many other verticals to build upon.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1102,
+          "start": 3324,
+          "original": "know be like a lawyer to to crew and",
+          "replacement": "know be like a lawyer to to Kru and",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1127,
+          "start": 3406,
+          "original": "for us, I think AAS and I do consider it",
+          "replacement": "for us, I think Abbas and I do consider it",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1190,
+          "start": 3584,
+          "original": "MetaDAO. And thank you crew for being",
+          "replacement": "MetaDAO. And thank you Kru for being",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1194,
+          "start": 3592,
+          "original": "Malicia also for being here uh bullish",
+          "replacement": "Malisha also for being here uh bullish",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1195,
+          "start": 3595,
+          "original": "on streamflow. Uh thank you for building",
+          "replacement": "on Streamflow. Uh thank you for building",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        }
+      ],
+      "unresolved": [
+        {
+          "index": 0,
+          "issue": "Intro0-32 D fragments and interlude605-606 retained as publisher output, not recovered intelligible speech."
+        },
+        {
+          "index": 120,
+          "issue": "cash token identity unclear; not assigned to a mint."
+        },
+        {
+          "index": 275,
+          "issue": "Spoken website fragmented and incomplete; no URL invented."
+        },
+        {
+          "index": 503,
+          "issue": "seed list project name unclear; do not infer hackathon-team identity."
+        },
+        {
+          "index": 521,
+          "issue": "Merida previous organization unclear; not rewritten as MetaDAO by association."
+        },
+        {
+          "index": 658,
+          "issue": "Rally name unclear; not substituted with Kru by conversational association."
+        },
+        {
+          "index": 718,
+          "issue": "steering/flow/wielding split caption wording unclear; retained rather than reconstructing omitted speech."
+        },
+        {
+          "index": 1022,
+          "issue": "CIO versus CEO wording unclear; title retained."
+        },
+        {
+          "index": 1199,
+          "issue": "3M UTC ambiguous clock; do not invent broadcast time."
+        },
+        {
+          "index": 704,
+          "issue": "Arcium mainnet dependency/launch timing remains guest statement, not verified current status."
+        },
+        {
+          "index": 784,
+          "issue": "Completely compliant claim retained as guest speech, not independently validated legal conclusion."
+        },
+        {
+          "index": 861,
+          "issue": "100billion/2025 statement preserved, no independent volume verification."
+        }
+      ]
+    },
+    {
+      "resourceId": "ownership-forum-1-recording",
+      "sourceUrl": "https://www.youtube.com/watch?v=sUgOoILivO4",
+      "captionSourceSha256": "e65b294784510fff47ffdc20c9ddaaaff37403e67e555459fdc524343eb6a96c",
+      "researchTranscriptSha256": "e65b294784510fff47ffdc20c9ddaaaff37403e67e555459fdc524343eb6a96c",
+      "segmentCount": 1066,
+      "originalPublishedSegmentsSha256": "c62e862b14f6a1814bcaa9d1fb44c890c6cd86756d8f762de6e1f9c33678c651",
+      "publishedSegmentsSha256": "19b555522be7a11f226b9ea0590945bf6b5b2677bc54ca38d6d3325ead93c49d",
+      "previousReviewEvidencePath": null,
+      "publisherContext": {
+        "title": "Ownership Forum #1: On Token Transparency",
+        "descriptionSha256": "5cbcfb5117df88ce98cb6af20f5df479337a6d42442868b9794e1dcf4298f9ed",
+        "currentDuration": 3203,
+        "boundary": "Official publisher title/overview/chapter metadata provides spelling context, not audio confirmation or independent claim validation."
+      },
+      "corrections": [
+        {
+          "index": 4,
+          "start": 377,
+          "original": "want to welcome crew from Umbra and uh",
+          "replacement": "want to welcome Kru from Umbra and uh",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 13,
+          "start": 398,
+          "original": "Block Works. Um, they they probably know",
+          "replacement": "Blockworks. Um, they they probably know",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 42,
+          "start": 474,
+          "original": "you see these two examples of unis swap",
+          "replacement": "you see these two examples of Uniswap",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 74,
+          "start": 566,
+          "original": "fightings and I think that they're doing",
+          "replacement": "filings and I think that they're doing",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 112,
+          "start": 662,
+          "original": "easier time the way Salon took care of",
+          "replacement": "easier time the way Solana took care of",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 116,
+          "start": 672,
+          "original": "block works so transparency framework is",
+          "replacement": "Blockworks so transparency framework is",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 166,
+          "start": 802,
+          "original": "crew, you're exactly right. We hit the",
+          "replacement": "Kru, you're exactly right. We hit the",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 190,
+          "start": 862,
+          "original": "believe that Chris and and crew also",
+          "replacement": "believe that Chris and and Kru also",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 207,
+          "start": 900,
+          "original": "with you, crew.",
+          "replacement": "with you, Kru.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 217,
+          "start": 930,
+          "original": "look up to like Stefan from from squads",
+          "replacement": "look up to like Stefan from from Squads",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 219,
+          "start": 936,
+          "original": "already placed in which is like sock",
+          "replacement": "already placed in which is like SOC",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 220,
+          "start": 938,
+          "original": "one, sock 2, B1, um um S1 or something",
+          "replacement": "one, SOC 2, B1, um um S1 or something",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 255,
+          "start": 1033,
+          "original": "solution and I see blockworks",
+          "replacement": "solution and I see Blockworks",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 267,
+          "start": 1066,
+          "original": "kind of addresses what crew said about",
+          "replacement": "kind of addresses what Kru said about",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 273,
+          "start": 1079,
+          "original": "very bullish on block works I'm very",
+          "replacement": "very bullish on Blockworks I'm very",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 274,
+          "start": 1081,
+          "original": "bullish that descaling this initiative",
+          "replacement": "bullish that they’re scaling this initiative",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 286,
+          "start": 1117,
+          "original": ">> And crew, you absolutely hit the nail on",
+          "replacement": ">> And Kru, you absolutely hit the nail on",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 324,
+          "start": 1212,
+          "original": "did a talk at block works digital asset",
+          "replacement": "did a talk at Blockworks digital asset",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 365,
+          "start": 1329,
+          "original": "transform a paper like what's like",
+          "replacement": "transformer paper like what's like",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 428,
+          "start": 1472,
+          "original": "example to deliver corp because del corp",
+          "replacement": "example to Delaware corp because Delaware corp",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 430,
+          "start": 1477,
+          "original": "protected and b the law around delaw",
+          "replacement": "protected and b the law around Delaware",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 434,
+          "start": 1488,
+          "original": "have the team of laws uh to deal with",
+          "replacement": "have the team of lawyers uh to deal with",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 469,
+          "start": 1578,
+          "original": "know that block works worked with SEC",
+          "replacement": "know that Blockworks worked with SEC",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 471,
+          "start": 1583,
+          "original": "complementaryary to their crypto clarity",
+          "replacement": "complementary to their crypto clarity",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 586,
+          "start": 1893,
+          "original": "commodity. They are purely anformational",
+          "replacement": "commodity. They are purely informational",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 587,
+          "start": 1896,
+          "original": "and um anformational resource for token",
+          "replacement": "and um informational resource for token",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 589,
+          "start": 1903,
+          "original": "Chris and crew might be able to say",
+          "replacement": "Chris and Kru might be able to say",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 644,
+          "start": 2058,
+          "original": "I know like crew like you're dealing",
+          "replacement": "I know like Kru like you're dealing",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 649,
+          "start": 2067,
+          "original": "gets mentioned my my cipher punk heart",
+          "replacement": "gets mentioned my my cypherpunk heart",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 707,
+          "start": 2238,
+          "original": "can always refer them to blockworks uh",
+          "replacement": "can always refer them to Blockworks uh",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 715,
+          "start": 2258,
+          "original": "we scale the stentures",
+          "replacement": "we scale the ventures",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 720,
+          "start": 2277,
+          "original": "like they will attract other guilders",
+          "replacement": "like they will attract other builders",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 757,
+          "start": 2382,
+          "original": "Either we converge on open enforcable",
+          "replacement": "Either we converge on open enforceable",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 787,
+          "start": 2458,
+          "original": "uh I don't know friends from anthropic",
+          "replacement": "uh I don't know friends from Anthropic",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 811,
+          "start": 2512,
+          "original": "Blockwork's um transparency framework to",
+          "replacement": "Blockworks’ um transparency framework to",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 861,
+          "start": 2644,
+          "original": "feel like crew has a lot of thoughts",
+          "replacement": "feel like Kru has a lot of thoughts",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 900,
+          "start": 2754,
+          "original": "everyone at Block Works and also all the",
+          "replacement": "everyone at Blockworks and also all the",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 930,
+          "start": 2833,
+          "original": "But crew, go ahead. What's your answer",
+          "replacement": "But Kru, go ahead. What's your answer",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 994,
+          "start": 3024,
+          "original": "at the time of ICO or TG, usually a",
+          "replacement": "at the time of ICO or TGE, usually a",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1049,
+          "start": 3158,
+          "original": "together crew. Thank you for joining",
+          "replacement": "together Kru. Thank you for joining",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        }
+      ],
+      "unresolved": [
+        {
+          "index": 43,
+          "issue": "a protocol identity incomplete; do not infer Aave or restore omitted speech."
+        },
+        {
+          "index": 303,
+          "issue": "Thea/L&D/Panta institutional names uncertain; not normalized without stronger evidence."
+        },
+        {
+          "index": 419,
+          "issue": "B two investor wording unclear; not conflated with B2 filing."
+        },
+        {
+          "index": 439,
+          "issue": "seize may be cede, but changing authority meaning needs audio confirmation; preserved."
+        },
+        {
+          "index": 560,
+          "issue": "a and unis/swap spans captions; no deleted segments or guessed missing protocol names."
+        },
+        {
+          "index": 637,
+          "issue": "Pavle Dorov name caption retained pending stronger confirmation; self-funding claim unverified."
+        },
+        {
+          "index": 632,
+          "issue": "hurt taxes wording unclear; do not infer a different tax claim."
+        },
+        {
+          "index": 775,
+          "issue": "inf location/acronym unclear; not expanded to SF."
+        },
+        {
+          "index": 779,
+          "issue": "matter company name uncertain; not inferred as Meta."
+        },
+        {
+          "index": 801,
+          "issue": "investing leaves phrase unclear; no invented vesting terms."
+        },
+        {
+          "index": 1003,
+          "issue": "K deals unclear; no expansion to KOL agreements without stronger evidence."
+        },
+        {
+          "index": 1022,
+          "issue": "B2 availability and relaunch timing remain attributed statements, not updated legal or filing guidance."
+        }
+      ]
+    }
+  ]
+}

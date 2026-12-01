@@ -1,3 +1,7 @@
+# Spout transcript context follow-up: December 1, 2026
+
+42 corrected segments, six machine audio rechecks covering 709 seconds, unchanged numeric strings and timestamps. Evidence: maintenance/ownership-spout-context-2026-12-01/. Sanctum corrections verified live after PR118. No new recording or fundraising-status change. Radio4 and13 remain unresolved. Corrections await review and merge.
+
 # Sanctum transcript context follow-up: December 1, 2026
 
 41 segments corrected with numeric strings and timestamps preserved. Six targeted machine audio rechecks cover 675 seconds, not full manual listening. Evidence: maintenance/ownership-sanctum-context-2026-12-01/. Over.computer corrections verified live after PR117 deployment. Radio4 and13 remain unresolved; this batch adds no recording. Corrections await review and merge.

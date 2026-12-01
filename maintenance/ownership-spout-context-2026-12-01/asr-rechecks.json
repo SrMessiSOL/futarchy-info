@@ -1,0 +1,898 @@
+[
+  {
+    "start": 0,
+    "end": 105,
+    "segments": [
+      {
+        "start": 1.3,
+        "end": 27.21,
+        "text": " live, but recording. So, hello everyone and welcome to another ownership podcast episode."
+      },
+      {
+        "start": 27.21,
+        "end": 34.21,
+        "text": " And today I'm joined by none other, but Mark Ryan from Spout. Hey, man, how's it going?"
+      },
+      {
+        "start": 34.21,
+        "end": 41.29,
+        "text": " Hey, a bit. Thanks for having me on air. Doing pretty well. So, it's a busy Monday."
+      },
+      {
+        "start": 41.29,
+        "end": 47.45,
+        "text": " tired. I'm not gonna lie. I'm on my third cup of coffee right now, but get through it."
+      },
+      {
+        "start": 48.97,
+        "end": 55.05,
+        "text": " Well, there's nothing that coffee cannot solve. And that's coming from a guy who doesn't drink"
+      },
+      {
+        "start": 55.05,
+        "end": 61.85,
+        "text": " coffee. Okay. Okay, Mark, so tell us a little bit about your background. Like,"
+      },
+      {
+        "start": 61.85,
+        "end": 69.13,
+        "text": " who are you? How did you come come up with the idea for spout and just give us a blurb about"
+      },
+      {
+        "start": 69.13,
+        "end": 73.69,
+        "text": " what Spout even is, and then later on we can get into more details."
+      },
+      {
+        "start": 74.89,
+        "end": 79.37,
+        "text": " Perfect. Yeah, so I'm yeah, I'm Mark Ryan based in New York typically,"
+      },
+      {
+        "start": 80.57,
+        "end": 87.13,
+        "text": " originally from New Jersey, so not too far away. But I guess first start getting into crypto back"
+      },
+      {
+        "start": 87.13,
+        "end": 94.81,
+        "text": " in 2017 during the whole ICO craze, got really into it during DeFi Summer, got really identities,"
+      },
+      {
+        "start": 94.81,
+        "end": 100.25,
+        "text": " still hold a lot of my NFTs for better for worse. Hopefully one day we have a little bit of a"
+      },
+      {
+        "start": 100.25,
+        "end": 104.89,
+        "text": " resurgence there. And then I guess took this safer route post-com."
+      }
+    ]
+  },
+  {
+    "start": 118,
+    "end": 150,
+    "segments": [
+      {
+        "start": 118.0,
+        "end": 124.8,
+        "text": " I chose to I guess research to separate topics. One was pricing crypto assets to see if they moved"
+      },
+      {
+        "start": 124.8,
+        "end": 130.08,
+        "text": " similar to the patterns that the cow stocks behaved. So like following Brownie in motion and whatnot."
+      },
+      {
+        "start": 130.08,
+        "end": 134.88,
+        "text": " And then the other was pricing like options using my black trolls. So this is kind of relevant to"
+      },
+      {
+        "start": 134.88,
+        "end": 140.96,
+        "text": " spout, which is why I'm inserting it here. But anyway, back to the I guess safe boring route."
+      },
+      {
+        "start": 140.96,
+        "end": 146.07999999999998,
+        "text": " While I was in invest making would funnel a lot of my money into into crypto assets and work on a"
+      },
+      {
+        "start": 146.07999999999998,
+        "end": 149.96,
+        "text": " on a bunch of side projects, while there became increasingly pollution."
+      }
+    ]
+  },
+  {
+    "start": 590,
+    "end": 740,
+    "segments": [
+      {
+        "start": 590.0,
+        "end": 591.12,
+        "text": " token wrappers."
+      },
+      {
+        "start": 591.12,
+        "end": 593.64,
+        "text": " What that means is that they're essentially creating"
+      },
+      {
+        "start": 593.64,
+        "end": 597.2,
+        "text": " this digital receipt or like on-chain representation"
+      },
+      {
+        "start": 597.2,
+        "end": 599.48,
+        "text": " of an asset that exists off-chain."
+      },
+      {
+        "start": 599.48,
+        "end": 602.4,
+        "text": " So if you buy a tokenized stock, the coinbase,"
+      },
+      {
+        "start": 602.4,
+        "end": 604.32,
+        "text": " or if you buy it through on-dove, through Xbox,"
+      },
+      {
+        "start": 604.32,
+        "end": 606.92,
+        "text": " it's all being purchased through alpaca,"
+      },
+      {
+        "start": 606.92,
+        "end": 608.72,
+        "text": " which is an off-chain brokerage,"
+      },
+      {
+        "start": 608.72,
+        "end": 610.24,
+        "text": " and it's being custody there."
+      },
+      {
+        "start": 610.24,
+        "end": 612.4,
+        "text": " And then on-dove Xbox coinbase respectively"
+      },
+      {
+        "start": 612.4,
+        "end": 616.64,
+        "text": " are issuing these digital tokens that are such a one-to-one"
+      },
+      {
+        "start": 616.64,
+        "end": 618.04,
+        "text": " claims on these stocks."
+      },
+      {
+        "start": 618.04,
+        "end": 621.4,
+        "text": " That's the same model that almost all these providers use,"
+      },
+      {
+        "start": 621.4,
+        "end": 622.6,
+        "text": " like including Backback."
+      },
+      {
+        "start": 622.6,
+        "end": 625.96,
+        "text": " The difference is I think Backback uses a different brokerage."
+      },
+      {
+        "start": 625.96,
+        "end": 630.96,
+        "text": " I'd say 75 to 80% of these token wrappers use Alpaca."
+      },
+      {
+        "start": 631.68,
+        "end": 634.36,
+        "text": " And then the other, and others that use a couple others,"
+      },
+      {
+        "start": 634.36,
+        "end": 636.8,
+        "text": " I think RDQ is the other main one,"
+      },
+      {
+        "start": 636.8,
+        "end": 638.48,
+        "text": " if I'm saying that properly."
+      },
+      {
+        "start": 638.48,
+        "end": 640.24,
+        "text": " And then the other model,"
+      },
+      {
+        "start": 640.24,
+        "end": 642.36,
+        "text": " which is to me extremely interesting"
+      },
+      {
+        "start": 642.36,
+        "end": 644.44,
+        "text": " is what securitize and super state are doing,"
+      },
+      {
+        "start": 644.44,
+        "end": 647.84,
+        "text": " which is natively issuing the stocks on chain."
+      },
+      {
+        "start": 647.84,
+        "end": 650.02,
+        "text": " So that means that you actually have like self custody"
+      },
+      {
+        "start": 650.02,
+        "end": 650.86,
+        "text": " of these assets."
+      },
+      {
+        "start": 650.86,
+        "end": 652.54,
+        "text": " So if you held them in your phantom wallet,"
+      },
+      {
+        "start": 652.54,
+        "end": 655.1,
+        "text": " like there's no counterparty risk of some brokerage"
+      },
+      {
+        "start": 655.1,
+        "end": 658.22,
+        "text": " or someone going like bankrupt or something,"
+      },
+      {
+        "start": 658.22,
+        "end": 660.38,
+        "text": " the stock actually exists like natively on chain."
+      },
+      {
+        "start": 660.38,
+        "end": 661.9,
+        "text": " It doesn't exist in paper form off chain."
+      },
+      {
+        "start": 661.9,
+        "end": 663.38,
+        "text": " Like you own that stock."
+      },
+      {
+        "start": 663.38,
+        "end": 665.86,
+        "text": " The tricky part and why not everyone is just doing that"
+      },
+      {
+        "start": 665.86,
+        "end": 668.8199999999999,
+        "text": " is because you actually need to get issuers"
+      },
+      {
+        "start": 668.8199999999999,
+        "end": 670.7,
+        "text": " to agree to issue on chain,"
+      },
+      {
+        "start": 670.7,
+        "end": 673.3,
+        "text": " which is something that I think will happen in the long run,"
+      },
+      {
+        "start": 673.3,
+        "end": 677.62,
+        "text": " but it's probably pretty like infeasible in the beginning."
+      },
+      {
+        "start": 677.62,
+        "end": 680.78,
+        "text": " like, I don't foresee like Apple saying, Hey, we're going to just"
+      },
+      {
+        "start": 681.7,
+        "end": 685.1,
+        "text": " basically burn all these stock certificates. And we're just"
+      },
+      {
+        "start": 685.1,
+        "end": 688.62,
+        "text": " going to do it all in Solana. Like, that'd be awesome. I think"
+      },
+      {
+        "start": 688.66,
+        "end": 690.94,
+        "text": " maybe it'll be slow and steady. I think eventually some of"
+      },
+      {
+        "start": 690.94,
+        "end": 694.34,
+        "text": " these parties that are maybe a little bit more familiar with"
+      },
+      {
+        "start": 694.34,
+        "end": 698.46,
+        "text": " the blockchain, let's say, stripe IPOs, maybe they'll tokenize"
+      },
+      {
+        "start": 698.46,
+        "end": 701.26,
+        "text": " part of their shares or maybe a large portion and then become"
+      },
+      {
+        "start": 701.26,
+        "end": 703.46,
+        "text": " more and more of a norm. And then maybe some of these like"
+      },
+      {
+        "start": 703.46,
+        "end": 707.06,
+        "text": " mag seven players will start to do the same. But I'm sorry, I"
+      },
+      {
+        "start": 707.06,
+        "end": 711.54,
+        "text": " through a lot of you, but that's how it works in a nutshell. We created a token wrapper, essentially"
+      },
+      {
+        "start": 711.54,
+        "end": 716.66,
+        "text": " similar to the Ando Xtox model using a backup. But then we're like, wait a second, we don't want"
+      },
+      {
+        "start": 716.66,
+        "end": 721.86,
+        "text": " to compete on issuance. I actually think it's a pretty hard like revenue model. I think it will"
+      },
+      {
+        "start": 721.86,
+        "end": 725.54,
+        "text": " become more and more commoditized. And so it might be a good way to get people in the door,"
+      },
+      {
+        "start": 725.54,
+        "end": 729.06,
+        "text": " but it's not what it's going to get people to stay and it's not where you're going to make your money."
+      },
+      {
+        "start": 729.06,
+        "end": 733.7,
+        "text": " And we didn't want to compete there. We don't want to like turn Ando Xtox and other parties"
+      },
+      {
+        "start": 733.7,
+        "end": 737.86,
+        "text": " back back against us, we want to be like partners with them. And so we decided to just completely"
+      },
+      {
+        "start": 737.86,
+        "end": 739.94,
+        "text": " scrap it. We're just the permission, let's do."
+      }
+    ]
+  },
+  {
+    "start": 745,
+    "end": 1065,
+    "segments": [
+      {
+        "start": 745.0,
+        "end": 752.92,
+        "text": " see and I honestly, I really can't wait for the day where we get natively"
+      },
+      {
+        "start": 752.92,
+        "end": 759.52,
+        "text": " issued stocks. I think there's gonna be such a huge unlock for everyone and"
+      },
+      {
+        "start": 759.52,
+        "end": 768.4,
+        "text": " that kind of is a good segue into my question about meta-doubt because well"
+      },
+      {
+        "start": 768.4,
+        "end": 772.72,
+        "text": " we are a meta-doubt-associated show so I do want to ask you a couple questions"
+      },
+      {
+        "start": 772.72,
+        "end": 781.0,
+        "text": " around that and just your general thoughts. I think perhaps we could also highlight, perhaps,"
+      },
+      {
+        "start": 781.0,
+        "end": 797.57,
+        "text": " issues with that model against tokenized equities and stuff. One of the improvements of the"
+      },
+      {
+        "start": 797.57,
+        "end": 803.54,
+        "text": " the meta-doubt system over the current ways"
+      },
+      {
+        "start": 803.54,
+        "end": 806.5,
+        "text": " that regular companies raise money is liquidity."
+      },
+      {
+        "start": 806.5,
+        "end": 809.42,
+        "text": " And I think tokenized stocks really"
+      },
+      {
+        "start": 810.74,
+        "end": 814.9,
+        "text": " could actually unlock the same type of liquidity"
+      },
+      {
+        "start": 814.9,
+        "end": 818.5,
+        "text": " in a lot of ways that meta-doubt does."
+      },
+      {
+        "start": 818.5,
+        "end": 821.74,
+        "text": " So I'm wondering what your thoughts about"
+      },
+      {
+        "start": 821.74,
+        "end": 825.42,
+        "text": " are about this whole topic of meta-doubt."
+      },
+      {
+        "start": 825.42,
+        "end": 828.26,
+        "text": " I know that you've, I've seen you guys with,"
+      },
+      {
+        "start": 828.26,
+        "end": 830.42,
+        "text": " I've seen you with the Solomon guys sometimes."
+      },
+      {
+        "start": 830.42,
+        "end": 834.3,
+        "text": " So I just want to get like a general overview"
+      },
+      {
+        "start": 834.3,
+        "end": 836.1800000000001,
+        "text": " of your thoughts."
+      },
+      {
+        "start": 836.1800000000001,
+        "end": 838.54,
+        "text": " Yeah, I'm honestly super bullish on the metadata model."
+      },
+      {
+        "start": 838.54,
+        "end": 842.78,
+        "text": " I think for certain companies, it makes a lot of sense,"
+      },
+      {
+        "start": 842.78,
+        "end": 844.9,
+        "text": " especially if I think you're doing something more"
+      },
+      {
+        "start": 844.9,
+        "end": 846.5,
+        "text": " similar to like what Solomon's doing,"
+      },
+      {
+        "start": 846.5,
+        "end": 850.42,
+        "text": " what I mean by that is like something more infra-heavy"
+      },
+      {
+        "start": 850.42,
+        "end": 854.1800000000001,
+        "text": " where it is something that can like reap the benefits"
+      },
+      {
+        "start": 854.1800000000001,
+        "end": 857.94,
+        "text": " of this kind of more democratized governance model."
+      },
+      {
+        "start": 858.26,
+        "end": 864.38,
+        "text": " I think when you're more of like a consumer app, which is kind of more so we are, it can"
+      },
+      {
+        "start": 864.38,
+        "end": 869.46,
+        "text": " get a little bit dicey because there is a level of, I think, centralized decision-making you need."
+      },
+      {
+        "start": 869.46,
+        "end": 872.86,
+        "text": " But that being said, it still can make sense for certain consumer apps, but like for the"
+      },
+      {
+        "start": 872.86,
+        "end": 875.54,
+        "text": " infra providers, it's, I think, an awesome model."
+      },
+      {
+        "start": 875.54,
+        "end": 879.3,
+        "text": " I also think, especially as a holder, it makes a lot of sense."
+      },
+      {
+        "start": 879.3,
+        "end": 883.26,
+        "text": " I think it's an insane value prop for any holder."
+      },
+      {
+        "start": 883.26,
+        "end": 889.58,
+        "text": " bullish in a company like I'm 100% buying like a meta-doubt company like over like a typical"
+      },
+      {
+        "start": 890.46,
+        "end": 895.34,
+        "text": " like token because most of these tokens the ones that are launching now and have launched"
+      },
+      {
+        "start": 895.34,
+        "end": 899.8199999999999,
+        "text": " historically like they're almost kind of like just meme tokens I mean there might be some like rev"
+      },
+      {
+        "start": 900.54,
+        "end": 907.26,
+        "text": " like rewards like rev share burn buyback and burn mechanism that creates this kind of like"
+      },
+      {
+        "start": 907.26,
+        "end": 911.8199999999999,
+        "text": " nice flywheel that's cool but for like an actual holder of the token I mean a lot of the time"
+      },
+      {
+        "start": 911.8199999999999,
+        "end": 917.42,
+        "text": " these buyback and burns don't really work and they're not as mature as a stock and they just have no"
+      },
+      {
+        "start": 917.42,
+        "end": 922.14,
+        "text": " like claims like it's not like you have a claim on the underlying equity like you've seen like some"
+      },
+      {
+        "start": 922.14,
+        "end": 926.3,
+        "text": " of these companies get acquired and the tokens are just deemed worthless and then the people holding"
+      },
+      {
+        "start": 926.3,
+        "end": 932.38,
+        "text": " the bag are just like what the hell. I think Metadow is especially nice for the token holders."
+      },
+      {
+        "start": 932.38,
+        "end": 938.3,
+        "text": " I think to my point before it becomes more questionable as a founder if it makes sense for"
+      },
+      {
+        "start": 938.3,
+        "end": 944.14,
+        "text": " company. Like I said, I think for certain companies, it makes a ton of sense. I would say, and I don't"
+      },
+      {
+        "start": 944.14,
+        "end": 948.7,
+        "text": " know the right solution here, and I think from everything I've heard from listening to ownership"
+      },
+      {
+        "start": 948.7,
+        "end": 955.1800000000001,
+        "text": " of them and like profit, I think it seems like in general, there's kind of this shift more so like,"
+      },
+      {
+        "start": 955.1800000000001,
+        "end": 961.8199999999999,
+        "text": " how do you make the model a little bit more appealing to the founders? And I think profit"
+      },
+      {
+        "start": 961.8199999999999,
+        "end": 965.8199999999999,
+        "text": " in the metadata team has been pretty receptive to feedback there. I think it's continuing to get"
+      },
+      {
+        "start": 965.8199999999999,
+        "end": 969.66,
+        "text": " better, but I think it's definitely like super enticing as a holder."
+      },
+      {
+        "start": 972.58,
+        "end": 975.14,
+        "text": " Yeah, and you did just recently, uh,"
+      },
+      {
+        "start": 975.14,
+        "end": 979.46,
+        "text": " announce a two million dollar funding route, which by the way, congratulations to that."
+      },
+      {
+        "start": 979.46,
+        "end": 986.42,
+        "text": " Thank you. That's, uh, that's, that's, that's, it was great to see. And, you know, I am curious if,"
+      },
+      {
+        "start": 986.42,
+        "end": 993.3,
+        "text": " if you've ever considered raising through metadata and, and if, if so, what ultimately made you go"
+      },
+      {
+        "start": 993.3,
+        "end": 997.86,
+        "text": " with a different fundraising structure, I don't know if you can get into any details like that."
+      },
+      {
+        "start": 997.86,
+        "end": 1000.46,
+        "text": " So whatever you can say is, is fine."
+      },
+      {
+        "start": 1000.46,
+        "end": 1002.7,
+        "text": " Also, don't be afraid to be critical."
+      },
+      {
+        "start": 1002.7,
+        "end": 1004.4200000000001,
+        "text": " It's totally, totally fine."
+      },
+      {
+        "start": 1005.4200000000001,
+        "end": 1010.4200000000001,
+        "text": " Though, yeah, I mean, I'd say the problem is we started,"
+      },
+      {
+        "start": 1010.78,
+        "end": 1014.02,
+        "text": " I think thinking about metadata like a little bit too late."
+      },
+      {
+        "start": 1014.02,
+        "end": 1017.1800000000001,
+        "text": " What I mean is we had already raised some outside funding"
+      },
+      {
+        "start": 1017.1800000000001,
+        "end": 1018.02,
+        "text": " at the time."
+      },
+      {
+        "start": 1018.02,
+        "end": 1020.6600000000001,
+        "text": " Like we already had people committed to our, our round when"
+      },
+      {
+        "start": 1020.6600000000001,
+        "end": 1022.62,
+        "text": " I actually had first started talking to the Solomon team"
+      },
+      {
+        "start": 1022.62,
+        "end": 1025.98,
+        "text": " about what a metadata rays would look like."
+      },
+      {
+        "start": 1025.98,
+        "end": 1028.9,
+        "text": " I think if I were to start a company from scratch right now,"
+      },
+      {
+        "start": 1028.9,
+        "end": 1031.82,
+        "text": " like, Metadow would be the best way for me to,"
+      },
+      {
+        "start": 1032.7,
+        "end": 1034.42,
+        "text": " I genuinely probably would raise V Metadow"
+      },
+      {
+        "start": 1034.42,
+        "end": 1038.34,
+        "text": " because it's the best way to get pretty large"
+      },
+      {
+        "start": 1038.34,
+        "end": 1040.1399999999999,
+        "text": " from capital pretty quickly."
+      },
+      {
+        "start": 1040.1399999999999,
+        "end": 1041.26,
+        "text": " But even more importantly,"
+      },
+      {
+        "start": 1041.26,
+        "end": 1044.54,
+        "text": " you can get a huge like loyal user base and fan base,"
+      },
+      {
+        "start": 1044.54,
+        "end": 1046.78,
+        "text": " which is the one part I was still considering"
+      },
+      {
+        "start": 1046.78,
+        "end": 1049.5,
+        "text": " even though we were able to successfully raise"
+      },
+      {
+        "start": 1049.5,
+        "end": 1052.94,
+        "text": " via some VCs and strategic partners already."
+      },
+      {
+        "start": 1052.94,
+        "end": 1057.34,
+        "text": " It's a great way to just get some like die-hard fans like there's like die-hard"
+      },
+      {
+        "start": 1057.34,
+        "end": 1061.78,
+        "text": " salmon fans which is awesome. I think we've had like a couple of those for"
+      },
+      {
+        "start": 1061.78,
+        "end": 1066.94,
+        "text": " spout. It's a lot harder though when you don't have like a steak old"
+      }
+    ]
+  },
+  {
+    "start": 2655,
+    "end": 2700,
+    "segments": [
+      {
+        "start": 2655.0,
+        "end": 2656.44,
+        "text": " Finally, finalizing our audits."
+      },
+      {
+        "start": 2656.44,
+        "end": 2657.88,
+        "text": " We had to kind of rework a couple of things,"
+      },
+      {
+        "start": 2657.88,
+        "end": 2659.6,
+        "text": " which is the late things quite a bit,"
+      },
+      {
+        "start": 2659.6,
+        "end": 2661.48,
+        "text": " but we're finally there."
+      },
+      {
+        "start": 2661.48,
+        "end": 2663.04,
+        "text": " So now it's just about getting the audits done"
+      },
+      {
+        "start": 2663.04,
+        "end": 2667.72,
+        "text": " and making sure our marketing campaign is perfect."
+      },
+      {
+        "start": 2669.28,
+        "end": 2671.36,
+        "text": " And yeah, I think the roadmap will be like,"
+      },
+      {
+        "start": 2671.36,
+        "end": 2672.72,
+        "text": " we're launching with onto stocks."
+      },
+      {
+        "start": 2672.72,
+        "end": 2673.8,
+        "text": " We're going to scale pretty quickly."
+      },
+      {
+        "start": 2673.8,
+        "end": 2675.72,
+        "text": " We're having conversations with a lot of these other issuers"
+      },
+      {
+        "start": 2675.72,
+        "end": 2677.84,
+        "text": " like Back to Nari."
+      },
+      {
+        "start": 2677.84,
+        "end": 2681.0,
+        "text": " We hope to work with like X stocks and sunrise"
+      },
+      {
+        "start": 2681.0,
+        "end": 2682.96,
+        "text": " and pretty much every issuer in the long run."
+      },
+      {
+        "start": 2682.96,
+        "end": 2687.68,
+        "text": " to think it'll also be about scaling horizontally in different ways and partnering with other"
+      },
+      {
+        "start": 2687.68,
+        "end": 2692.8,
+        "text": " D5 platforms and kind of just going from there, just like getting your tentacles deeper and"
+      },
+      {
+        "start": 2692.8,
+        "end": 2696.4,
+        "text": " deeper within the Solana ecosystem. Yeah."
+      }
+    ]
+  },
+  {
+    "start": 2780,
+    "end": 2837,
+    "segments": [
+      {
+        "start": 2780.0,
+        "end": 2788.1,
+        "text": " hoping to do more because I believe there's a lot of good to be done for this whole ecosystem"
+      },
+      {
+        "start": 2788.1,
+        "end": 2796.08,
+        "text": " of ownership. Let's just call it that within umbrella term. So yeah, Mark, go tell the"
+      },
+      {
+        "start": 2796.08,
+        "end": 2801.8,
+        "text": " audience where they can find you and where they can find spout and then we'll end the"
+      },
+      {
+        "start": 2801.8,
+        "end": 2802.8,
+        "text": " recording."
+      },
+      {
+        "start": 2802.8,
+        "end": 2813.24,
+        "text": " Yeah, you can find me on x at 0xmRine, on x at spout5, we can go to our website, click"
+      },
+      {
+        "start": 2813.24,
+        "end": 2818.28,
+        "text": " all of our emails are there as well as I think our LinkedIn's and x of every team member can"
+      },
+      {
+        "start": 2818.28,
+        "end": 2821.24,
+        "text": " reach out to any one of us, we're all pretty responsive."
+      },
+      {
+        "start": 2821.24,
+        "end": 2825.12,
+        "text": " And yeah, thanks so much, 8-bit for having me, it's been a very fruitful conversation"
+      },
+      {
+        "start": 2825.12,
+        "end": 2827.36,
+        "text": " and it was fun."
+      },
+      {
+        "start": 2827.36,
+        "end": 2835.36,
+        "text": " Alright, so to the audience, I will see you guys next time, goodbye."
+      }
+    ]
+  }
+]

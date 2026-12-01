@@ -7096,7 +7096,7 @@
   {
     "resourceId": "ownership-s2-e04-spout-finance",
     "reviewMethod": "Publisher overview plus complete official audio processing and structural transcript audit.",
-    "reviewBoundary": "Official RSS enclosure fully downloaded, byte count checked, decoded and transcribed locally in five-minute chunks. Every generated segment structurally scanned for timing and severe repetition. Not complete manual reading, listening, name/number verification or proof of complete speech coverage. VAD may omit speech; uncertain names, numbers and ASR errors remain. Publisher overview remains the basis of catalog summaries. Contextual terminology corrections are recorded separately and are not audio confirmation.",
+    "reviewBoundary": "Official RSS enclosure fully downloaded, byte count checked, decoded and transcribed locally in five-minute chunks. Every generated segment structurally scanned for timing and severe repetition. Not complete manual reading, listening, name/number verification or proof of complete speech coverage. VAD may omit speech; uncertain names, numbers and ASR errors remain. Publisher overview remains the basis of catalog summaries. Contextual terminology corrections are recorded separately and are not audio confirmation. December 1 contextual follow-up repairs clear Marc Ryan, Spout, MetaDAO and technical terminology. Separate beam-5 machine audio comparisons are not manual listening. All numeric strings and timestamps remain unchanged. Unclear people, handles, brokerage names and legal/financial statements remain unresolved or attributed; no fundraising-status upgrade. Publisher overview remains the basis of catalog summaries.",
     "checkedAt": "2026-12-01",
     "sections": [],
     "transcript": {

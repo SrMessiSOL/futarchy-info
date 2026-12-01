@@ -1,3 +1,7 @@
+# Five caption transcripts reviewed: December 1, 2026
+
+Complete contextual reading of 3,939 segments across Ownership Reports19–22 and Inner Table S2E02;76 corrections with numeric strings and timestamps preserved. No complete manual audio listening or factual-verification claim. Evidence and unresolved passages: maintenance/ownership-caption-context-2026-12-01/. Spout corrections verified live after PR119. Caption corrections await review and merge.
+
 # Spout transcript context follow-up: December 1, 2026
 
 42 corrected segments, six machine audio rechecks covering 709 seconds, unchanged numeric strings and timestamps. Evidence: maintenance/ownership-spout-context-2026-12-01/. Sanctum corrections verified live after PR118. No new recording or fundraising-status change. Radio4 and13 remain unresolved. Corrections await review and merge.

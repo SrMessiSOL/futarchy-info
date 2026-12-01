@@ -1,0 +1,723 @@
+{
+  "checkedAt": "2026-12-01",
+  "method": "Complete contextual reading of the five available caption texts, with targeted name/terminology repairs. No manual audio listening or independent verification of guest business, financial, legal or security claims.",
+  "previousRelease": {
+    "pr": 119,
+    "mergedSha": "94efa680a25223a7326c4d7b5f6719f27ad0df15",
+    "deploymentRun": 46725113440,
+    "conclusion": "success",
+    "liveCheck": "Nine recent readers, exact JSON and text/JSON downloads matched merged baseline, including Spout corrections."
+  },
+  "recordings": [
+    {
+      "resourceId": "ownership-report-19-recording",
+      "sourceUrl": "https://www.youtube.com/watch?v=6pxQVdHyxFw",
+      "segmentCount": 742,
+      "captionSourceSha256": "25b790e47b0f03abe149159de1f935bc96da86562c3c3f31501a1c80d771253a",
+      "researchTranscriptSha256": "25b790e47b0f03abe149159de1f935bc96da86562c3c3f31501a1c80d771253a",
+      "publishedSegmentsSha256": "cd688f1042c4e3b94470b555f3fe96149d4d20467bea7b48a2f88bd8069b8d6e",
+      "publisherContext": {
+        "title": "Ownership Report #19: Inside Inner Table’s Bet on India’s Offline Poker Boom",
+        "descriptionSha256": "96704170f73be8587ebec678936fdedf5271099144edd40a72fcd94b4d44440b",
+        "boundary": "Saved official publisher title and overview reviewed for contextual names. Overview is not independent evidence of what was spoken."
+      },
+      "corrections": [
+        {
+          "index": 1,
+          "start": 2.76,
+          "original": "Inner Ship Report.",
+          "replacement": "Ownership Report.",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 204,
+          "start": 400.935,
+          "original": "Metrodow raises that I've seen. Um,",
+          "replacement": "MetaDAO raises that I've seen. Um,",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 206,
+          "start": 404.775,
+          "original": "folks at Metrodow, uh, my ask was we",
+          "replacement": "folks at MetaDAO, uh, my ask was we",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 216,
+          "start": 422.935,
+          "original": "Metrodow or otherwise where you'd see,",
+          "replacement": "MetaDAO or otherwise where you'd see,",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 227,
+          "start": 445.335,
+          "original": "Metrodow terms, you can only take out a",
+          "replacement": "MetaDAO terms, you can only take out a",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 415,
+          "start": 784.299,
+          "original": "Bankless is probably or supposed to be",
+          "replacement": "Backable is probably or supposed to be",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 672,
+          "start": 1239.505,
+          "original": "that increase the break percentage of a",
+          "replacement": "that increase the rake percentage of a",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 689,
+          "start": 1271.905,
+          "original": "you, Kira.",
+          "replacement": "you, Kirat.",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 697,
+          "start": 1283.545,
+          "original": "And I wish you good luck, Kira, with the",
+          "replacement": "And I wish you good luck, Kirat, with the",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 720,
+          "start": 1328.825,
+          "original": "on Backer or method of by the way.",
+          "replacement": "on Backable or MetaDAO by the way.",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        }
+      ],
+      "unresolved": [
+        {
+          "index": 393,
+          "issue": "Ebo Lord name and spelling not audio-confirmed."
+        },
+        {
+          "index": 404,
+          "issue": "Bankless DAO phrase spans captions404-405; the intended platform is Backable, but exact words are not audio-confirmed, so retained."
+        },
+        {
+          "index": 651,
+          "issue": "Revenue ranges and worst/average-case calculations are guest estimates, not verified forecasts."
+        }
+      ],
+      "originalPublishedSegmentsSha256": "1009bbae66ff340981bd84d3b4967f53ace12efd2ad5e1e5d91df6a115179b7f"
+    },
+    {
+      "resourceId": "ownership-report-20-recording",
+      "sourceUrl": "https://www.youtube.com/watch?v=CvKEge0Bkmc",
+      "segmentCount": 550,
+      "captionSourceSha256": "256c01f6e77e0ab7369aa766aa5e0810826fe15100caa737009bf78628d61412",
+      "researchTranscriptSha256": "256c01f6e77e0ab7369aa766aa5e0810826fe15100caa737009bf78628d61412",
+      "publishedSegmentsSha256": "0198f47b3ba60ed8f104ce9163d5b6ef24662a42ef97a44d45b57ab7bed6434e",
+      "publisherContext": {
+        "title": "Ownership Report #20: What Comes After Jurassic’s First Onchain Public Dinosaur Sale",
+        "descriptionSha256": "083d76316260a16639131f41ebfb5460b4742256093eeb4c7bb196dbf4e974af",
+        "boundary": "Saved official publisher title and overview reviewed for contextual names. Overview is not independent evidence of what was spoken."
+      },
+      "corrections": [
+        {
+          "index": 30,
+          "start": 67.12,
+          "original": "So far, we raised a meta dot. It was a",
+          "replacement": "So far, we raised at MetaDAO. It was a",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 120,
+          "start": 262.734,
+          "original": "guys at Met Doll and",
+          "replacement": "guys at MetaDAO and",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 169,
+          "start": 371.295,
+          "original": "don't have to worry about it, and Datan",
+          "replacement": "don't have to worry about it, and Deaton",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 192,
+          "start": 416.215,
+          "original": "hear Datan, and they know it as, \"Well,",
+          "replacement": "hear Deaton, and they know it as, \"Well,",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 195,
+          "start": 424.455,
+          "original": ">> I do have to say Datan is a very nice",
+          "replacement": ">> I do have to say Deaton is a very nice",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 213,
+          "start": 469.295,
+          "original": "That That covers Datan. I'm very excited",
+          "replacement": "That That covers Deaton. I'm very excited",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 217,
+          "start": 479.335,
+          "original": "Datan is great, you know.",
+          "replacement": "Deaton is great, you know.",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 278,
+          "start": 611.418,
+          "original": "similar to how most Meta Dao companies",
+          "replacement": "similar to how most MetaDAO companies",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 349,
+          "start": 762.139,
+          "original": "And then with that decent",
+          "replacement": "And then with that Deaton",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 370,
+          "start": 812.579,
+          "original": "or twice with both rip cars. I ripped a",
+          "replacement": "or twice with both Rip Cars. I ripped a",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 505,
+          "start": 1096.102,
+          "original": "race",
+          "replacement": "raise",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 540,
+          "start": 1174.063,
+          "original": "pumped to see you Sarah and and I know",
+          "replacement": "pumped to see you Sora and and I know",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        }
+      ],
+      "unresolved": [
+        {
+          "index": 35,
+          "issue": "660k guest figure differs from host600,000 at61; preserve both rather than harmonizing."
+        },
+        {
+          "index": 85,
+          "issue": "Caption says over200,000 in first two hours; publisher overview says over300K. No audio adjudication."
+        },
+        {
+          "index": 65,
+          "issue": "TRCH/TRCH one ticker uncertain; unchanged."
+        },
+        {
+          "index": 200,
+          "issue": "John Datan spelling not established by the dinosaur name; unchanged."
+        },
+        {
+          "index": 372,
+          "issue": "software packs phrase uncertain; no inferred brand."
+        },
+        {
+          "index": 130,
+          "issue": "Buyback-fund scrapped/reintroduced wording and publisher overview differ; retain original text pending audio."
+        }
+      ],
+      "originalPublishedSegmentsSha256": "ab09b5332aa767748479373a6c36c738807e5139cba6611c591743d17f694952"
+    },
+    {
+      "resourceId": "ownership-report-21-recording",
+      "sourceUrl": "https://www.youtube.com/watch?v=hPhngpmfL5o",
+      "segmentCount": 851,
+      "captionSourceSha256": "c86c83e2e7a1635476e4070015b2a168f80232d4842d0bc439076958c2fd09b5",
+      "researchTranscriptSha256": "c86c83e2e7a1635476e4070015b2a168f80232d4842d0bc439076958c2fd09b5",
+      "publishedSegmentsSha256": "37b244092d694fcacea38c2a3c0e633956aea7c784b3ae8c25a45e44198e76b4",
+      "publisherContext": {
+        "title": "Ownership Report #21: Inside 1609SAT’s Approach to SAT Prep",
+        "descriptionSha256": "12981409d26a148d684edf65cac457dccf87d1f1d75b69cb7eae259e6cc4eeaf",
+        "boundary": "Saved official publisher title and overview reviewed for contextual names. Overview is not independent evidence of what was spoken."
+      },
+      "corrections": [
+        {
+          "index": 82,
+          "start": 196.992,
+          "original": "And Sanjar was actually one of the first",
+          "replacement": "And Sanzhar was actually one of the first",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 338,
+          "start": 797.099,
+          "original": ">> I think Romas that you just cut out",
+          "replacement": ">> I think Ramazan that you just cut out",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 522,
+          "start": 1265.905,
+          "original": "Sandra.",
+          "replacement": "Sanzhar.",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 549,
+          "start": 1342.805,
+          "original": "posted on the meta Dow actually is a",
+          "replacement": "posted on the MetaDAO actually is a",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 554,
+          "start": 1354.606,
+          "original": "my co-founders and CMO Sanjar.",
+          "replacement": "my co-founders and CMO Sanzhar.",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 654,
+          "start": 1582.408,
+          "original": "hear about Meta DAO/ Backable? What what",
+          "replacement": "hear about MetaDAO/ Backable? What what",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 673,
+          "start": 1630.509,
+          "original": "which is the main investor in Meta Dawa",
+          "replacement": "which is the main investor in MetaDAO",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 693,
+          "start": 1681.009,
+          "original": "know about Meta Dawa because it is on",
+          "replacement": "know about MetaDAO because it is on",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 697,
+          "start": 1691.909,
+          "original": "get acquainted with Meta Dawa.",
+          "replacement": "get acquainted with MetaDAO.",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 711,
+          "start": 1721.31,
+          "original": "which half of it is covered by Meta Dao",
+          "replacement": "which half of it is covered by MetaDAO",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 757,
+          "start": 1825.71,
+          "original": "So our runway on Meta Dao is five months",
+          "replacement": "So our runway on MetaDAO is five months",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 814,
+          "start": 1962.713,
+          "original": "program which Meta DAO is launching",
+          "replacement": "program which MetaDAO is launching",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 823,
+          "start": 1984.613,
+          "original": "what Meta DAO is doing right now is a",
+          "replacement": "what MetaDAO is doing right now is a",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 830,
+          "start": 2000.013,
+          "original": "Meta DAO. And hopefully we will",
+          "replacement": "MetaDAO. And hopefully we will",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 843,
+          "start": 2034.613,
+          "original": "Meta DAO",
+          "replacement": "MetaDAO",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        }
+      ],
+      "unresolved": [
+        {
+          "index": 14,
+          "issue": "169 SAT,1600 Plus,1609 Plus and other numeric brand variants remain as captioned; historical product naming versus recognition error needs audio confirmation."
+        },
+        {
+          "index": 545,
+          "issue": "515 then550 customer figures retained; do not silently collapse a possible spoken correction."
+        },
+        {
+          "index": 713,
+          "issue": "15,000 then50,000 public raise figures retained; publisher overview alone cannot establish what was spoken."
+        },
+        {
+          "index": 139,
+          "issue": "Sanj and Sanz may be shortened names; retained rather than expanding all nicknames."
+        }
+      ],
+      "originalPublishedSegmentsSha256": "11bc54e9fb23c371a335fc834008035b88a1447f5227975b8885a1a077bef820"
+    },
+    {
+      "resourceId": "ownership-report-22-recording",
+      "sourceUrl": "https://www.youtube.com/watch?v=FAV0QX_PBAo",
+      "segmentCount": 784,
+      "captionSourceSha256": "c7ccc3fd6362fa5be592a7696e9e3a94739e2b853ff8176f1ee7328adcbe3522",
+      "researchTranscriptSha256": "c7ccc3fd6362fa5be592a7696e9e3a94739e2b853ff8176f1ee7328adcbe3522",
+      "publishedSegmentsSha256": "5d76268bf47c392722af9e3246044d3edb0b7316908812b301cb2deb650dd164",
+      "publisherContext": {
+        "title": "Ownership Report #22: Why Mori Thinks Options Can Replace Perps",
+        "descriptionSha256": "294fd748649ae012ac23241f813097fbeafba6cace57dbee9ae2b61515c841c2",
+        "boundary": "Saved official publisher title and overview reviewed for contextual names. Overview is not independent evidence of what was spoken."
+      },
+      "corrections": [
+        {
+          "index": 10,
+          "start": 30,
+          "original": "by Pavan here from Moli Finance.",
+          "replacement": "by Pavan here from Mori Finance.",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 12,
+          "start": 34,
+          "original": "upcoming race. It's coming up very very",
+          "replacement": "upcoming raise. It's coming up very very",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 29,
+          "start": 66.5,
+          "original": "of what Moli is somebody if somebody",
+          "replacement": "of what Mori is somebody if somebody",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 34,
+          "start": 76,
+          "original": "Could you summarize to us what Moli is?",
+          "replacement": "Could you summarize to us what Mori is?",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 36,
+          "start": 79.8,
+          "original": "So Moli is an options layer on Solana.",
+          "replacement": "So Mori is an options layer on Solana.",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 41,
+          "start": 92.9,
+          "original": "Pangolin, and Coinbase wrapped Bitcoin.",
+          "replacement": "PENGU, and Coinbase wrapped Bitcoin.",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 142,
+          "start": 310.294,
+          "original": "FTV that we're raising at.",
+          "replacement": "FDV that we're raising at.",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 162,
+          "start": 355.894,
+          "original": "wanted to do Meta DAO, right? Um, to",
+          "replacement": "wanted to do MetaDAO, right? Um, to",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 164,
+          "start": 363.594,
+          "original": ">> Yeah, your Meta DAO page, uh it outlines",
+          "replacement": ">> Yeah, your MetaDAO page, uh it outlines",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 193,
+          "start": 425.795,
+          "original": "Consensus, right? Where MetaMask was",
+          "replacement": "Consensys, right? Where MetaMask was",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 318,
+          "start": 684.198,
+          "original": "Pangu options on-chain, right? So you",
+          "replacement": "PENGU options on-chain, right? So you",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 320,
+          "start": 689.298,
+          "original": "do a million dollar Pangu covered call,",
+          "replacement": "do a million dollar PENGU covered call,",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 430,
+          "start": 926.001,
+          "original": "more needs about. Um that's number one.",
+          "replacement": "Mori is about. Um that's number one.",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 526,
+          "start": 1131.803,
+          "original": "Entropic.",
+          "replacement": "Anthropic.",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 527,
+          "start": 1133.103,
+          "original": "Right? Entropic's not going to give",
+          "replacement": "Right? Anthropic's not going to give",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 543,
+          "start": 1165.303,
+          "original": "make a solid 20% APY on your Entropic",
+          "replacement": "make a solid 20% APY on your Anthropic",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 544,
+          "start": 1169.603,
+          "original": "stock in this Entropic options vault and",
+          "replacement": "stock in this Anthropic options vault and",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 551,
+          "start": 1183.703,
+          "original": "Entropic sells like at 50% higher than",
+          "replacement": "Anthropic sells like at 50% higher than",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 589,
+          "start": 1266.405,
+          "original": "to offer options on SpaceX or Entropic?",
+          "replacement": "to offer options on SpaceX or Anthropic?",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 616,
+          "start": 1331.305,
+          "original": ">> Yeah. And um on your metadata page",
+          "replacement": ">> Yeah. And um on your MetaDAO page",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 749,
+          "start": 1616.109,
+          "original": "what this meta DAO raise is about. And",
+          "replacement": "what this MetaDAO raise is about. And",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        }
+      ],
+      "unresolved": [
+        {
+          "index": 22,
+          "issue": "Hey Pavan response may address the host; no speaker-name inference."
+        },
+        {
+          "index": 407,
+          "issue": "Imperial Perps versus related interview Imperium wording unresolved; no assumed partner identity."
+        },
+        {
+          "index": 658,
+          "issue": "Missing verb in trying to on D5; preserve instead of guessing sentiment."
+        },
+        {
+          "index": 673,
+          "issue": "1,000% safe statement retained as guest rhetoric, not a security assessment."
+        },
+        {
+          "index": 776,
+          "issue": "Ape Bay host-name rendering unresolved; unchanged."
+        }
+      ],
+      "originalPublishedSegmentsSha256": "a53d8bda6cd9f717edbf7c6a65550876297ea2fd8104f3609ee7efbf5119165a"
+    },
+    {
+      "resourceId": "ownership-s2-e02-inner-table",
+      "sourceUrl": "https://www.youtube.com/watch?v=x1eNuEK63Wk",
+      "segmentCount": 1012,
+      "captionSourceSha256": "30e7671db4f4d2e9498e0e48d9c53b59d69bc07681a98d219096d2d295442aac",
+      "researchTranscriptSha256": "30e7671db4f4d2e9498e0e48d9c53b59d69bc07681a98d219096d2d295442aac",
+      "publishedSegmentsSha256": "b2cc5a432e918b7963d0a1eea9c855ba5648ec0644a6c5364782c34c5e8f384c",
+      "publisherContext": {
+        "title": "Ownership Podcast S2 E02: Kirat (The Inner Table)",
+        "descriptionSha256": "54be5c49e34ef28ad26a577260946139d1aabe75600d338ae758a3e41e492b42",
+        "boundary": "Saved official publisher title and overview reviewed for contextual names. Overview is not independent evidence of what was spoken."
+      },
+      "corrections": [
+        {
+          "index": 74,
+          "start": 155.48,
+          "original": "support team India.",
+          "replacement": "Superteam India.",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 274,
+          "start": 516.88,
+          "original": "know, in a table, we're starting in",
+          "replacement": "know, Inner Table, we're starting in",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 530,
+          "start": 996.4,
+          "original": "sorry, outside India. Um Solano this",
+          "replacement": "sorry, outside India. Um Solana this",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 614,
+          "start": 1138.84,
+          "original": "after the race?",
+          "replacement": "after the raise?",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 643,
+          "start": 1188.52,
+          "original": "we will start everything once the race",
+          "replacement": "we will start everything once the raise",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 649,
+          "start": 1204.64,
+          "original": "How did you come across Meta DAO and",
+          "replacement": "How did you come across MetaDAO and",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 654,
+          "start": 1215.08,
+          "original": "been following Meta DAO for a while. A",
+          "replacement": "been following MetaDAO for a while. A",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 655,
+          "start": 1216.52,
+          "original": "bunch of, you know, other super team",
+          "replacement": "bunch of, you know, other Superteam",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 657,
+          "start": 1219.88,
+          "original": "Meta DAO uh",
+          "replacement": "MetaDAO uh",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 668,
+          "start": 1237.56,
+          "original": "on Backable or, you know, Retardio, I",
+          "replacement": "on Backable or, you know, Futardio, I",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 675,
+          "start": 1250.64,
+          "original": "I was connected to Meta DAO by Aditya,",
+          "replacement": "I was connected to MetaDAO by Aditya,",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 683,
+          "start": 1264.8,
+          "original": "Meta DAO was doing, and what we're",
+          "replacement": "MetaDAO was doing, and what we're",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 685,
+          "start": 1267.96,
+          "original": "should probably raise on Meta Dow or",
+          "replacement": "should probably raise on MetaDAO or",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 691,
+          "start": 1276.6,
+          "original": "folks at Meta Dow. I did and you know,",
+          "replacement": "folks at MetaDAO. I did and you know,",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 752,
+          "start": 1387.4,
+          "original": "we just go on to the next race and you",
+          "replacement": "we just go on to the next raise and you",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 864,
+          "start": 1608.56,
+          "original": "from Solana similar to how uh W Sub got",
+          "replacement": "from Solana similar to how uh WSOP got",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 912,
+          "start": 1703.24,
+          "original": "and why you chose Meta DAO.",
+          "replacement": "and why you chose MetaDAO.",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        },
+        {
+          "index": 939,
+          "start": 1770.6,
+          "original": "Solana, crypto in general, Meta Dao. Um",
+          "replacement": "Solana, crypto in general, MetaDAO. Um",
+          "method": "Contextual correction based on surrounding captions and publisher title/overview; not audio confirmation."
+        }
+      ],
+      "unresolved": [
+        {
+          "index": 126,
+          "issue": "Backpack job/funding timeline contains pre-FTX and2023/2024 references; retain speaker chronology without rewriting dates."
+        },
+        {
+          "index": 590,
+          "issue": "Seth Poker name uncertain; unchanged."
+        },
+        {
+          "index": 738,
+          "issue": "Raise ranges and monthly allowance figures differ from Report19. Recordings may discuss evolving terms; not harmonized."
+        },
+        {
+          "index": 993,
+          "issue": "Great Big host-name rendering uncertain; unchanged."
+        }
+      ],
+      "originalPublishedSegmentsSha256": "0d482d0e50fd2f8673646dc3e673be85ae6a601625db9f8f03f4860992a047b0"
+    }
+  ]
+}

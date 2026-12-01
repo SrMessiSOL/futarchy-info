@@ -1136,5 +1136,18 @@
     "coverage": "failed-raise",
     "checkedAt": "2026-10-12",
     "website": "https://my-site-e8kzsy52-wissingnathan.wix-vibe.com/"
+  },
+  {
+    "id": "inner-table",
+    "name": "The Inner Table",
+    "aliases": [
+      "The Inner Table",
+      "Inner Table",
+      "InnerTable"
+    ],
+    "companyUrl": "https://backable.biz/raises/BGyEf4Ew3VYhrfJBh7aAfr1CR73YivmsGNnaNC3JibRz",
+    "resourceId": "company-inner-table",
+    "coverage": "raise",
+    "checkedAt": "2026-12-01"
   }
 ]

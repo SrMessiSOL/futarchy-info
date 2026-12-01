@@ -20957,7 +20957,8 @@
     "description": "The Inner Table founder discusses offline poker studios, licensing risk, planned spending and fundraising terms. This is the publisher’s shorter Report companion to the longer Kirat podcast, not another independent interview. Revenue examples and legal assertions remain attributed claims.",
     "tags": [
       "Ownership",
-      "MetaDAO"
+      "MetaDAO",
+      "project:inner-table"
     ],
     "dateKind": "publication",
     "datePrecision": "day",
@@ -21038,7 +21039,8 @@
     "description": "Kirat discusses his background, an offline poker studio plan, creator-led distribution, fundraising and regulation. Proposed token perks and revenue scenarios remain conditional guest statements; the interview does not establish legal permission, profitability or launch.",
     "tags": [
       "Ownership",
-      "MetaDAO"
+      "MetaDAO",
+      "project:inner-table"
     ],
     "dateKind": "publication",
     "datePrecision": "day",
@@ -21047,5 +21049,27 @@
     "addedAt": "2026-12-01",
     "checkedAt": "2026-12-01",
     "evidenceNote": "Publisher overview, chapter guide, channel identity, upload date and public English automatic-caption export reviewed December 1, 2026. Caption recovery is not full caption reading or manual listening. Claims and numbers not independently validated. Upload date is separate from fundraising and event dates. Companion/condensed editions are identified in the description where applicable."
+  },
+  {
+    "id": "company-inner-table",
+    "title": "The Inner Table: official Backable company and raise record",
+    "author": "The Inner Table / Backable",
+    "date": null,
+    "type": "article",
+    "url": "https://backable.biz/raises/BGyEf4Ew3VYhrfJBh7aAfr1CR73YivmsGNnaNC3JibRz",
+    "description": "Official company and raise record for The Inner Table. Backable marks the raise funded and distinguishes commitments, accepted proceeds and treasury/liquidity allocations. The poker-studio plan, revenue expectations and legal assertions are founder statements; the platform outcome is not an independent onchain audit or evidence that the studio opened.",
+    "tags": [
+      "MetaDAO",
+      "Company",
+      "project:inner-table"
+    ],
+    "undatedReference": true,
+    "dateKind": "unknown",
+    "datePrecision": "unknown",
+    "verification": "source-checked",
+    "sourceUrl": "https://backable.biz/raises/BGyEf4Ew3VYhrfJBh7aAfr1CR73YivmsGNnaNC3JibRz",
+    "addedAt": "2026-12-01",
+    "checkedAt": "2026-12-01",
+    "evidenceNote": "Official Backable company page reviewed December 1, 2026. It reports the raise funded, with $159,454 committed and accepted against a $150,000 goal and $250,000 cap. Funding is platform-reported, not independently reconciled to chain execution. This living profile has no established original publication or first-trading timestamp; no date invented. Founder business/legal claims not independently verified."
   }
 ]

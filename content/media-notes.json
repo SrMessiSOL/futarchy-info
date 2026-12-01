@@ -7122,7 +7122,7 @@
   {
     "resourceId": "ownership-report-19-recording",
     "reviewMethod": "Publisher overview/chapters plus complete contextual reading of available caption text; no manual audio review.",
-    "reviewBoundary": "All available published caption text was read in context on December 1, 2026, with targeted terminology corrections recorded in the review evidence. This is not a manual audio review. Uncertain names, numbers, recognition errors, missing speech and timing errors may remain. Guest business, legal, financial and security claims are not independently validated. Publisher start times and inferred intervals remain unchanged.",
+    "reviewBoundary": "All available published caption text was read in context on December 1, 2026, with targeted terminology corrections recorded in the review evidence. This is not a manual audio review. Uncertain names, numbers, recognition errors, missing speech and timing errors may remain. Guest business, legal, financial and security claims are not independently validated. Publisher start times and inferred intervals remain unchanged. Follow-up targeted audio was processed by a separate speech-recognition pass; two platform-reference caption fragments were repaired. This is a machine comparison, not manual listening. Uncertain figures and names remain.",
     "checkedAt": "2026-12-01",
     "sections": [],
     "transcript": {

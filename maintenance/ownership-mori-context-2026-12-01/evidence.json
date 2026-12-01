@@ -227,7 +227,7 @@
   ],
   "audioRechecks": {
     "method": "Local base.en / faster-whisper 1.2.1 / CPU int8 / sequential beam5 / VAD enabled / no vocabulary prompt. Separate decode of original official RSS audio. Machine comparison only; no manual listening.",
-    "sha256": "8160f1ea66ba524b4e510c6c4c0fd3c8d81a075183f8c4c5d8a1f323ed61d628",
+    "sha256": "93582301e508573298cea2480a5f406b0b60f252327f6bdbcbaac812add59f21",
     "intervals": [
       {
         "start": 0,

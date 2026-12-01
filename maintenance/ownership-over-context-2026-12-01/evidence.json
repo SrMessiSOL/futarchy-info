@@ -1,0 +1,407 @@
+{
+  "resourceId": "ownership-s2-e03-over-computer",
+  "checkedAt": "2026-12-01",
+  "sourceUrl": "https://solana.com/nl/podcasts/ownership/episodes/ownership-podcast-s2-e03-lili-over-computer-e3r55ao",
+  "audioSha256": "129d43ab8f31a11bafca83b362f5ea2faa62373483cc3d60825827bb6d8a2c64",
+  "researchTranscriptSha256": "e28f04429a9ec73e3648247fa15dfb321eec831d65eaffaffb513f316ddb42bd",
+  "publishedSegmentsSha256": "9180330bfd8b16b4f32deb5cb32fbd5f7a1d90fc5e436dd4ddce3a236701e4b7",
+  "reviewBoundary": "December 1 contextual follow-up corrects clear MetaDAO, prop-firm and technical terminology after reading the interview in context. Targeted beam-5 audio rechecks are machine comparisons, not manual listening. Numeric strings and unclear personal names remain unchanged; no claims upgraded.",
+  "corrections": [
+    {
+      "index": 0,
+      "start": 1.36,
+      "original": "David here with another ownership podcast episode and Today we are covering the next MetaDAO raise called over.computer Over.computer is quite an interesting protocol or project or company That's gonna be coming to MetaDAO. So I'm very excited to talk with the co-founder here Lili About what she's building or what they're building and You know they're upcoming race. So",
+      "replacement": "David here with another ownership podcast episode and Today we are covering the next MetaDAO raise called over.computer Over.computer is quite an interesting protocol or project or company That's gonna be coming to MetaDAO. So I'm very excited to talk with the co-founder here Lili About what she's building or what they're building and You know they're upcoming raise. So",
+      "method": "Contextual terminology correction, not manual listening or independently verified speech."
+    },
+    {
+      "index": 1,
+      "start": 47.7,
+      "original": "Hey Lily, how's it going? Hey, I'm good. Thanks. Really happy to be here. Yeah, so Lily just let's just jump straight into it. Please tell us a little bit about yourself and how you or and your co-founder found it over computer. How did the idea come about? What are your backgrounds? Yeah, so I have a background in cybersecurity law.",
+      "replacement": "Hey Lili, how's it going? Hey, I'm good. Thanks. Really happy to be here. Yeah, so Lili just let's just jump straight into it. Please tell us a little bit about yourself and how you or and your co-founder found it over computer. How did the idea come about? What are your backgrounds? Yeah, so I have a background in cybersecurity law.",
+      "method": "Contextual terminology correction, not manual listening or independently verified speech."
+    },
+    {
+      "index": 4,
+      "start": 116.85,
+      "original": "twisted because the firm would like them to fail. And we think like there are multiple pro firm coming out on chain. Obviously, there is the, you know, like improvement where you put things on change, but this doesn't change incentive economics. And so we think we can do better from the, you know, user, trader, part of you. And that's how over started. And for",
+      "replacement": "twisted because the firm would like them to fail. And we think like there are multiple prop firm coming out on chain. Obviously, there is the, you know, like improvement where you put things on chain, but this doesn't change incentive economics. And so we think we can do better from the, you know, user, trader, part of you. And that's how over started. And for",
+      "method": "Contextual terminology correction, not manual listening or independently verified speech."
+    },
+    {
+      "index": 6,
+      "start": 175.47,
+      "original": "A trading platform per se is more like an evaluation platform, right? In a sense where everything that you see on the screen trading on is simulated, right? So I think the closest example you can see on paper trade, for example, info paper trade, I wouldn't say it's pro firm. So pro firm, I would say has two main qualities. So first, all these, you know, trading assets underneath is simulated.",
+      "replacement": "A trading platform per se is more like an evaluation platform, right? In a sense where everything that you see on the screen trading on is simulated, right? So I think the closest example you can see on paper trade, for example, info paper trade, I wouldn't say it's prop firm. So prop firm, I would say has two main qualities. So first, all these, you know, trading assets underneath is simulated.",
+      "method": "Contextual terminology correction, not manual listening or independently verified speech."
+    },
+    {
+      "index": 7,
+      "start": 202.13,
+      "original": "Most of the good programs they use like real data set, right? So it's real data simulated asset trading second is that? Pro firm usually in order for you to get the reward or to get a payout You would need to complete a certain, you know like parameters within the episodic Trading session right Which is kind of different than some other trading platform basically, maybe maybe I would",
+      "replacement": "Most of the good programs they use like real data set, right? So it's real data simulated asset trading second is that? Prop firm usually in order for you to get the reward or to get a payout You would need to complete a certain, you know like parameters within the episodic Trading session right Which is kind of different than some other trading platform basically, maybe maybe I would",
+      "method": "Contextual terminology correction, not manual listening or independently verified speech."
+    },
+    {
+      "index": 8,
+      "start": 231.22,
+      "original": "you know, explain in short is that for Pro firm, you usually do not deposit margin or anything. So you pay like kind of the ticket to get access to a bigger demo size and then you trade on that, right? Once you hit a certain target and then you get a payout. So it's very different from the normal, like a trading per platform. Is it retail traders who use these prompt firms or is that your expected user base, just regular retail?",
+      "replacement": "you know, explain in short is that for Prop firm, you usually do not deposit margin or anything. So you pay like kind of the ticket to get access to a bigger demo size and then you trade on that, right? Once you hit a certain target and then you get a payout. So it's very different from the normal, like a trading per platform. Is it retail traders who use these prop firms or is that your expected user base, just regular retail?",
+      "method": "Contextual terminology correction, not manual listening or independently verified speech."
+    },
+    {
+      "index": 10,
+      "start": 285.36,
+      "original": "basically. So obviously some retail for sure, right? And the reason that we expect retail to begin with is because pro firm is, I would say it's the cheapest way to try trading, right?",
+      "replacement": "basically. So obviously some retail for sure, right? And the reason that we expect retail to begin with is because prop firm is, I would say it's the cheapest way to try trading, right?",
+      "method": "Contextual terminology correction, not manual listening or independently verified speech."
+    },
+    {
+      "index": 13,
+      "start": 356.74,
+      "original": "space where I try to participate and simulated trading challenges and you know with the possibility of earning real payouts and where do the payouts even come from like how does this what's like the whole life cycle could you describe that to me yeah yes so maybe starting from the question like how big it is right so the biggest pro firm at this minute I think it's called",
+      "replacement": "space where I try to participate and simulated trading challenges and you know with the possibility of earning real payouts and where do the payouts even come from like how does this what's like the whole life cycle could you describe that to me yeah yes so maybe starting from the question like how big it is right so the biggest prop firm at this minute I think it's called",
+      "method": "Contextual terminology correction, not manual listening or independently verified speech."
+    },
+    {
+      "index": 15,
+      "start": 404.5,
+      "original": "So I will explain the whole cycle of how it is and where the payout coming from. So the typical pro firm, the payout would usually come from people who lose it. Because when you participate in a challenge, not only pro firm actually.",
+      "replacement": "So I will explain the whole cycle of how it is and where the payout coming from. So the typical prop firm, the payout would usually come from people who lose it. Because when you participate in a challenge, not only prop firm actually.",
+      "method": "Contextual terminology correction, not manual listening or independently verified speech."
+    },
+    {
+      "index": 36,
+      "start": 912.06,
+      "original": "it's very simple. Then you can like try a tokenized stock, crypto perps like against the real audiobooks, right? That we use data from hyper liquid and Phoenix. There's no fees, there's no margin because everything is simulated. We do have like one innovative new",
+      "replacement": "it's very simple. Then you can like try a tokenized stock, crypto perps like against the real order books, right? That we use data from hyper liquid and Phoenix. There's no fees, there's no margin because everything is simulated. We do have like one innovative new",
+      "method": "Contextual terminology correction, not manual listening or independently verified speech."
+    },
+    {
+      "index": 42,
+      "start": 1074.14,
+      "original": "Yeah, I think tokenized stock is really interesting for sure because in a proctoring world, I would say one of the most common assets is for X, right? And tokenized stock, I think it's so interesting. But yeah, my personal favorite would be prediction markets. I think it's just, it's such an interesting primitive, right? Because it's so",
+      "replacement": "Yeah, I think tokenized stock is really interesting for sure because in a prop trading world, I would say one of the most common assets is forex, right? And tokenized stock, I think it's so interesting. But yeah, my personal favorite would be prediction markets. I think it's just, it's such an interesting primitive, right? Because it's so",
+      "method": "Contextual terminology correction, not manual listening or independently verified speech."
+    },
+    {
+      "index": 49,
+      "start": 1228.38,
+      "original": "dashboard on L-ticks on top, yeah. I do love prediction markets, so that's pretty cool. What are missions? If I'm going through your documentation and I first see, I can start a mission. First thing I ask myself is, okay, what is a mission? How do I do that? How does that work?",
+      "replacement": "dashboard analytics on top, yeah. I do love prediction markets, so that's pretty cool. What are missions? If I'm going through your documentation and I first see, I can start a mission. First thing I ask myself is, okay, what is a mission? How do I do that? How does that work?",
+      "method": "Contextual terminology correction, not manual listening or independently verified speech."
+    },
+    {
+      "index": 53,
+      "start": 1327.02,
+      "original": "Yeah, this is actually tied to my article, right? When I said that, how can we make the market where most people lose sustainable and everybody at the end like get a bit richer, right? And our take is that we take the pro firm shape, like the episodic mission or challenge trading, but we open up the house, right?",
+      "replacement": "Yeah, this is actually tied to my article, right? When I said that, how can we make the market where most people lose sustainable and everybody at the end like get a bit richer, right? And our take is that we take the prop firm shape, like the episodic mission or challenge trading, but we open up the house, right?",
+      "method": "Contextual terminology correction, not manual listening or independently verified speech."
+    },
+    {
+      "index": 54,
+      "start": 1356.96,
+      "original": "And for us opening up the house. So a house generally want you to lose, right? But a launch pad wants more deaths to open. And we want to.",
+      "replacement": "And for us opening up the house. So a house generally want you to lose, right? But a launch pad wants more desks to open. And we want to.",
+      "method": "Contextual terminology correction, not manual listening or independently verified speech."
+    },
+    {
+      "index": 59,
+      "start": 1454.19,
+      "original": "Yeah, so IP one stands for over improvement proposal number one right and Our ideal hosts basically are protocols, you know, trading communities trading this even AI labs, you know, like perp decks for example, they could come in that I could launch basically their trading mission in",
+      "replacement": "Yeah, so OIP one stands for over improvement proposal number one right and Our ideal hosts basically are protocols, you know, trading communities trading this even AI labs, you know, like perp decks for example, they could come in that I could launch basically their trading mission in",
+      "method": "Contextual terminology correction, not manual listening or independently verified speech."
+    },
+    {
+      "index": 64,
+      "start": 1561.3,
+      "original": "Like live data from hyper liquid for example and in the future we will also you know consume life data from a poly market so yeah, I mean it's kind of multi chain by nature, right? However, we be sure to launch first and focus on Solana traders I see Okay, so to talk a little bit about Matta down",
+      "replacement": "Like live data from hyper liquid for example and in the future we will also you know consume life data from a poly market so yeah, I mean it's kind of multi chain by nature, right? However, we be sure to launch first and focus on Solana traders I see Okay, so to talk a little bit about MetaDAO",
+      "method": "Contextual terminology correction, not manual listening or independently verified speech."
+    },
+    {
+      "index": 66,
+      "start": 1611.73,
+      "original": "Yeah, I had a conversation with Prophet, but the first basically, Medadowal team members that I had a conversation with was the Ibo Lord, right? And I think we got along very well and I really like his style. And yeah, the reason for Medadowal is because, so the whole point of over as a prop launchpad is that",
+      "replacement": "Yeah, I had a conversation with Prophet, but the first basically, MetaDAO team members that I had a conversation with was the Ibo Lord, right? And I think we got along very well and I really like his style. And yeah, the reason for MetaDAO is because, so the whole point of over as a prop launchpad is that",
+      "method": "Contextual terminology correction, not manual listening or independently verified speech."
+    },
+    {
+      "index": 67,
+      "start": 1639.14,
+      "original": "we make the traders on the house, right? This is like the whole thing, the whole main concept. And Medadow is the only place to launch this kind of thing, I think, in a way that like we could",
+      "replacement": "we make the traders on the house, right? This is like the whole thing, the whole main concept. And MetaDAO is the only place to launch this kind of thing, I think, in a way that like we could",
+      "method": "Contextual terminology correction, not manual listening or independently verified speech."
+    },
+    {
+      "index": 69,
+      "start": 1681.09,
+      "original": "you know, vote, right, or maybe a combination of both. I do think this is like a really fitting model, you know, like with our business in a very meaningful way, by the way. So because this is our main proposition, right? And MedDAL is happened to be able to provide, you know, part of the main core infrastructure to our whole ecosystem. And so I think this is such a great fit and yeah, excited to",
+      "replacement": "you know, vote, right, or maybe a combination of both. I do think this is like a really fitting model, you know, like with our business in a very meaningful way, by the way. So because this is our main proposition, right? And MetaDAO is happened to be able to provide, you know, part of the main core infrastructure to our whole ecosystem. And so I think this is such a great fit and yeah, excited to",
+      "method": "Contextual terminology correction, not manual listening or independently verified speech."
+    },
+    {
+      "index": 70,
+      "start": 1711.06,
+      "original": "you know, show off the product and let MediDow community test it out. Maybe one day we could have a, you know, some pro firms trading MediDow decision markets. That would be really cool. Did you have any concerns over handing over some decisions to decision markets? Was that something that was a little strange? I think when somebody first hears it, they're a little bit shocked.",
+      "replacement": "you know, show off the product and let MetaDAO community test it out. Maybe one day we could have a, you know, some prop firms trading MetaDAO decision markets. That would be really cool. Did you have any concerns over handing over some decisions to decision markets? Was that something that was a little strange? I think when somebody first hears it, they're a little bit shocked.",
+      "method": "Contextual terminology correction, not manual listening or independently verified speech."
+    },
+    {
+      "index": 73,
+      "start": 1796.58,
+      "original": "to let everything like go through the dowel. I think",
+      "replacement": "to let everything like go through the DAO. I think",
+      "method": "Contextual terminology correction, not manual listening or independently verified speech."
+    },
+    {
+      "index": 75,
+      "start": 1826.61,
+      "original": "You know, like we can decide like internally and I think that's fine. Also on the other hand, because me, I also have like invested in like multiple like Dow product, right? Like as like a Dow investor, I would call like that. I also honestly don't have time for it.",
+      "replacement": "You know, like we can decide like internally and I think that's fine. Also on the other hand, because me, I also have like invested in like multiple like DAO product, right? Like as like a DAO investor, I would call like that. I also honestly don't have time for it.",
+      "method": "Contextual terminology correction, not manual listening or independently verified speech."
+    },
+    {
+      "index": 81,
+      "start": 1986.16,
+      "original": "where the traders are like, you know, more of an AI agents, the rules that used to work for human, the target used to work for human, doesn't work for this new type of trader anymore. However, I do think like each of the pro firm will be able to adjust, right? But how fast, you know, how how efficient is that? This is this is more like a question, right? And so, well, I mean, same as other industry that you need to evolve.",
+      "replacement": "where the traders are like, you know, more of an AI agents, the rules that used to work for human, the target used to work for human, doesn't work for this new type of trader anymore. However, I do think like each of the prop firm will be able to adjust, right? But how fast, you know, how how efficient is that? This is this is more like a question, right? And so, well, I mean, same as other industry that you need to evolve.",
+      "method": "Contextual terminology correction, not manual listening or independently verified speech."
+    },
+    {
+      "index": 87,
+      "start": 2155.92,
+      "original": "you know, they basically get more from our platform than they give us, right? And yeah, this is what I think matters. Yeah, that's a great goal. I hope all of us will be making a lot of money on our computer. I hope so too. I think that exhaust, that list of questions that I had, you think...",
+      "replacement": "you know, they basically get more from our platform than they give us, right? And yeah, this is what I think matters. Yeah, that's a great goal. I hope all of us will be making a lot of money on over.computer. I hope so too. I think that exhaust, that list of questions that I had, you think...",
+      "method": "Contextual terminology correction, not manual listening or independently verified speech."
+    },
+    {
+      "index": 90,
+      "start": 2241.14,
+      "original": "It was very nice, Joaquinee and Lily. I'm very excited for your raise. And for the audience, please do check out over computer on Twitter and Lily, feel free to plug all the socials in your socials and over computers, socials and any links that you may have now. Yeah, totally. We'll do. Yeah, and follow over the computer on Twitter for any updates. Yeah.",
+      "replacement": "It was very nice, Joaquinee and Lili. I'm very excited for your raise. And for the audience, please do check out over computer on Twitter and Lili, feel free to plug all the socials in your socials and over computers, socials and any links that you may have now. Yeah, totally. We'll do. Yeah, and follow over the computer on Twitter for any updates. Yeah.",
+      "method": "Contextual terminology correction, not manual listening or independently verified speech."
+    },
+    {
+      "index": 65,
+      "start": 1592.05,
+      "original": "What was your first reaction when you saw him at an hour? I'm kind of just wondering what made you launch or want to launch a MetaDAO? How did you discover MetaDAO? Did you have a hard-to-heart conversation with profit or want to be colon or missed or something like that?",
+      "replacement": "What was your first reaction when you saw MetaDAO? I'm kind of just wondering what made you launch or want to launch a MetaDAO? How did you discover MetaDAO? Did you have a hard-to-heart conversation with profit or want to be colon or missed or something like that?",
+      "method": "Contextual correction supported by separate beam-5 machine audio recheck; not manual listening."
+    },
+    {
+      "index": 88,
+      "start": 2182.9,
+      "original": "Do you have anything else that you think maybe we missed threat to podcast? If yes, then you can go ahead and talk about it right now. Yeah, nothing that you missed though. But because we are launching soon, right? And we are super excited about meta-race and we want everybody who is a trader to have an ownership in over the computer and we want to build",
+      "replacement": "Do you have anything else that you think maybe we missed threat to podcast? If yes, then you can go ahead and talk about it right now. Yeah, nothing that you missed though. But because we are launching soon, right? And we are super excited about MetaDAO raise and we want everybody who is a trader to have an ownership in over the computer and we want to build",
+      "method": "Contextual correction supported by separate beam-5 machine audio recheck; not manual listening."
+    },
+    {
+      "index": 90,
+      "start": 2241.14,
+      "original": "It was very nice, Joaquinee and Lili. I'm very excited for your raise. And for the audience, please do check out over computer on Twitter and Lili, feel free to plug all the socials in your socials and over computers, socials and any links that you may have now. Yeah, totally. We'll do. Yeah, and follow over the computer on Twitter for any updates. Yeah.",
+      "replacement": "It was very nice, talking to you and Lili. I'm very excited for your raise. And for the audience, please do check out over computer on Twitter and Lili, feel free to plug all the socials in your socials and over computers, socials and any links that you may have now. Yeah, totally. We'll do. Yeah, and follow over the computer on Twitter for any updates. Yeah.",
+      "method": "Contextual correction supported by separate beam-5 machine audio recheck; not manual listening."
+    }
+  ],
+  "unresolved": [
+    {
+      "start": 451.71,
+      "issue": "17% in quoted article title differs from surrounding 70-80% statements. Do not change from contextual plausibility."
+    },
+    {
+      "start": 1592.05,
+      "issue": "Only saw MetaDAO repaired using separate ASR plus context. Remaining personal names and garbled grammar unchanged."
+    },
+    {
+      "start": 1611.73,
+      "issue": "Ibo Lord spelling and identity not confirmed; unchanged."
+    }
+  ],
+  "audioRechecks": {
+    "method": "Original official RSS audio decoded separately; base.en / faster-whisper 1.2.1 / CPU int8 / beam5 / VAD / no vocabulary prompt. Machine comparisons, not manual listening.",
+    "sha256": "8299ad993cc0decf9a8f15d3bb1d6b6831b31d49dbfcbc545390ec089b261574",
+    "intervals": [
+      {
+        "start": 1,
+        "end": 55
+      },
+      {
+        "start": 440,
+        "end": 505
+      },
+      {
+        "start": 1130,
+        "end": 1230
+      },
+      {
+        "start": 1550,
+        "end": 1740
+      },
+      {
+        "start": 2175,
+        "end": 2280
+      }
+    ],
+    "durationSeconds": 514
+  },
+  "inventory": {
+    "checkedAt": "2026-12-01",
+    "sourceUrl": "https://www.youtube.com/channel/UCfzkfM7qBSWpNnY7H7meEeQ/videos",
+    "limit": 60,
+    "returned": 60,
+    "unmatched": [
+      {
+        "id": "5xuncMZLfcc",
+        "title": "Ownership Podcast S2 E06: FP (Sanctum)",
+        "url": "https://www.youtube.com/watch?v=5xuncMZLfcc"
+      },
+      {
+        "id": "16SUec6qPOI",
+        "title": "Ownership Podcast S2 E05: Pavan (Mori Finance)",
+        "url": "https://www.youtube.com/watch?v=16SUec6qPOI"
+      },
+      {
+        "id": "i0bAQLb1p0E",
+        "title": "Ownership Report #23: Koturo’s Plan to Tokenize Any Investment Thesis",
+        "url": "https://www.youtube.com/watch?v=i0bAQLb1p0E"
+      },
+      {
+        "id": "6ny-fnjib0A",
+        "title": "Ownership Podcast S2 E04: Marc Ryan (Spout Finance)",
+        "url": "https://www.youtube.com/watch?v=6ny-fnjib0A"
+      },
+      {
+        "id": "5ef8vJWEBUg",
+        "title": "Ownership Podcast S2 E03: Lili (over.computer)",
+        "url": "https://www.youtube.com/watch?v=5ef8vJWEBUg"
+      },
+      {
+        "id": "RXaaBLizue4",
+        "title": "Ownership Podcast S2 E01: Tim (The Syndicate)",
+        "url": "https://www.youtube.com/watch?v=RXaaBLizue4"
+      },
+      {
+        "id": "TksWWIEr69s",
+        "title": "Ownership Podcast S1 E12: Tony (Epicentral)",
+        "url": "https://www.youtube.com/watch?v=TksWWIEr69s"
+      },
+      {
+        "id": "YIuhTnb50MU",
+        "title": "Ownership Podcast S1 E11: Shrii (Credible)",
+        "url": "https://www.youtube.com/watch?v=YIuhTnb50MU"
+      },
+      {
+        "id": "GCGKLYWQxl4",
+        "title": "Ownership Podcast S1 E10: Ranga (Solomon Labs)",
+        "url": "https://www.youtube.com/watch?v=GCGKLYWQxl4"
+      },
+      {
+        "id": "AKTkp0xeaHQ",
+        "title": "Ownership Podcast S1 E9: Hunter (Laso Finance)",
+        "url": "https://www.youtube.com/watch?v=AKTkp0xeaHQ"
+      },
+      {
+        "id": "nGPUK21AEmU",
+        "title": "Are Prediction Markets and Impact Markets Complementary or Competitors?",
+        "url": "https://www.youtube.com/watch?v=nGPUK21AEmU"
+      },
+      {
+        "id": "da85D8y6TBc",
+        "title": "Insider Trading: Decision Markets vs Prediction Markets vs Impact Markets",
+        "url": "https://www.youtube.com/watch?v=da85D8y6TBc"
+      },
+      {
+        "id": "eGLlFrmYVg0",
+        "title": "What are Impact Markets?",
+        "url": "https://www.youtube.com/watch?v=eGLlFrmYVg0"
+      },
+      {
+        "id": "JfpGBMzX0OU",
+        "title": "Two problems with MetaDAO that still haven't been fixed",
+        "url": "https://www.youtube.com/watch?v=JfpGBMzX0OU"
+      },
+      {
+        "id": "TT_Fx9jncGc",
+        "title": "Ownership Podcast S1 E8: Aradtski (Lightcone)",
+        "url": "https://www.youtube.com/watch?v=TT_Fx9jncGc"
+      },
+      {
+        "id": "MoTBssBNpNU",
+        "title": "Why Most People's Opinion on Token Buybacks Is Wrong?",
+        "url": "https://www.youtube.com/watch?v=MoTBssBNpNU"
+      },
+      {
+        "id": "8KdkBXEwHRo",
+        "title": "Is MetaDAO Too Founder-Unfriendly And How Do You Fix That?",
+        "url": "https://www.youtube.com/watch?v=8KdkBXEwHRo"
+      },
+      {
+        "id": "nnbksdY-bD0",
+        "title": "How Does MetaDAO Attract Quality Founders Onchain Amid the Massive Adverse Selection Problem?",
+        "url": "https://www.youtube.com/watch?v=nnbksdY-bD0"
+      },
+      {
+        "id": "itzxj_4F4Dc",
+        "title": "Is Liquidating an Early Stage Startup Three Months in, a Feature or a Bug?",
+        "url": "https://www.youtube.com/watch?v=itzxj_4F4Dc"
+      },
+      {
+        "id": "CxboxoFGBvE",
+        "title": "Can Decision Markets Govern a Civilization?",
+        "url": "https://www.youtube.com/watch?v=CxboxoFGBvE"
+      },
+      {
+        "id": "uMe5CxLU6fM",
+        "title": "What is Futarchy, How Does it Work, And Does it Actually Make Better Decisions?",
+        "url": "https://www.youtube.com/watch?v=uMe5CxLU6fM"
+      },
+      {
+        "id": "SCV_348aVew",
+        "title": "Ownership Podcast S1 E7: Proph3t (MetaDAO)",
+        "url": "https://www.youtube.com/watch?v=SCV_348aVew"
+      },
+      {
+        "id": "8sLEzUnH37k",
+        "title": "Announcing Ownership Roadshow 🤘",
+        "url": "https://www.youtube.com/watch?v=8sLEzUnH37k"
+      },
+      {
+        "id": "UdLtEKuP6cY",
+        "title": "Ownership Podcast S1 E6: Maushish (Paystream)",
+        "url": "https://www.youtube.com/watch?v=UdLtEKuP6cY"
+      },
+      {
+        "id": "zud5XE2LQkY",
+        "title": "Ownership Podcast S1 E5: Sheldon (P2P)",
+        "url": "https://www.youtube.com/watch?v=zud5XE2LQkY"
+      },
+      {
+        "id": "fRIkPP4uano",
+        "title": "Ownership S1 E4: Chris (Loyal)",
+        "url": "https://www.youtube.com/watch?v=fRIkPP4uano"
+      },
+      {
+        "id": "pLTdmEpyKUQ",
+        "title": "Ownership S1E3: Kru (Umbra)",
+        "url": "https://www.youtube.com/watch?v=pLTdmEpyKUQ"
+      },
+      {
+        "id": "S3x2WELHB2I",
+        "title": "Ownership S1E2: rakka (Omnipair)",
+        "url": "https://www.youtube.com/watch?v=S3x2WELHB2I"
+      },
+      {
+        "id": "fsthmvnfCR8",
+        "title": "Ownership S1 E0: 8bitpenis (Ownership)",
+        "url": "https://www.youtube.com/watch?v=fsthmvnfCR8"
+      },
+      {
+        "id": "qfYNnowpiNA",
+        "title": "Ownership S1 E1: Anas (FlashTrade)",
+        "url": "https://www.youtube.com/watch?v=qfYNnowpiNA"
+      }
+    ],
+    "boundary": "Public visible videos only; unmatched URLs may be clips or alternate-platform versions, not automatically missing episodes. Radio 4 and 13 still have no accepted distinct audio."
+  }
+}

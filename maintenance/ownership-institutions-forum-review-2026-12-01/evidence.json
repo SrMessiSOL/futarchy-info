@@ -1,0 +1,507 @@
+{
+  "checkedAt": "2026-12-01",
+  "method": "Complete contextual reading of available published captions for Ownership Forum2 on institutional perspectives in MetaDAO. Targeted spelling and terminology repairs, not manual audio listening or independent financial/legal claim verification.",
+  "previousRelease": {
+    "pr": 129,
+    "mergedSha": "bce3dd5ec0e8a29e6ef1cc51fdb83aed2a6fa4ce",
+    "deploymentRun": 46751946128,
+    "conclusion": "success",
+    "liveCheck": "Summit Report7 reader, exact JSON and all124 corrected TXT download passages matched merged main."
+  },
+  "recordings": [
+    {
+      "resourceId": "ownership-forum-2-recording",
+      "sourceUrl": "https://www.youtube.com/watch?v=dysq8B-QB_o",
+      "captionSourceSha256": "b975d1f7cbc6f1ab8812200f7089f95decab7bc403f2a995e1bffc7385163b2f",
+      "researchTranscriptSha256": "b975d1f7cbc6f1ab8812200f7089f95decab7bc403f2a995e1bffc7385163b2f",
+      "segmentCount": 1507,
+      "originalPublishedSegmentsSha256": "6de403c1f9c4be43b3b59a53ba0486e4a79de7686130c43f2b9433ca4e9312e4",
+      "publishedSegmentsSha256": "ae90a44b95f75e75de8e26405e38c608a57e74e98f2bdc18b102afaa93d07964",
+      "previousReviewEvidencePath": null,
+      "publisherContext": {
+        "title": "Ownership Forum  #2: Institutions' Perspective on MetaDAO and the Ownership Coins",
+        "descriptionSha256": "3202eeecaa9ca5082a1efe56faf869f952ad68b38ebbbbc2fce26701472a96eb",
+        "currentDuration": 3883,
+        "boundary": "Official publisher title/overview/chapter metadata provides spelling context, not audio confirmation or independent claim validation."
+      },
+      "corrections": [
+        {
+          "index": 58,
+          "start": 651,
+          "original": "first of all, we've got Filipe from FIA,",
+          "replacement": "first of all, we've got Felipe from Theia,",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 76,
+          "start": 699,
+          "original": "Nvora",
+          "replacement": "Novora",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 82,
+          "start": 712,
+          "original": ">> And uh we also have Cole in house",
+          "replacement": ">> And uh we also have Kollan in house",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 138,
+          "start": 845,
+          "original": "an ownership point actually lands and",
+          "replacement": "an ownership coin actually lands and",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 141,
+          "start": 851,
+          "original": "still leakage leakage in that rapper?",
+          "replacement": "still leakage leakage in that wrapper?",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 144,
+          "start": 857,
+          "original": "trade at a at a discount two equities",
+          "replacement": "trade at a at a discount to equities",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 148,
+          "start": 866,
+          "original": "significant value language and there's",
+          "replacement": "significant value leakage and there's",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 158,
+          "start": 884,
+          "original": "um to an acquire like Coinbase and and",
+          "replacement": "um to an acquirer like Coinbase and and",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 205,
+          "start": 987,
+          "original": "on the nth chain EPM chain who wish they",
+          "replacement": "on the nth chain EVM chain who wish they",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 208,
+          "start": 994,
+          "original": "are many examples where owners coins are",
+          "replacement": "are many examples where ownership coins are",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 230,
+          "start": 1041,
+          "original": "enable through like the enshment of of",
+          "replacement": "enable through like the enshrinement of of",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 260,
+          "start": 1096,
+          "original": "that's like a deepen protocol like what",
+          "replacement": "that's like a DePIN protocol like what",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 261,
+          "start": 1098,
+          "original": "what occurs value the equity business or",
+          "replacement": "what accrues value the equity business or",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 271,
+          "start": 1123,
+          "original": "next question here goes to uh MJ. So DVA",
+          "replacement": "next question here goes to uh MJ. So DBA",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 281,
+          "start": 1150,
+          "original": "innovation reminds me of the safe. Um, a",
+          "replacement": "innovation reminds me of the SAFE. Um, a",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 301,
+          "start": 1194,
+          "original": "after the safe for startup financing um",
+          "replacement": "after the SAFE for startup financing um",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 307,
+          "start": 1207,
+          "original": "safe misses so a safe really has",
+          "replacement": "SAFE misses so a SAFE really has",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 308,
+          "start": 1209,
+          "original": "absolutely no control our governance.",
+          "replacement": "absolutely no control or governance.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 316,
+          "start": 1226,
+          "original": "puts into their traditional prep equity",
+          "replacement": "puts into their traditional preferred equity",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 402,
+          "start": 1421,
+          "original": "called stackleberg game which is it's",
+          "replacement": "called Stackelberg game which is it's",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 424,
+          "start": 1471,
+          "original": "gold then?",
+          "replacement": "goal then?",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 450,
+          "start": 1521,
+          "original": "when we went from Ether Delta, which was",
+          "replacement": "when we went from EtherDelta, which was",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 452,
+          "start": 1526,
+          "original": "uh swap decks to unis swap and the AMM",
+          "replacement": "uh swap DEX to Uniswap and the AMM",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 458,
+          "start": 1540,
+          "original": "phase. Once we have a unis swap hit, I",
+          "replacement": "phase. Once we have a Uniswap hit, I",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 484,
+          "start": 1600,
+          "original": "people like DBA like Thea in your corner",
+          "replacement": "people like DBA like Theia in your corner",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 489,
+          "start": 1612,
+          "original": "since got involved in the Minute",
+          "replacement": "since got involved in the MetaDAO",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 509,
+          "start": 1653,
+          "original": "week-to-eek basis. Um, but I'm excited.",
+          "replacement": "week-to-week basis. Um, but I'm excited.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 595,
+          "start": 1832,
+          "original": "in a pure anarchctic model which is the",
+          "replacement": "in a pure anarchic model which is the",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 597,
+          "start": 1837,
+          "original": "say if it's positive EVV for me to",
+          "replacement": "say if it's positive EV for me to",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 612,
+          "start": 1872,
+          "original": "scary for Midow because you're going to",
+          "replacement": "scary for MetaDAO because you're going to",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 613,
+          "start": 1874,
+          "original": "get hypers short-termism and and you",
+          "replacement": "get hyper short-termism and and you",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 651,
+          "start": 1953,
+          "original": "today? That's a lot of what Conor is",
+          "replacement": "today? That's a lot of what Connor is",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 652,
+          "start": 1954,
+          "original": "doing at Navar is is getting getting",
+          "replacement": "doing at Novora is is getting getting",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 734,
+          "start": 2122,
+          "original": "what Novor is working on solving by",
+          "replacement": "what Novora is working on solving by",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 776,
+          "start": 2223,
+          "original": "I want to just refer this to Thea",
+          "replacement": "I want to just refer this to Theia",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 778,
+          "start": 2225,
+          "original": "and met it out much longer than Nav'or",
+          "replacement": "and MetaDAO much longer than Novora",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 826,
+          "start": 2334,
+          "original": "but it it does not scale to inter",
+          "replacement": "but it it does not scale to internet",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 904,
+          "start": 2501,
+          "original": "Open AI's kind of weird structure and",
+          "replacement": "OpenAI's kind of weird structure and",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 905,
+          "start": 2504,
+          "original": "Sam Alman getting fired and all that",
+          "replacement": "Sam Altman getting fired and all that",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 917,
+          "start": 2528,
+          "original": "or does Madam need another revenue line",
+          "replacement": "or does MetaDAO need another revenue line",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 956,
+          "start": 2620,
+          "original": "flagged Medal at the firm and we",
+          "replacement": "flagged MetaDAO at the firm and we",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1067,
+          "start": 2867,
+          "original": "equity rates where you can gain a lot of",
+          "replacement": "equity raises where you can gain a lot of",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1084,
+          "start": 2902,
+          "original": "companies that belong to Medad. They're",
+          "replacement": "companies that belong to MetaDAO. They're",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1123,
+          "start": 2991,
+          "original": "in the bare market, but but I think it's",
+          "replacement": "in the bear market, but but I think it's",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1137,
+          "start": 3029,
+          "original": "And um Thea Michael either of you can",
+          "replacement": "And um Theia Michael either of you can",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1160,
+          "start": 3086,
+          "original": "and and um Novagrats ran the liquid",
+          "replacement": "and and um Novogratz ran the liquid",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1170,
+          "start": 3108,
+          "original": "you're checking Coin Gecko more than",
+          "replacement": "you're checking CoinGecko more than",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1180,
+          "start": 3130,
+          "original": "is one these markets are so illquid. You",
+          "replacement": "is one these markets are so illiquid. You",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1249,
+          "start": 3289,
+          "original": "it's coming from block works and and you",
+          "replacement": "it's coming from Blockworks and and you",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1283,
+          "start": 3363,
+          "original": "starting Nvora is like okay if this",
+          "replacement": "starting Novora is like okay if this",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1290,
+          "start": 3376,
+          "original": "I really allude the blockwork guys for",
+          "replacement": "I really allude the Blockworks guys for",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1305,
+          "start": 3404,
+          "original": "high integral and communicative there",
+          "replacement": "high integrity and communicative there",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1360,
+          "start": 3534,
+          "original": "out to Navora, reach out to the MetaDAO",
+          "replacement": "out to Novora, reach out to the MetaDAO",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1397,
+          "start": 3619,
+          "original": "prep doc.",
+          "replacement": "preferred doc.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1434,
+          "start": 3700,
+          "original": "people need to grock that for investment",
+          "replacement": "people need to grok that for investment",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1457,
+          "start": 3755,
+          "original": "off Fipe. One I think is just like the",
+          "replacement": "off Felipe. One I think is just like the",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1485,
+          "start": 3816,
+          "original": "growth occurs in the bulk markets if the",
+          "replacement": "growth occurs in the public markets if the",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1493,
+          "start": 3837,
+          "original": "out to blockmake and blockmates and and",
+          "replacement": "out to Blocmates and Blocmates and and",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        }
+      ],
+      "unresolved": [
+        {
+          "index": 91,
+          "issue": "since Kollan is in here conflicts with the earlier not-yet-joined context; do not insert missing not or infer attendance."
+        },
+        {
+          "index": 168,
+          "issue": "building any battery phrase unclear; no inferred value or equity term."
+        },
+        {
+          "index": 204,
+          "issue": "nth m and chain phrase incomplete; not restored as AMM without audio."
+        },
+        {
+          "index": 318,
+          "issue": "side could mean side letter; omitted words not invented."
+        },
+        {
+          "index": 475,
+          "issue": "Meteor project/platform name uncertain; not inferred as Meteora."
+        },
+        {
+          "index": 569,
+          "issue": "below now may refer to NAV; retained without changing financial threshold."
+        },
+        {
+          "index": 657,
+          "issue": "Solomon proposal story and attributed trader intent are unverified guest claims; do not treat approval as executed treasury movement."
+        },
+        {
+          "index": 717,
+          "issue": "Theo name uncertain; not inferred as Thiel by historical association."
+        },
+        {
+          "index": 875,
+          "issue": "glass clark proxy-advisor name unclear; not replaced with a likely firm."
+        },
+        {
+          "index": 943,
+          "issue": "50pips fee unit retained pending audio/primary confirmation; no basis-point conversion inferred."
+        },
+        {
+          "index": 996,
+          "issue": "collective product phrase unclear; no inferred structured-product classification."
+        },
+        {
+          "index": 1141,
+          "issue": "PPI/PPIs performance metric may be DPI or KPI; retained pending audio confirmation."
+        },
+        {
+          "index": 1147,
+          "issue": "Every asset is well200 caption unclear; numbers/units not reconstructed."
+        },
+        {
+          "index": 1162,
+          "issue": "hundred million billion risk amount ambiguous; not resolved from financial context."
+        },
+        {
+          "index": 1219,
+          "issue": "pumpet token name unclear; not inferred as PUMP."
+        },
+        {
+          "index": 1456,
+          "issue": "coail phrase unclear; no guessed idiom restoration."
+        },
+        {
+          "index": 0,
+          "issue": "Opening D/music fragments retained as publisher output, not recovered intelligible speech."
+        }
+      ]
+    }
+  ]
+}

@@ -1,3 +1,7 @@
+# Jurassic and Mori targeted audio follow-up: December 1, 2026
+
+Three Jurassic caption corrections: one200,000-to300,000 contribution correction supported by two machine rechecks and publisher overview, plus two surname spellings. Five audio crops and an overlapping numerical crosscheck are preserved as evidence, not manual-listening verification. Other figures and uncertain Mori wording remain unchanged. Latest corrections and Inner Table links verified live after PR121. Evidence: maintenance/ownership-jurassic-mori-audio-2026-12-01/. New corrections await review and merge.
+
 # Ownership targeted audio and funded-project follow-up: December 1, 2026
 
 Five machine audio rechecks (335 seconds) support two Report #19 platform-caption repairs; numeric discrepancies remain flagged. Inner Table is verified as funded on Backable and linked to its two existing recordings via the project registry and one new undated company reference. Koturo Report23 remains held under the failed-project retention rule. Radio #4/#13 audio and a secondary Radio #34 lead remain unresolved. PR120’s five caption corrections are verified live. Evidence: maintenance/ownership-remaining-review-2026-12-01/. New changes await review and merge.

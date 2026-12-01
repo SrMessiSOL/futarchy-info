@@ -308881,7 +308881,7 @@
     "captionSourceSha256": "256c01f6e77e0ab7369aa766aa5e0810826fe15100caa737009bf78628d61412",
     "researchTranscriptSha256": "256c01f6e77e0ab7369aa766aa5e0810826fe15100caa737009bf78628d61412",
     "warning": "Publisher automatic captions. May contain inaccurate names, numbers, timestamps or omitted speech; not a verified verbatim record.",
-    "reviewBoundary": "All available published caption text was read in context on December 1, 2026, with targeted terminology corrections recorded in the review evidence. This is not a manual audio review. Uncertain names, numbers, recognition errors, missing speech and timing errors may remain. Guest business, legal, financial and security claims are not independently validated. Publisher start times and inferred intervals remain unchanged.",
+    "reviewBoundary": "All available published caption text was read in context on December 1, 2026, with targeted terminology corrections recorded in the review evidence. This is not a manual audio review. Uncertain names, numbers, recognition errors, missing speech and timing errors may remain. Guest business, legal, financial and security claims are not independently validated. Publisher start times and inferred intervals remain unchanged. Targeted official-audio machine rechecks support changing the early-contribution caption from 200,000 to 300,000, consistent with the publisher overview, and spelling the spoken name John Deaton. These are machine comparisons, not manual listening or historical/fundraising verification. The guest’s first name, host/guest total-funding discrepancy and other uncertain terms remain as attributed speech.",
     "timestampAdjustments": "Publisher start times preserved; inferred intervals end at the next nonempty caption start, capped at displayed video duration. These inferred intervals do not establish continuous speech coverage.",
     "omittedOutOfRangeSegments": 0,
     "segments": [
@@ -309318,7 +309318,7 @@
       {
         "start": 187.772,
         "end": 189.852,
-        "text": "it got over 200,000 and then we were so"
+        "text": "it got over 300,000 and then we were so"
       },
       {
         "start": 189.852,
@@ -309888,7 +309888,7 @@
       {
         "start": 433.495,
         "end": 435.575,
-        "text": ">> Uh John Datan."
+        "text": ">> Uh John Deaton."
       },
       {
         "start": 435.575,
@@ -309918,7 +309918,7 @@
       {
         "start": 448.215,
         "end": 450.695,
-        "text": "was dug out in '99 by John Datan. It was"
+        "text": "was dug out in '99 by John Deaton. It was"
       },
       {
         "start": 450.695,
@@ -311642,13 +311642,13 @@
       "untranscribedIntervals": [],
       "chronologySorted": false,
       "repairedIntervals": [],
-      "publishedSegmentsSha256": "0198f47b3ba60ed8f104ce9163d5b6ef24662a42ef97a44d45b57ab7bed6434e"
+      "publishedSegmentsSha256": "3c0fee6367e9e5989a8c57fecf03c91f1d83ddf61fd95f9371ffb35988749955"
     },
     "contextualReview": {
       "checkedAt": "2026-12-01",
       "method": "complete-contextual-text-review",
       "manualAudioReview": false,
-      "evidencePath": "maintenance/ownership-caption-context-2026-12-01/evidence.json"
+      "evidencePath": "maintenance/ownership-jurassic-mori-audio-2026-12-01/evidence.json"
     }
   },
   {

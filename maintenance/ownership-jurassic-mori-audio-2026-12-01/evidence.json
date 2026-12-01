@@ -1,0 +1,146 @@
+{
+  "checkedAt": "2026-12-01",
+  "method": "Targeted machine audio recognition and primary contextual sources; not manual listening, exhaustive coverage or independent verification of guest claims.",
+  "previousRelease": {
+    "pr": 121,
+    "mergedSha": "da09771b7112b12aa5ce3c917c52431f50f314e5",
+    "deploymentRun": 46731692572,
+    "conclusion": "success",
+    "liveCheck": "All nine recent readers and exact JSON/text downloads match the merge; company-inner-table and both existing project-tagged recordings are visible in production."
+  },
+  "recordings": [
+    {
+      "resourceId": "ownership-report-20-recording",
+      "sourceUrl": "https://www.youtube.com/watch?v=CvKEge0Bkmc",
+      "captionSourceSha256": "256c01f6e77e0ab7369aa766aa5e0810826fe15100caa737009bf78628d61412",
+      "researchTranscriptSha256": "256c01f6e77e0ab7369aa766aa5e0810826fe15100caa737009bf78628d61412",
+      "originalPublishedSegmentsSha256": "0198f47b3ba60ed8f104ce9163d5b6ef24662a42ef97a44d45b57ab7bed6434e",
+      "publishedSegmentsSha256": "3c0fee6367e9e5989a8c57fecf03c91f1d83ddf61fd95f9371ffb35988749955",
+      "corrections": [
+        {
+          "index": 86,
+          "start": 187.772,
+          "original": "it got over 200,000 and then we were so",
+          "replacement": "it got over 300,000 and then we were so",
+          "method": "Two unprompted local ASR passes (beam5/VAD and beam1/no VAD) agree with the publisher overview on over300,000 in the first two hours. Machine-supported correction, not manual listening or verification of funds."
+        },
+        {
+          "index": 200,
+          "start": 433.495,
+          "original": ">> Uh John Datan.",
+          "replacement": ">> Uh John Deaton.",
+          "method": "Separate official-audio ASR supports surname Deaton; preserve the spoken first name John without asserting historical identity."
+        },
+        {
+          "index": 206,
+          "start": 448.215,
+          "original": "was dug out in '99 by John Datan. It was",
+          "replacement": "was dug out in '99 by John Deaton. It was",
+          "method": "Same targeted recheck supports surname spelling. Do not replace the spoken first name from an external biography."
+        }
+      ]
+    }
+  ],
+  "audioRechecks": {
+    "model": "base.en / faster-whisper1.2.1 / CPU int8 / no vocabulary prompt",
+    "method": "Five beam5/VAD crops plus one overlapping beam1/no-VAD numeric crosscheck. ASR is evidence, not manual listening or a public caption-timing replacement.",
+    "sources": [
+      {
+        "name": "report20",
+        "url": "https://www.youtube.com/watch?v=CvKEge0Bkmc",
+        "bytes": 16752344,
+        "audioSha256": "bb33481dec4167c7ac8121bde63589728336da3384f830c4c21462dd924057cb"
+      },
+      {
+        "name": "report22",
+        "url": "https://www.youtube.com/watch?v=FAV0QX_PBAo",
+        "bytes": 22454991,
+        "audioSha256": "fb6dbf9c167c5e13b5dcb31a85519ac314718e7e15263c781d1ee8e7d00a380f"
+      }
+    ],
+    "intervals": [
+      {
+        "source": "report20",
+        "start": 425,
+        "end": 465
+      },
+      {
+        "source": "report20",
+        "start": 800,
+        "end": 830
+      },
+      {
+        "source": "report20",
+        "start": 135,
+        "end": 205
+      },
+      {
+        "source": "report22",
+        "start": 850,
+        "end": 900
+      },
+      {
+        "source": "report22",
+        "start": 1655,
+        "end": 1690
+      }
+    ],
+    "numericCrosscheck": {
+      "source": "report20",
+      "start": 181,
+      "end": 195
+    },
+    "uniqueCoverageSeconds": 225,
+    "processedCropSeconds": 239,
+    "sha256": "ddf7f853dc694ecde6c4239bd0d0ab2f272a81c31ccb14d8b33a8a4ab90302e7",
+    "numericCrosscheckSha256": "e7283520181abf74362c8439e1653d7f9d155ee099cfdce85930c4c05a53e559",
+    "unusedAttempt": "small.en download did not complete; no small.en output was used."
+  },
+  "contextSources": [
+    {
+      "url": "https://www.youtube.com/watch?v=CvKEge0Bkmc",
+      "descriptionSha256": "083d76316260a16639131f41ebfb5460b4742256093eeb4c7bb196dbf4e974af",
+      "finding": "Saved official publisher overview states over300K in the first two hours; independent of newly generated ASR but still publisher-reported fundraising, not chain verification."
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1768126/000176812620000047/rsea1apos.htm",
+      "finding": "RSE Archive Series DEATON filing attributes a1999 skull excavation to Dr.Bobby Deaton. This raises an identity issue with the guest’s spoken John. The guest first name is not replaced; custody/asset identity was not independently established."
+    },
+    {
+      "url": "https://help.solflare.com/en/articles/18326535-solflare-packs-how-to-open-a-pack",
+      "finding": "Official Solflare Packs product exists, but that alone does not prove software packs is what the guest meant. Caption remains unchanged."
+    }
+  ],
+  "unresolved": [
+    {
+      "resourceId": "ownership-report-20-recording",
+      "index": 61,
+      "issue": "Host600,000 total repeats in ASR while guest earlier says660k. Preserve both spoken statements; no harmonization."
+    },
+    {
+      "resourceId": "ownership-report-20-recording",
+      "index": 65,
+      "issue": "Ticker still differs between captions and ASR; no ticker inferred."
+    },
+    {
+      "resourceId": "ownership-report-20-recording",
+      "index": 372,
+      "issue": "software packs repeated in ASR; Solflare candidate not sufficiently established."
+    },
+    {
+      "resourceId": "ownership-report-22-recording",
+      "index": 407,
+      "issue": "Imperial Perps repeats in recheck; Imperium candidate not established. Unchanged."
+    },
+    {
+      "resourceId": "ownership-report-22-recording",
+      "index": 776,
+      "issue": "Host-name recheck omits the name; cannot confidently repair Ape Bay. Unchanged."
+    }
+  ],
+  "coverageGaps": {
+    "radio4and13": "No new distinct audio recovered.",
+    "radio33and34": "Secondary announcement leads only; no primary replay verified. In-app official-X visit timed out and search did not establish a primary recording. Do not infer event dates, replays or guest retention exceptions.",
+    "scope": "All currently public indexed Ownership video/podcast rows have transcript assets. This is not proof of complete channel or X coverage."
+  }
+}

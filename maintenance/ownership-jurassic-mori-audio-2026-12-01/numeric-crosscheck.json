@@ -1,0 +1,29 @@
+{
+  "source": "report20",
+  "start": 181,
+  "end": 195,
+  "method": "base.en / CPU int8 / beam1 / VAD disabled / no vocabulary prompt",
+  "audioSha256": "bb33481dec4167c7ac8121bde63589728336da3384f830c4c21462dd924057cb",
+  "segments": [
+    {
+      "start": 181.0,
+      "end": 185.08,
+      "text": " time like 30 days, which we thought was more than enough and turns out it is."
+    },
+    {
+      "start": 185.08,
+      "end": 190.28,
+      "text": " Like in the first two hours, it got over 300,000 and then we were so excited."
+    },
+    {
+      "start": 190.28,
+      "end": 193.0,
+      "text": " We thought like this is going to finish in the next hour."
+    },
+    {
+      "start": 193.0,
+      "end": 194.92,
+      "text": " Then we kind of entered the stalemate."
+    }
+  ]
+}

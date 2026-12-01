@@ -7135,7 +7135,7 @@
   {
     "resourceId": "ownership-report-20-recording",
     "reviewMethod": "Publisher overview/chapters plus complete contextual reading of available caption text; no manual audio review.",
-    "reviewBoundary": "All available published caption text was read in context on December 1, 2026, with targeted terminology corrections recorded in the review evidence. This is not a manual audio review. Uncertain names, numbers, recognition errors, missing speech and timing errors may remain. Guest business, legal, financial and security claims are not independently validated. Publisher start times and inferred intervals remain unchanged.",
+    "reviewBoundary": "All available published caption text was read in context on December 1, 2026, with targeted terminology corrections recorded in the review evidence. This is not a manual audio review. Uncertain names, numbers, recognition errors, missing speech and timing errors may remain. Guest business, legal, financial and security claims are not independently validated. Publisher start times and inferred intervals remain unchanged. Targeted official-audio machine rechecks support changing the early-contribution caption from 200,000 to 300,000, consistent with the publisher overview, and spelling the spoken name John Deaton. These are machine comparisons, not manual listening or historical/fundraising verification. The guest’s first name, host/guest total-funding discrepancy and other uncertain terms remain as attributed speech.",
     "checkedAt": "2026-12-01",
     "sections": [],
     "transcript": {

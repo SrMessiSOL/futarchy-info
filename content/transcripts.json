@@ -305133,7 +305133,7 @@
     "captionSourceSha256": "25b790e47b0f03abe149159de1f935bc96da86562c3c3f31501a1c80d771253a",
     "researchTranscriptSha256": "25b790e47b0f03abe149159de1f935bc96da86562c3c3f31501a1c80d771253a",
     "warning": "Publisher automatic captions. May contain inaccurate names, numbers, timestamps or omitted speech; not a verified verbatim record.",
-    "reviewBoundary": "Publisher overview and chapter guide reviewed. The complete available public English automatic-caption export was recovered, but captions have not been fully read or manually checked against the audio. Recognition errors, uncertain names and numbers, missed speech and timing errors may remain. No independent validation of the speakers’ business, legal or financial claims.",
+    "reviewBoundary": "All available published caption text was read in context on December 1, 2026, with targeted terminology corrections recorded in the review evidence. This is not a manual audio review. Uncertain names, numbers, recognition errors, missing speech and timing errors may remain. Guest business, legal, financial and security claims are not independently validated. Publisher start times and inferred intervals remain unchanged.",
     "timestampAdjustments": "Publisher start times preserved; inferred intervals end at the next nonempty caption start, capped at displayed video duration. These inferred intervals do not establish continuous speech coverage.",
     "omittedOutOfRangeSegments": 0,
     "segments": [
@@ -305145,7 +305145,7 @@
       {
         "start": 2.76,
         "end": 4.4,
-        "text": "Inner Ship Report."
+        "text": "Ownership Report."
       },
       {
         "start": 4.4,
@@ -306160,7 +306160,7 @@
       {
         "start": 400.935,
         "end": 403.015,
-        "text": "Metrodow raises that I've seen. Um,"
+        "text": "MetaDAO raises that I've seen. Um,"
       },
       {
         "start": 403.015,
@@ -306170,7 +306170,7 @@
       {
         "start": 404.775,
         "end": 407.175,
-        "text": "folks at Metrodow, uh, my ask was we"
+        "text": "folks at MetaDAO, uh, my ask was we"
       },
       {
         "start": 407.175,
@@ -306220,7 +306220,7 @@
       {
         "start": 422.935,
         "end": 424.255,
-        "text": "Metrodow or otherwise where you'd see,"
+        "text": "MetaDAO or otherwise where you'd see,"
       },
       {
         "start": 424.255,
@@ -306275,7 +306275,7 @@
       {
         "start": 445.335,
         "end": 446.935,
-        "text": "Metrodow terms, you can only take out a"
+        "text": "MetaDAO terms, you can only take out a"
       },
       {
         "start": 446.935,
@@ -307215,7 +307215,7 @@
       {
         "start": 784.299,
         "end": 785.539,
-        "text": "Bankless is probably or supposed to be"
+        "text": "Backable is probably or supposed to be"
       },
       {
         "start": 785.539,
@@ -308500,7 +308500,7 @@
       {
         "start": 1239.505,
         "end": 1242.265,
-        "text": "that increase the break percentage of a"
+        "text": "that increase the rake percentage of a"
       },
       {
         "start": 1242.265,
@@ -308585,7 +308585,7 @@
       {
         "start": 1271.905,
         "end": 1272.945,
-        "text": "you, Kira."
+        "text": "you, Kirat."
       },
       {
         "start": 1272.945,
@@ -308625,7 +308625,7 @@
       {
         "start": 1283.545,
         "end": 1286.305,
-        "text": "And I wish you good luck, Kira, with the"
+        "text": "And I wish you good luck, Kirat, with the"
       },
       {
         "start": 1286.305,
@@ -308740,7 +308740,7 @@
       {
         "start": 1328.825,
         "end": 1330.745,
-        "text": "on Backer or method of by the way."
+        "text": "on Backable or MetaDAO by the way."
       },
       {
         "start": 1330.745,
@@ -308854,7 +308854,13 @@
       "untranscribedIntervals": [],
       "chronologySorted": false,
       "repairedIntervals": [],
-      "publishedSegmentsSha256": "1009bbae66ff340981bd84d3b4967f53ace12efd2ad5e1e5d91df6a115179b7f"
+      "publishedSegmentsSha256": "cd688f1042c4e3b94470b555f3fe96149d4d20467bea7b48a2f88bd8069b8d6e"
+    },
+    "contextualReview": {
+      "checkedAt": "2026-12-01",
+      "method": "complete-contextual-text-review",
+      "manualAudioReview": false,
+      "evidencePath": "maintenance/ownership-caption-context-2026-12-01/evidence.json"
     }
   },
   {
@@ -308875,7 +308881,7 @@
     "captionSourceSha256": "256c01f6e77e0ab7369aa766aa5e0810826fe15100caa737009bf78628d61412",
     "researchTranscriptSha256": "256c01f6e77e0ab7369aa766aa5e0810826fe15100caa737009bf78628d61412",
     "warning": "Publisher automatic captions. May contain inaccurate names, numbers, timestamps or omitted speech; not a verified verbatim record.",
-    "reviewBoundary": "Publisher overview and chapter guide reviewed. The complete available public English automatic-caption export was recovered, but captions have not been fully read or manually checked against the audio. Recognition errors, uncertain names and numbers, missed speech and timing errors may remain. No independent validation of the speakers’ business, legal or financial claims.",
+    "reviewBoundary": "All available published caption text was read in context on December 1, 2026, with targeted terminology corrections recorded in the review evidence. This is not a manual audio review. Uncertain names, numbers, recognition errors, missing speech and timing errors may remain. Guest business, legal, financial and security claims are not independently validated. Publisher start times and inferred intervals remain unchanged.",
     "timestampAdjustments": "Publisher start times preserved; inferred intervals end at the next nonempty caption start, capped at displayed video duration. These inferred intervals do not establish continuous speech coverage.",
     "omittedOutOfRangeSegments": 0,
     "segments": [
@@ -309032,7 +309038,7 @@
       {
         "start": 67.12,
         "end": 69.44,
-        "text": "So far, we raised a meta dot. It was a"
+        "text": "So far, we raised at MetaDAO. It was a"
       },
       {
         "start": 69.44,
@@ -309482,7 +309488,7 @@
       {
         "start": 262.734,
         "end": 265.054,
-        "text": "guys at Met Doll and"
+        "text": "guys at MetaDAO and"
       },
       {
         "start": 265.054,
@@ -309727,7 +309733,7 @@
       {
         "start": 371.295,
         "end": 373.095,
-        "text": "don't have to worry about it, and Datan"
+        "text": "don't have to worry about it, and Deaton"
       },
       {
         "start": 373.095,
@@ -309842,7 +309848,7 @@
       {
         "start": 416.215,
         "end": 418.015,
-        "text": "hear Datan, and they know it as, \"Well,"
+        "text": "hear Deaton, and they know it as, \"Well,"
       },
       {
         "start": 418.015,
@@ -309857,7 +309863,7 @@
       {
         "start": 424.455,
         "end": 426.055,
-        "text": ">> I do have to say Datan is a very nice"
+        "text": ">> I do have to say Deaton is a very nice"
       },
       {
         "start": 426.055,
@@ -309947,7 +309953,7 @@
       {
         "start": 469.295,
         "end": 471.735,
-        "text": "That That covers Datan. I'm very excited"
+        "text": "That That covers Deaton. I'm very excited"
       },
       {
         "start": 471.735,
@@ -309967,7 +309973,7 @@
       {
         "start": 479.335,
         "end": 481.295,
-        "text": "Datan is great, you know."
+        "text": "Deaton is great, you know."
       },
       {
         "start": 481.295,
@@ -310272,7 +310278,7 @@
       {
         "start": 611.418,
         "end": 613.378,
-        "text": "similar to how most Meta Dao companies"
+        "text": "similar to how most MetaDAO companies"
       },
       {
         "start": 613.378,
@@ -310627,7 +310633,7 @@
       {
         "start": 762.139,
         "end": 764.699,
-        "text": "And then with that decent"
+        "text": "And then with that Deaton"
       },
       {
         "start": 764.699,
@@ -310732,7 +310738,7 @@
       {
         "start": 812.579,
         "end": 815.499,
-        "text": "or twice with both rip cars. I ripped a"
+        "text": "or twice with both Rip Cars. I ripped a"
       },
       {
         "start": 815.499,
@@ -311407,7 +311413,7 @@
       {
         "start": 1096.102,
         "end": 1097.502,
-        "text": "race"
+        "text": "raise"
       },
       {
         "start": 1097.502,
@@ -311582,7 +311588,7 @@
       {
         "start": 1174.063,
         "end": 1176.983,
-        "text": "pumped to see you Sarah and and I know"
+        "text": "pumped to see you Sora and and I know"
       },
       {
         "start": 1176.983,
@@ -311636,7 +311642,13 @@
       "untranscribedIntervals": [],
       "chronologySorted": false,
       "repairedIntervals": [],
-      "publishedSegmentsSha256": "ab09b5332aa767748479373a6c36c738807e5139cba6611c591743d17f694952"
+      "publishedSegmentsSha256": "0198f47b3ba60ed8f104ce9163d5b6ef24662a42ef97a44d45b57ab7bed6434e"
+    },
+    "contextualReview": {
+      "checkedAt": "2026-12-01",
+      "method": "complete-contextual-text-review",
+      "manualAudioReview": false,
+      "evidencePath": "maintenance/ownership-caption-context-2026-12-01/evidence.json"
     }
   },
   {
@@ -311657,7 +311669,7 @@
     "captionSourceSha256": "c86c83e2e7a1635476e4070015b2a168f80232d4842d0bc439076958c2fd09b5",
     "researchTranscriptSha256": "c86c83e2e7a1635476e4070015b2a168f80232d4842d0bc439076958c2fd09b5",
     "warning": "Publisher automatic captions. May contain inaccurate names, numbers, timestamps or omitted speech; not a verified verbatim record.",
-    "reviewBoundary": "Publisher overview and chapter guide reviewed. The complete available public English automatic-caption export was recovered, but captions have not been fully read or manually checked against the audio. Recognition errors, uncertain names and numbers, missed speech and timing errors may remain. No independent validation of the speakers’ business, legal or financial claims.",
+    "reviewBoundary": "All available published caption text was read in context on December 1, 2026, with targeted terminology corrections recorded in the review evidence. This is not a manual audio review. Uncertain names, numbers, recognition errors, missing speech and timing errors may remain. Guest business, legal, financial and security claims are not independently validated. Publisher start times and inferred intervals remain unchanged.",
     "timestampAdjustments": "Publisher start times preserved; inferred intervals end at the next nonempty caption start, capped at displayed video duration. These inferred intervals do not establish continuous speech coverage.",
     "omittedOutOfRangeSegments": 0,
     "segments": [
@@ -312074,7 +312086,7 @@
       {
         "start": 196.992,
         "end": 199.092,
-        "text": "And Sanjar was actually one of the first"
+        "text": "And Sanzhar was actually one of the first"
       },
       {
         "start": 199.092,
@@ -313354,7 +313366,7 @@
       {
         "start": 797.099,
         "end": 798.599,
-        "text": ">> I think Romas that you just cut out"
+        "text": ">> I think Ramazan that you just cut out"
       },
       {
         "start": 798.599,
@@ -314274,7 +314286,7 @@
       {
         "start": 1265.905,
         "end": 1268.705,
-        "text": "Sandra."
+        "text": "Sanzhar."
       },
       {
         "start": 1268.705,
@@ -314409,7 +314421,7 @@
       {
         "start": 1342.805,
         "end": 1345.105,
-        "text": "posted on the meta Dow actually is a"
+        "text": "posted on the MetaDAO actually is a"
       },
       {
         "start": 1345.105,
@@ -314434,7 +314446,7 @@
       {
         "start": 1354.606,
         "end": 1359.006,
-        "text": "my co-founders and CMO Sanjar."
+        "text": "my co-founders and CMO Sanzhar."
       },
       {
         "start": 1359.006,
@@ -314934,7 +314946,7 @@
       {
         "start": 1582.408,
         "end": 1586.408,
-        "text": "hear about Meta DAO/ Backable? What what"
+        "text": "hear about MetaDAO/ Backable? What what"
       },
       {
         "start": 1586.408,
@@ -315029,7 +315041,7 @@
       {
         "start": 1630.509,
         "end": 1634.109,
-        "text": "which is the main investor in Meta Dawa"
+        "text": "which is the main investor in MetaDAO"
       },
       {
         "start": 1634.109,
@@ -315129,7 +315141,7 @@
       {
         "start": 1681.009,
         "end": 1683.209,
-        "text": "know about Meta Dawa because it is on"
+        "text": "know about MetaDAO because it is on"
       },
       {
         "start": 1683.209,
@@ -315149,7 +315161,7 @@
       {
         "start": 1691.909,
         "end": 1695.509,
-        "text": "get acquainted with Meta Dawa."
+        "text": "get acquainted with MetaDAO."
       },
       {
         "start": 1695.509,
@@ -315219,7 +315231,7 @@
       {
         "start": 1721.31,
         "end": 1724.11,
-        "text": "which half of it is covered by Meta Dao"
+        "text": "which half of it is covered by MetaDAO"
       },
       {
         "start": 1724.11,
@@ -315449,7 +315461,7 @@
       {
         "start": 1825.71,
         "end": 1830.51,
-        "text": "So our runway on Meta Dao is five months"
+        "text": "So our runway on MetaDAO is five months"
       },
       {
         "start": 1830.51,
@@ -315734,7 +315746,7 @@
       {
         "start": 1962.713,
         "end": 1967.213,
-        "text": "program which Meta DAO is launching"
+        "text": "program which MetaDAO is launching"
       },
       {
         "start": 1967.213,
@@ -315779,7 +315791,7 @@
       {
         "start": 1984.613,
         "end": 1986.913,
-        "text": "what Meta DAO is doing right now is a"
+        "text": "what MetaDAO is doing right now is a"
       },
       {
         "start": 1986.913,
@@ -315814,7 +315826,7 @@
       {
         "start": 2000.013,
         "end": 2002.613,
-        "text": "Meta DAO. And hopefully we will"
+        "text": "MetaDAO. And hopefully we will"
       },
       {
         "start": 2002.613,
@@ -315879,7 +315891,7 @@
       {
         "start": 2034.613,
         "end": 2036.113,
-        "text": "Meta DAO"
+        "text": "MetaDAO"
       },
       {
         "start": 2036.113,
@@ -315923,7 +315935,13 @@
       "untranscribedIntervals": [],
       "chronologySorted": false,
       "repairedIntervals": [],
-      "publishedSegmentsSha256": "11bc54e9fb23c371a335fc834008035b88a1447f5227975b8885a1a077bef820"
+      "publishedSegmentsSha256": "37b244092d694fcacea38c2a3c0e633956aea7c784b3ae8c25a45e44198e76b4"
+    },
+    "contextualReview": {
+      "checkedAt": "2026-12-01",
+      "method": "complete-contextual-text-review",
+      "manualAudioReview": false,
+      "evidencePath": "maintenance/ownership-caption-context-2026-12-01/evidence.json"
     }
   },
   {
@@ -315944,7 +315962,7 @@
     "captionSourceSha256": "c7ccc3fd6362fa5be592a7696e9e3a94739e2b853ff8176f1ee7328adcbe3522",
     "researchTranscriptSha256": "c7ccc3fd6362fa5be592a7696e9e3a94739e2b853ff8176f1ee7328adcbe3522",
     "warning": "Publisher automatic captions. May contain inaccurate names, numbers, timestamps or omitted speech; not a verified verbatim record.",
-    "reviewBoundary": "Publisher overview and chapter guide reviewed. The complete available public English automatic-caption export was recovered, but captions have not been fully read or manually checked against the audio. Recognition errors, uncertain names and numbers, missed speech and timing errors may remain. No independent validation of the speakers’ business, legal or financial claims.",
+    "reviewBoundary": "All available published caption text was read in context on December 1, 2026, with targeted terminology corrections recorded in the review evidence. This is not a manual audio review. Uncertain names, numbers, recognition errors, missing speech and timing errors may remain. Guest business, legal, financial and security claims are not independently validated. Publisher start times and inferred intervals remain unchanged.",
     "timestampAdjustments": "Publisher start times preserved; inferred intervals end at the next nonempty caption start, capped at displayed video duration. These inferred intervals do not establish continuous speech coverage.",
     "omittedOutOfRangeSegments": 0,
     "segments": [
@@ -316001,7 +316019,7 @@
       {
         "start": 30,
         "end": 32.8,
-        "text": "by Pavan here from Moli Finance."
+        "text": "by Pavan here from Mori Finance."
       },
       {
         "start": 32.8,
@@ -316011,7 +316029,7 @@
       {
         "start": 34,
         "end": 36.2,
-        "text": "upcoming race. It's coming up very very"
+        "text": "upcoming raise. It's coming up very very"
       },
       {
         "start": 36.2,
@@ -316096,7 +316114,7 @@
       {
         "start": 66.5,
         "end": 68.6,
-        "text": "of what Moli is somebody if somebody"
+        "text": "of what Mori is somebody if somebody"
       },
       {
         "start": 68.6,
@@ -316121,7 +316139,7 @@
       {
         "start": 76,
         "end": 78.5,
-        "text": "Could you summarize to us what Moli is?"
+        "text": "Could you summarize to us what Mori is?"
       },
       {
         "start": 78.5,
@@ -316131,7 +316149,7 @@
       {
         "start": 79.8,
         "end": 84.5,
-        "text": "So Moli is an options layer on Solana."
+        "text": "So Mori is an options layer on Solana."
       },
       {
         "start": 84.5,
@@ -316156,7 +316174,7 @@
       {
         "start": 92.9,
         "end": 95.3,
-        "text": "Pangolin, and Coinbase wrapped Bitcoin."
+        "text": "PENGU, and Coinbase wrapped Bitcoin."
       },
       {
         "start": 95.3,
@@ -316661,7 +316679,7 @@
       {
         "start": 310.294,
         "end": 312.794,
-        "text": "FTV that we're raising at."
+        "text": "FDV that we're raising at."
       },
       {
         "start": 312.794,
@@ -316761,7 +316779,7 @@
       {
         "start": 355.894,
         "end": 358.394,
-        "text": "wanted to do Meta DAO, right? Um, to"
+        "text": "wanted to do MetaDAO, right? Um, to"
       },
       {
         "start": 358.394,
@@ -316771,7 +316789,7 @@
       {
         "start": 363.594,
         "end": 367.795,
-        "text": ">> Yeah, your Meta DAO page, uh it outlines"
+        "text": ">> Yeah, your MetaDAO page, uh it outlines"
       },
       {
         "start": 367.795,
@@ -316916,7 +316934,7 @@
       {
         "start": 425.795,
         "end": 427.595,
-        "text": "Consensus, right? Where MetaMask was"
+        "text": "Consensys, right? Where MetaMask was"
       },
       {
         "start": 427.595,
@@ -317541,7 +317559,7 @@
       {
         "start": 684.198,
         "end": 687.298,
-        "text": "Pangu options on-chain, right? So you"
+        "text": "PENGU options on-chain, right? So you"
       },
       {
         "start": 687.298,
@@ -317551,7 +317569,7 @@
       {
         "start": 689.298,
         "end": 692.498,
-        "text": "do a million dollar Pangu covered call,"
+        "text": "do a million dollar PENGU covered call,"
       },
       {
         "start": 692.498,
@@ -318101,7 +318119,7 @@
       {
         "start": 926.001,
         "end": 928.901,
-        "text": "more needs about. Um that's number one."
+        "text": "Mori is about. Um that's number one."
       },
       {
         "start": 928.901,
@@ -318581,12 +318599,12 @@
       {
         "start": 1131.803,
         "end": 1133.103,
-        "text": "Entropic."
+        "text": "Anthropic."
       },
       {
         "start": 1133.103,
         "end": 1134.903,
-        "text": "Right? Entropic's not going to give"
+        "text": "Right? Anthropic's not going to give"
       },
       {
         "start": 1134.903,
@@ -318666,12 +318684,12 @@
       {
         "start": 1165.303,
         "end": 1169.603,
-        "text": "make a solid 20% APY on your Entropic"
+        "text": "make a solid 20% APY on your Anthropic"
       },
       {
         "start": 1169.603,
         "end": 1173.403,
-        "text": "stock in this Entropic options vault and"
+        "text": "stock in this Anthropic options vault and"
       },
       {
         "start": 1173.403,
@@ -318706,7 +318724,7 @@
       {
         "start": 1183.703,
         "end": 1186.903,
-        "text": "Entropic sells like at 50% higher than"
+        "text": "Anthropic sells like at 50% higher than"
       },
       {
         "start": 1186.903,
@@ -318896,7 +318914,7 @@
       {
         "start": 1266.405,
         "end": 1269.405,
-        "text": "to offer options on SpaceX or Entropic?"
+        "text": "to offer options on SpaceX or Anthropic?"
       },
       {
         "start": 1269.405,
@@ -319031,7 +319049,7 @@
       {
         "start": 1331.305,
         "end": 1333.405,
-        "text": ">> Yeah. And um on your metadata page"
+        "text": ">> Yeah. And um on your MetaDAO page"
       },
       {
         "start": 1333.405,
@@ -319696,7 +319714,7 @@
       {
         "start": 1616.109,
         "end": 1618.109,
-        "text": "what this meta DAO raise is about. And"
+        "text": "what this MetaDAO raise is about. And"
       },
       {
         "start": 1618.109,
@@ -319875,7 +319893,13 @@
       "untranscribedIntervals": [],
       "chronologySorted": false,
       "repairedIntervals": [],
-      "publishedSegmentsSha256": "a53d8bda6cd9f717edbf7c6a65550876297ea2fd8104f3609ee7efbf5119165a"
+      "publishedSegmentsSha256": "5d76268bf47c392722af9e3246044d3edb0b7316908812b301cb2deb650dd164"
+    },
+    "contextualReview": {
+      "checkedAt": "2026-12-01",
+      "method": "complete-contextual-text-review",
+      "manualAudioReview": false,
+      "evidencePath": "maintenance/ownership-caption-context-2026-12-01/evidence.json"
     }
   },
   {
@@ -319896,7 +319920,7 @@
     "captionSourceSha256": "30e7671db4f4d2e9498e0e48d9c53b59d69bc07681a98d219096d2d295442aac",
     "researchTranscriptSha256": "30e7671db4f4d2e9498e0e48d9c53b59d69bc07681a98d219096d2d295442aac",
     "warning": "Publisher automatic captions. May contain inaccurate names, numbers, timestamps or omitted speech; not a verified verbatim record.",
-    "reviewBoundary": "Publisher overview and chapter guide reviewed. The complete available public English automatic-caption export was recovered, but captions have not been fully read or manually checked against the audio. Recognition errors, uncertain names and numbers, missed speech and timing errors may remain. No independent validation of the speakers’ business, legal or financial claims.",
+    "reviewBoundary": "All available published caption text was read in context on December 1, 2026, with targeted terminology corrections recorded in the review evidence. This is not a manual audio review. Uncertain names, numbers, recognition errors, missing speech and timing errors may remain. Guest business, legal, financial and security claims are not independently validated. Publisher start times and inferred intervals remain unchanged.",
     "timestampAdjustments": "Publisher start times preserved; inferred intervals end at the next nonempty caption start, capped at displayed video duration. These inferred intervals do not establish continuous speech coverage.",
     "omittedOutOfRangeSegments": 0,
     "segments": [
@@ -320273,7 +320297,7 @@
       {
         "start": 155.48,
         "end": 157.8,
-        "text": "support team India."
+        "text": "Superteam India."
       },
       {
         "start": 157.8,
@@ -321273,7 +321297,7 @@
       {
         "start": 516.88,
         "end": 518.96,
-        "text": "know, in a table, we're starting in"
+        "text": "know, Inner Table, we're starting in"
       },
       {
         "start": 518.96,
@@ -322553,7 +322577,7 @@
       {
         "start": 996.4,
         "end": 998.52,
-        "text": "sorry, outside India. Um Solano this"
+        "text": "sorry, outside India. Um Solana this"
       },
       {
         "start": 998.52,
@@ -322973,7 +322997,7 @@
       {
         "start": 1138.84,
         "end": 1140.92,
-        "text": "after the race?"
+        "text": "after the raise?"
       },
       {
         "start": 1140.92,
@@ -323118,7 +323142,7 @@
       {
         "start": 1188.52,
         "end": 1190.84,
-        "text": "we will start everything once the race"
+        "text": "we will start everything once the raise"
       },
       {
         "start": 1190.84,
@@ -323148,7 +323172,7 @@
       {
         "start": 1204.64,
         "end": 1206.4,
-        "text": "How did you come across Meta DAO and"
+        "text": "How did you come across MetaDAO and"
       },
       {
         "start": 1206.4,
@@ -323173,12 +323197,12 @@
       {
         "start": 1215.08,
         "end": 1216.52,
-        "text": "been following Meta DAO for a while. A"
+        "text": "been following MetaDAO for a while. A"
       },
       {
         "start": 1216.52,
         "end": 1217.88,
-        "text": "bunch of, you know, other super team"
+        "text": "bunch of, you know, other Superteam"
       },
       {
         "start": 1217.88,
@@ -323188,7 +323212,7 @@
       {
         "start": 1219.88,
         "end": 1221.28,
-        "text": "Meta DAO uh"
+        "text": "MetaDAO uh"
       },
       {
         "start": 1221.28,
@@ -323243,7 +323267,7 @@
       {
         "start": 1237.56,
         "end": 1239.32,
-        "text": "on Backable or, you know, Retardio, I"
+        "text": "on Backable or, you know, Futardio, I"
       },
       {
         "start": 1239.32,
@@ -323278,7 +323302,7 @@
       {
         "start": 1250.64,
         "end": 1252.56,
-        "text": "I was connected to Meta DAO by Aditya,"
+        "text": "I was connected to MetaDAO by Aditya,"
       },
       {
         "start": 1252.56,
@@ -323318,7 +323342,7 @@
       {
         "start": 1264.8,
         "end": 1265.8,
-        "text": "Meta DAO was doing, and what we're"
+        "text": "MetaDAO was doing, and what we're"
       },
       {
         "start": 1265.8,
@@ -323328,7 +323352,7 @@
       {
         "start": 1267.96,
         "end": 1269.84,
-        "text": "should probably raise on Meta Dow or"
+        "text": "should probably raise on MetaDAO or"
       },
       {
         "start": 1269.84,
@@ -323358,7 +323382,7 @@
       {
         "start": 1276.6,
         "end": 1278.52,
-        "text": "folks at Meta Dow. I did and you know,"
+        "text": "folks at MetaDAO. I did and you know,"
       },
       {
         "start": 1278.52,
@@ -323663,7 +323687,7 @@
       {
         "start": 1387.4,
         "end": 1388.56,
-        "text": "we just go on to the next race and you"
+        "text": "we just go on to the next raise and you"
       },
       {
         "start": 1388.56,
@@ -324223,7 +324247,7 @@
       {
         "start": 1608.56,
         "end": 1613.44,
-        "text": "from Solana similar to how uh W Sub got"
+        "text": "from Solana similar to how uh WSOP got"
       },
       {
         "start": 1613.44,
@@ -324463,7 +324487,7 @@
       {
         "start": 1703.24,
         "end": 1707.4,
-        "text": "and why you chose Meta DAO."
+        "text": "and why you chose MetaDAO."
       },
       {
         "start": 1707.4,
@@ -324598,7 +324622,7 @@
       {
         "start": 1770.6,
         "end": 1773.52,
-        "text": "Solana, crypto in general, Meta Dao. Um"
+        "text": "Solana, crypto in general, MetaDAO. Um"
       },
       {
         "start": 1773.52,
@@ -324967,7 +324991,13 @@
       "untranscribedIntervals": [],
       "chronologySorted": false,
       "repairedIntervals": [],
-      "publishedSegmentsSha256": "0d482d0e50fd2f8673646dc3e673be85ae6a601625db9f8f03f4860992a047b0"
+      "publishedSegmentsSha256": "b2cc5a432e918b7963d0a1eea9c855ba5648ec0644a6c5364782c34c5e8f384c"
+    },
+    "contextualReview": {
+      "checkedAt": "2026-12-01",
+      "method": "complete-contextual-text-review",
+      "manualAudioReview": false,
+      "evidencePath": "maintenance/ownership-caption-context-2026-12-01/evidence.json"
     }
   }
 ]

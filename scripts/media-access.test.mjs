@@ -1,6 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
+import {createHash} from 'node:crypto'
 const rows = JSON.parse(fs.readFileSync('content/resources.json'))
 const notes = JSON.parse(fs.readFileSync('content/media-notes.json'))
 const transcripts = JSON.parse(fs.readFileSync('content/transcripts.json'))
@@ -19,7 +20,26 @@ test('public transcripts have explicit OwnershipFM permission, provenance and us
       assert.match(transcript.captionSourceSha256, /^[a-f0-9]{64}$/)
       assert.equal(transcript.captionSourceSha256, transcript.researchTranscriptSha256)
       assert.match(transcript.timestampAdjustments, /inferred intervals/)
-      assert.match(transcript.reviewBoundary, /not been fully read/)
+      if (transcript.contextualReview) {
+        assert.equal(transcript.contextualReview.method, 'complete-contextual-text-review')
+        assert.equal(transcript.contextualReview.manualAudioReview, false)
+        assert.match(transcript.contextualReview.checkedAt, /^\d{4}-\d{2}-\d{2}$/)
+        assert.match(transcript.reviewBoundary, /not a manual audio review/)
+        assert.match(transcript.contextualReview.evidencePath, /^maintenance\/[a-z0-9-]+\/evidence\.json$/)
+        const evidence = JSON.parse(fs.readFileSync(transcript.contextualReview.evidencePath))
+        const record = evidence.recordings.find(row => row.resourceId === transcript.resourceId)
+        assert.ok(record)
+        assert.equal(record.captionSourceSha256, transcript.captionSourceSha256)
+        const digest = rows => createHash('sha256').update(JSON.stringify(rows)).digest('hex')
+        assert.equal(digest(transcript.segments), record.publishedSegmentsSha256)
+        assert.equal(transcript.qualityAudit.publishedSegmentsSha256, record.publishedSegmentsSha256)
+        const original = structuredClone(transcript.segments)
+        for (const correction of record.corrections) {
+          assert.equal(original[correction.index].text, correction.replacement)
+          original[correction.index].text = correction.original
+        }
+        assert.equal(digest(original), record.originalPublishedSegmentsSha256)
+      } else assert.match(transcript.reviewBoundary, /not been fully read/)
     } else if (transcript.kind === 'machine-generated-clip-collection') {
       assert.equal(transcript.audioSha256, null)
       assert.match(transcript.audioManifestSha256, /^[a-f0-9]{64}$/)

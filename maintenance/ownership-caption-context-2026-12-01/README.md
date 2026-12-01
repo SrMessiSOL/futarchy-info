@@ -1,0 +1,13 @@
+# Five Ownership caption transcripts: contextual review
+
+All 3,939 published caption segments were read in context across Reports19(Inner Table),20(Jurassic),21(1609SAT),22(Mori), and the longer Inner Table S2E02 interview. 76 segment corrections:10,12,15,21,18 respectively. Repairs cover clear MetaDAO/Backable, company and founder names, futarchy/Futardio and related terminology. Saved official publisher titles and overviews support contextual names, not independent verification of spoken words.
+
+This is complete contextual text reading, not complete manual audio listening, independent factual verification or proof of complete speech coverage. Numerical discrepancies, names and uncertain phrases remain in the evidence queue. In particular: Jurassic660k versus600k,200k versus publisher300k early contributions,1609SAT515/550 customers and15k/50k public raise, uncertain numeric brand variants, and Inner Table timelines and changing raise terms. Do not harmonize recordings to a single figure without audio/source evidence. Guest legal, investment, security and revenue statements remain attributed claims.
+
+Every numeric string and start/end timestamp is preserved. All73 other transcript objects are unchanged. Original raw caption/research hashes and audioSha256:null remain intact. Published-segment hashes are updated; reversing recorded corrections reproduces each prior published-segment hash. No new catalog record, date, project status or summary change. The shorter Reports remain companions to longer episodes, not independent interviews counted twice.
+
+Review labels now accurately say that these five available caption texts were read in context and retain explicit lack of manual audio review. Existing media-access validation accepts that state only with structured review metadata and matching source/correction evidence; unreviewed captions retain the prior boundary check. Agent text/JSON downloads and readers use existing shared access policy.
+
+Previous release: PR119 merged94efa680a25223a7326c4d7b5f6719f27ad0df15; deployment46725113440 succeeded. All nine recent production readers and text/JSON downloads matched merged data, including Spout corrections. New caption changes await review and merge. Radio4/13 missing audio and Report23 eligibility remain unresolved.
+
+Validation: npm run check passed all62 tests and TypeScript; production webpack build passed. Five local reader/catalog routes, exact JSON and corrected text downloads passed. All numeric strings and timestamps,73 other transcript objects, raw caption hashes and correction roundtrip hashes verified. git diff --check passed.

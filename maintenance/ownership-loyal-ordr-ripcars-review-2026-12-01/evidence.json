@@ -1,0 +1,1010 @@
+{
+  "checkedAt": "2026-12-01",
+  "method": "Complete contextual reading of available caption text for three raised projects. Targeted spelling/terminology repairs, not manual audio listening or independent validation of guest claims.",
+  "previousRelease": {
+    "pr": 123,
+    "mergedSha": "391eb9f43f2fe1b14816e42ef14cd09f60dc084a",
+    "deploymentRun": 46737760090,
+    "conclusion": "success",
+    "liveCheck": "Both HiveBits/Syndicate readers, exact JSON and all39 corrected text download passages matched the merge."
+  },
+  "recordings": [
+    {
+      "resourceId": "ownership-report-13-recording",
+      "sourceUrl": "https://www.youtube.com/watch?v=zapLp8Gv1XM",
+      "captionSourceSha256": "c16d053bc5640cf7c9f0675a5df729c4b81db5d57919a2b96a1cc2b56ab9df1e",
+      "researchTranscriptSha256": "c16d053bc5640cf7c9f0675a5df729c4b81db5d57919a2b96a1cc2b56ab9df1e",
+      "segmentCount": 767,
+      "originalPublishedSegmentsSha256": "8a24993bc563c17caf3cbdc273a98fb158f0621388097fe0cbc25621870ad1ac",
+      "publishedSegmentsSha256": "cd44d134ad5e1dfefcbbb8b10b89d252dd4e49c74b053bf0f42c60a1c576c828",
+      "previousReviewEvidencePath": null,
+      "publisherContext": {
+        "title": "Ownership Report #13: How Loyal Is Building Automated Finance on Solana",
+        "descriptionSha256": "7d5353d30d5b184b00a763f707712efd5d43a0fa1941bcf383e59557e9e7cb1f",
+        "currentDuration": 2033,
+        "boundary": "Official publisher title/overview/chapter metadata provides spelling context, not audio confirmation or independent claim validation."
+      },
+      "corrections": [
+        {
+          "index": 15,
+          "start": 39,
+          "original": "and the only IO hopefully. [laughter]",
+          "replacement": "and the only ICO hopefully. [laughter]",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 47,
+          "start": 121,
+          "original": "compromises. It's built on top of squat",
+          "replacement": "compromises. It's built on top of Squads",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 54,
+          "start": 138,
+          "original": "automation is our earn routting and auto",
+          "replacement": "automation is our earn routing and auto",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 55,
+          "start": 141,
+          "original": "deposit it's built on top of squats",
+          "replacement": "deposit it's built on top of Squads",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 56,
+          "start": 143,
+          "original": "obviously on top of Camino for earn",
+          "replacement": "obviously on top of Kamino for earn",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 57,
+          "start": 145,
+          "original": "routting and auto deposits is like",
+          "replacement": "routing and auto deposits is like",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 68,
+          "start": 174,
+          "original": "Camino. And because we can do it so",
+          "replacement": "Kamino. And because we can do it so",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 73,
+          "start": 191,
+          "original": "that the growth of our IM, our assistant",
+          "replacement": "that the growth of our AUM, our assets under",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 91,
+          "start": 249,
+          "original": "near banks. We're looking at payment",
+          "replacement": "neobanks. We're looking at payment",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 94,
+          "start": 257,
+          "original": "Near banks is like the most obvious",
+          "replacement": "Neobanks is like the most obvious",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 95,
+          "start": 258,
+          "original": "choice because near banks of the second",
+          "replacement": "choice because neobanks of the second",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 114,
+          "start": 308,
+          "original": "near banks or financial apps or really",
+          "replacement": "neobanks or financial apps or really",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 143,
+          "start": 387,
+          "original": "um Stalan transactions usually work. Um",
+          "replacement": "um Solana transactions usually work. Um",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 145,
+          "start": 395,
+          "original": "chains and the way salon chains build",
+          "replacement": "chains and the way Solana chains build",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 152,
+          "start": 411,
+          "original": "account ecosystem. Um on Salana each",
+          "replacement": "account ecosystem. Um on Solana each",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 153,
+          "start": 414,
+          "original": "transaction is very explicit. uh Salon",
+          "replacement": "transaction is very explicit. uh Solana",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 156,
+          "start": 423,
+          "original": "that resulted uh that Salon doesn't",
+          "replacement": "that resulted uh that Solana doesn't",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 158,
+          "start": 428,
+          "original": "ecosystem. Salon didn't have a",
+          "replacement": "ecosystem. Solana didn't have a",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 163,
+          "start": 439,
+          "original": "Salana is squats and um they have their",
+          "replacement": "Solana is Squads and um they have their",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 180,
+          "start": 485,
+          "original": "engage with uh defy so it's a bit of a",
+          "replacement": "engage with uh DeFi so it's a bit of a",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 224,
+          "start": 593,
+          "original": "meal in asend management. 300K would be",
+          "replacement": "meal in assets under management. 300K would be",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 226,
+          "start": 601,
+          "original": "until November and do another race. Then",
+          "replacement": "until November and do another raise. Then",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 252,
+          "start": 677,
+          "original": "through ATC this way. So I think that",
+          "replacement": "through OTC this way. So I think that",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 281,
+          "start": 743,
+          "original": "explorers like defy screeners um they",
+          "replacement": "explorers like DeFi screeners um they",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 284,
+          "start": 753,
+          "original": "like some wallet is holding a ton of oil",
+          "replacement": "like some wallet is holding a ton of LOYAL",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 295,
+          "start": 778,
+          "original": "government thing governance things uh",
+          "replacement": "governance thing governance things uh",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 334,
+          "start": 876,
+          "original": "hope that that updating governments will",
+          "replacement": "hope that that updating governance will",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 339,
+          "start": 886,
+          "original": ">> which is treasure vault.",
+          "replacement": ">> which is treasury vault.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 340,
+          "start": 887,
+          "original": ">> Yep. The autonomous treasure vault. So",
+          "replacement": ">> Yep. The autonomous treasury vault. So",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 352,
+          "start": 912,
+          "original": ">> um other treasures as well.",
+          "replacement": ">> um other treasuries as well.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 354,
+          "start": 918,
+          "original": "So, Mad's main business is launching.",
+          "replacement": "So, MetaDAO’s main business is launching.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 370,
+          "start": 964,
+          "original": "government's over uh governance overhead",
+          "replacement": "governance over uh governance overhead",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 382,
+          "start": 997,
+          "original": "that idle capital. Um take Madam the um",
+          "replacement": "that idle capital. Um take MetaDAO the um",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 391,
+          "start": 1021,
+          "original": "government once again government's",
+          "replacement": "governance once again governance's",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 393,
+          "start": 1026,
+          "original": "we use also squats but we use squats v5",
+          "replacement": "we use also Squads but we use Squads v5",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 402,
+          "start": 1054,
+          "original": "able to deposit and withdraw from Camino",
+          "replacement": "able to deposit and withdraw from Kamino",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 404,
+          "start": 1059,
+          "original": "meteors and to be able to send the money",
+          "replacement": "Meteora and to be able to send the money",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 406,
+          "start": 1065,
+          "original": "um allows us to unlock defy for our idle",
+          "replacement": "um allows us to unlock DeFi for our idle",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 408,
+          "start": 1072,
+          "original": "the money into autonomous treasury world",
+          "replacement": "the money into autonomous treasury vault",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 410,
+          "start": 1077,
+          "original": "defy you can unlock uh any uh blockchain",
+          "replacement": "DeFi you can unlock uh any uh blockchain",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 418,
+          "start": 1102,
+          "original": "Umbra, Merad, Fredible, anyone like",
+          "replacement": "Umbra, Merad, Credible, anyone like",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 458,
+          "start": 1200,
+          "original": "Camino just because it's the biggest one",
+          "replacement": "Kamino just because it's the biggest one",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 470,
+          "start": 1235,
+          "original": "farm money either through Camino or",
+          "replacement": "farm money either through Kamino or",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 471,
+          "start": 1237,
+          "original": "through murop pools and all the revenue",
+          "replacement": "through Meteora pools and all the revenue",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 489,
+          "start": 1282,
+          "original": "because Merida gives you transparency",
+          "replacement": "because MetaDAO gives you transparency",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 495,
+          "start": 1298,
+          "original": "the government's overhead we start small",
+          "replacement": "the governance overhead we start small",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 508,
+          "start": 1329,
+          "original": "suffers from the same thing. Pastream uh",
+          "replacement": "suffers from the same thing. Paystream uh",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 509,
+          "start": 1332,
+          "original": "Aichi uh RI cars they all they all",
+          "replacement": "Aichi uh Rip Cars they all they all",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 515,
+          "start": 1347,
+          "original": "autonomous walls are very complimentary",
+          "replacement": "autonomous vaults are very complimentary",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 648,
+          "start": 1709,
+          "original": "unfortunately new banks and uh finance",
+          "replacement": "unfortunately neobanks and uh finance",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 656,
+          "start": 1729,
+          "original": "people um every new bank that went",
+          "replacement": "people um every neobank that went",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 658,
+          "start": 1736,
+          "original": "three batches they're all in Salana",
+          "replacement": "three batches they're all in Solana",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 688,
+          "start": 1812,
+          "original": "most popular wallet on Salana. Um and",
+          "replacement": "most popular wallet on Solana. Um and",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 693,
+          "start": 1826,
+          "original": "apps that are building new banks that",
+          "replacement": "apps that are building neobanks that",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 748,
+          "start": 1976,
+          "original": "if you think that you have idle cache",
+          "replacement": "if you think that you have idle cash",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 749,
+          "start": 1979,
+          "original": "and you think that you don't trust defy",
+          "replacement": "and you think that you don't trust DeFi",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 751,
+          "start": 1985,
+          "original": "if you don't trust defy um if you don't",
+          "replacement": "if you don't trust DeFi um if you don't",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 752,
+          "start": 1989,
+          "original": "want to deal with um how manual defy is",
+          "replacement": "want to deal with um how manual DeFi is",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 755,
+          "start": 2001,
+          "original": "on Salana for that right now.",
+          "replacement": "on Solana for that right now.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        }
+      ],
+      "unresolved": [
+        {
+          "index": 165,
+          "issue": "altitude product name uncertain; do not infer a Squads product."
+        },
+        {
+          "index": 296,
+          "issue": "aichi/Avichi/Nichi names are inconsistent; do not normalize a financial-project identity without stronger evidence."
+        },
+        {
+          "index": 288,
+          "issue": "means incentives may be mints incentives; protocol behavior not inferred."
+        },
+        {
+          "index": 396,
+          "issue": "BTC/BDC versus B2C acronym needs audio confirmation; preserved."
+        },
+        {
+          "index": 418,
+          "issue": "Merad name unclear; not replaced by association."
+        },
+        {
+          "index": 551,
+          "issue": "400 active deposits, subsequent range phrasing and unit omissions remain as captioned; no amounts invented."
+        },
+        {
+          "index": 597,
+          "issue": "10 is impossible followed by if10 is possible may be missing a word; not changed to reverse the meaning."
+        }
+      ]
+    },
+    {
+      "resourceId": "ownership-report-12-recording",
+      "sourceUrl": "https://www.youtube.com/watch?v=Xg0iqiTSMf8",
+      "captionSourceSha256": "f1ace4e56ef4337692e93bc3bcc15ab406d0f9e39df51cb5d3af1d9630d564cb",
+      "researchTranscriptSha256": "f1ace4e56ef4337692e93bc3bcc15ab406d0f9e39df51cb5d3af1d9630d564cb",
+      "segmentCount": 630,
+      "originalPublishedSegmentsSha256": "feab5d9ad1773b6bdabccbe88d30b7779861dd94a0b50b979c1efb39fc9cd59f",
+      "publishedSegmentsSha256": "945e2b60e7f991c17c899e6601d505034655546c18af06fae7124580ed05f8a7",
+      "previousReviewEvidencePath": null,
+      "publisherContext": {
+        "title": "Ownership Report #12: Inside Ordr’s Fully Onchain Order Book on Solana",
+        "descriptionSha256": "e15e5ef33739faf22a194efa991cd5a8c5879d484ce537d748747bf46b6142e8",
+        "currentDuration": 1477,
+        "boundary": "Official publisher title/overview/chapter metadata provides spelling context, not audio confirmation or independent claim validation."
+      },
+      "corrections": [
+        {
+          "index": 5,
+          "start": 14,
+          "original": "going to be raising on Madao's",
+          "replacement": "going to be raising on MetaDAO's",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 6,
+          "start": 16,
+          "original": "permissionless platform for Tardio very",
+          "replacement": "permissionless platform Futardio very",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 11,
+          "start": 28,
+          "original": "to welcome on stage the team at Order",
+          "replacement": "to welcome on stage the team at Ordr",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 14,
+          "start": 34,
+          "original": "Aryun. How are you guys doing?",
+          "replacement": "Arjun. How are you guys doing?",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 29,
+          "start": 74,
+          "original": "all, you know, what is Order?",
+          "replacement": "all, you know, what is Ordr?",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 33,
+          "start": 83,
+          "original": "what is Order?",
+          "replacement": "what is Ordr?",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 37,
+          "start": 91,
+          "original": "Order is a fully on-chain order book",
+          "replacement": "Ordr is a fully on-chain order book",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 52,
+          "start": 121,
+          "original": "we came up with Order.",
+          "replacement": "we came up with Ordr.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 70,
+          "start": 162,
+          "original": "source venues. That's why Order uh",
+          "replacement": "source venues. That's why Ordr uh",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 80,
+          "start": 186,
+          "original": "Order.",
+          "replacement": "Ordr.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 83,
+          "start": 193,
+          "original": "know, what Order is. So somebody who's,",
+          "replacement": "know, what Ordr is. So somebody who's,",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 86,
+          "start": 201,
+          "original": "how does Order work and how does it",
+          "replacement": "how does Ordr work and how does it",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 95,
+          "start": 221,
+          "original": "know, is the king of sports. Uh that is",
+          "replacement": "know, is the king of spot. Uh that is",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 98,
+          "start": 229,
+          "original": "efficiency. So what Order is is simply a",
+          "replacement": "efficiency. So what Ordr is is simply a",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 103,
+          "start": 243,
+          "original": "pairs. So, we have like pairs like sold",
+          "replacement": "pairs. So, we have like pairs like SOL",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 105,
+          "start": 247,
+          "original": "other mean coin pairs, other blue chip",
+          "replacement": "other memecoin pairs, other blue chip",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 110,
+          "start": 259,
+          "original": "that you do actually roots through like",
+          "replacement": "that you do actually routes through like",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 112,
+          "start": 263,
+          "original": "Jupiter, it roots through multiple",
+          "replacement": "Jupiter, it routes through multiple",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 121,
+          "start": 281,
+          "original": "efficiency. Order aims to do these swaps",
+          "replacement": "efficiency. Ordr aims to do these swaps",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 144,
+          "start": 347,
+          "original": "is Order fully on chain? What does it",
+          "replacement": "is Ordr fully on chain? What does it",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 148,
+          "start": 354,
+          "original": "taxes, etc., they have keeper bots,",
+          "replacement": "DEXs, etc., they have keeper bots,",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 153,
+          "start": 364,
+          "original": "of Order and how",
+          "replacement": "of Ordr and how",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 161,
+          "start": 382,
+          "original": "deterministic, but uh, in case of Order",
+          "replacement": "deterministic, but uh, in case of Ordr",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 173,
+          "start": 413,
+          "original": "are pushing it down. As AlpenGlow also",
+          "replacement": "are pushing it down. As Alpenglow also",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 178,
+          "start": 425,
+          "original": "to do. Order is, as I said, like, a",
+          "replacement": "to do. Ordr is, as I said, like, a",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 185,
+          "start": 445,
+          "original": "user, how would I interact with Order",
+          "replacement": "user, how would I interact with Ordr",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 186,
+          "start": 448,
+          "original": "today? Is Order live? Are you guys in",
+          "replacement": "today? Is Ordr live? Are you guys in",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 188,
+          "start": 454,
+          "original": "What is the state of Order today?",
+          "replacement": "What is the state of Ordr today?",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 200,
+          "start": 484,
+          "original": "high level of funds. So, Order is",
+          "replacement": "high level of funds. So, Ordr is",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 208,
+          "start": 502,
+          "original": "interaction with Order we, uh, after the",
+          "replacement": "interaction with Ordr we, uh, after the",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 212,
+          "start": 510,
+          "original": "Uh, how to interact with Order is kind",
+          "replacement": "Uh, how to interact with Ordr is kind",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 221,
+          "start": 533,
+          "original": "know that you're using Order because,",
+          "replacement": "know that you're using Ordr because,",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 223,
+          "start": 536,
+          "original": "with aggregators, if Order can, like,",
+          "replacement": "with aggregators, if Ordr can, like,",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 229,
+          "start": 550,
+          "original": "will be an infra component for Order,",
+          "replacement": "will be an infra component for Ordr,",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 232,
+          "start": 556,
+          "original": "actually interact with Order.",
+          "replacement": "actually interact with Ordr.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 257,
+          "start": 612,
+          "original": "especially shout out to super team India",
+          "replacement": "especially shout out to Superteam India",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 284,
+          "start": 671,
+          "original": "uh you guys describe Order",
+          "replacement": "uh you guys describe Ordr",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 306,
+          "start": 723,
+          "original": "liquidity to come in. So, what Order",
+          "replacement": "liquidity to come in. So, what Ordr",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 316,
+          "start": 744,
+          "original": "integrated into Order like pretty",
+          "replacement": "integrated into Ordr like pretty",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 334,
+          "start": 786,
+          "original": "Order is.",
+          "replacement": "Ordr is.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 338,
+          "start": 793,
+          "original": "include retail also. So, Order won't be",
+          "replacement": "include retail also. So, Ordr won't be",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 348,
+          "start": 818,
+          "original": "corresponds to the LP army of meteora",
+          "replacement": "corresponds to the LP army of Meteora",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 382,
+          "start": 893,
+          "original": "permissionless side of Metadao on",
+          "replacement": "permissionless side of MetaDAO on",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 394,
+          "start": 918,
+          "original": "following Metadao and as well as",
+          "replacement": "following MetaDAO and as well as",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 406,
+          "start": 946,
+          "original": "that we had discussion with the Metcalfe",
+          "replacement": "that we had discussion with the MetaDAO",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 486,
+          "start": 1143,
+          "original": "payments who actually run on Solana. So",
+          "replacement": "AMMs who actually run on Solana. So",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 492,
+          "start": 1157,
+          "original": "Order's profitability",
+          "replacement": "Ordr's profitability",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 494,
+          "start": 1163,
+          "original": "Order",
+          "replacement": "Ordr",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 587,
+          "start": 1377,
+          "original": "participate in our race. Solana has been",
+          "replacement": "participate in our raise. Solana has been",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        }
+      ],
+      "unresolved": [
+        {
+          "index": 13,
+          "issue": "Vinaya and Vinay both occur; publisher uses Vinaya, so shortened forms are not rewritten."
+        },
+        {
+          "index": 51,
+          "issue": "D5 acronym retained rather than changing numeric strings without an audio check."
+        },
+        {
+          "index": 163,
+          "issue": "credit tree may be crit-bit tree; architecture detail needs primary-code/audio review."
+        },
+        {
+          "index": 407,
+          "issue": "stamp method wording and Colosseum investment claim not independently verified."
+        },
+        {
+          "index": 431,
+          "issue": "387 FDV may omit K in captions; no units added from metadata alone."
+        },
+        {
+          "index": 503,
+          "issue": "prop MMS may refer to market makers or AMMs; left uncertain."
+        }
+      ]
+    },
+    {
+      "resourceId": "ownership-report-11-recording",
+      "sourceUrl": "https://www.youtube.com/watch?v=fdKe4yhnb0M",
+      "captionSourceSha256": "f669c706a0e5c5278cc101bbb69404534fb5e8be345b5da6b95c271e50793d85",
+      "researchTranscriptSha256": "f669c706a0e5c5278cc101bbb69404534fb5e8be345b5da6b95c271e50793d85",
+      "segmentCount": 817,
+      "originalPublishedSegmentsSha256": "49f43e0250b4deabaf305ad4efe7bbcb2551c2772a651738b71e3442cc92a23b",
+      "publishedSegmentsSha256": "6dcdef4e384091e6025d048eba01aa60b99a282ca4b377b30cc3832dd77c8428",
+      "previousReviewEvidencePath": null,
+      "publisherContext": {
+        "title": "Ownership Report #11: The $1.7B Hot Wheels Market Nobody Has Tokenized",
+        "descriptionSha256": "1bd5183b0fa6f68ef79fca2e07c0c92ffeacdc57001cb1c9b9ffc12423db2e30",
+        "currentDuration": 1870,
+        "boundary": "Official publisher title/overview/chapter metadata provides spelling context, not audio confirmation or independent claim validation."
+      },
+      "corrections": [
+        {
+          "index": 14,
+          "start": 35,
+          "original": "founder of Rip Cards. Hey David, how you",
+          "replacement": "founder of Rip Cars. Hey David, how you",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 28,
+          "start": 63,
+          "original": "uh you know, Rip Cards has already",
+          "replacement": "uh you know, Rip Cars has already",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 49,
+          "start": 110,
+          "original": "to uh Rip Cards and and all that. So",
+          "replacement": "to uh Rip Cars and and all that. So",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 90,
+          "start": 206,
+          "original": "Regarding the Metadao,",
+          "replacement": "Regarding the MetaDAO,",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 122,
+          "start": 275,
+          "original": "making a making Rip Cards, which is, you",
+          "replacement": "making a making Rip Cars, which is, you",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 154,
+          "start": 353,
+          "original": "then I put a gotcha machine on top of",
+          "replacement": "then I put a gacha machine on top of",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 156,
+          "start": 357,
+          "original": "gotcha machines are generating around",
+          "replacement": "gacha machines are generating around",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 178,
+          "start": 407,
+          "original": "it usually has 72 cards in it.",
+          "replacement": "it usually has 72 cars in it.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 565,
+          "start": 1287,
+          "original": "what would uh accelerate Rip Cards into",
+          "replacement": "what would uh accelerate Rip Cars into",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 595,
+          "start": 1366,
+          "original": "buyback and the gotcha going to have a",
+          "replacement": "buyback and the gacha going to have a",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 646,
+          "start": 1479,
+          "original": "And again, like talking about mode,",
+          "replacement": "And again, like talking about moat,",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 651,
+          "start": 1490,
+          "original": "good distribution and very good mode.",
+          "replacement": "good distribution and very good moat.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 670,
+          "start": 1531,
+          "original": "uh the gotcha machine or like tokenized",
+          "replacement": "uh the gacha machine or like tokenized",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 708,
+          "start": 1620,
+          "original": "the actual gotcha machine, which means",
+          "replacement": "the actual gacha machine, which means",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 746,
+          "start": 1699,
+          "original": "ownership rent ventures? Like how how",
+          "replacement": "Ownership Ventures? Like how how",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        }
+      ],
+      "unresolved": [
+        {
+          "index": 36,
+          "issue": "2million commitment is not accepted proceeds; no outcome inferred."
+        },
+        {
+          "index": 227,
+          "issue": "JDM expansion may be an imprecise spoken definition; not fact-corrected in transcript."
+        },
+        {
+          "index": 256,
+          "issue": "Hot Wheels1969/Pokemon1998 statements preserved; no dates silently rewritten."
+        },
+        {
+          "index": 294,
+          "issue": "music car museum phrase unclear; no inferred museum identity."
+        },
+        {
+          "index": 464,
+          "issue": "beta barrier could refer to Bay Area or beta period; needs audio."
+        },
+        {
+          "index": 658,
+          "issue": "cards/cars wording later in valuation discussion could refer to packaging; not globally replaced."
+        }
+      ]
+    }
+  ]
+}

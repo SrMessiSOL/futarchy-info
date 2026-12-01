@@ -1,3 +1,7 @@
+# Loyal, Ordr and Rip Cars caption review: December 1, 2026
+
+Read all 2,214 available caption segments in Reports #13/#12/#11 in context; 123 corrected segments, unchanged numbers/timestamps and 75 other transcripts. This is not manual audio listening or independent claim verification. HiveBits and Syndicate corrections, readers and AI downloads verified live following PR #123. Caption contextual-review queue: 20 to 17 assets; Radio #4/#13 distinct audio remains unresolved. Evidence: maintenance/ownership-loyal-ordr-ripcars-review-2026-12-01/. New corrections await review and merge.
+
 # HiveBits and Syndicate caption review: December 1, 2026
 
 Read all1,564 available caption segments in Reports17/18 in context;39 targeted corrections, unchanged numbers/timestamps and76 other transcripts. Not manual audio listening or factual verification. Source inventory refreshed:60 visible channel videos, no streams tab,19 RSS episodes; no additional eligible recording recovered. Jurassic corrections verified live following PR122. Evidence: maintenance/ownership-funded-caption-review-2026-12-01/. New corrections await review and merge.

@@ -1,3 +1,7 @@
+# Loyal and Jurassic caption review: December 1, 2026
+
+Read all 1,790 available segments in Reports #2/#4 in context; 104 corrected segments, unchanged numeric strings/timestamps and 76 other transcripts. Text review using publisher context, not manual audio listening or independent claim verification. Credible and Laso corrections/readers/downloads verified live after PR #125. Caption contextual-review queue: 15 to 13 assets; Radio #4/#13 distinct audio remains unresolved. Evidence: maintenance/ownership-loyal-jurassic-review-2026-12-01/. New corrections await review and merge.
+
 # Credible and Laso caption review: December 1, 2026
 
 Complete contextual reading of 1,543 available segments in Reports #10/#8; 50 corrected segments, unchanged numeric strings/timestamps and 76 other transcripts. Text review with publisher context, not manual audio listening or independent claim verification. Loyal, Ordr and Rip Cars readers/downloads verified live after PR #124. Caption contextual-review queue: 17 to 15 assets; Radio #4/#13 distinct audio remains unresolved. Evidence: maintenance/ownership-credible-laso-review-2026-12-01/. New corrections await review and merge.

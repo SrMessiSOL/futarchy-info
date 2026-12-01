@@ -1,3 +1,61 @@
+# November follow-up: reviewed December 1, 2026
+
+Extends the existing unmerged PR #113, preserving its twelve additions and stable IDs. The live Hanson baseline remains available (HTTP 200).
+
+## Nine further sources
+
+- [ACCRUE-002: Authorize DAO Termination and Redemption](https://metadao.fi/decisions/accrue-002) (2026-11-11): Displayed summary, creation date and Passed result reviewed December 1, 2026. Transaction instructions did not load. This is closure evidence, not promotion of an operating project.
+- [RAWR-002: Sell up to 6M RAWR for Fossil Inventory](https://metadao.fi/decisions/rawr-002) (2026-11-11): Summary and creation date reviewed December 1, 2026. Distinguishes the 6M sale maximum from up to 12M total issuance including the team match. Instructions did not load.
+- [FUTARDIO-007: Limit Sales to Acquire META, OMFG and SOLO](https://metadao.fi/decisions/futardio-007) (2026-11-12): Detail creation November 12 differs from index market launch November 25. Summary and Passed result reviewed December 1, 2026; instructions and executions not independently inspected.
+- [Mori Finance Commitments and Jurassic's RAWR Sale Approval](https://01resolved.com/research/mori-finance-draws-7-7m-in-commitments-and-jurassic-approves-sale-of-up-to-6m-rawr/) (2026-11-15): Full briefing read December 1, 2026. November 15 is publication. Underlying transaction execution, business metrics, contractual rights and reported control transfers were not independently audited.
+- [Rip Cars Pack Milestone and Loyal's New Deposit Routes](https://01resolved.com/research/rip-cars-passes-50-000-packs-opened-and-loyal-adds-ethereum-and-tron-deposits/) (2026-11-22): Full briefing read December 1, 2026. November 22 is publication; underlying app functionality, reported counts, financial calculations and referenced market executions were not independently tested.
+- [Rip Cars LEGO Plans and Credible's October Payments](https://01resolved.com/research/rip-cars-announces-lego-gacha-and-credible-reports-229-6m-in-october-payments/) (2026-11-29): Full briefing read December 1, 2026. December 1 Bricks availability is a scheduled rollout in this November 29 report, not tested deployment. Credible revenue is an estimate; ACCRUE redemption availability is publisher reporting, not independently verified payment completion.
+- [Ownership Podcast S2 E05: Pavan (Mori Finance)](https://solana.com/podcasts/ownership/episodes/ownership-podcast-s2-e05-pavan-mori-finance-e3s9044) (2026-11-12): Full publisher overview, November 12 publication date and 1:00:46 duration reviewed December 1, 2026. No complete audio or transcript review; no independent custody, fee or volume verification.
+- [Ownership Podcast S2 E06: FP (Sanctum)](https://solana.com/podcasts/ownership/episodes/ownership-podcast-s2-e06-fp-sanctum-e3skoo9) (2026-11-18): Full publisher overview, November 18 publication date and 47:30 duration reviewed December 1, 2026. No complete audio or transcript review; claims about wallet security and token actions are not independently validated.
+- [Backable Removes Percolator Raise and Adds Platform Moderation](https://solanacompass.com/news/metadaos-backable-removes-percolator-raise-and-drops-permissionless-for-platform-moderation) (2026-11-09): Full original article read December 1, 2026; publication November 9 at 21:25 UTC. Documents the subsequent removal rather than treating the earlier raise announcement as a completed financing.
+
+## Review boundaries and remaining gaps
+
+Official decision summaries and creation dates reviewed; outcomes do not verify execution. ACCRUE closure is treated as authorization; November 29 reporting separately describes redemption availability. No new operational promotion for ACCRUE. Interview review covers publisher overviews only, not full listening or transcription. The Percolator announcement now points readers to subsequent removal reporting.
+
+01Resolved weekly issues through November 29 were reconciled with the catalog. MetaDAO decision index and funded company directory, Ownership episode index, current automatic discovery branch and focused Hanson/Loyal/Solana Compass searches were reviewed. No new relevant Hanson source accepted in this bounded pass. New-project registry reconciliation, original X posts, Ownership Reports 20/21 and later replays, Umbra owner report and wider founder archives remain open; no comprehensive coverage or primary verification of all linked project announcements claimed. The Umbra report failed HTTP retrieval. No automation or dependency changes included.
+
+## Validation
+
+Catalog validation and git diff --check passed. Local npm run check reached tests but failed spawning workers (ENOMEM); dependency restore consumed remaining local disk space. Existing GitHub Validate library workflow will run npm run check and npm run build for the expanded PR.
+
+---
+
+# Ecosystem catch-up: October 26 to November 9, 2026
+
+Baseline: PR #107 merged October 25.
+
+## Reviewed additions
+
+- [METADAO-042: Ownership Capital Escrow and Ecosystem Fund](https://metadao.fi/decisions/metadao-042) (2026-10-26): Created October 26 per detail page. Proposal summary and market result reviewed; custody wording lists four names with a 2-of-3 threshold, so signer composition is unresolved.
+- [NECTAR-001: HiveBits Treasury Transfer](https://metadao.fi/decisions/nectar-001) (2026-10-27): Detail shows creation October 27; index shows market launch October 28. Reviewed displayed summary and result, not transaction instructions.
+- [NECTAR-002: HiveBits Action Catalog](https://metadao.fi/decisions/nectar-002) (2026-10-28): Detail shows creation October 28; index shows market launch October 31. Reviewed displayed summary and result, not transaction instructions.
+- [LOYAL-004: Withdraw Half of Futarchy AMM Liquidity to Treasury](https://metadao.com/decisions/loyal-004) (2026-10-29): Detail shows October 29 creation and an older Live snapshot; MetaDAO decisions index shows October 31 launch and Passed. Reviewed displayed summary and result.
+- [Ownership Coin Monthly: October](https://01resolved.com/research/ownership-coin-monthly-research-report-october-2026/) (2026-11-01): Publisher displays November 1; October is the reporting period. Overview and relevant ledger and market sections reviewed; analytics, valuations and reported executions not independently reproduced.
+- [MetaDAO Launches Apps Program for Consumer App Raises](https://solanacompass.com/news/metadao-launches-apps-program-for-consumer-app-raises-starting-with-1609sats-100000-round) (2026-11-04): Full publisher article reviewed. November 4 is publication, distinct from the scheduled opening. Compared terms with the official 1609SAT listing; no program audit or settlement verification.
+- [1609SAT Raise Closes and Mori Finance Opens Its Raise](https://solanacompass.com/news/metadaos-1609sat-raise-closes-79x-oversubscribed-with-79m-committed-as-mori-finance-raise-opens) (2026-11-09): Full article reviewed. November 9 publication; the publisher describes allocations as settling. Official company pages are rolling snapshots; no final allocation, token trading or refund completion inferred.
+- [Percolator's Backable Raise Plan and Existing Token Holders](https://thecoinformer.com/news/solana-percolator-abandons-community-token) (2026-11-08): Full original reporting reviewed. The linked Backable page did not expose substantive terms in the accessible snapshot; launch and token terms remain attributed to the report.
+
+- [MetaDAO Ecosystem Fund and Rip Cars Strategic Round](https://01resolved.com/research/metadao-reallocates-1-9m-from-ownership-capital-to-an-ecosystem-fund-and-rip-cars-closes-its-1-5m-round/) (2026-11-01): Full briefing reviewed. November 1 is publication; decision states reflect the reporting snapshot. Fund transfer, round settlement, launches and business figures were not independently verified.
+- [1609SAT Commitments and Mori Finance’s Curated Raise](https://01resolved.com/research/1609sat-draws-6-9m-in-commitments-and-metadao-names-mori-finance-its-next-curated-raise/) (2026-11-08): Full briefing reviewed. Its November 8 commitment snapshot predates the November 9 close reporting. Market outcomes do not independently establish execution; operating metrics and project announcements remain attributed.
+- [Ownership Podcast S2 E03: Lili (Over.computer)](https://solana.com/nl/podcasts/ownership/episodes/ownership-podcast-s2-e03-lili-over-computer-e3r55ao) (2026-10-26): Publisher episode date, 38:00 duration and full overview reviewed; no full listening or transcript review. Not proof of completed financing.
+- [Ownership Podcast S2 E04: Marc Ryan (Spout Finance)](https://solana.com/ar/podcasts/ownership/episodes/ownership-podcast-s2-e04-marc-ryan-spout-finance-e3rjqi2) (2026-11-02): Publisher episode date, 47:17 duration and full overview reviewed, alongside the publisher’s chapter list available through a public index. No full listening or transcript review; not a MetaDAO-funded project classification.
+
+## Coverage limits
+
+Reviewed MetaDAO and Backable decision and company listings, 01Resolved and Solana Compass coverage, Percolator reporting, and Ownership publisher metadata. Ownership Reports 20 (Jurassic) and 21 (1609SAT) are replay leads; no complete playback or transcript verified. 1609SAT and Mori settlement and listing status remain separate from reported commitments and opening; no funded-registry change. Orendal, MimiKrew, DRAWUP and The Inner Table show pre-cutoff closes on Backable; their retrospective coverage is in the monthly report. MetaDAO 2.0 docs show an October update month without establishing a post-cutoff day. No new dated Hanson decision-market work was established in the bounded search. This is not exhaustive coverage.
+
+## Validation
+
+Local validation was blocked by missing dependencies; reinstall failed with insufficient disk space. Validate library on the draft PR runs catalog checks, tests, type checking and the production build.
+
+---
+
 # Cultural governance research: October 25, 2026
 
 PR #106 merged as e6b64328ab98cfd5cd8a56d1d9f6eb6e765d5472. Production deployment 40213807635 succeeded. Ordr’s filing and Hanson’s liquidity article match title, date, URL, source URL and description in main-library and individual production JSON endpoints (HTTP 200). Initial checks during deployment did not yet show the entries; post-deployment checks passed.

@@ -302878,19 +302878,19 @@
     "audioSha256": "0350dc9b77e0548ac13d963b50b7e56aa3c42e8fd8232e1fee13846b6af921e5",
     "researchTranscriptSha256": "d4cde32eff8996c5953b982fbb205b2fb91a67a5fc66f06788bb05f5f2e918c1",
     "warning": "Machine transcription with limited spelling corrections. May contain invented or repeated passages and inaccurate names, numbers or timestamps. Not a verified verbatim record.",
-    "reviewBoundary": "Official RSS enclosure fully downloaded, byte count checked, decoded and transcribed locally in five-minute chunks. Every generated segment structurally scanned for timing and severe repetition. Not complete manual reading, listening, name/number verification or proof of complete speech coverage. VAD may omit speech; uncertain names, numbers and ASR errors remain. Publisher overview remains the basis of catalog summaries. Contextual terminology corrections are recorded separately and are not audio confirmation.",
+    "reviewBoundary": "Official RSS enclosure fully downloaded, byte count checked, decoded and transcribed locally in five-minute chunks. Every generated segment structurally scanned for timing and severe repetition. Not complete manual reading, listening, name/number verification or proof of complete speech coverage. VAD may omit speech; uncertain names, numbers and ASR errors remain. Publisher overview remains the basis of catalog summaries. Contextual terminology corrections are recorded separately and are not audio confirmation. December 1 follow-up repairs contextual Sanctum, SOL, staking, multisig and futarchy terminology. Selected original audio intervals receive separate beam-5 ASR comparisons, not manual listening. Numeric strings and timestamps remain unchanged; uncertain names, asset lists and legal terminology remain unresolved. Catalog summary remains based on the publisher overview.",
     "timestampAdjustments": "Timestamps retained at microsecond precision; overrun end times clipped to measured audio duration with originalEnd retained; out-of-range starts omitted.",
     "omittedOutOfRangeSegments": 0,
     "segments": [
       {
         "start": 1.36,
         "end": 45.49,
-        "text": "This is 8Bit here with another ownership podcast episode. And today I'm here and joined by FB from Sanctum. Hey man, how's it going? Hey, hi, thanks for having me. Yeah, we're here to talk about how Sanctum has evolved and Sanctum's new app 2.0 and everything around that. So..."
+        "text": "This is 8Bit here with another ownership podcast episode. And today I'm here and joined by FP from Sanctum. Hey man, how's it going? Hey, hi, thanks for having me. Yeah, we're here to talk about how Sanctum has evolved and Sanctum's new app 2.0 and everything around that. So..."
       },
       {
         "start": 45.74,
         "end": 70.4,
-        "text": "I don't want to waste too much time. Fp is can I call you Fp? Yeah, of course Yeah, so Before we get into your new product with the app, I think it's good to cover a little bit about what sanctum has been so far and"
+        "text": "I don't want to waste too much time. FP is can I call you FP? Yeah, of course Yeah, so Before we get into your new product with the app, I think it's good to cover a little bit about what sanctum has been so far and"
       },
       {
         "start": 70.4,
@@ -302900,12 +302900,12 @@
       {
         "start": 98.74,
         "end": 125.78,
-        "text": "So Solana is the proof of state network. That means that the way that the network is secured is not by computers running, a lot of hash functions, like what Bitcoin does, but rather validators work together to process transactions. And in so doing, they receive a fee. And the way in which these validators get rewarded is in"
+        "text": "So Solana is the proof of stake network. That means that the way that the network is secured is not by computers running, a lot of hash functions, like what Bitcoin does, but rather validators work together to process transactions. And in so doing, they receive a fee. And the way in which these validators get rewarded is in"
       },
       {
         "start": 125.78,
         "end": 155.5,
-        "text": "proportion to the soul that is state with them. And so all of that is technical. The main thing for the end user is that if you hold Solana, you can stick Solana with a validator to earn about sort of five, six percent per year. Now that's staking. Most people also understand it. Now the problem with staking is that it locks up your soul, right? So when you stick to a validator, it's locked up for one, two days and you cannot move it. You cannot trade it. You cannot do anything with it."
+        "text": "proportion to the SOL that is staked with them. And so all of that is technical. The main thing for the end user is that if you hold Solana, you can stake Solana with a validator to earn about sort of five, six percent per year. Now that's staking. Most people also understand it. Now the problem with staking is that it locks up your SOL, right? So when you stake to a validator, it's locked up for one, two days and you cannot move it. You cannot trade it. You cannot do anything with it."
       },
       {
         "start": 155.5,
@@ -302920,12 +302920,12 @@
       {
         "start": 200.24,
         "end": 229.79,
-        "text": "And over the past year especially, there's been a ton of changes for Solana itself on the network level. Has that affected sanctum in any way shape or form since with the disemflation proposal and alpen glow and all these changes? How did that affect sanctum? Yeah, so the thing is that with all these changes to Solana, it really is quite a moving target."
+        "text": "And over the past year especially, there's been a ton of changes for Solana itself on the network level. Has that affected sanctum in any way shape or form since with the disinflation proposal and Alpenglow and all these changes? How did that affect sanctum? Yeah, so the thing is that with all these changes to Solana, it really is quite a moving target."
       },
       {
         "start": 229.79,
         "end": 258.21,
-        "text": "It's a full-time job of keeping up with the changes to the state program to upstream, to all these changes. The disinflation proposal that you're talking about, that's going to, of course, slow down the staking rate. But overall, we think that there's some compensation for the fact that when the native staking rate decreases, people are going to look for reach for yield."
+        "text": "It's a full-time job of keeping up with the changes to the stake program to upstream, to all these changes. The disinflation proposal that you're talking about, that's going to, of course, slow down the staking rate. But overall, we think that there's some compensation for the fact that when the native staking rate decreases, people are going to look for reach for yield."
       },
       {
         "start": 258.21,
@@ -302935,17 +302935,17 @@
       {
         "start": 283.79,
         "end": 300,
-        "text": "more performance and then at Sankdom we just try to keep up and make sure that all of the changes don't affect the clients that use us on the liquid sticking level."
+        "text": "more performance and then at Sanctum we just try to keep up and make sure that all of the changes don't affect the clients that use us on the liquid staking level."
       },
       {
         "start": 300,
         "end": 330.38,
-        "text": "It's a constantly moving target. And with all these changes, especially with the security, AI stuff that's happening, it can be pretty scary. But yeah, we try to keep on top of it. I think now that, I think just two days ago or maybe something like that, where the Atlanta Foundation announced their new delegation program and changes to that."
+        "text": "It's a constantly moving target. And with all these changes, especially with the security, AI stuff that's happening, it can be pretty scary. But yeah, we try to keep on top of it. I think now that, I think just two days ago or maybe something like that, where the Solana Foundation announced their new delegation program and changes to that."
       },
       {
         "start": 330.83,
         "end": 359.71,
-        "text": "I would love to know just your thoughts on that. Maybe it doesn't even have to be related to liquid shaking, but I think it's an interesting conversation to have because of, I think people always wondered whether Solano was decentralized and I'm wondering if this could affect that and maybe if it can have any downstream effects on sanctum. Yeah, so let's talk about..."
+        "text": "I would love to know just your thoughts on that. Maybe it doesn't even have to be related to liquid staking, but I think it's an interesting conversation to have because of, I think people always wondered whether Solana was decentralized and I'm wondering if this could affect that and maybe if it can have any downstream effects on sanctum. Yeah, so let's talk about..."
       },
       {
         "start": 359.71,
@@ -302955,7 +302955,7 @@
       {
         "start": 388.32,
         "end": 415.55,
-        "text": "That's doing all this per volume. And that's not decentralized at all. And so there's this kind of question where, OK, do we care about decentralization? Or do we care about performance? And what does the market care about fundamentally? And I think this has to be at the top level of the Slana Foundation. It's like, what do they want Slana to be? Do you want?"
+        "text": "That's doing all this per volume. And that's not decentralized at all. And so there's this kind of question where, OK, do we care about decentralization? Or do we care about performance? And what does the market care about fundamentally? And I think this has to be at the top level of the Solana Foundation. It's like, what do they want Solana to be? Do you want?"
       },
       {
         "start": 415.55,
@@ -302985,7 +302985,7 @@
       {
         "start": 568.4,
         "end": 600,
-        "text": "And I've been around for a couple of years now. The first thing that comes to mind are LSD's and liquid staking. And I think I would describe Sanctum as more so of an infrastructure company. But I believe that is changing, at least as far as I can see. What I do have to say is, anytime I interact with one of you guys' apps, it was always wonderful and really well designed. And I really love the user experience of it. So it is..."
+        "text": "And I've been around for a couple of years now. The first thing that comes to mind are LST's and liquid staking. And I think I would describe Sanctum as more so of an infrastructure company. But I believe that is changing, at least as far as I can see. What I do have to say is, anytime I interact with one of you guys' apps, it was always wonderful and really well designed. And I really love the user experience of it. So it is..."
       },
       {
         "start": 600,
@@ -303010,22 +303010,22 @@
       {
         "start": 709.28,
         "end": 738.54,
-        "text": "mainly focus on holding good assets and watching them appreciate for the long term. And so for these kind of folks, we want to build the best wallet for them. And one key feature of the sanctum wallet here is that it's multi-sick, which is short for multi-sick nature. And what that means, sorry, it's just under."
+        "text": "mainly focus on holding good assets and watching them appreciate for the long term. And so for these kind of folks, we want to build the best wallet for them. And one key feature of the sanctum wallet here is that it's multisig, which is short for multisignature. And what that means, sorry, it's just under."
       },
       {
         "start": 738.58,
         "end": 758.61,
-        "text": "So the same the wallet is a multi-stick wallet and what it means is that It so in normally when you have sort of a wallet be it a hot wallet or a hardware wallet like a ledger You have this thing called see phrase right and there's like one phrase and The the problem with that is that"
+        "text": "So the Sanctum wallet is a multisig wallet and what it means is that It so in normally when you have sort of a wallet be it a hot wallet or a hardware wallet like a ledger You have this thing called seed phrase right and there's like one phrase and The the problem with that is that"
       },
       {
         "start": 758.61,
         "end": 788.37,
-        "text": "Even if you are putting it on a ledger, it's a single point of failure. So if that seed phrase, you have to back it up somewhere, right? And if you lose it in a file or on a piece of paper or your iCloud gets hacked or so on and so forth, you can lose sort of like the entire, or if you lose your ledger, right? Yeah, and if you have a hot wallet, then it's the same thing there. So a multi-sick allows you to kind of have multiple points of failure, right? And so the loss of one key does not"
+        "text": "Even if you are putting it on a ledger, it's a single point of failure. So if that seed phrase, you have to back it up somewhere, right? And if you lose it in a file or on a piece of paper or your iCloud gets hacked or so on and so forth, you can lose sort of like the entire, or if you lose your ledger, right? Yeah, and if you have a hot wallet, then it's the same thing there. So a multisig allows you to kind of have multiple points of failure, right? And so the loss of one key does not"
       },
       {
         "start": 788.37,
         "end": 817.36,
-        "text": "cause the total and catastrophic loss of all your funds. So in the second wallet we have two out of three multi-sick which means that if you lose for example your device that's okay that's not the end of the world you can get a new phone and you can log in and you can access your funds. At the same time if someone sort of hacks into your email for example that's okay because they only have one of the keys you have the two. So with a multi-sick wallet you have sort of two out of three keys."
+        "text": "cause the total and catastrophic loss of all your funds. So in the Sanctum wallet we have two out of three multisig which means that if you lose for example your device that's okay that's not the end of the world you can get a new phone and you can log in and you can access your funds. At the same time if someone sort of hacks into your email for example that's okay because they only have one of the keys you have the two. So with a multisig wallet you have sort of two out of three keys."
       },
       {
         "start": 817.36,
@@ -303040,7 +303040,7 @@
       {
         "start": 876.78,
         "end": 900,
-        "text": "why we are building this. As you say, like, Sangam is an infrastructure company, but we've always had a desire to build delightful products for folks. So back in 2024, we had this sort of Wonderland experience, which is like a point and experience. And people really, really enjoyed it. And it gives us a lot of meaning and joy to build joyful products."
+        "text": "why we are building this. As you say, like, Sanctum is an infrastructure company, but we've always had a desire to build delightful products for folks. So back in 2024, we had this sort of Wonderland experience, which is like a point and experience. And people really, really enjoyed it. And it gives us a lot of meaning and joy to build joyful products."
       },
       {
         "start": 900,
@@ -303065,7 +303065,7 @@
       {
         "start": 1010.9,
         "end": 1038.08,
-        "text": "starting to turn into a little bit of a gambling apps like with all the gotchas and perbs and you know all these extra features that make wallets very very cluttered and not so good fun to use and I think there's a lot of backlash for for all it's because of that so given you're most likely not going to have some of those features I'm wondering what are the other features that you're wanting to"
+        "text": "starting to turn into a little bit of a gambling apps like with all the gotchas and perps and you know all these extra features that make wallets very very cluttered and not so good fun to use and I think there's a lot of backlash for for all it's because of that so given you're most likely not going to have some of those features I'm wondering what are the other features that you're wanting to"
       },
       {
         "start": 1038.08,
@@ -303095,7 +303095,7 @@
       {
         "start": 1166.51,
         "end": 1192.19,
-        "text": "and I'm not in the habit of moving hundreds of thousands of dollars in and out every day, then this is actually a good feature to opt into. So these are things that we can do with the multi-sick and the smart accounts that are built on top of it. The second thing you pointed out, which I think is really important to us as well, is that crypto, in my opinion, it's lost its way a little bit."
+        "text": "and I'm not in the habit of moving hundreds of thousands of dollars in and out every day, then this is actually a good feature to opt into. So these are things that we can do with the multisig and the smart accounts that are built on top of it. The second thing you pointed out, which I think is really important to us as well, is that crypto, in my opinion, it's lost its way a little bit."
       },
       {
         "start": 1192.19,
@@ -303135,17 +303135,17 @@
       {
         "start": 1373.04,
         "end": 1402.9,
-        "text": "To me that could be a problem or we're same with swaps. So because you guys have this existing infrastructure, how does it affect the wallet itself and experience and everything around that? So yeah, as you point out, so the same term is infrastructure company and we do yield on soul very well. We do liquids taking yields on Suwala. And so when we build this wallet, the first thing you do and the vast majority of folks use the wallet for this exact purpose, you deposit soul and it's"
+        "text": "To me that could be a problem or we're same with swaps. So because you guys have this existing infrastructure, how does it affect the wallet itself and experience and everything around that? So yeah, as you point out, so Sanctum is infrastructure company and we do yield on SOL very well. We do liquid staking yields on Solana. And so when we build this wallet, the first thing you do and the vast majority of folks use the wallet for this exact purpose, you deposit SOL and it's"
       },
       {
         "start": 1402.9,
         "end": 1431.94,
-        "text": "we auto sweep it into liquid sticking tokens. So you get yield right away. You don't have to do anything. So this sort of auto sweeping, we actually managed to on bought a lot of new users that really liked this feature. And it's a very simple feature, right? It's like you deposit zone, you get sold every day. But folks really liked this. They'll be getting a lot of new seeker users. They were like, oh, I like the fact that I'm earning sort of yield on my soul every day and I don't have to do anything. So that..."
+        "text": "we auto sweep it into liquid staking tokens. So you get yield right away. You don't have to do anything. So this sort of auto sweeping, we actually managed to on bought a lot of new users that really liked this feature. And it's a very simple feature, right? It's like you deposit zone, you get sold every day. But folks really liked this. They'll be getting a lot of new seeker users. They were like, oh, I like the fact that I'm earning sort of yield on my SOL every day and I don't have to do anything. So that..."
       },
       {
         "start": 1431.94,
         "end": 1457.86,
-        "text": "We are very, very good at that. And the infrastructure, we underwrite this risk, which is why we're comfortable sort of all those sweeping it into the user's balances into Seoul. We want to expand this to other assets as well. So USDC is a big one for us, USDT potentially. And so we're looking at ways to do that. But we want to do that in a way that's very safe and something that we can make sure that we make sure."
+        "text": "We are very, very good at that. And the infrastructure, we underwrite this risk, which is why we're comfortable sort of all those sweeping it into the user's balances into SOL. We want to expand this to other assets as well. So USDC is a big one for us, USDT potentially. And so we're looking at ways to do that. But we want to do that in a way that's very safe and something that we can make sure that we make sure."
       },
       {
         "start": 1457.86,
@@ -303155,7 +303155,7 @@
       {
         "start": 1486.8,
         "end": 1499.7,
-        "text": "synergy there, not like sort of like the youth on sole part, but there is sort of significant sort of carryover in the knowledge that we have. But overall, I will say it's"
+        "text": "synergy there, not like sort of like the yield on SOL part, but there is sort of significant sort of carryover in the knowledge that we have. But overall, I will say it's"
       },
       {
         "start": 1500,
@@ -303165,37 +303165,37 @@
       {
         "start": 1531.79,
         "end": 1557.94,
-        "text": "Yeah. I'm actually glad that you brought up Sanctum Rap Soul because I mean, look, I'm a nerd so I did very much like it when I saw it. So I don't want to spend like too much time on it but I think it is worthy to at least, you know, have a small little chat about it. So what is Sanctum Rap Soul and what does it matter?"
+        "text": "Yeah. I'm actually glad that you brought up Sanctum wrapped SOL because I mean, look, I'm a nerd so I did very much like it when I saw it. So I don't want to spend like too much time on it but I think it is worthy to at least, you know, have a small little chat about it. So what is Sanctum wrapped SOL and what does it matter?"
       },
       {
         "start": 1557.94,
         "end": 1586.51,
-        "text": "Maybe it might be a little difficult to explain to non-technical users, but I think there is probably a way on why it matters maybe to institutions or anybody else, or maybe DeFi protocols and so on. Yeah, so Sangton's mission has been for longest time to make all sorts of liquid sticks. And of course we are doing very well in that sort of liquid sticking dimension, TBL keeps going up."
+        "text": "Maybe it might be a little difficult to explain to non-technical users, but I think there is probably a way on why it matters maybe to institutions or anybody else, or maybe DeFi protocols and so on. Yeah, so Sanctum's mission has been for longest time to make all sorts of liquid sticks. And of course we are doing very well in that sort of liquid staking dimension, TVL keeps going up."
       },
       {
         "start": 1586.51,
         "end": 1615.1,
-        "text": "quarter one quarter so grateful for that. There is a big part of Seoul that is not being staged and it's just idle and sitting there and defied. And so not many people know this but Seoul on all of defied, the Seoul that you trade on day to day and in LPs and so on, that's not actually Seoul, Seoul that's not native Seoul, it is something called rap Seoul. And the reason is because Solana"
+        "text": "quarter one quarter so grateful for that. There is a big part of SOL that is not being staked and it's just idle and sitting there in DeFi. And so not many people know this but SOL on all of DeFi, the SOL that you trade on day to day and in LPs and so on, that's not actually SOL, SOL that's not native SOL, it is something called wrapped SOL. And the reason is because Solana"
       },
       {
         "start": 1615.1,
         "end": 1643.62,
-        "text": "the base asset is not called a token. It's its own thing. And in order for it to be a token, for it to be used in all the Defy and composable and so on, it needs to actually be sort of tokenized. It has to be wrapped. And all of that wrapped soul currently is floating around Defy. And it's not earning any yield because it's not down the line, it's not state. And so..."
+        "text": "the base asset is not called a token. It's its own thing. And in order for it to be a token, for it to be used in all the DeFi and composable and so on, it needs to actually be sort of tokenized. It has to be wrapped. And all of that wrapped SOL currently is floating around DeFi. And it's not earning any yield because it's not down the line, it's not staked. And so..."
       },
       {
         "start": 1643.62,
         "end": 1665.73,
-        "text": "Sangram Soul is a very simple idea. Let's take all of the Soul that is sitting there idle in LPs, in you know, in AMMs, in Open Interests, in Berlin, etc. And let's just make sure that the underlying Soul is staked instead. And now you can't stick all of it, right? Because you must make sure that there's sufficient liquidity, you know, when like..."
+        "text": "Sanctum wrapped SOL is a very simple idea. Let's take all of the SOL that is sitting there idle in LPs, in you know, in AMMs, in Open Interests, in Berlin, etc. And let's just make sure that the underlying SOL is staked instead. And now you can't stake all of it, right? Because you must make sure that there's sufficient liquidity, you know, when like..."
       },
       {
         "start": 1665.73,
         "end": 1694.59,
-        "text": "The big promise here is that it is just as liquid as rep-soul, so it's like fractional reserve things. So we must make sure that the reserve is healthy always. But because, you know, Sanctum has spent so long building up this unified liquidity layer of sole liquidity, right, that we're pretty confident that we are able to provide this liquidity. And so the promise to institutions, to anyone that's holding sole right on their balance sheet and not taking it, is that, hey, you can get all of the benefits of"
+        "text": "The big promise here is that it is just as liquid as wrapped SOL, so it's like fractional reserve things. So we must make sure that the reserve is healthy always. But because, you know, Sanctum has spent so long building up this unified liquidity layer of SOL liquidity, right, that we're pretty confident that we are able to provide this liquidity. And so the promise to institutions, to anyone that's holding SOL right on their balance sheet and not taking it, is that, hey, you can get all of the benefits of"
       },
       {
         "start": 1694.59,
         "end": 1725.5,
-        "text": "that holding soul liquid, except we are also giving you free money from the from the state from the state and yields. And so it's a very clean sort of idea, very simple idea. But the execution is really where it becomes quite difficult. Yeah. I do love to make money. Yeah. So and okay. Thank you for explaining that. I think that was a really good explanation even for for non-technical people. So how does"
+        "text": "that holding SOL liquid, except we are also giving you free money from the from the state from the staking yields. And so it's a very clean sort of idea, very simple idea. But the execution is really where it becomes quite difficult. Yeah. I do love to make money. Yeah. So and okay. Thank you for explaining that. I think that was a really good explanation even for for non-technical people. So how does"
       },
       {
         "start": 1725.5,
@@ -303215,7 +303215,7 @@
       {
         "start": 1800,
         "end": 1819.22,
-        "text": "as well as sort of the Sanctum Rep Soul products, all sort of pushing TBR. But fundamentally, taking bits on bits is not a great, well, it's a good, it's okay, as you see, but it's not great. Not to complain about it, it's okay."
+        "text": "as well as sort of the Sanctum wrapped SOL products, all sort of pushing TBR. But fundamentally, taking bits on bits is not a great, well, it's a good, it's okay, as you see, but it's not great. Not to complain about it, it's okay."
       },
       {
         "start": 1819.22,
@@ -303225,7 +303225,7 @@
       {
         "start": 1847.44,
         "end": 1876.11,
-        "text": "So the idea is that by building the sanctum wall and going all the way up to the top, the tp top of the value chain, right, we can offer our users much more value. And because we offer much more value, we can monetize from there as well. And so internally, I think about it as we use the core business, we use the cash flows that come to the core business to reinvest in building sort of the next thing, right? And the next thing."
+        "text": "So the idea is that by building the Sanctum wallet and going all the way up to the top, the tp top of the value chain, right, we can offer our users much more value. And because we offer much more value, we can monetize from there as well. And so internally, I think about it as we use the core business, we use the cash flows that come to the core business to reinvest in building sort of the next thing, right? And the next thing."
       },
       {
         "start": 1876.11,
@@ -303240,7 +303240,7 @@
       {
         "start": 1932.14,
         "end": 1961.68,
-        "text": "I mean, I wouldn't say it was like a biggest change, but you guys did rename from Cloud to Sanctum. I'm wondering what was the reason for that, like the main reason for that, given that we are a podcast who likes to talk about ownership points, I think it's timely and it fits to talk a little bit about Sanctum token. Yeah, absolutely. Yeah, so the rename is kind of one of a couple of things solved that we are doing."
+        "text": "I mean, I wouldn't say it was like a biggest change, but you guys did rename from Cloud to Sanctum. I'm wondering what was the reason for that, like the main reason for that, given that we are a podcast who likes to talk about ownership coins, I think it's timely and it fits to talk a little bit about Sanctum token. Yeah, absolutely. Yeah, so the rename is kind of one of a couple of things solved that we are doing."
       },
       {
         "start": 1961.68,
@@ -303270,7 +303270,7 @@
       {
         "start": 2100,
         "end": 2126.35,
-        "text": "we didn't see the return on that. And so we decided to stop it. And so basically now we are at zero emissions. And then the other thing is also we burned the community reserve. This was previously, this is a bit equivocal. It was already of control by Futaki that the community reserve. But that nuance is lost."
+        "text": "we didn't see the return on that. And so we decided to stop it. And so basically now we are at zero emissions. And then the other thing is also we burned the community reserve. This was previously, this is a bit equivocal. It was already of control by futarchy that the community reserve. But that nuance is lost."
       },
       {
         "start": 2126.35,
@@ -303285,7 +303285,7 @@
       {
         "start": 2187.58,
         "end": 2217.46,
-        "text": "the right decision even though as you said back then MetaDAO wasn't really what it is today there was no ownership coins all they had was futarchy as a service so I really just want to get your thoughts on on decision markets today or how European may have changed ever since ever since you guys adopted futarchy and decision markets yeah so we we good people and crypto have to find right good"
+        "text": "the right decision even though as you said back then MetaDAO wasn't really what it is today there was no ownership coins all they had was futarchy as a service so I really just want to get your thoughts on on decision markets today or how your opinion may have changed ever since ever since you guys adopted futarchy and decision markets yeah so we we good people and crypto have to find right good"
       },
       {
         "start": 2217.46,
@@ -303295,22 +303295,22 @@
       {
         "start": 2243.2,
         "end": 2271.95,
-        "text": "Do we really need, like, so Futaki, or is it too complicated, et cetera? But, you know, we decided on the basis of these are good people and we want to work with them, we decided to do the effort and to do it. Now, to be frank, has Futaki helped? But actually, I think there's like a signaling, you know, there's some sort of signaling thing there."
+        "text": "Do we really need, like, so futarchy, or is it too complicated, et cetera? But, you know, we decided on the basis of these are good people and we want to work with them, we decided to do the effort and to do it. Now, to be frank, has futarchy helped? But actually, I think there's like a signaling, you know, there's some sort of signaling thing there."
       },
       {
         "start": 2271.95,
         "end": 2299.49,
-        "text": "But I think Fugagi is really actually better for preventing bad behavior than it is for allowing for better decisions to be made. And so one of the top promises of Fugagi is that, oh, yeah, markets will decide. And to be right, I'm not sure if I believe that fully. There's a lot of context in..."
+        "text": "But I think futarchy is really actually better for preventing bad behavior than it is for allowing for better decisions to be made. And so one of the top promises of futarchy is that, oh, yeah, markets will decide. And to be right, I'm not sure if I believe that fully. There's a lot of context in..."
       },
       {
         "start": 2299.49,
         "end": 2327.95,
-        "text": "in the decisions that we made that folks in the market are not privy to. I know this is like, and it's not a new argument, but I really think that's the case. Maybe it's still early days, but I think that your markets can be wrong. But I think where, so a few targets found is real PMF is that it really prevents bad behavior, which is that you raise a bunch of money and then you take the money and put in your pockets. Right now with these guardrails, with the treasury and..."
+        "text": "in the decisions that we made that folks in the market are not privy to. I know this is like, and it's not a new argument, but I really think that's the case. Maybe it's still early days, but I think that your markets can be wrong. But I think where, so futarchy has found is real PMF is that it really prevents bad behavior, which is that you raise a bunch of money and then you take the money and put in your pockets. Right now with these guardrails, with the treasury and..."
       },
       {
         "start": 2328.05,
         "end": 2350.86,
-        "text": "governed by FUTACI and with these allowances and all this stuff. It really keeps people honest and honest trained and narrow. And I think that is the key sort of PMF of FUTACI. But frankly, for protocol like Sanctum, where we are generally good actors, I would say."
+        "text": "governed by futarchy and with these allowances and all this stuff. It really keeps people honest and honest trained and narrow. And I think that is the key sort of PMF of futarchy. But frankly, for protocol like Sanctum, where we are generally good actors, I would say."
       },
       {
         "start": 2350.86,
@@ -303335,7 +303335,7 @@
       {
         "start": 2448.34,
         "end": 2482.37,
-        "text": "the future, so not like known future here line tokens as you said, it's really sort of like the IP where does the IP sit is the equity is there like an equity token sort of split and so on and that these are all sort of like really, yeah, these are really serious questions that any sort of like investor needs to underwrite, right, when it comes to, you know, investing in a token for the long term. So let's talk about equity first. Signum has never issued any equity, right, when we sold."
+        "text": "the future, so not like non-futarchy-aligned tokens as you said, it's really sort of like the IP where does the IP sit is the equity is there like an equity token sort of split and so on and that these are all sort of like really, yeah, these are really serious questions that any sort of like investor needs to underwrite, right, when it comes to, you know, investing in a token for the long term. So let's talk about equity first. Sanctum has never issued any equity, right, when we sold."
       },
       {
         "start": 2482.37,
@@ -303355,7 +303355,7 @@
       {
         "start": 2570.32,
         "end": 2597.26,
-        "text": "maybe even personally that's coming to Sanctum. Yeah, so we have a core business that is continuing to grow. This year we hired a bunch of really good institutional sales folks who are helping us to drive the core business. The new primitive that we're launching, Sanctum Ref Sol, is very exciting to us personally."
+        "text": "maybe even personally that's coming to Sanctum. Yeah, so we have a core business that is continuing to grow. This year we hired a bunch of really good institutional sales folks who are helping us to drive the core business. The new primitive that we're launching, Sanctum wrapped SOL, is very exciting to us personally."
       },
       {
         "start": 2597.26,
@@ -303400,7 +303400,7 @@
       {
         "start": 2815.14,
         "end": 2845.04,
-        "text": "I think I'll just text her like, hey, there's this great thing to earn some more soul yield. Yeah, that being said, thank you to the audience for coming in and tuning in today. It was really such a wonderful episode and thank you to Meddao for sponsoring us. All of this wouldn't be possible without them. And again, thank you FP for coming on. And I will see you guys next time. Goodbye."
+        "text": "I think I'll just text her like, hey, there's this great thing to earn some more SOL yield. Yeah, that being said, thank you to the audience for coming in and tuning in today. It was really such a wonderful episode and thank you to MetaDAO for sponsoring us. All of this wouldn't be possible without them. And again, thank you FP for coming on. And I will see you guys next time. Goodbye."
       }
     ],
     "qualityAudit": {
@@ -303409,7 +303409,7 @@
       "untranscribedIntervals": [],
       "chronologySorted": false,
       "repairedIntervals": [],
-      "publishedSegmentsSha256": "912e85830ddc946b07c40db5e56d64d676928784715857b2257d62892f15d815"
+      "publishedSegmentsSha256": "a545df4fbf2ef0e3bc441a60a2288d8a5b0d71ace4acf848ed51001716e861c4"
     }
   },
   {

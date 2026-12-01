@@ -1,0 +1,582 @@
+[
+  {
+    "start": 1,
+    "end": 55,
+    "segments": [
+      {
+        "start": 1.3,
+        "end": 24.7,
+        "text": " Here with another ownership podcast episode and today we are covering the next metadata"
+      },
+      {
+        "start": 24.7,
+        "end": 28.64,
+        "text": " raise called Over.Computer."
+      },
+      {
+        "start": 28.64,
+        "end": 36.24,
+        "text": " Over.Computer is quite an interesting protocol or project or company that's going to be coming"
+      },
+      {
+        "start": 36.24,
+        "end": 37.24,
+        "text": " to metadata."
+      },
+      {
+        "start": 37.24,
+        "end": 43.04,
+        "text": " So I'm very excited to talk with the co-founder here, Lily, about what she's building or what"
+      },
+      {
+        "start": 43.04,
+        "end": 46.96,
+        "text": " they're building and, you know, their upcoming race."
+      },
+      {
+        "start": 46.96,
+        "end": 49.92,
+        "text": " So, hey Lily, how's it going?"
+      },
+      {
+        "start": 49.92,
+        "end": 53.44,
+        "text": " Hey, I'm good, thanks, really happy to be here."
+      }
+    ]
+  },
+  {
+    "start": 440,
+    "end": 505,
+    "segments": [
+      {
+        "start": 440.0,
+        "end": 441.56,
+        "text": " trade against the house, right?"
+      },
+      {
+        "start": 441.56,
+        "end": 444.52,
+        "text": " It is not a neutral infrastructure per se."
+      },
+      {
+        "start": 444.52,
+        "end": 449.52,
+        "text": " And the house usually pay you from those"
+      },
+      {
+        "start": 450.12,
+        "end": 452.6,
+        "text": " who actually lose before you."
+      },
+      {
+        "start": 452.6,
+        "end": 454.6,
+        "text": " So that's kind of like how it works"
+      },
+      {
+        "start": 454.6,
+        "end": 457.8,
+        "text": " in the typical prop firm ecosystem."
+      },
+      {
+        "start": 457.8,
+        "end": 460.44,
+        "text": " But we actually do something quite different,"
+      },
+      {
+        "start": 460.44,
+        "end": 465.5,
+        "text": " I would say, which I mean I can explain later."
+      },
+      {
+        "start": 465.5,
+        "end": 470.5,
+        "text": " Okay, so recently I saw that you put out a tweet quoting"
+      },
+      {
+        "start": 471.54,
+        "end": 477.54,
+        "text": " an article that you wrote a couple of days ago called Retail Loss Capacity,"
+      },
+      {
+        "start": 477.54,
+        "end": 481.54,
+        "text": " why 17% of traders lose and the market still wins."
+      },
+      {
+        "start": 481.54,
+        "end": 487.54,
+        "text": " And then your quote tweet said that the next 1000X might not be leverage."
+      },
+      {
+        "start": 487.54,
+        "end": 492.54,
+        "text": " So what I'm curious about is what, first of all, what was the conclusion of the article?"
+      },
+      {
+        "start": 492.54,
+        "end": 496.54,
+        "text": " And if you could give us like a summary of it, that'd be great."
+      },
+      {
+        "start": 496.54,
+        "end": 503.06,
+        "text": " And if leverage is not the 1,000X, the next 1,000X, then what is?"
+      },
+      {
+        "start": 503.06,
+        "end": 504.06,
+        "text": " Yeah."
+      },
+      {
+        "start": 504.06,
+        "end": 505.06,
+        "text": " Um..."
+      }
+    ]
+  },
+  {
+    "start": 1130,
+    "end": 1230,
+    "segments": [
+      {
+        "start": 1130.0,
+        "end": 1133.44,
+        "text": " So, notice prediction index dot x, y, z,"
+      },
+      {
+        "start": 1133.44,
+        "end": 1138.44,
+        "text": " and it says app coming soon to over.computer, is that?"
+      },
+      {
+        "start": 1139.72,
+        "end": 1141.64,
+        "text": " What is that?"
+      },
+      {
+        "start": 1141.64,
+        "end": 1144.76,
+        "text": " Yeah, so prediction index is a project"
+      },
+      {
+        "start": 1144.76,
+        "end": 1146.88,
+        "text": " that I started in the last year."
+      },
+      {
+        "start": 1146.88,
+        "end": 1149.4,
+        "text": " It is a peer like data project."
+      },
+      {
+        "start": 1149.4,
+        "end": 1154.4,
+        "text": " We started off by indexing ecosystem projects, right?"
+      },
+      {
+        "start": 1155.16,
+        "end": 1159.16,
+        "text": " Like prediction markets, data analytics,"
+      },
+      {
+        "start": 1159.16,
+        "end": 1161.92,
+        "text": " terminals and so on and so on and so forth."
+      },
+      {
+        "start": 1161.92,
+        "end": 1166.72,
+        "text": " Yeah, so we are basically like ecosystem intelligence project."
+      },
+      {
+        "start": 1166.72,
+        "end": 1169.48,
+        "text": " I think that's a closest definition."
+      },
+      {
+        "start": 1169.48,
+        "end": 1174.48,
+        "text": " We also launched an actual index on War and Peace basically."
+      },
+      {
+        "start": 1174.76,
+        "end": 1179.76,
+        "text": " So we curated markets which are related to this topic"
+      },
+      {
+        "start": 1180.32,
+        "end": 1184.04,
+        "text": " and then we build an index on top."
+      },
+      {
+        "start": 1184.04,
+        "end": 1187.48,
+        "text": " We also use basically the data from a real"
+      },
+      {
+        "start": 1187.48,
+        "end": 1190.64,
+        "text": " Christian markets like Polymarket and Cauchy on this,"
+      },
+      {
+        "start": 1190.64,
+        "end": 1195.16,
+        "text": " but they also run inference and point of different AI"
+      },
+      {
+        "start": 1195.16,
+        "end": 1197.92,
+        "text": " models as well to create an index."
+      },
+      {
+        "start": 1197.92,
+        "end": 1201.96,
+        "text": " However, those AI models, they were blinded, right?"
+      },
+      {
+        "start": 1201.96,
+        "end": 1205.64,
+        "text": " So basically they have all the historical data set"
+      },
+      {
+        "start": 1205.64,
+        "end": 1209.92,
+        "text": " and like, you know, reasoning chain is usually based on that."
+      },
+      {
+        "start": 1209.92,
+        "end": 1214.28,
+        "text": " But then we do not expose them to the current score"
+      },
+      {
+        "start": 1214.28,
+        "end": 1217.36,
+        "text": " on Polymarket or Cauchy."
+      },
+      {
+        "start": 1217.36,
+        "end": 1221.6,
+        "text": " So this like kind of like an experiment on prediction index,"
+      },
+      {
+        "start": 1221.6,
+        "end": 1226.2,
+        "text": " we also want to basically get some data set from over,"
+      },
+      {
+        "start": 1226.2,
+        "end": 1230.14,
+        "text": " maybe we build like some dashboard on analytics."
+      }
+    ]
+  },
+  {
+    "start": 1550,
+    "end": 1740,
+    "segments": [
+      {
+        "start": 1550.0,
+        "end": 1553.04,
+        "text": " like fit what over is very well."
+      },
+      {
+        "start": 1553.04,
+        "end": 1555.52,
+        "text": " And so on our traders are like very like, you know,"
+      },
+      {
+        "start": 1555.52,
+        "end": 1558.12,
+        "text": " like early adopters, I would say, right?"
+      },
+      {
+        "start": 1558.12,
+        "end": 1563.12,
+        "text": " However, we also take like live data from hyper liquid,"
+      },
+      {
+        "start": 1564.16,
+        "end": 1566.84,
+        "text": " for example, and in the future,"
+      },
+      {
+        "start": 1566.84,
+        "end": 1571.84,
+        "text": " we will also, you know, consume live data from a poly market."
+      },
+      {
+        "start": 1572.24,
+        "end": 1577.24,
+        "text": " So yeah, I mean, it's kind of multi-chain by nature, right?"
+      },
+      {
+        "start": 1577.24,
+        "end": 1588.25,
+        "text": " however we be choose to launch first and focus on Solana traders. I see. Okay so to talk a little"
+      },
+      {
+        "start": 1588.25,
+        "end": 1598.41,
+        "text": " bit about meta-doubt, what was your first reaction when you saw meta-doubt? I'm kind of just wondering"
+      },
+      {
+        "start": 1598.97,
+        "end": 1604.25,
+        "text": " what made you launch or want to launch a meta-doubt? How did you discover meta-doubt? Did you have a"
+      },
+      {
+        "start": 1604.25,
+        "end": 1607.37,
+        "text": " hard to hard conversation with profit or one of the"
+      },
+      {
+        "start": 1608.73,
+        "end": 1615.77,
+        "text": " or colon or mists or something like that? Yeah, yeah, I had a conversation with profit,"
+      },
+      {
+        "start": 1615.77,
+        "end": 1621.69,
+        "text": " but the first like basically Metadow team members that I had a conversation with"
+      },
+      {
+        "start": 1621.69,
+        "end": 1627.21,
+        "text": " was the Ibo Lord, right? And I think we got along very well and I really like his style."
+      },
+      {
+        "start": 1627.21,
+        "end": 1637.65,
+        "text": " And, yeah, the reason for Medadow is because, so the whole point of over as a prop launch"
+      },
+      {
+        "start": 1637.65,
+        "end": 1642.49,
+        "text": " pad is that we make the traders on the house, right?"
+      },
+      {
+        "start": 1642.49,
+        "end": 1649.65,
+        "text": " This is like the whole thing, the whole main concept, and Medadow is the only, you"
+      },
+      {
+        "start": 1649.65,
+        "end": 1660.53,
+        "text": " know, place to launch this kind of thing, I think, in a way that like, we could, you know, make sure"
+      },
+      {
+        "start": 1660.53,
+        "end": 1666.61,
+        "text": " that the business is running, we have like the users that like, you know, would be excited about"
+      },
+      {
+        "start": 1666.61,
+        "end": 1674.05,
+        "text": " our product, the treasury is real, you know, the governance runs through Futarkey, which is like,"
+      },
+      {
+        "start": 1674.05,
+        "end": 1682.45,
+        "text": " you know how I would say it's more like the decision is priced rather than just you know vote right"
+      },
+      {
+        "start": 1683.01,
+        "end": 1690.6100000000001,
+        "text": " or maybe a combination of both. I do think this is like a really fitting model you know like with"
+      },
+      {
+        "start": 1690.6100000000001,
+        "end": 1697.01,
+        "text": " our business in a very meaningful way by the way so because this is this is our main proposition"
+      },
+      {
+        "start": 1697.01,
+        "end": 1702.77,
+        "text": " right and and made it out it's happened to be able to provide you know part of the main"
+      },
+      {
+        "start": 1702.77,
+        "end": 1709.73,
+        "text": " core infrastructure to our whole ecosystem. And so I think this is such a great fit. And yeah,"
+      },
+      {
+        "start": 1709.73,
+        "end": 1714.85,
+        "text": " excited to, you know, show off the product and let metadata community test it out."
+      },
+      {
+        "start": 1716.69,
+        "end": 1722.37,
+        "text": " Maybe one day we could have a, you know, some pro firms trading metadata decision markets."
+      },
+      {
+        "start": 1723.17,
+        "end": 1730.53,
+        "text": " That's cool. Did you have any concerns over handing over some decisions to decision markets?"
+      },
+      {
+        "start": 1730.53,
+        "end": 1738.01,
+        "text": " Was that something that was a little strange? I think when somebody first hears that they're a little bit shocked"
+      }
+    ]
+  },
+  {
+    "start": 2175,
+    "end": 2280,
+    "segments": [
+      {
+        "start": 2175.14,
+        "end": 2193.46,
+        "text": " I think that's that that exhaust the list of questions that I had you think you have anything else that you think maybe we missed threat podcast if yes then you can go ahead and talk about it right now."
+      },
+      {
+        "start": 2193.46,
+        "end": 2196.46,
+        "text": " Yeah, nothing that you missed though."
+      },
+      {
+        "start": 2196.46,
+        "end": 2199.46,
+        "text": " but because we are launching soon, right?"
+      },
+      {
+        "start": 2199.46,
+        "end": 2203.02,
+        "text": " And we are super excited about metadata rays"
+      },
+      {
+        "start": 2203.02,
+        "end": 2207.1,
+        "text": " and we want like everybody who is a trader"
+      },
+      {
+        "start": 2207.1,
+        "end": 2210.06,
+        "text": " to have an ownership in over the computer"
+      },
+      {
+        "start": 2210.06,
+        "end": 2213.96,
+        "text": " and we want to build this product with the community."
+      },
+      {
+        "start": 2215.7,
+        "end": 2219.06,
+        "text": " Yeah, so, and then we will also have a live app"
+      },
+      {
+        "start": 2219.06,
+        "end": 2220.9,
+        "text": " coming out very, very soon, right?"
+      },
+      {
+        "start": 2220.9,
+        "end": 2223.94,
+        "text": " So you're not investing in like, you know, a concept."
+      },
+      {
+        "start": 2223.94,
+        "end": 2227.5,
+        "text": " you investing in an actual application growing"
+      },
+      {
+        "start": 2227.5,
+        "end": 2230.7,
+        "text": " into an ecosystem that you can use as well."
+      },
+      {
+        "start": 2230.7,
+        "end": 2232.5,
+        "text": " So that would be ideal."
+      },
+      {
+        "start": 2232.5,
+        "end": 2236.81,
+        "text": " So yeah, very excited about this."
+      },
+      {
+        "start": 2236.81,
+        "end": 2237.81,
+        "text": " All right."
+      },
+      {
+        "start": 2237.81,
+        "end": 2241.49,
+        "text": " I think that covers it for today."
+      },
+      {
+        "start": 2241.49,
+        "end": 2243.65,
+        "text": " It was very nice talking to you, Lily."
+      },
+      {
+        "start": 2243.65,
+        "end": 2245.41,
+        "text": " I'm very excited for your raise."
+      },
+      {
+        "start": 2245.41,
+        "end": 2249.45,
+        "text": " And for the audience, please do check out"
+      },
+      {
+        "start": 2249.45,
+        "end": 2251.65,
+        "text": " over computer on Twitter."
+      },
+      {
+        "start": 2251.65,
+        "end": 2256.45,
+        "text": " And Lily, feel free to plug all the socials"
+      },
+      {
+        "start": 2256.45,
+        "end": 2259.57,
+        "text": " in your socials and over computers, socials,"
+      },
+      {
+        "start": 2259.57,
+        "end": 2262.09,
+        "text": " and any links that you may have now."
+      },
+      {
+        "start": 2263.41,
+        "end": 2265.45,
+        "text": " Yeah, totally, we'll do."
+      },
+      {
+        "start": 2265.45,
+        "end": 2268.77,
+        "text": " Yeah, and follow over the computer on Twitter"
+      },
+      {
+        "start": 2268.77,
+        "end": 2270.17,
+        "text": " for any updates."
+      },
+      {
+        "start": 2271.25,
+        "end": 2274.49,
+        "text": " Yeah, so thank you for everybody for tuning in today."
+      },
+      {
+        "start": 2275.65,
+        "end": 2277.61,
+        "text": " And I'll see you guys next time."
+      },
+      {
+        "start": 2277.61,
+        "end": 2278.45,
+        "text": " Goodbye."
+      },
+      {
+        "start": 2278.45,
+        "end": 2280.13,
+        "text": " Thank you everybody, bye."
+      }
+    ]
+  }
+]

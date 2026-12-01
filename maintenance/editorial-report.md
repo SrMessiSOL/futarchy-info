@@ -1,3 +1,7 @@
+# Jurassic advisors and Umbra showcase caption review: December 1, 2026
+
+Read all 2,529 available segments in Reports #9/#3; 155 corrected segments, unchanged numeric strings/timestamps and 76 other transcripts. Text review using publisher context, not manual audio listening or independent claim verification. Showcase overview lists seven teams but caption text has five distinct presentations; speech coverage remains unresolved. Umbra Report #5/Forum #1 corrections/readers/downloads verified live after PR #127. Caption contextual-review queue: 11 to 9 assets; Radio #4/#13 distinct audio remains unresolved. Evidence: maintenance/ownership-jurassic-umbra-review-2026-12-01/. New corrections await review and merge.
+
 # Umbra and token-transparency Forum caption review: December 1, 2026
 
 Read all 2,269 available segments in Report #5/Forum #1 in context; 127 corrected segments, unchanged numeric strings/timestamps and 76 other transcripts. Text review using publisher context, not manual audio listening or independent claim verification. Loyal and Jurassic corrections/readers/downloads verified live after PR #126. Caption contextual-review queue: 13 to 11 assets; Radio #4/#13 distinct audio remains unresolved. Evidence: maintenance/ownership-umbra-forum-review-2026-12-01/. New corrections await review and merge.

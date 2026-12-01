@@ -304095,24 +304095,24 @@
     "audioSha256": "9b83115cf3154f6bdfbfc8b59a6c3967849d9bc83df4b1741602cf42e0af8ed3",
     "researchTranscriptSha256": "6af0a4ad46ee23df75803909c3b5b8935092d1bd33019077652e1bc42647179a",
     "warning": "Machine transcription with limited spelling corrections. May contain invented or repeated passages and inaccurate names, numbers or timestamps. Not a verified verbatim record.",
-    "reviewBoundary": "Official RSS enclosure fully downloaded, byte count checked, decoded and transcribed locally in five-minute chunks. Every generated segment structurally scanned for timing and severe repetition. Not complete manual reading, listening, name/number verification or proof of complete speech coverage. VAD may omit speech; uncertain names, numbers and ASR errors remain. Publisher overview remains the basis of catalog summaries. Contextual terminology corrections are recorded separately and are not audio confirmation.",
+    "reviewBoundary": "Official RSS enclosure fully downloaded, byte count checked, decoded and transcribed locally in five-minute chunks. Every generated segment structurally scanned for timing and severe repetition. Not complete manual reading, listening, name/number verification or proof of complete speech coverage. VAD may omit speech; uncertain names, numbers and ASR errors remain. Publisher overview remains the basis of catalog summaries. Contextual terminology corrections are recorded separately and are not audio confirmation. December 1 contextual follow-up repairs clear Marc Ryan, Spout, MetaDAO and technical terminology. Separate beam-5 machine audio comparisons are not manual listening. All numeric strings and timestamps remain unchanged. Unclear people, handles, brokerage names and legal/financial statements remain unresolved or attributed; no fundraising-status upgrade. Publisher overview remains the basis of catalog summaries.",
     "timestampAdjustments": "Timestamps retained at microsecond precision; overrun end times clipped to measured audio duration with originalEnd retained; out-of-range starts omitted.",
     "omittedOutOfRangeSegments": 0,
     "segments": [
       {
         "start": 1.36,
         "end": 47.98,
-        "text": "Well not live but recording. So, hello everyone and welcome to another ownership podcast episode. And today I'm joined by another by Mark Ryan from SPAT. Hey man, how's it going? Hey, Ebit, thanks for having me on here. Doing pretty well. So, it's a busy Monday, pretty tired, I'm not gonna lie. I'm on my third cup of coffee right now, but getting through it."
+        "text": "Well not live but recording. So, hello everyone and welcome to another ownership podcast episode. And today I'm joined by another by Marc Ryan from Spout. Hey man, how's it going? Hey, Ebit, thanks for having me on here. Doing pretty well. So, it's a busy Monday, pretty tired, I'm not gonna lie. I'm on my third cup of coffee right now, but getting through it."
       },
       {
         "start": 48.82,
         "end": 77.02,
-        "text": "Well, there's nothing that coffee cannot solve and that's coming from a guy who doesn't drink coffee Okay Okay, mark so tell us a little bit about your background like who are you? How did you come? Come up with with the idea for spout and just give us a blurb about what spout even is and then later on we can get into more details Perfect. Yeah. Yeah, so I'm"
+        "text": "Well, there's nothing that coffee cannot solve and that's coming from a guy who doesn't drink coffee Okay Okay, Marc so tell us a little bit about your background like who are you? How did you come? Come up with with the idea for spout and just give us a blurb about what spout even is and then later on we can get into more details Perfect. Yeah. Yeah, so I'm"
       },
       {
         "start": 77.02,
         "end": 102.64,
-        "text": "Yeah, I'm Mark Ryan, based in New York, typically, originally from New Jersey, so not too far away. But I guess first start getting into crypto back in 2017 during the whole ICO craze. Got really into it during DeFi Summer. Got really into NFTs, still hold a lot of my NFTs for better for worse. Hopefully one day we have a little bit of a resurgence there. And then..."
+        "text": "Yeah, I'm Marc Ryan, based in New York, typically, originally from New Jersey, so not too far away. But I guess first start getting into crypto back in 2017 during the whole ICO craze. Got really into it during DeFi Summer. Got really into NFTs, still hold a lot of my NFTs for better for worse. Hopefully one day we have a little bit of a resurgence there. And then..."
       },
       {
         "start": 102.64,
@@ -304122,7 +304122,7 @@
       {
         "start": 122.11,
         "end": 150.91,
-        "text": "Pricing crypto assets to see if they moved similar to the patterns that the Calv stocks behaved. So like following Brownie in motion and whatnot. And then the other was pricing like options using the box roles. So this is kind of relevant to Spout, which is why I'm inserting it here. But anyway, back to the, I guess, safe boring route while I was in invest making, would funnel a lot of my money into into crypto assets and work on a bunch of side projects. While there became increasingly bullish on tokenization."
+        "text": "Pricing crypto assets to see if they moved similar to the patterns that the Calv stocks behaved. So like following Brownian motion and whatnot. And then the other was pricing like options using the box roles. So this is kind of relevant to Spout, which is why I'm inserting it here. But anyway, back to the, I guess, safe boring route while I was in invest making, would funnel a lot of my money into into crypto assets and work on a bunch of side projects. While there became increasingly bullish on tokenization."
       },
       {
         "start": 150.91,
@@ -304132,12 +304132,12 @@
       {
         "start": 180.08,
         "end": 209.95,
-        "text": "you can open up an interactive burgers account, you can access US stocks, you can get pretty cheap margin. So anyone with meaningful sums of capital can already do all these things. So then if you really want to create something unique with organization or something like novel and like appealing to customers, you need to create something that is unique on chain that is either impossible or just very hard to do off chain. And so that got us to start working on SABOUT, which we started working on about a year and a half ago. I have two co-founders that are both Dutch, so they're based on Amsterdam."
+        "text": "you can open up an Interactive Brokers account, you can access US stocks, you can get pretty cheap margin. So anyone with meaningful sums of capital can already do all these things. So then if you really want to create something unique with organization or something like novel and like appealing to customers, you need to create something that is unique on chain that is either impossible or just very hard to do off chain. And so that got us to start working on Spout, which we started working on about a year and a half ago. I have two co-founders that are both Dutch, so they're based on Amsterdam."
       },
       {
         "start": 209.95,
         "end": 237.81,
-        "text": "We have some other employees based in Amsterdam, India, and then Nigeria. But essentially what's about is, I like to think about it as we're democratizing prime brokerage. What I mean by this is we're essentially a running and borrowing platform. You can actually think of us somewhere to Camino, but we're focused on tokenized stocks only. And the one major differentiator is that we go one layer deeper. We're making the borrowers equities productive."
+        "text": "We have some other employees based in Amsterdam, India, and then Nigeria. But essentially what's about is, I like to think about it as we're democratizing prime brokerage. What I mean by this is we're essentially a lending and borrowing platform. You can actually think of us somewhere to Kamino, but we're focused on tokenized stocks only. And the one major differentiator is that we go one layer deeper. We're making the borrowers equities productive."
       },
       {
         "start": 237.81,
@@ -304162,7 +304162,7 @@
       {
         "start": 328.38,
         "end": 358,
-        "text": "I'd say the most simple option strategy that people will run. It's relatively simple. It's essentially you're selling, I'll break it down, but essentially you're selling co-options against the stock that you hold. So let's say you own Nvidia stock, you're selling co-options on your Nvidia. What that means is you're essentially selling people the right to buy your stock if the price increases to X amount within a certain date. So if you're selling weekly options and let's say Nvidia's priced at 100 bucks,"
+        "text": "I'd say the most simple option strategy that people will run. It's relatively simple. It's essentially you're selling, I'll break it down, but essentially you're selling call options against the stock that you hold. So let's say you own Nvidia stock, you're selling call options on your Nvidia. What that means is you're essentially selling people the right to buy your stock if the price increases to X amount within a certain date. So if you're selling weekly options and let's say Nvidia's priced at 100 bucks,"
       },
       {
         "start": 358,
@@ -304187,12 +304187,12 @@
       {
         "start": 469.84,
         "end": 498.9,
-        "text": "Office buildings of of Nvidia. I'm not sure how much that would affect Nvidia because the more on the design side But I'll just say that happened in the stock planets now the person who's running the strategy. They're holding the tail risk. It's called Which means you're kind of like picking up pennies and from a steam earlier picking up the premiums But then the stock tanks you lose all your money and maybe in more so it's it's a dangerous game the cool thing with what we're doing is we're Combining a one a covered-class strategy with a winning and borrowing platform. So it's two-sided marketplace"
+        "text": "Office buildings of of Nvidia. I'm not sure how much that would affect Nvidia because the more on the design side But I'll just say that happened in the stock planets now the person who's running the strategy. They're holding the tail risk. It's called Which means you're kind of like picking up pennies and from a steam earlier picking up the premiums But then the stock tanks you lose all your money and maybe in more so it's it's a dangerous game the cool thing with what we're doing is we're Combining a one a covered-call strategy with a lending and borrowing platform. So it's two-sided marketplace"
       },
       {
         "start": 498.9,
         "end": 527.74,
-        "text": "and we're essentially separating the risk and return of the shadji between two different parties. So the lenders are harvesting the volatility because they're being paid the premiums, but the borrowers are the ones that are exposed to the underlying stock. So if NVIDIA tanks, the lenders aren't affected, only the borrowers are. But the borrowers are comfortable with that because they're also long the asset and they're not paying interest on their loans. They're getting this interest-free liquidity. So there's a different trade-off between these two different parties. Got it."
+        "text": "and we're essentially separating the risk and return of the strategy between two different parties. So the lenders are harvesting the volatility because they're being paid the premiums, but the borrowers are the ones that are exposed to the underlying stock. So if NVIDIA tanks, the lenders aren't affected, only the borrowers are. But the borrowers are comfortable with that because they're also long the asset and they're not paying interest on their loans. They're getting this interest-free liquidity. So there's a different trade-off between these two different parties. Got it."
       },
       {
         "start": 527.74,
@@ -304212,12 +304212,12 @@
       {
         "start": 600,
         "end": 629.58,
-        "text": "by a tokenized stock, the Coinbase, or if you buy it through Ando, through X-Stocks, it's all being purchased through Alpaca, which is an off-chain brokerage, and it's being costly there. And then Ando, X-Stocks, Coinbase respectively, are issuing these digital tokens that are essentially one-to-one claims on these stocks. That's the same model that almost all these providers use, including Backback. The difference is I think Backback uses a different brokerage. I'd say 75% to 80% of these tokenappers."
+        "text": "by a tokenized stock, the Coinbase, or if you buy it through Ondo, through xStocks, it's all being purchased through Alpaca, which is an off-chain brokerage, and it's being costly there. And then Ondo, xStocks, Coinbase respectively, are issuing these digital tokens that are essentially one-to-one claims on these stocks. That's the same model that almost all these providers use, including Backpack. The difference is I think Backpack uses a different brokerage. I'd say 75% to 80% of these tokenappers."
       },
       {
         "start": 629.58,
         "end": 658.21,
-        "text": "use alpaca and then the other and others that use a couple others I think already cues the other main one If I'm saying that properly and then the other model which is to me extremely interesting is what securitize and super state are doing which is natively issuing the stocks on chain So that means that you actually have like self custody of these assets So if you held them in your phantom wallet like there's no counterparty risk of some brokerage or someone going like bankrupt or something"
+        "text": "use alpaca and then the other and others that use a couple others I think already cues the other main one If I'm saying that properly and then the other model which is to me extremely interesting is what Securitize and Superstate are doing which is natively issuing the stocks on chain So that means that you actually have like self custody of these assets So if you held them in your phantom wallet like there's no counterparty risk of some brokerage or someone going like bankrupt or something"
       },
       {
         "start": 658.21,
@@ -304227,7 +304227,7 @@
       {
         "start": 688.05,
         "end": 718.06,
-        "text": "I think it'll be slow and steady. I think eventually some of these parties that are maybe a little bit more familiar with the blockchain, let's say, Stripe IPOs, maybe they'll tokenize part of their shares or maybe a large portion and then become more and more of a norm. And then maybe some of these, like, MAGS, seven players will start to do the same. But I'm sorry, I know I threw a lot of E, but that's how it works in a nutshell. We created a token wrapper, essentially, similar to the onto X-Talks model using up-ACA, but then we're like, wait a second. We don't want to compete on issuance"
+        "text": "I think it'll be slow and steady. I think eventually some of these parties that are maybe a little bit more familiar with the blockchain, let's say, Stripe IPOs, maybe they'll tokenize part of their shares or maybe a large portion and then become more and more of a norm. And then maybe some of these, like, MAGS, seven players will start to do the same. But I'm sorry, I know I threw a lot of E, but that's how it works in a nutshell. We created a token wrapper, essentially, similar to the Ondo/xStocks model using Alpaca, but then we're like, wait a second. We don't want to compete on issuance"
       },
       {
         "start": 718.06,
@@ -304237,7 +304237,7 @@
       {
         "start": 749.38,
         "end": 780.51,
-        "text": "for the day where we get natively issued stocks. I think there's gonna be such a huge unlock for everyone. And that kind of is a good segue into my question about MediDow because well, we are a MediDow Associated Show. So I do want to ask you a couple of questions around that and just your general thoughts. And I think perhaps we could also highlight"
+        "text": "for the day where we get natively issued stocks. I think there's gonna be such a huge unlock for everyone. And that kind of is a good segue into my question about MetaDAO because well, we are a MetaDAO Associated Show. So I do want to ask you a couple of questions around that and just your general thoughts. And I think perhaps we could also highlight"
       },
       {
         "start": 780.51,
@@ -304247,17 +304247,17 @@
       {
         "start": 812.66,
         "end": 842.69,
-        "text": "unlock the same type of liquidity in a lot of ways that MediDow does. So I'm wondering what your thoughts about are about this whole topic of MediDow. I know that you've, I've seen you guys with, I've seen you with this Hala Man guys sometimes. So I just want to get like a general overview of your thoughts. Yeah, I'm honestly super bullish on the MediDow model. I think for certain companies, it makes a lot of sense."
+        "text": "unlock the same type of liquidity in a lot of ways that MetaDAO does. So I'm wondering what your thoughts about are about this whole topic of MetaDAO. I know that you've, I've seen you guys with, I've seen you with this Solomon guys sometimes. So I just want to get like a general overview of your thoughts. Yeah, I'm honestly super bullish on the MetaDAO model. I think for certain companies, it makes a lot of sense."
       },
       {
         "start": 842.69,
         "end": 868.99,
-        "text": "especially if I think you're doing something more similar to what Solomon's doing, what I mean by that is something more infrared heavy, where it is something that can reap the benefits of this more democratized governance model. I think when you're more of a consumer app, which is more so what we are, it can get a little bit dicey because there is a level of centralized decision-making you need."
+        "text": "especially if I think you're doing something more similar to what Solomon's doing, what I mean by that is something more infra heavy, where it is something that can reap the benefits of this more democratized governance model. I think when you're more of a consumer app, which is more so what we are, it can get a little bit dicey because there is a level of centralized decision-making you need."
       },
       {
         "start": 868.99,
         "end": 896.8,
-        "text": "But that being said, it still can make sense for certain consumer apps, but like for the infrog providers, it's I think an awesome model. I also think, especially as a holder, it makes a lot of sense. Like I think it's an insane value prop for any holder. If you're bullish on a company, like I'm 100% buying a MetaDAO company, like over a typical token, because most of these tokens, the ones that are launching now and have launched historically, like"
+        "text": "But that being said, it still can make sense for certain consumer apps, but like for the infra providers, it's I think an awesome model. I also think, especially as a holder, it makes a lot of sense. Like I think it's an insane value prop for any holder. If you're bullish on a company, like I'm 100% buying a MetaDAO company, like over a typical token, because most of these tokens, the ones that are launching now and have launched historically, like"
       },
       {
         "start": 896.8,
@@ -304272,7 +304272,7 @@
       {
         "start": 928.62,
         "end": 957.36,
-        "text": "I think MediDao is especially nice for the token holders. I think to my point before, it becomes more questionable as a founder. If it makes sense for a company, like I said, I think for certain companies, it makes a ton of sense. I would say, and I don't know the right solution here, and I think from everything I've heard from listening to ownership of them and like profit, I think it seems like in general, there's kind of this shift more so like, how do you make the"
+        "text": "I think MetaDAO is especially nice for the token holders. I think to my point before, it becomes more questionable as a founder. If it makes sense for a company, like I said, I think for certain companies, it makes a ton of sense. I would say, and I don't know the right solution here, and I think from everything I've heard from listening to OwnershipFM and like profit, I think it seems like in general, there's kind of this shift more so like, how do you make the"
       },
       {
         "start": 957.36,
@@ -304282,17 +304282,17 @@
       {
         "start": 989.62,
         "end": 1016.78,
-        "text": "And if so, what ultimately made you go with a different fundraising structure? I don't know if you can get into any details like that. So whatever you can say is fine. Also, don't be afraid to be critical. It's totally fine. No, yeah. I mean, I'd say the problem is we started, I think, thinking about MediDAL a little bit too late. What I mean is we'd already raised some outside"
+        "text": "And if so, what ultimately made you go with a different fundraising structure? I don't know if you can get into any details like that. So whatever you can say is fine. Also, don't be afraid to be critical. It's totally fine. No, yeah. I mean, I'd say the problem is we started, I think, thinking about MetaDAO a little bit too late. What I mean is we'd already raised some outside"
       },
       {
         "start": 1016.78,
         "end": 1045.25,
-        "text": "funding at the time. Like we already had people committed to our around when I actually had first started talking to the Solomon team about what a MediDow raise would look like. I think if I were to start a company from scratch right now, like MediDow would be the best way for me to, like I genuinely probably would raise me MediDow because it's the best way to get like pretty large sums of capital pretty quickly. But even more importantly, you can get a huge like loyal like user base and fan base, which is"
+        "text": "funding at the time. Like we already had people committed to our around when I actually had first started talking to the Solomon team about what a MetaDAO raise would look like. I think if I were to start a company from scratch right now, like MetaDAO would be the best way for me to, like I genuinely probably would raise me MetaDAO because it's the best way to get like pretty large sums of capital pretty quickly. But even more importantly, you can get a huge like loyal like user base and fan base, which is"
       },
       {
         "start": 1045.25,
         "end": 1073.31,
-        "text": "The one part I was still considering even though we were able to successfully raise some VCs and strategic partners already, it's a great way to just get some like die hard fans. Like there's like die hard Solomon fans, which is awesome. I think we've had like a couple of those first about. It's a lot harder though when you don't have like stakeholders in the company though. So that's what I think the biggest use case of Medadow is like it's just an easy way to get liquidity to kind of."
+        "text": "The one part I was still considering even though we were able to successfully raise some VCs and strategic partners already, it's a great way to just get some like die hard fans. Like there's like die hard Solomon fans, which is awesome. I think we've had like a couple of those first about. It's a lot harder though when you don't have like stakeholders in the company though. So that's what I think the biggest use case of MetaDAO is like it's just an easy way to get liquidity to kind of."
       },
       {
         "start": 1073.31,
@@ -304337,7 +304337,7 @@
       {
         "start": 1286,
         "end": 1313.2,
-        "text": "easier to build up both sides, but the supply amended to demand because you'll have more and more issuers like max, seven stocks, actually natively issuing stocks on chain or private companies issuing their shares on chain, like doing it either through Medi-Dow or some of these seed plaques or some of these other kind of tokenized private share fund raising announcements. And that can build up the supply side and make it easier than for the"
+        "text": "easier to build up both sides, but the supply amended to demand because you'll have more and more issuers like max, seven stocks, actually natively issuing stocks on chain or private companies issuing their shares on chain, like doing it either through MetaDAO or some of these seed plaques or some of these other kind of tokenized private share fund raising announcements. And that can build up the supply side and make it easier than for the"
       },
       {
         "start": 1313.2,
@@ -304347,32 +304347,32 @@
       {
         "start": 1340.27,
         "end": 1369.28,
-        "text": "I was saying, well, a thing you could do that. We actually are not doing that yet, but we are looking to do that. I know you had my friend Tony from Epic Central on here, and I've been discussing with him as well as different market makers about potentially moving options on chain because it actually makes our lives a million times easier because the way it works right now is just like Avair Camino, you have these vaults on chain and you're locking your tokenized stocks on chain."
+        "text": "I was saying, well, a thing you could do that. We actually are not doing that yet, but we are looking to do that. I know you had my friend Tony from Epicentral on here, and I've been discussing with him as well as different market makers about potentially moving options on chain because it actually makes our lives a million times easier because the way it works right now is just like Avair Camino, you have these vaults on chain and you're locking your tokenized stocks on chain."
       },
       {
         "start": 1369.28,
         "end": 1394.98,
-        "text": "But then we need to sell a call options off chain right now because that's what exists for tokenized stocks or for stocks in general. And so we're executing via Alpaca through this like order book. But you have this like weird flow of funds of like off ramping and selling co options, but they can't be naked and then on ramping. But the stocks are existing on chains. So they are kind of naked. So then you need to figure out a way to fix that, which we have, but it's super complex."
+        "text": "But then we need to sell a call options off chain right now because that's what exists for tokenized stocks or for stocks in general. And so we're executing via Alpaca through this like order book. But you have this like weird flow of funds of like off ramping and selling call options, but they can't be naked and then on ramping. But the stocks are existing on chains. So they are kind of naked. So then you need to figure out a way to fix that, which we have, but it's super complex."
       },
       {
         "start": 1394.98,
         "end": 1423.17,
-        "text": "and makes it really hard for us to kind of spin out solutions with other issuers and partners. Whereas if we do it all on chain, now we don't have to deal with this whole on-ramp flow and everything can just be on-chain permissionless platform, similar to what you have with Abing Camino. But now we're just selling co-options completely on-chain. It makes it way easier for us to work with other partners because if the other person buying the option contract is comfortable with taking"
+        "text": "and makes it really hard for us to kind of spin out solutions with other issuers and partners. Whereas if we do it all on chain, now we don't have to deal with this whole on-ramp flow and everything can just be on-chain permissionless platform, similar to what you have with Abing Camino. But now we're just selling call options completely on-chain. It makes it way easier for us to work with other partners because if the other person buying the option contract is comfortable with taking"
       },
       {
         "start": 1423.17,
         "end": 1453.04,
-        "text": "Essentially receipt of these of these overnight stocks like that's great. It's so easy. It's just a quick like wallet transfer T plus zero settlement essentially For the on chain part so We're looking at spinning up like very very soon And how do you compete with like how do you guys plan to compete with the bigger players like coin bays back back and you know I am somebody who always I always root for down the dog or somebody who is"
+        "text": "Essentially receipt of these of these overnight stocks like that's great. It's so easy. It's just a quick like wallet transfer T plus zero settlement essentially For the on chain part so We're looking at spinning up like very very soon And how do you compete with like how do you guys plan to compete with the bigger players like Coinbase Backpack and you know I am somebody who always I always root for down the dog or somebody who is"
       },
       {
         "start": 1453.04,
         "end": 1482.75,
-        "text": "smaller players so I am rooting for you guys but I am wondering how what are the plans to compete with the guys who have a lot of liquidity connections and like you know etc etc. Yeah, yeah I mean great question and I also like to be for the underdog we're definitely underdogs where we kind of come in is and this is why we scrap the issuance piece completely is because we just can't compete. We'll never be able to compete with like a coin base we'll never be able to compete like a backpack. They're just"
+        "text": "smaller players so I am rooting for you guys but I am wondering how what are the plans to compete with the guys who have a lot of liquidity connections and like you know etc etc. Yeah, yeah I mean great question and I also like to be for the underdog we're definitely underdogs where we kind of come in is and this is why we scrap the issuance piece completely is because we just can't compete. We'll never be able to compete with like a Coinbase we'll never be able to compete like a backpack. They're just"
       },
       {
         "start": 1482.75,
         "end": 1500,
-        "text": "too big, too big, the behemoth's now. So we need to offer compelling solution. And that for us is like these 0% interest loans against retoganized stocks. Now, Coinbase or backpack could potentially spin this up in house. It's a little tricky."
+        "text": "too big, too big, the behemoth's now. So we need to offer compelling solution. And that for us is like these 0% interest loans against tokenized stocks. Now, Coinbase or backpack could potentially spin this up in house. It's a little tricky."
       },
       {
         "start": 1500,
@@ -304382,7 +304382,7 @@
       {
         "start": 1528.13,
         "end": 1557.41,
-        "text": "proprietary autonomous options algorithm that we've created. Now it's not the most complex thing in the world. So again, Coinbase or back back, if they really spent a lot of time doing it, they eventually could probably create something similar. But there's level of risk, there's the legal side, there's all these little things, which makes it unlikely that they'll compete. And there's also less reason for them to compete, I would say, because we're kind of just like an alternative solution that can plug into the platform if they want us there."
+        "text": "proprietary autonomous options algorithm that we've created. Now it's not the most complex thing in the world. So again, Coinbase or Backpack, if they really spent a lot of time doing it, they eventually could probably create something similar. But there's level of risk, there's the legal side, there's all these little things, which makes it unlikely that they'll compete. And there's also less reason for them to compete, I would say, because we're kind of just like an alternative solution that can plug into the platform if they want us there."
       },
       {
         "start": 1557.41,
@@ -304412,12 +304412,12 @@
       {
         "start": 1706.51,
         "end": 1732.43,
-        "text": "the token wrapper model for issuing within the US, which has been a pretty tricky problem. I believe securitize just rolled something out in Solana, which solves this. They're getting around the legal wording. Again, a good way, I don't mean that in a bad way, but they figured out a way to comply, or they're able to issue these token wrappers legally within the US, I believe. And so that makes it interesting because right now,"
+        "text": "the token wrapper model for issuing within the US, which has been a pretty tricky problem. I believe Securitize just rolled something out in Solana, which solves this. They're getting around the legal wording. Again, a good way, I don't mean that in a bad way, but they figured out a way to comply, or they're able to issue these token wrappers legally within the US, I believe. And so that makes it interesting because right now,"
       },
       {
         "start": 1732.43,
         "end": 1759.5,
-        "text": "we're tapping into these different issuers, they're not legally allowed to issue within the US through this top good rapper model. And so right now we can't service us. But if we work with a party like securitized, now maybe we can, which is pretty cool. I think as we get more clarity, it'll be easier for different issuers to kind of issue within the US or like issue within with other countries and within other countries and kind of figure that out. But right now it's kind of more of a good guessing game and"
+        "text": "we're tapping into these different issuers, they're not legally allowed to issue within the US through this token wrapper model. And so right now we can't service us. But if we work with a party like Securitize, now maybe we can, which is pretty cool. I think as we get more clarity, it'll be easier for different issuers to kind of issue within the US or like issue within with other countries and within other countries and kind of figure that out. But right now it's kind of more of a good guessing game and"
       },
       {
         "start": 1759.5,
@@ -304432,7 +304432,7 @@
       {
         "start": 1800,
         "end": 1830.34,
-        "text": "the issuance at all anymore. So we're just plug and play solution for different providers. So the first provider we're partnering with is ondo. We're hoping to work with many more providers in the well run as well. But yeah, like each one has like their own kind of a way to approach this. Like how do they tackle dividends, shareholder rights, like corporate actions. I think more and more players are kind of coming up with solutions to kind of how you distribute dividends back to the end user. One kind of like annoying but kind of weird thing is that"
+        "text": "the issuance at all anymore. So we're just plug and play solution for different providers. So the first provider we're partnering with is Ondo. We're hoping to work with many more providers in the well run as well. But yeah, like each one has like their own kind of a way to approach this. Like how do they tackle dividends, shareholder rights, like corporate actions. I think more and more players are kind of coming up with solutions to kind of how you distribute dividends back to the end user. One kind of like annoying but kind of weird thing is that"
       },
       {
         "start": 1830.34,
@@ -304442,7 +304442,7 @@
       {
         "start": 1860.19,
         "end": 1888.51,
-        "text": "I think most are now trying to make it so that as a holder you can get dividends. I don't know how most of these issuers are handling the rights you have on your shares, like what, whether like thing or FDIC insured at all or not. I think to be honest, your rights are honestly pretty shitty with these token operas as they stand. I personally probably wouldn't hold a token opera as it is unless there's something unique that I could do on chain like as a US individual who can."
+        "text": "I think most are now trying to make it so that as a holder you can get dividends. I don't know how most of these issuers are handling the rights you have on your shares, like what, whether like thing or FDIC insured at all or not. I think to be honest, your rights are honestly pretty shitty with these token wrappers as they stand. I personally probably wouldn't hold a token wrapper as it is unless there's something unique that I could do on chain like as a US individual who can."
       },
       {
         "start": 1888.51,
@@ -304452,7 +304452,7 @@
       {
         "start": 1920.75,
         "end": 1949.23,
-        "text": "I think a lot of people are very surprised when you tell them how big the stock market is and the equity market and so on is in traditional finance. Because when you look at Solana and all the other bigger blockchains, even their market caps or fully dilated values, even Bitcoin is"
+        "text": "I think a lot of people are very surprised when you tell them how big the stock market is and the equity market and so on is in traditional finance. Because when you look at Solana and all the other bigger blockchains, even their market caps or fully diluted values, even Bitcoin is"
       },
       {
         "start": 1949.23,
@@ -304492,12 +304492,12 @@
       {
         "start": 2120.86,
         "end": 2150.4,
-        "text": "There's there's this theory that you you often hear or read that a lot of companies are staying private for longer and you know they have these insane valuations you think tokenization can help Make that more accessible to people or is there any role that tokenization or blog chink and play for these private companies? definitely like I think I think that's honestly to me probably the cooler unlock of"
+        "text": "There's there's this theory that you you often hear or read that a lot of companies are staying private for longer and you know they have these insane valuations you think tokenization can help Make that more accessible to people or is there any role that tokenization or blockchain and play for these private companies? definitely like I think I think that's honestly to me probably the cooler unlock of"
       },
       {
         "start": 2150.4,
         "end": 2178.96,
-        "text": "like the blockchain, it makes it way easier to make private equity or ownership of these private companies more accessible, more programmable. It makes it much more compelling. Like, that's kind of, that's how if you met a Dow, I was like, you have this kind of unique way of basically it's tokenizing like private ownership of company, but like with like an extra cool, I guess few tarky layer on top of it, which I know you guys don't like."
+        "text": "like the blockchain, it makes it way easier to make private equity or ownership of these private companies more accessible, more programmable. It makes it much more compelling. Like, that's kind of, that's how if you MetaDAO, I was like, you have this kind of unique way of basically it's tokenizing like private ownership of company, but like with like an extra cool, I guess futarchy layer on top of it, which I know you guys don't like."
       },
       {
         "start": 2178.96,
@@ -304517,7 +304517,7 @@
       {
         "start": 2268.72,
         "end": 2297.71,
-        "text": "That's one of the main reasons I really gravitate towards open-ice stocks is it's just so much easier to go on Jupiter and just buy anything from backpack or stock X or anything like that. So what do you think is the biggest blocker for broader adoption? Is it something like Spout or is it what Spout is trying to unlock where you can, you know, 0% borrows?"
+        "text": "That's one of the main reasons I really gravitate towards tokenized stocks is it's just so much easier to go on Jupiter and just buy anything from backpack or stock X or anything like that. So what do you think is the biggest blocker for broader adoption? Is it something like Spout or is it what Spout is trying to unlock where you can, you know, 0% borrows?"
       },
       {
         "start": 2298.26,
@@ -304532,7 +304532,7 @@
       {
         "start": 2355.55,
         "end": 2382.37,
-        "text": "to from like a legal perspective that I want to get in trouble there or have the risk of the company that they're using like get in trouble because then they could potentially lose their money. When there's more regulatory certainty there and you have like these exteriors parties like securitize and super state like trying to make that more comfortable for individuals, I think it'll be one of those things where this the adoption will accelerate. Like I think right now like we are literally just like."
+        "text": "to from like a legal perspective that I want to get in trouble there or have the risk of the company that they're using like get in trouble because then they could potentially lose their money. When there's more regulatory certainty there and you have like these exteriors parties like Securitize and Superstate like trying to make that more comfortable for individuals, I think it'll be one of those things where this the adoption will accelerate. Like I think right now like we are literally just like."
       },
       {
         "start": 2382.37,
@@ -304552,7 +304552,7 @@
       {
         "start": 2462.83,
         "end": 2492.8,
-        "text": "Maybe they all will like survive and be strong in the long run, but you have like liquidity fragmented across all these EVM chains and you even had like Vitalik and other EVM earth theorem folks basically said that I think Ethereum may net I will scale them in the long run, which leads me to believe that I think like a lot of these L2s, not all of them, but like a lot of them will become obsolete and we've already seen some of them like going under. So, and one like roll the dice and take the chance there. Also like Solana is like fast enough."
+        "text": "Maybe they all will like survive and be strong in the long run, but you have like liquidity fragmented across all these EVM chains and you even had like Vitalik and other EVM Ethereum folks basically said that I think Ethereum mainnet I will scale them in the long run, which leads me to believe that I think like a lot of these L2s, not all of them, but like a lot of them will become obsolete and we've already seen some of them like going under. So, and one like roll the dice and take the chance there. Also like Solana is like fast enough."
       },
       {
         "start": 2492.8,
@@ -304572,7 +304572,7 @@
       {
         "start": 2584.46,
         "end": 2613.23,
-        "text": "And okay, you're currently in private beta as far as I know. First of all, if somebody was to get access to that, what do they need to do? What can they do today on SPAT? And what's like the roadmap towards main net? And what do you think still needs to happen before launch and perhaps after launch? Yeah. Yeah. So today, if you want to get access to private beta, like"
+        "text": "And okay, you're currently in private beta as far as I know. First of all, if somebody was to get access to that, what do they need to do? What can they do today on Spout? And what's like the roadmap towards main net? And what do you think still needs to happen before launch and perhaps after launch? Yeah. Yeah. So today, if you want to get access to private beta, like"
       },
       {
         "start": 2613.23,
@@ -304587,7 +304587,7 @@
       {
         "start": 2671.28,
         "end": 2700,
-        "text": "We're launching with Ando Stocks. We're going to scale pretty quickly. We're having conversations with a lot of these other issuers like Backback to Nari. We hope to work with like X stocks and sound rise and pretty much every issue with the long run. And I think it'll also be about scaling horizontally in different ways and partnering with other D5 platforms and kind of just going from there, just like getting our tentacles like deeper and deeper within the salon ecosystem. Yeah. All right."
+        "text": "We're launching with Ondo Stocks. We're going to scale pretty quickly. We're having conversations with a lot of these other issuers like Backpack to Nari. We hope to work with like X stocks and Sunrise and pretty much every issue with the long run. And I think it'll also be about scaling horizontally in different ways and partnering with other D5 platforms and kind of just going from there, just like getting our tentacles like deeper and deeper within the Solana ecosystem. Yeah. All right."
       },
       {
         "start": 2700,
@@ -304597,7 +304597,7 @@
       {
         "start": 2731.57,
         "end": 2763.39,
-        "text": "because not all are created equal. Like you do have more rights with certain ones, you do get dividends with certain ones. Like be super diligent and like you can easily just like feed this into the crock or I don't know why we want to crock first but called or chat GPT or any of these models and just pick its brain. All right. So I think that's it for today. Thank you, Mark, for joining us today. It was a great conversation. I learned a lot."
+        "text": "because not all are created equal. Like you do have more rights with certain ones, you do get dividends with certain ones. Like be super diligent and like you can easily just like feed this into the crock or I don't know why we want to crock first but called or chat GPT or any of these models and just pick its brain. All right. So I think that's it for today. Thank you, Marc, for joining us today. It was a great conversation. I learned a lot."
       },
       {
         "start": 2763.39,
@@ -304607,7 +304607,7 @@
       {
         "start": 2789.54,
         "end": 2818.13,
-        "text": "Let's just call it that with an umbrella term. So yeah, Mark go tell the audience where they can find you and where they can find spat and then we'll end the recording Yeah, you find me on X to do XM Ryan spout on X at spout 5 You can go to our website like click me all our emails are there as well as I think I like linkedins and acts of every team member"
+        "text": "Let's just call it that with an umbrella term. So yeah, Marc go tell the audience where they can find you and where they can find Spout and then we'll end the recording Yeah, you find me on X to do XM Ryan spout on X at spout 5 You can go to our website like click me all our emails are there as well as I think I like linkedins and acts of every team member"
       },
       {
         "start": 2818.13,
@@ -304621,7 +304621,7 @@
       "untranscribedIntervals": [],
       "chronologySorted": false,
       "repairedIntervals": [],
-      "publishedSegmentsSha256": "19f50286d36f812083441efc090289284f1793e94a1244160707fef4f72d43d4"
+      "publishedSegmentsSha256": "9fff321c4047f67be37914794bfd6e8275878450f57470984b2a1581764bdfbf"
     }
   },
   {

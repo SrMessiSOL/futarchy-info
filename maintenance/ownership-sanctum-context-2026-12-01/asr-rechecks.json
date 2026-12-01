@@ -1,0 +1,978 @@
+[
+  {
+    "start": 0,
+    "end": 60,
+    "segments": [
+      {
+        "start": 1.36,
+        "end": 27.78,
+        "text": " This is 8bit here with another ownership podcast episode and today I'm here and joined by FB"
+      },
+      {
+        "start": 27.78,
+        "end": 28.78,
+        "text": " from Sanctum."
+      },
+      {
+        "start": 28.78,
+        "end": 30.78,
+        "text": " Hey man, how's it going?"
+      },
+      {
+        "start": 30.78,
+        "end": 31.78,
+        "text": " Hey, hi."
+      },
+      {
+        "start": 31.78,
+        "end": 33.78,
+        "text": " Thanks for having me."
+      },
+      {
+        "start": 33.78,
+        "end": 43.78,
+        "text": " Yeah, we're here to talk about how Sanctum has evolved and Sanctum's new app 2.0 and everything"
+      },
+      {
+        "start": 43.78,
+        "end": 44.78,
+        "text": " around that."
+      },
+      {
+        "start": 44.78,
+        "end": 50.18,
+        "text": " I don't want to waste too much time FB. Can I call you FB? Yeah, of course"
+      },
+      {
+        "start": 54.86,
+        "end": 58.68,
+        "text": " FB and 8-bit what a pod yeah, so"
+      }
+    ]
+  },
+  {
+    "start": 700,
+    "end": 820,
+    "segments": [
+      {
+        "start": 700.0,
+        "end": 707.6,
+        "text": " video of my of my funds and I am less interested in sort of getting like a 10x or 100x from"
+      },
+      {
+        "start": 707.6,
+        "end": 714.52,
+        "text": " a meme coin. I mainly focus on holding good assets and watching them sort of appreciate"
+      },
+      {
+        "start": 714.52,
+        "end": 719.48,
+        "text": " for the long term. And so for these kind of folks, we want to build the best wallet for"
+      },
+      {
+        "start": 719.48,
+        "end": 726.52,
+        "text": " them. And one key feature of the sanctum wallet here is that it's multi-sick, which is short"
+      },
+      {
+        "start": 726.52,
+        "end": 728.64,
+        "text": " for multi signature."
+      },
+      {
+        "start": 728.64,
+        "end": 733.64,
+        "text": " And what that means, sorry, it's the standard."
+      },
+      {
+        "start": 738.88,
+        "end": 741.28,
+        "text": " So the sanctum wallet is a multi-stick wallet."
+      },
+      {
+        "start": 741.28,
+        "end": 746.84,
+        "text": " And what it means is that normally when"
+      },
+      {
+        "start": 746.84,
+        "end": 750.12,
+        "text": " you have sort of a wallet, be it a hot wallet or a hardware"
+      },
+      {
+        "start": 750.12,
+        "end": 752.84,
+        "text": " wallet, like a ledger, you have this thing called C-phrase."
+      },
+      {
+        "start": 752.84,
+        "end": 755.76,
+        "text": " And there's like one phrase."
+      },
+      {
+        "start": 755.76,
+        "end": 760.08,
+        "text": " And the problem with that is that even if you are putting it"
+      },
+      {
+        "start": 760.08,
+        "end": 761.52,
+        "text": " on a ledger, it's a single point of failure."
+      },
+      {
+        "start": 761.52,
+        "end": 765.04,
+        "text": " So if that seed phrase, you have to back it up somewhere."
+      },
+      {
+        "start": 765.04,
+        "end": 768.52,
+        "text": " And if you lose it in a file or on a piece of paper"
+      },
+      {
+        "start": 768.52,
+        "end": 771.12,
+        "text": " or your iCloud gets hacked or so on and so forth,"
+      },
+      {
+        "start": 771.12,
+        "end": 775.6800000000001,
+        "text": " you can lose the entire or if you lose your ledger."
+      },
+      {
+        "start": 775.6800000000001,
+        "end": 778.08,
+        "text": " And if you have a hot wallet, then it's the same thing there."
+      },
+      {
+        "start": 778.08,
+        "end": 784.52,
+        "text": " So a multi-sick allows you to have multiple points of failure."
+      },
+      {
+        "start": 784.52,
+        "end": 789.28,
+        "text": " And so the loss of one key does not cause the total"
+      },
+      {
+        "start": 789.28,
+        "end": 791.44,
+        "text": " and catastrophic loss of all your funds."
+      },
+      {
+        "start": 791.44,
+        "end": 795.52,
+        "text": " So in the second wallet, we have two out of three multi-sick,"
+      },
+      {
+        "start": 795.52,
+        "end": 799.4,
+        "text": " which means that if you lose, for example, your device,"
+      },
+      {
+        "start": 799.4,
+        "end": 801.04,
+        "text": " that's okay, that's not the end of the world."
+      },
+      {
+        "start": 801.04,
+        "end": 805.64,
+        "text": " You can get a new phone and you can log in"
+      },
+      {
+        "start": 805.64,
+        "end": 807.36,
+        "text": " and you can access your funds."
+      },
+      {
+        "start": 807.36,
+        "end": 809.96,
+        "text": " At the same time, if someone sort of hacks into your email,"
+      },
+      {
+        "start": 809.96,
+        "end": 811.76,
+        "text": " for example, that's okay,"
+      },
+      {
+        "start": 811.76,
+        "end": 814.36,
+        "text": " because they only have one of the keys you have to to."
+      },
+      {
+        "start": 814.36,
+        "end": 820.0,
+        "text": " So with another stick wallet, you have two out of three keys and the loss of compromise"
+      }
+    ]
+  },
+  {
+    "start": 1525,
+    "end": 1695,
+    "segments": [
+      {
+        "start": 1525.0,
+        "end": 1526.6,
+        "text": " but it's of course a different conversation."
+      },
+      {
+        "start": 1526.6,
+        "end": 1529.56,
+        "text": " But that one is very much in our wheelhouse."
+      },
+      {
+        "start": 1529.56,
+        "end": 1531.92,
+        "text": " This one is a little bit of a bigger bet."
+      },
+      {
+        "start": 1531.92,
+        "end": 1535.29,
+        "text": " Yeah."
+      },
+      {
+        "start": 1535.29,
+        "end": 1539.33,
+        "text": " I'm actually glad that you brought up Sanctum Rap Soul"
+      },
+      {
+        "start": 1539.33,
+        "end": 1541.37,
+        "text": " because I mean, look, I'm a nerd."
+      },
+      {
+        "start": 1541.37,
+        "end": 1546.37,
+        "text": " So I did very much like it when I saw it."
+      },
+      {
+        "start": 1547.53,
+        "end": 1549.73,
+        "text": " So I don't want to spend like too much time on it,"
+      },
+      {
+        "start": 1549.73,
+        "end": 1552.69,
+        "text": " but I think it is worthy to at least"
+      },
+      {
+        "start": 1552.69,
+        "end": 1554.19,
+        "text": " have a small little chat about it."
+      },
+      {
+        "start": 1554.19,
+        "end": 1556.21,
+        "text": " So what is Sanctum Rap Soul"
+      },
+      {
+        "start": 1556.21,
+        "end": 1558.25,
+        "text": " and what does it matter?"
+      },
+      {
+        "start": 1558.25,
+        "end": 1560.57,
+        "text": " Maybe it might be a little difficult"
+      },
+      {
+        "start": 1560.57,
+        "end": 1562.25,
+        "text": " to explain to non-technical users,"
+      },
+      {
+        "start": 1562.25,
+        "end": 1566.13,
+        "text": " but I think there is probably a way on why it matters,"
+      },
+      {
+        "start": 1566.13,
+        "end": 1570.57,
+        "text": " maybe to institutions or anybody else,"
+      },
+      {
+        "start": 1570.57,
+        "end": 1572.33,
+        "text": " or maybe DeFi protocols and so on."
+      },
+      {
+        "start": 1573.37,
+        "end": 1577.37,
+        "text": " Yeah, so Sankton's mission has been for longest time"
+      },
+      {
+        "start": 1577.37,
+        "end": 1579.93,
+        "text": " to make all sorts of liquid sticks, right?"
+      },
+      {
+        "start": 1579.93,
+        "end": 1582.61,
+        "text": " And of course we are doing very well"
+      },
+      {
+        "start": 1582.61,
+        "end": 1585.33,
+        "text": " in that sort of liquid sticking sort of dimension."
+      },
+      {
+        "start": 1585.33,
+        "end": 1588.09,
+        "text": " CBL keeps going up quarter on quarter."
+      },
+      {
+        "start": 1588.09,
+        "end": 1590.01,
+        "text": " So we're grateful for that."
+      },
+      {
+        "start": 1590.01,
+        "end": 1595.01,
+        "text": " There is a big part of Seoul that is not being staged,"
+      },
+      {
+        "start": 1595.81,
+        "end": 1598.53,
+        "text": " and it's just idle and sitting there and DeFi."
+      },
+      {
+        "start": 1598.53,
+        "end": 1600.61,
+        "text": " And so not many people know this,"
+      },
+      {
+        "start": 1600.61,
+        "end": 1603.79,
+        "text": " but Seoul on all of DeFi,"
+      },
+      {
+        "start": 1603.79,
+        "end": 1608.79,
+        "text": " the Seoul that you trade on day to day in LPs and so on,"
+      },
+      {
+        "start": 1609.09,
+        "end": 1611.57,
+        "text": " that's not actually Seoul, Seoul, that's not native Seoul."
+      },
+      {
+        "start": 1611.57,
+        "end": 1613.29,
+        "text": " It is something called rap Seoul."
+      },
+      {
+        "start": 1613.29,
+        "end": 1615.61,
+        "text": " And the reason is because Solana, you know,"
+      },
+      {
+        "start": 1615.61,
+        "end": 1617.97,
+        "text": " the base asset is not called a,"
+      },
+      {
+        "start": 1617.97,
+        "end": 1622.61,
+        "text": " it's not like a token, like it's its own thing."
+      },
+      {
+        "start": 1622.61,
+        "end": 1624.37,
+        "text": " And in order for it to be a token,"
+      },
+      {
+        "start": 1624.37,
+        "end": 1626.45,
+        "text": " for it to be used in all the DeFi"
+      },
+      {
+        "start": 1626.45,
+        "end": 1628.45,
+        "text": " and you know, composable and so on,"
+      },
+      {
+        "start": 1628.45,
+        "end": 1631.29,
+        "text": " it needs to actually be sort of tokenized."
+      },
+      {
+        "start": 1631.29,
+        "end": 1632.77,
+        "text": " It's like, it has to be wrapped."
+      },
+      {
+        "start": 1632.77,
+        "end": 1637.49,
+        "text": " And all of that wrapped soul currently is floating around DeFi."
+      },
+      {
+        "start": 1637.49,
+        "end": 1639.77,
+        "text": " And it's not, it's not earning any yield"
+      },
+      {
+        "start": 1639.77,
+        "end": 1642.09,
+        "text": " because it's not down the line, it's not state."
+      },
+      {
+        "start": 1642.09,
+        "end": 1645.57,
+        "text": " And so Sangna Rap Soul is a very simple idea."
+      },
+      {
+        "start": 1645.57,
+        "end": 1647.65,
+        "text": " Let's take all of this soul that is sitting there idle"
+      },
+      {
+        "start": 1647.65,
+        "end": 1651.93,
+        "text": " in LPs and in, you know, in AMMs, in open interests,"
+      },
+      {
+        "start": 1651.93,
+        "end": 1653.57,
+        "text": " in Berlin, et cetera."
+      },
+      {
+        "start": 1653.57,
+        "end": 1657.41,
+        "text": " And let's just make sure that the underlying soul"
+      },
+      {
+        "start": 1657.41,
+        "end": 1658.81,
+        "text": " is staked instead."
+      },
+      {
+        "start": 1658.81,
+        "end": 1660.69,
+        "text": " And now you can't stick all of it, right?"
+      },
+      {
+        "start": 1660.69,
+        "end": 1662.49,
+        "text": " Because you must make sure"
+      },
+      {
+        "start": 1662.49,
+        "end": 1665.33,
+        "text": " that there's sufficient liquidity, you know, when,"
+      },
+      {
+        "start": 1665.33,
+        "end": 1668.6100000000001,
+        "text": " like the big promise here is that it is just as liquid"
+      },
+      {
+        "start": 1668.6100000000001,
+        "end": 1670.53,
+        "text": " as Rap Soul, so it's like fractional reserve thing."
+      },
+      {
+        "start": 1670.53,
+        "end": 1674.01,
+        "text": " So we must make sure that the reserve is healthy always."
+      },
+      {
+        "start": 1674.01,
+        "end": 1677.41,
+        "text": " But because Sanctum has spent so long building up"
+      },
+      {
+        "start": 1677.41,
+        "end": 1681.57,
+        "text": " this unified liquidity layer of soul liquidity,"
+      },
+      {
+        "start": 1681.57,
+        "end": 1683.45,
+        "text": " we're pretty confident that we are able"
+      },
+      {
+        "start": 1683.45,
+        "end": 1684.85,
+        "text": " to provide this liquidity."
+      },
+      {
+        "start": 1684.85,
+        "end": 1687.85,
+        "text": " And so the promise to institutions to anyone"
+      },
+      {
+        "start": 1687.85,
+        "end": 1689.69,
+        "text": " that's holding soul right on their balance sheet"
+      },
+      {
+        "start": 1689.69,
+        "end": 1691.45,
+        "text": " and not stating it is that, hey,"
+      },
+      {
+        "start": 1691.45,
+        "end": 1695.09,
+        "text": " you can get all of the benefits of that."
+      }
+    ]
+  },
+  {
+    "start": 1945,
+    "end": 1995,
+    "segments": [
+      {
+        "start": 1945.0,
+        "end": 1948.76,
+        "text": " And for that, given that we are a podcast who likes to talk about ownership points,"
+      },
+      {
+        "start": 1948.76,
+        "end": 1953.88,
+        "text": " I think it's timely and it fits to talk a little bit about Sanctum token."
+      },
+      {
+        "start": 1954.84,
+        "end": 1961.32,
+        "text": " Yeah, absolutely. So the rename is kind of one of a couple of things that we are doing"
+      },
+      {
+        "start": 1962.52,
+        "end": 1968.6,
+        "text": " in general, right, to sort of clean up the token. And we are on a ownership podcast,"
+      },
+      {
+        "start": 1968.6,
+        "end": 1973.08,
+        "text": " so everyone knows about ownership coins. Sanctum actually is a big fan of Utah Key,"
+      },
+      {
+        "start": 1973.08,
+        "end": 1978.08,
+        "text": " and I am very good personal friends with Colin and Prophet."
+      },
+      {
+        "start": 1978.68,
+        "end": 1982.84,
+        "text": " And so we were sort of one of the first organizations"
+      },
+      {
+        "start": 1982.84,
+        "end": 1985.44,
+        "text": " to adopt Futaki wholesale."
+      },
+      {
+        "start": 1985.44,
+        "end": 1987.96,
+        "text": " We kind of missed the boat on the ownership coins"
+      },
+      {
+        "start": 1987.96,
+        "end": 1990.68,
+        "text": " because we predate or meta-doubt."
+      },
+      {
+        "start": 1991.64,
+        "end": 1994.4,
+        "text": " But we've always taken the tokens off very,"
+      },
+      {
+        "start": 1994.4,
+        "end": 1997.4,
+        "text": " we've always taken the tokens off very,"
+      }
+    ]
+  },
+  {
+    "start": 2175,
+    "end": 2375,
+    "segments": [
+      {
+        "start": 2175.0,
+        "end": 2178.0,
+        "text": " was that decision-like looking back."
+      },
+      {
+        "start": 2178.0,
+        "end": 2181.72,
+        "text": " Do you think that it was the right decision,"
+      },
+      {
+        "start": 2181.72,
+        "end": 2183.0,
+        "text": " maybe just directionally?"
+      },
+      {
+        "start": 2183.0,
+        "end": 2185.92,
+        "text": " Because I think directionally it was very much,"
+      },
+      {
+        "start": 2185.92,
+        "end": 2188.96,
+        "text": " even in hindsight, the right decision,"
+      },
+      {
+        "start": 2188.96,
+        "end": 2190.84,
+        "text": " even though as you said, back then,"
+      },
+      {
+        "start": 2190.84,
+        "end": 2193.44,
+        "text": " metadata wasn't really what it is today."
+      },
+      {
+        "start": 2193.44,
+        "end": 2195.76,
+        "text": " There was no ownership coins all they had"
+      },
+      {
+        "start": 2195.76,
+        "end": 2198.64,
+        "text": " was Futuki at the service."
+      },
+      {
+        "start": 2198.64,
+        "end": 2201.32,
+        "text": " So I really just wanna get your thoughts"
+      },
+      {
+        "start": 2201.32,
+        "end": 2203.2,
+        "text": " and on decision markets today"
+      },
+      {
+        "start": 2203.2,
+        "end": 2208.28,
+        "text": " or how your pin may have changed ever since you guys adopted"
+      },
+      {
+        "start": 2208.28,
+        "end": 2211.0,
+        "text": " free Turkey and decision markets."
+      },
+      {
+        "start": 2211.0,
+        "end": 2217.0,
+        "text": " Yeah, so we, good people and good are hard to find."
+      },
+      {
+        "start": 2217.0,
+        "end": 2221.2,
+        "text": " Good, earnest people who are long-term aligned"
+      },
+      {
+        "start": 2221.2,
+        "end": 2222.96,
+        "text": " and really trying to do good work."
+      },
+      {
+        "start": 2222.96,
+        "end": 2224.76,
+        "text": " These are folks that are hard to find."
+      },
+      {
+        "start": 2224.76,
+        "end": 2227.6,
+        "text": " And when I see people like this, when I find people like this,"
+      },
+      {
+        "start": 2227.6,
+        "end": 2230.2,
+        "text": " I really try very hard to work with them"
+      },
+      {
+        "start": 2230.2,
+        "end": 2232.24,
+        "text": " to hold on tight to them and then we don't let go."
+      },
+      {
+        "start": 2232.24,
+        "end": 2237.24,
+        "text": " And so the metal folks take that box."
+      },
+      {
+        "start": 2237.28,
+        "end": 2239.78,
+        "text": " And so I really wanted to work with them."
+      },
+      {
+        "start": 2239.78,
+        "end": 2242.44,
+        "text": " Even though we were personally like,"
+      },
+      {
+        "start": 2243.94,
+        "end": 2247.24,
+        "text": " do we really need sort of Yutaki or is it too complicated,"
+      },
+      {
+        "start": 2247.24,
+        "end": 2250.88,
+        "text": " et cetera, but we decided on the basis of"
+      },
+      {
+        "start": 2250.88,
+        "end": 2252.6,
+        "text": " these are good people and we want to work with them,"
+      },
+      {
+        "start": 2252.6,
+        "end": 2257.08,
+        "text": " we decided to do the effort and to do it."
+      },
+      {
+        "start": 2257.08,
+        "end": 2268.56,
+        "text": " Now, to be frank, so if you don't get helped, potentially, I think there's like a signaling,"
+      },
+      {
+        "start": 2268.56,
+        "end": 2275.0,
+        "text": " there's some sort of signaling thing there. But I think Fugagi is really actually better"
+      },
+      {
+        "start": 2275.0,
+        "end": 2281.52,
+        "text": " for preventing bad behavior than it is for allowing for better decisions to be made."
+      },
+      {
+        "start": 2281.52,
+        "end": 2287.04,
+        "text": " And so one of the top promises of Fugagi is like, oh, yeah, markets will decide."
+      },
+      {
+        "start": 2287.04,
+        "end": 2292.04,
+        "text": " And to be right, I'm not sure if I believe that fully, right?"
+      },
+      {
+        "start": 2293.92,
+        "end": 2298.96,
+        "text": " It's just that there's a lot of context"
+      },
+      {
+        "start": 2298.96,
+        "end": 2301.4,
+        "text": " in the decisions that we made, right?"
+      },
+      {
+        "start": 2301.4,
+        "end": 2304.16,
+        "text": " That folks in the market are not privy to."
+      },
+      {
+        "start": 2304.16,
+        "end": 2307.08,
+        "text": " And I know this is like, and it's not a new argument,"
+      },
+      {
+        "start": 2307.08,
+        "end": 2309.28,
+        "text": " but I really think that's the case."
+      },
+      {
+        "start": 2309.28,
+        "end": 2312.0,
+        "text": " And maybe it's still early days, right?"
+      },
+      {
+        "start": 2312.0,
+        "end": 2314.04,
+        "text": " But I think that your markets can be wrong."
+      },
+      {
+        "start": 2314.04,
+        "end": 2320.6,
+        "text": " But I think where, so if Utah is found it's real PMF is that it really prevents bad behavior,"
+      },
+      {
+        "start": 2320.6,
+        "end": 2323.64,
+        "text": " which is that you raise a bundle of money and then you take the money and put it in your"
+      },
+      {
+        "start": 2323.64,
+        "end": 2324.64,
+        "text": " pockets."
+      },
+      {
+        "start": 2324.64,
+        "end": 2330.72,
+        "text": " Right now with these guardrails, with the treasury and governed by Futaki and with these allowances"
+      },
+      {
+        "start": 2330.72,
+        "end": 2337.38,
+        "text": " and all this stuff, it really keeps people honest and on the train and narrow."
+      },
+      {
+        "start": 2337.38,
+        "end": 2341.7,
+        "text": " And I think that is like the key sort of PMF of Utah Key."
+      },
+      {
+        "start": 2341.7,
+        "end": 2345.3,
+        "text": " But frankly, for protocol like Sanctum,"
+      },
+      {
+        "start": 2345.3,
+        "end": 2349.42,
+        "text": " where we are generally good actors, I would say."
+      },
+      {
+        "start": 2349.42,
+        "end": 2353.78,
+        "text": " And I think most people would agree as well."
+      },
+      {
+        "start": 2353.78,
+        "end": 2356.22,
+        "text": " We haven't embezzled the funds or we haven't done anything"
+      },
+      {
+        "start": 2356.22,
+        "end": 2357.58,
+        "text": " crazy with it."
+      },
+      {
+        "start": 2357.58,
+        "end": 2364.18,
+        "text": " Then I feel like the people were already kind of recognizing"
+      },
+      {
+        "start": 2364.18,
+        "end": 2366.42,
+        "text": " that the group behavior from our team."
+      },
+      {
+        "start": 2366.42,
+        "end": 2372.58,
+        "text": " And so, you know, if you like, it didn't really help so much in their respect, like personally."
+      },
+      {
+        "start": 2372.58,
+        "end": 2374.9,
+        "text": " So that is my honest opinion about."
+      }
+    ]
+  },
+  {
+    "start": 2440,
+    "end": 2515,
+    "segments": [
+      {
+        "start": 2440.0,
+        "end": 2443.08,
+        "text": " sort of think about a lot, right?"
+      },
+      {
+        "start": 2444.16,
+        "end": 2449.16,
+        "text": " So the main risk really for the future,"
+      },
+      {
+        "start": 2450.12,
+        "end": 2452.28,
+        "text": " sort of like non-futaki aligned tokens, as you said,"
+      },
+      {
+        "start": 2452.28,
+        "end": 2454.94,
+        "text": " it's really sort of like the IP, where does the IP sit?"
+      },
+      {
+        "start": 2454.94,
+        "end": 2458.68,
+        "text": " Is there like an equity token sort of split and so on?"
+      },
+      {
+        "start": 2458.68,
+        "end": 2461.7,
+        "text": " And that these are all sort of like really,"
+      },
+      {
+        "start": 2461.7,
+        "end": 2464.08,
+        "text": " yeah, these are really serious questions"
+      },
+      {
+        "start": 2464.08,
+        "end": 2466.58,
+        "text": " that any sort of like investor needs to underwrite, right?"
+      },
+      {
+        "start": 2466.58,
+        "end": 2471.58,
+        "text": " when it comes to investing in a token for the long term."
+      },
+      {
+        "start": 2474.21,
+        "end": 2479.34,
+        "text": " So, let's talk about equity first."
+      },
+      {
+        "start": 2479.34,
+        "end": 2481.5,
+        "text": " Sanctum has never issued any equity"
+      },
+      {
+        "start": 2481.5,
+        "end": 2485.98,
+        "text": " when we sold two investors way back in 2021."
+      },
+      {
+        "start": 2487.18,
+        "end": 2488.56,
+        "text": " There was no sort of safe."
+      },
+      {
+        "start": 2488.56,
+        "end": 2490.34,
+        "text": " And usually it's something called a safe,"
+      },
+      {
+        "start": 2490.34,
+        "end": 2492.58,
+        "text": " a sale of future equity plus a token more in, right?"
+      },
+      {
+        "start": 2492.58,
+        "end": 2493.42,
+        "text": " We just sold tokens."
+      },
+      {
+        "start": 2493.42,
+        "end": 2494.26,
+        "text": " So everyone is aligned"
+      },
+      {
+        "start": 2494.26,
+        "end": 2497.42,
+        "text": " and the founders own tokens, they don't own equity, right?"
+      },
+      {
+        "start": 2497.42,
+        "end": 2502.34,
+        "text": " you know, the, so the tokens lifted, the ownerless foundation, right?"
+      },
+      {
+        "start": 2502.34,
+        "end": 2505.26,
+        "text": " And so there is kind of no equity, like token split."
+      },
+      {
+        "start": 2505.26,
+        "end": 2510.58,
+        "text": " We are not, we are not sort of siphoning, uh, you know, the, the funds off or, or, you"
+      },
+      {
+        "start": 2510.58,
+        "end": 2515.02,
+        "text": " know, to, to itself equity investors, uh, like with the case, so all, uh,"
+      }
+    ]
+  }
+]

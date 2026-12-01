@@ -1,3 +1,7 @@
+# HiveBits and Syndicate caption review: December 1, 2026
+
+Read all1,564 available caption segments in Reports17/18 in context;39 targeted corrections, unchanged numbers/timestamps and76 other transcripts. Not manual audio listening or factual verification. Source inventory refreshed:60 visible channel videos, no streams tab,19 RSS episodes; no additional eligible recording recovered. Jurassic corrections verified live following PR122. Evidence: maintenance/ownership-funded-caption-review-2026-12-01/. New corrections await review and merge.
+
 # Jurassic and Mori targeted audio follow-up: December 1, 2026
 
 Three Jurassic caption corrections: one200,000-to300,000 contribution correction supported by two machine rechecks and publisher overview, plus two surname spellings. Five audio crops and an overlapping numerical crosscheck are preserved as evidence, not manual-listening verification. Other figures and uncertain Mori wording remain unchanged. Latest corrections and Inner Table links verified live after PR121. Evidence: maintenance/ownership-jurassic-mori-audio-2026-12-01/. New corrections await review and merge.

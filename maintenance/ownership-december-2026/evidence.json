@@ -1,0 +1,266 @@
+{
+  "checkedAt": "2026-12-01",
+  "feedUrl": "https://anchor.fm/s/10e854134/podcast/rss",
+  "feedSha256": "0ce231cd8065af6aff71176a9d6935a831581b135cb76c10466812a63800a83d",
+  "reviewBoundary": "Official audio recovery and local ASR with structural checks, not full manual listening or factual verification.",
+  "recordings": [
+    {
+      "title": "Ownership Podcast S2 E06: FP (Sanctum)",
+      "expectedBytes": 68402205,
+      "publication": "Wed, 18 Nov 2026 17:41:39 GMT",
+      "url": "https://anchor.fm/s/10e854134/podcast/play/129704137/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-18%2F0b290239-4067-590d-a4b9-556e8c0969df.mp3",
+      "id": "ownership-s2-e06-sanctum",
+      "feedDuration": "00:47:30",
+      "sourceUrl": "https://solana.com/podcasts/ownership/episodes/ownership-podcast-s2-e06-fp-sanctum-e3skoo9",
+      "audioSha256": "0350dc9b77e0548ac13d963b50b7e56aa3c42e8fd8232e1fee13846b6af921e5",
+      "decodedDurationSeconds": 2850.0898125,
+      "researchTranscriptSha256": "d4cde32eff8996c5953b982fbb205b2fb91a67a5fc66f06788bb05f5f2e918c1",
+      "publishedSegmentsSha256": "912e85830ddc946b07c40db5e56d64d676928784715857b2257d62892f15d815",
+      "segmentCount": 104,
+      "corrections": [
+        {
+          "index": 72,
+          "start": 1961.68,
+          "original": "in general, right, to sort of clean up the token. And we are on our ownership podcast, so everyone knows about ownership coins. Sanctum actually is a big fan of Utah Key, and I am very good personal friends with Colin and Prophet. And so we were sort of one of the first organizations to adopt Utah Key wholesale. We kind of missed the boat on the ownership coins, because we predate some meta-doubt.",
+          "replacement": "in general, right, to sort of clean up the token. And we are on our ownership podcast, so everyone knows about ownership coins. Sanctum actually is a big fan of futarchy, and I am very good personal friends with Colin and Prophet. And so we were sort of one of the first organizations to adopt futarchy wholesale. We kind of missed the boat on the ownership coins, because we predate some MetaDAO.",
+          "method": "Contextual spelling normalization only, not audio confirmation."
+        },
+        {
+          "index": 79,
+          "start": 2157.58,
+          "original": "you guys were I think I wouldn't say the first protocol to adopt street hockey but from what I remember you guys were the first like big company to actually take future key seriously. So what first of all what was that decision like looking back? Do you think that it was the right decision maybe just directionally because I think directionally it was very much even in hindsight the",
+          "replacement": "you guys were I think I wouldn't say the first protocol to adopt futarchy but from what I remember you guys were the first like big company to actually take futarchy seriously. So what first of all what was that decision like looking back? Do you think that it was the right decision maybe just directionally because I think directionally it was very much even in hindsight the",
+          "method": "Contextual spelling normalization only, not audio confirmation."
+        },
+        {
+          "index": 80,
+          "start": 2187.58,
+          "original": "the right decision even though as you said back then meta-dell wasn't really what it is today there was no ownership coins all they had was Futaki as a service so I really just want to get your thoughts on on decision markets today or how European may have changed ever since ever since you guys adopted Futaki and decision markets yeah so we we good people and crypto have to find right good",
+          "replacement": "the right decision even though as you said back then MetaDAO wasn't really what it is today there was no ownership coins all they had was futarchy as a service so I really just want to get your thoughts on on decision markets today or how European may have changed ever since ever since you guys adopted futarchy and decision markets yeah so we we good people and crypto have to find right good",
+          "method": "Contextual spelling normalization only, not audio confirmation."
+        },
+        {
+          "index": 81,
+          "start": 2217.46,
+          "original": "owners people who are long-term aligned and really trying to do good work. These are folks that are hard to find. And when I see people like this, when I find people like this, I really try very hard to work with them, to hold on tight to them and then we don't let go. And so the meta-low folks, you know, tick that box. And so I really wanted to work with them. Even though, you know, we were personally like, eh, you know, like...",
+          "replacement": "owners people who are long-term aligned and really trying to do good work. These are folks that are hard to find. And when I see people like this, when I find people like this, I really try very hard to work with them, to hold on tight to them and then we don't let go. And so the MetaDAO folks, you know, tick that box. And so I really wanted to work with them. Even though, you know, we were personally like, eh, you know, like...",
+          "method": "Contextual spelling normalization only, not audio confirmation."
+        },
+        {
+          "index": 99,
+          "start": 2700,
+          "original": "and buy and hold good assets for the long term. Yeah, let's build it ourselves. This is something that I'm really excited about because I feel that the space, if it's going to survive, it's going to change. And people who are excited about ownership podcast, about what metadata is doing, all this stuff, these are exactly the kind of people that we need more of in crypto, people who are excited to build businesses with these frameworks that...",
+          "replacement": "and buy and hold good assets for the long term. Yeah, let's build it ourselves. This is something that I'm really excited about because I feel that the space, if it's going to survive, it's going to change. And people who are excited about ownership podcast, about what MetaDAO is doing, all this stuff, these are exactly the kind of people that we need more of in crypto, people who are excited to build businesses with these frameworks that...",
+          "method": "Contextual spelling normalization only, not audio confirmation."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "title": "Ownership Podcast S2 E05: Pavan (Mori Finance)",
+      "expectedBytes": 87526345,
+      "publication": "Thu, 12 Nov 2026 12:40:53 GMT",
+      "url": "https://anchor.fm/s/10e854134/podcast/play/129318468/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-12%2F133a99d6-79fe-44aa-e7e2-b7504d4119c8.mp3",
+      "id": "ownership-s2-e05-mori-finance",
+      "feedDuration": "01:00:46",
+      "sourceUrl": "https://solana.com/podcasts/ownership/episodes/ownership-podcast-s2-e05-pavan-mori-finance-e3s9044",
+      "audioSha256": "a94289c88dfe012b802283d0a9638779cfe6de580a2fee017c0b279d8090d09b",
+      "decodedDurationSeconds": 3646.929,
+      "researchTranscriptSha256": "703e693c6ba1927e43341d40971e46a502e057506e67234bb9064ac901e57294",
+      "publishedSegmentsSha256": "e3d18b4835e9046c2b8ac983469d14d853f3753c7d0b39173930ce35af8dd7f4",
+      "segmentCount": 127,
+      "corrections": [
+        {
+          "index": 91,
+          "start": 2609.31,
+          "original": "We could do tau if you've got a lot of tau, sure, whatever you want. So that's where we differ, right? And the competition's out there, but I hope they grow. Let's take a bit of a detour with a couple questions more or so about your race structure. Most importantly, I just want to know why you chose to raise a meta down. I always ask,",
+          "replacement": "We could do tau if you've got a lot of tau, sure, whatever you want. So that's where we differ, right? And the competition's out there, but I hope they grow. Let's take a bit of a detour with a couple questions more or so about your race structure. Most importantly, I just want to know why you chose to raise at MetaDAO. I always ask,",
+          "method": "Contextual spelling normalization only, not audio confirmation."
+        },
+        {
+          "index": 92,
+          "start": 2642.99,
+          "original": "almost every guest because it's always a different story and I think it's always interesting to know of how you came across metadata and and what made you want to raise with metadata. Yeah, so, you know, I was showing people how to launch tokens in like 2016, 2017, but I never launched a token live on Mainnet. I always thought like, oh, but I don't have a way of like",
+          "replacement": "almost every guest because it's always a different story and I think it's always interesting to know of how you came across MetaDAO and and what made you want to raise with MetaDAO. Yeah, so, you know, I was showing people how to launch tokens in like 2016, 2017, but I never launched a token live on Mainnet. I always thought like, oh, but I don't have a way of like",
+          "method": "Contextual spelling normalization only, not audio confirmation."
+        },
+        {
+          "index": 99,
+          "start": 2850.64,
+          "original": "And so, there's a lot of integrity with metadata. One, there's a lot of liquidity on day one, right? So, for the token, like, for our token, 50% gets unlocked, like on day one, right? Which is awesome. So it's high, it's a low FDV, high float. And I think that's...",
+          "replacement": "And so, there's a lot of integrity with MetaDAO. One, there's a lot of liquidity on day one, right? So, for the token, like, for our token, 50% gets unlocked, like on day one, right? Which is awesome. So it's high, it's a low FDV, high float. And I think that's...",
+          "method": "Contextual spelling normalization only, not audio confirmation."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "title": "Ownership Podcast S2 E04: Marc Ryan (Spout Finance)",
+      "expectedBytes": 45889308,
+      "publication": "Mon, 02 Nov 2026 15:31:25 GMT",
+      "url": "https://anchor.fm/s/10e854134/podcast/play/128624642/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-2%2F435675564-44100-2-bc97f63fff279.m4a",
+      "id": "ownership-s2-e04-spout-finance",
+      "feedDuration": "00:47:17",
+      "sourceUrl": "https://solana.com/ar/podcasts/ownership/episodes/ownership-podcast-s2-e04-marc-ryan-spout-finance-e3rjqi2",
+      "audioSha256": "9b83115cf3154f6bdfbfc8b59a6c3967849d9bc83df4b1741602cf42e0af8ed3",
+      "decodedDurationSeconds": 2837.394,
+      "researchTranscriptSha256": "6af0a4ad46ee23df75803909c3b5b8935092d1bd33019077652e1bc42647179a",
+      "publishedSegmentsSha256": "19f50286d36f812083441efc090289284f1793e94a1244160707fef4f72d43d4",
+      "segmentCount": 103,
+      "corrections": [
+        {
+          "index": 28,
+          "start": 780.51,
+          "original": "perhaps issues with that model against, you know, tokenized equities and stuff. So, you know, one of the, what's the word, one of the improvements of the meta-doubt system over the current ways that regular companies raise money is liquidity. And I think tokenized stocks really could actually",
+          "replacement": "perhaps issues with that model against, you know, tokenized equities and stuff. So, you know, one of the, what's the word, one of the improvements of the MetaDAO system over the current ways that regular companies raise money is liquidity. And I think tokenized stocks really could actually",
+          "method": "Contextual spelling normalization only, not audio confirmation."
+        },
+        {
+          "index": 31,
+          "start": 868.99,
+          "original": "But that being said, it still can make sense for certain consumer apps, but like for the infrog providers, it's I think an awesome model. I also think, especially as a holder, it makes a lot of sense. Like I think it's an insane value prop for any holder. If you're bullish on a company, like I'm 100% buying a metadata company, like over a typical token, because most of these tokens, the ones that are launching now and have launched historically, like",
+          "replacement": "But that being said, it still can make sense for certain consumer apps, but like for the infrog providers, it's I think an awesome model. I also think, especially as a holder, it makes a lot of sense. Like I think it's an insane value prop for any holder. If you're bullish on a company, like I'm 100% buying a MetaDAO company, like over a typical token, because most of these tokens, the ones that are launching now and have launched historically, like",
+          "method": "Contextual spelling normalization only, not audio confirmation."
+        },
+        {
+          "index": 35,
+          "start": 957.36,
+          "original": "Model a little bit more appealing to the founders and I think Profiting the metadata team has been I've been pretty receptive to feedback there I think it's continuing to get better, but I think it's definitely like super enticing as a holder Yeah, and you did just recently Announ say two million dollar funding route which by the way congratulations to that. Thank you. That's that's that's it was great to see and You know, I am curious if you've ever considered raising through meta down and",
+          "replacement": "Model a little bit more appealing to the founders and I think Profiting the MetaDAO team has been I've been pretty receptive to feedback there I think it's continuing to get better, but I think it's definitely like super enticing as a holder Yeah, and you did just recently Announ say two million dollar funding route which by the way congratulations to that. Thank you. That's that's that's it was great to see and You know, I am curious if you've ever considered raising through MetaDAO and",
+          "method": "Contextual spelling normalization only, not audio confirmation."
+        },
+        {
+          "index": 73,
+          "start": 2007.82,
+          "original": "within the next five to 10 years, all of the stock markets will be tokenized or all of the, yeah, the entire equity, public equity market will be tokenized in some way. I think the bigger thing is will they continue to be in token wrapper form or will more and more of the pie start to go towards the native issuance, which I think it will. And I think you'll have more models like meta-doubt pop-up or like a seedplex or any of these other players that are kind of",
+          "replacement": "within the next five to 10 years, all of the stock markets will be tokenized or all of the, yeah, the entire equity, public equity market will be tokenized in some way. I think the bigger thing is will they continue to be in token wrapper form or will more and more of the pie start to go towards the native issuance, which I think it will. And I think you'll have more models like MetaDAO pop-up or like a seedplex or any of these other players that are kind of",
+          "method": "Contextual spelling normalization only, not audio confirmation."
+        },
+        {
+          "index": 80,
+          "start": 2178.96,
+          "original": "using FUTARKE anymore. But yeah, this extra layer on it. And I think it will have similar unique mechanisms that people will offer to these different private shares and kind of like, not meta-doubt copies, but derivatives of meta-doubt and competitors. But even outside of that, you'll have, I think, more and more people who are just looking for easier ways to raise capital or maybe more unique",
+          "replacement": "using futarchy anymore. But yeah, this extra layer on it. And I think it will have similar unique mechanisms that people will offer to these different private shares and kind of like, not MetaDAO copies, but derivatives of MetaDAO and competitors. But even outside of that, you'll have, I think, more and more people who are just looking for easier ways to raise capital or maybe more unique",
+          "method": "Contextual spelling normalization only, not audio confirmation."
+        },
+        {
+          "index": 100,
+          "start": 2763.39,
+          "original": "I believe in that. And, well, I don't know what you learned from me, but I definitely learned from you. Yeah, so that was a great conversation. It's, it's, this is the first conversation that we had on ownership, which was not meta-doubt related. And I'm hoping to do more because I believe there's a lot of good to be done for this whole ecosystem of ownership.",
+          "replacement": "I believe in that. And, well, I don't know what you learned from me, but I definitely learned from you. Yeah, so that was a great conversation. It's, it's, this is the first conversation that we had on ownership, which was not MetaDAO related. And I'm hoping to do more because I believe there's a lot of good to be done for this whole ecosystem of ownership.",
+          "method": "Contextual spelling normalization only, not audio confirmation."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "title": "Ownership Podcast S2 E03: Lili (over.computer)",
+      "expectedBytes": 36875951,
+      "publication": "Mon, 26 Oct 2026 23:34:03 GMT",
+      "url": "https://anchor.fm/s/10e854134/podcast/play/128144152/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-26%2F435068009-44100-2-aa019337acc35.m4a",
+      "id": "ownership-s2-e03-over-computer",
+      "feedDuration": "00:38:00",
+      "sourceUrl": "https://solana.com/nl/podcasts/ownership/episodes/ownership-podcast-s2-e03-lili-over-computer-e3r55ao",
+      "audioSha256": "129d43ab8f31a11bafca83b362f5ea2faa62373483cc3d60825827bb6d8a2c64",
+      "decodedDurationSeconds": 2280.071875,
+      "researchTranscriptSha256": "e28f04429a9ec73e3648247fa15dfb321eec831d65eaffaffb513f316ddb42bd",
+      "publishedSegmentsSha256": "7262992c3de75c1183854962dcf972b1ca2f235319123e6076dc42cb89f6ce9e",
+      "segmentCount": 92,
+      "corrections": [
+        {
+          "index": 0,
+          "start": 1.36,
+          "original": "David here with another ownership podcast episode and Today we are covering the next metadata raise called over.computer Over.computer is quite an interesting protocol or project or company That's gonna be coming to metadata. So I'm very excited to talk with the co-founder here Lily About what she's building or what they're building and You know they're upcoming race. So",
+          "replacement": "David here with another ownership podcast episode and Today we are covering the next MetaDAO raise called over.computer Over.computer is quite an interesting protocol or project or company That's gonna be coming to MetaDAO. So I'm very excited to talk with the co-founder here Lili About what she's building or what they're building and You know they're upcoming race. So",
+          "method": "Contextual spelling normalization only, not audio confirmation."
+        },
+        {
+          "index": 65,
+          "start": 1592.05,
+          "original": "What was your first reaction when you saw him at an hour? I'm kind of just wondering what made you launch or want to launch a meta-dow? How did you discover meta-dow? Did you have a hard-to-heart conversation with profit or want to be colon or missed or something like that?",
+          "replacement": "What was your first reaction when you saw him at an hour? I'm kind of just wondering what made you launch or want to launch a MetaDAO? How did you discover MetaDAO? Did you have a hard-to-heart conversation with profit or want to be colon or missed or something like that?",
+          "method": "Contextual spelling normalization only, not audio confirmation."
+        },
+        {
+          "index": 68,
+          "start": 1659.23,
+          "original": "make sure that the business is running, we have the users that would be excited about the product, the treasury is real, the governance runs through Futarkey, which is how I would say it's more like the decision is priced rather than just",
+          "replacement": "make sure that the business is running, we have the users that would be excited about the product, the treasury is real, the governance runs through futarchy, which is how I would say it's more like the decision is priced rather than just",
+          "method": "Contextual spelling normalization only, not audio confirmation."
+        },
+        {
+          "index": 71,
+          "start": 1738.86,
+          "original": "But I think as time goes on and now meta-doubt system I think has gone a lot better since last year or even you know Even more years in that I think so yeah, I think it's gotten a lot better, but I'm wondering what your first thought was Yeah, I think like most of the data founders right we",
+          "replacement": "But I think as time goes on and now MetaDAO system I think has gone a lot better since last year or even you know Even more years in that I think so yeah, I think it's gotten a lot better, but I'm wondering what your first thought was Yeah, I think like most of the data founders right we",
+          "method": "Contextual spelling normalization only, not audio confirmation."
+        }
+      ],
+      "issues": []
+    }
+  ],
+  "remaining": [],
+  "publisherCaptions": [
+    {
+      "resourceId": "ownership-report-19-recording",
+      "sourceUrl": "https://www.youtube.com/watch?v=6pxQVdHyxFw",
+      "publicationDate": "2026-10-22",
+      "captionSourceSha256": "25b790e47b0f03abe149159de1f935bc96da86562c3c3f31501a1c80d771253a",
+      "publishedSegmentsSha256": "1009bbae66ff340981bd84d3b4967f53ace12efd2ad5e1e5d91df6a115179b7f",
+      "durationSeconds": 1367,
+      "segmentCount": 742,
+      "issues": [],
+      "reviewBoundary": "Publisher overview and chapter guide reviewed. The complete available public English automatic-caption export was recovered, but captions have not been fully read or manually checked against the audio. Recognition errors, uncertain names and numbers, missed speech and timing errors may remain. No independent validation of the speakers’ business, legal or financial claims."
+    },
+    {
+      "resourceId": "ownership-report-20-recording",
+      "sourceUrl": "https://www.youtube.com/watch?v=CvKEge0Bkmc",
+      "publicationDate": "2026-10-28",
+      "captionSourceSha256": "256c01f6e77e0ab7369aa766aa5e0810826fe15100caa737009bf78628d61412",
+      "publishedSegmentsSha256": "ab09b5332aa767748479373a6c36c738807e5139cba6611c591743d17f694952",
+      "durationSeconds": 1194,
+      "segmentCount": 550,
+      "issues": [],
+      "reviewBoundary": "Publisher overview and chapter guide reviewed. The complete available public English automatic-caption export was recovered, but captions have not been fully read or manually checked against the audio. Recognition errors, uncertain names and numbers, missed speech and timing errors may remain. No independent validation of the speakers’ business, legal or financial claims."
+    },
+    {
+      "resourceId": "ownership-report-21-recording",
+      "sourceUrl": "https://www.youtube.com/watch?v=hPhngpmfL5o",
+      "publicationDate": "2026-11-05",
+      "captionSourceSha256": "c86c83e2e7a1635476e4070015b2a168f80232d4842d0bc439076958c2fd09b5",
+      "publishedSegmentsSha256": "11bc54e9fb23c371a335fc834008035b88a1447f5227975b8885a1a077bef820",
+      "durationSeconds": 2049,
+      "segmentCount": 851,
+      "issues": [],
+      "reviewBoundary": "Publisher overview and chapter guide reviewed. The complete available public English automatic-caption export was recovered, but captions have not been fully read or manually checked against the audio. Recognition errors, uncertain names and numbers, missed speech and timing errors may remain. No independent validation of the speakers’ business, legal or financial claims."
+    },
+    {
+      "resourceId": "ownership-report-22-recording",
+      "sourceUrl": "https://www.youtube.com/watch?v=FAV0QX_PBAo",
+      "publicationDate": "2026-11-09",
+      "captionSourceSha256": "c7ccc3fd6362fa5be592a7696e9e3a94739e2b853ff8176f1ee7328adcbe3522",
+      "publishedSegmentsSha256": "a53d8bda6cd9f717edbf7c6a65550876297ea2fd8104f3609ee7efbf5119165a",
+      "durationSeconds": 1690,
+      "segmentCount": 784,
+      "issues": [],
+      "reviewBoundary": "Publisher overview and chapter guide reviewed. The complete available public English automatic-caption export was recovered, but captions have not been fully read or manually checked against the audio. Recognition errors, uncertain names and numbers, missed speech and timing errors may remain. No independent validation of the speakers’ business, legal or financial claims."
+    },
+    {
+      "resourceId": "ownership-s2-e02-inner-table",
+      "sourceUrl": "https://www.youtube.com/watch?v=x1eNuEK63Wk",
+      "publicationDate": "2026-10-19",
+      "captionSourceSha256": "30e7671db4f4d2e9498e0e48d9c53b59d69bc07681a98d219096d2d295442aac",
+      "publishedSegmentsSha256": "0d482d0e50fd2f8673646dc3e673be85ae6a601625db9f8f03f4860992a047b0",
+      "durationSeconds": 1908,
+      "segmentCount": 1012,
+      "issues": [],
+      "reviewBoundary": "Publisher overview and chapter guide reviewed. The complete available public English automatic-caption export was recovered, but captions have not been fully read or manually checked against the audio. Recognition errors, uncertain names and numbers, missed speech and timing errors may remain. No independent validation of the speakers’ business, legal or financial claims."
+    }
+  ],
+  "channelInventory": {
+    "sourceUrl": "https://www.youtube.com/channel/UCfzkfM7qBSWpNnY7H7meEeQ/videos",
+    "sha256": "6aed9a72a98ec0528b0e63a5dd360c6891a811e20f0c8a4c83e4772b28852d8e",
+    "limit": 60,
+    "unpublishedLead": "Report #23 Koturo found; funding/retention eligibility and source review pending."
+  }
+}

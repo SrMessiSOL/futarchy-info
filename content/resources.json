@@ -20946,5 +20946,106 @@
     "evidenceNote": "Full original article read December 1, 2026; publication November 9 at 21:25 UTC. Documents the subsequent removal rather than treating the earlier raise announcement as a completed financing.",
     "addedAt": "2026-12-01",
     "checkedAt": "2026-12-01"
+  },
+  {
+    "id": "ownership-report-19-recording",
+    "title": "Ownership Report #19: Inside Inner Table’s Bet on India’s Offline Poker Boom",
+    "author": "OwnershipFM / 8bitpenis",
+    "date": "2026-10-22",
+    "type": "video",
+    "url": "https://www.youtube.com/watch?v=6pxQVdHyxFw",
+    "description": "The Inner Table founder discusses offline poker studios, licensing risk, planned spending and fundraising terms. This is the publisher’s shorter Report companion to the longer Kirat podcast, not another independent interview. Revenue examples and legal assertions remain attributed claims.",
+    "tags": [
+      "Ownership",
+      "MetaDAO"
+    ],
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://www.youtube.com/watch?v=6pxQVdHyxFw",
+    "addedAt": "2026-12-01",
+    "checkedAt": "2026-12-01",
+    "evidenceNote": "Publisher overview, chapter guide, channel identity, upload date and public English automatic-caption export reviewed December 1, 2026. Caption recovery is not full caption reading or manual listening. Claims and numbers not independently validated. Upload date is separate from fundraising and event dates. Companion/condensed editions are identified in the description where applicable."
+  },
+  {
+    "id": "ownership-report-20-recording",
+    "title": "Ownership Report #20: What Comes After Jurassic’s First Onchain Public Dinosaur Sale",
+    "author": "OwnershipFM / 8bitpenis",
+    "date": "2026-10-28",
+    "type": "video",
+    "url": "https://www.youtube.com/watch?v=CvKEge0Bkmc",
+    "description": "Sora discusses Jurassic’s Deaton sale, planned OTC financing, fossil gacha and an auction-house roadmap. The publisher presents a condensed follow-up to earlier conversations. Acquisition, fundraising and product statements remain guest claims rather than independently verified outcomes.",
+    "tags": [
+      "Ownership",
+      "MetaDAO",
+      "project:jurassic-finance"
+    ],
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://www.youtube.com/watch?v=CvKEge0Bkmc",
+    "addedAt": "2026-12-01",
+    "checkedAt": "2026-12-01",
+    "evidenceNote": "Publisher overview, chapter guide, channel identity, upload date and public English automatic-caption export reviewed December 1, 2026. Caption recovery is not full caption reading or manual listening. Claims and numbers not independently validated. Upload date is separate from fundraising and event dates. Companion/condensed editions are identified in the description where applicable."
+  },
+  {
+    "id": "ownership-report-21-recording",
+    "title": "Ownership Report #21: Inside 1609SAT’s Approach to SAT Prep",
+    "author": "OwnershipFM / 8bitpenis",
+    "date": "2026-11-05",
+    "type": "video",
+    "url": "https://www.youtube.com/watch?v=hPhngpmfL5o",
+    "description": "1609SAT’s founders discuss the SAT-prep product, acquisition channels, reported traction and planned use of raise proceeds. This records their pre-close pitch, not final settlement. Customer, revenue and growth figures remain attributed claims.",
+    "tags": [
+      "Ownership",
+      "MetaDAO"
+    ],
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://www.youtube.com/watch?v=hPhngpmfL5o",
+    "addedAt": "2026-12-01",
+    "checkedAt": "2026-12-01",
+    "evidenceNote": "Publisher overview, chapter guide, channel identity, upload date and public English automatic-caption export reviewed December 1, 2026. Caption recovery is not full caption reading or manual listening. Claims and numbers not independently validated. Upload date is separate from fundraising and event dates. Companion/condensed editions are identified in the description where applicable."
+  },
+  {
+    "id": "ownership-report-22-recording",
+    "title": "Ownership Report #22: Why Mori Thinks Options Can Replace Perps",
+    "author": "OwnershipFM / 8bitpenis",
+    "date": "2026-11-09",
+    "type": "video",
+    "url": "https://www.youtube.com/watch?v=FAV0QX_PBAo",
+    "description": "Pavan discusses Mori’s covered calls, centralized execution, custody, fees and fundraising terms. The publisher identifies this as a shorter companion to the later long-form podcast. Product, volume and partner statements remain attributed; discussions and plans do not establish signed integrations.",
+    "tags": [
+      "Ownership",
+      "MetaDAO"
+    ],
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://www.youtube.com/watch?v=FAV0QX_PBAo",
+    "addedAt": "2026-12-01",
+    "checkedAt": "2026-12-01",
+    "evidenceNote": "Publisher overview, chapter guide, channel identity, upload date and public English automatic-caption export reviewed December 1, 2026. Caption recovery is not full caption reading or manual listening. Claims and numbers not independently validated. Upload date is separate from fundraising and event dates. Companion/condensed editions are identified in the description where applicable."
+  },
+  {
+    "id": "ownership-s2-e02-inner-table",
+    "title": "Ownership Podcast S2 E02: Kirat (The Inner Table)",
+    "author": "OwnershipFM / 8bitpenis",
+    "date": "2026-10-19",
+    "type": "video",
+    "url": "https://www.youtube.com/watch?v=x1eNuEK63Wk",
+    "description": "Kirat discusses his background, an offline poker studio plan, creator-led distribution, fundraising and regulation. Proposed token perks and revenue scenarios remain conditional guest statements; the interview does not establish legal permission, profitability or launch.",
+    "tags": [
+      "Ownership",
+      "MetaDAO"
+    ],
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://www.youtube.com/watch?v=x1eNuEK63Wk",
+    "addedAt": "2026-12-01",
+    "checkedAt": "2026-12-01",
+    "evidenceNote": "Publisher overview, chapter guide, channel identity, upload date and public English automatic-caption export reviewed December 1, 2026. Caption recovery is not full caption reading or manual listening. Claims and numbers not independently validated. Upload date is separate from fundraising and event dates. Companion/condensed editions are identified in the description where applicable."
   }
 ]

@@ -1,0 +1,627 @@
+[
+  {
+    "start": 0,
+    "end": 104,
+    "segments": [
+      {
+        "start": 1.36,
+        "end": 22.62,
+        "text": " Welcome to another ownership podcast episode."
+      },
+      {
+        "start": 22.62,
+        "end": 27.4,
+        "text": " Today I'm joined by Pavon from Ori Finance."
+      },
+      {
+        "start": 27.4,
+        "end": 32.94,
+        "text": " Pavon is the next Meddao raise and I'm very excited about it."
+      },
+      {
+        "start": 32.94,
+        "end": 40.58,
+        "text": " It is a very interesting product and I'm very, very, very excited about it."
+      },
+      {
+        "start": 40.58,
+        "end": 48.12,
+        "text": " So yeah, before we get started, I think, Bhavan, if you could just give us a very, very short"
+      },
+      {
+        "start": 48.12,
+        "end": 56.42,
+        "text": " intro about what Mori finances, just for anybody who hasn't heard of it, just in 60 seconds,"
+      },
+      {
+        "start": 56.42,
+        "end": 59.58,
+        "text": " and then we'll get into the details a little later."
+      },
+      {
+        "start": 59.58,
+        "end": 60.58,
+        "text": " Sure."
+      },
+      {
+        "start": 60.58,
+        "end": 61.58,
+        "text": " Yeah."
+      },
+      {
+        "start": 61.58,
+        "end": 68.38,
+        "text": " So, Mori brings options to Solana, and we've been live since August."
+      },
+      {
+        "start": 68.38,
+        "end": 74.14,
+        "text": " launched at Mountain Down in Salt Lake City this year."
+      },
+      {
+        "start": 74.14,
+        "end": 78.94,
+        "text": " We have Pangu, Sol, Jito, Sol, and Coinbase Rock Bitcoin live"
+      },
+      {
+        "start": 78.94,
+        "end": 82.5,
+        "text": " right now that you can use your Solana wallet"
+      },
+      {
+        "start": 82.5,
+        "end": 85.98,
+        "text": " to make covered calls for."
+      },
+      {
+        "start": 85.98,
+        "end": 90.5,
+        "text": " And that is all live right now."
+      },
+      {
+        "start": 90.5,
+        "end": 92.78,
+        "text": " Really cool."
+      },
+      {
+        "start": 92.78,
+        "end": 98.38,
+        "text": " I don't see much options pun intended."
+      },
+      {
+        "start": 98.38,
+        "end": 101.38,
+        "text": " I don't see many options for the calls in crypto."
+      },
+      {
+        "start": 101.38,
+        "end": 103.9,
+        "text": " There's very, very few."
+      }
+    ]
+  },
+  {
+    "start": 128,
+    "end": 163,
+    "segments": [
+      {
+        "start": 128.0,
+        "end": 132.32,
+        "text": " How does, how are you, why are you relevant"
+      },
+      {
+        "start": 132.32,
+        "end": 135.32,
+        "text": " to talk about options and build this product?"
+      },
+      {
+        "start": 135.32,
+        "end": 140.32,
+        "text": " Sure, I mean, I'll talk about some non options experience,"
+      },
+      {
+        "start": 140.8,
+        "end": 142.98,
+        "text": " but I'll go to the options part."
+      },
+      {
+        "start": 144.48,
+        "end": 148.48,
+        "text": " So I, in 2015, I became CTO,"
+      },
+      {
+        "start": 148.48,
+        "end": 151.06,
+        "text": " Chief Learning Officer of this education company,"
+      },
+      {
+        "start": 152.6,
+        "end": 154.64,
+        "text": " ended up becoming the fastest growing education company"
+      },
+      {
+        "start": 154.64,
+        "end": 163.0,
+        "text": " of all time. And in 2019, we got acquired for $7.50 million. During that time."
+      }
+    ]
+  },
+  {
+    "start": 2100,
+    "end": 2195,
+    "segments": [
+      {
+        "start": 2100.0,
+        "end": 2102.0,
+        "text": " at 75K, at the end of the year."
+      },
+      {
+        "start": 2103.92,
+        "end": 2108.76,
+        "text": " So you can sell me Bitcoin at 75K."
+      },
+      {
+        "start": 2115.19,
+        "end": 2117.43,
+        "text": " Sorry, wow, I am so out of it."
+      },
+      {
+        "start": 2117.43,
+        "end": 2120.91,
+        "text": " So if you sell a cash secured put"
+      },
+      {
+        "start": 2122.27,
+        "end": 2125.51,
+        "text": " to me at 75K for Bitcoin, at the end of the year,"
+      },
+      {
+        "start": 2127.43,
+        "end": 2131.27,
+        "text": " then I have the right to sell you Bitcoin at 75K"
+      },
+      {
+        "start": 2131.27,
+        "end": 2132.47,
+        "text": " at the end of the year."
+      },
+      {
+        "start": 2133.07,
+        "end": 2140.43,
+        "text": " right? So you lock up your 75k and I have the right to sell you Bitcoin and 75k, right?"
+      },
+      {
+        "start": 2140.43,
+        "end": 2147.15,
+        "text": " So let's say Bitcoin dips to 70k at the end of the year, then I still have the right to sell you"
+      },
+      {
+        "start": 2147.15,
+        "end": 2153.63,
+        "text": " Bitcoin and 75k at the end of the year. But I had to, I have to pay you upfront for that opportunity."
+      },
+      {
+        "start": 2153.63,
+        "end": 2162.19,
+        "text": " So I'll pay you like, let's just say, I'll pay you 4k, 4k, you lock up 75k for two months, right?"
+      },
+      {
+        "start": 2163.07,
+        "end": 2166.95,
+        "text": " You get 5k for that immediately, which is which is pretty good yield"
+      },
+      {
+        "start": 2167.67,
+        "end": 2172.43,
+        "text": " And worst case you're buying Bitcoin and 75k at the end of the year"
+      },
+      {
+        "start": 2173.23,
+        "end": 2175.03,
+        "text": " and"
+      },
+      {
+        "start": 2175.03,
+        "end": 2179.19,
+        "text": " So if Bitcoin let's say Bitcoin drops down to 68,000 right?"
+      },
+      {
+        "start": 2179.75,
+        "end": 2186.25,
+        "text": " You're still buying Bitcoin from me at 75k. So that that's like that's like a put right there explained"
+      },
+      {
+        "start": 2187.23,
+        "end": 2188.67,
+        "text": " and"
+      },
+      {
+        "start": 2188.67,
+        "end": 2191.95,
+        "text": " So that's that's something we we're gonna offer pretty quickly on"
+      },
+      {
+        "start": 2193.07,
+        "end": 2195.07,
+        "text": " a bunch of coins on but."
+      }
+    ]
+  },
+  {
+    "start": 2875,
+    "end": 3010,
+    "segments": [
+      {
+        "start": 2877.19,
+        "end": 2881.59,
+        "text": " It's a low FDV, high-floped."
+      },
+      {
+        "start": 2881.59,
+        "end": 2884.93,
+        "text": " And I think that's the only way to launch a token."
+      },
+      {
+        "start": 2886.47,
+        "end": 2889.67,
+        "text": " Low FDV, very low FDV and high-flowed"
+      },
+      {
+        "start": 2889.67,
+        "end": 2892.79,
+        "text": " because liquidity is important."
+      },
+      {
+        "start": 2892.79,
+        "end": 2896.51,
+        "text": " And then two, you want the people that believe in you"
+      },
+      {
+        "start": 2896.51,
+        "end": 2898.93,
+        "text": " to be able to get in early, right?"
+      },
+      {
+        "start": 2898.93,
+        "end": 2903.93,
+        "text": " You wanna reward them because they're gonna use your products"
+      },
+      {
+        "start": 2904.75,
+        "end": 2906.91,
+        "text": " and they're gonna give you feedback."
+      },
+      {
+        "start": 2907.19,
+        "end": 2910.31,
+        "text": " And they're going to grow the company, right?"
+      },
+      {
+        "start": 2910.31,
+        "end": 2911.55,
+        "text": " They use as well."
+      },
+      {
+        "start": 2911.55,
+        "end": 2916.43,
+        "text": " And what I love about Medi-Dao is that the token holders control"
+      },
+      {
+        "start": 2916.43,
+        "end": 2919.71,
+        "text": " the treasury and the liquidity."
+      },
+      {
+        "start": 2919.71,
+        "end": 2922.19,
+        "text": " I mean, they control the supply."
+      },
+      {
+        "start": 2922.19,
+        "end": 2925.15,
+        "text": " And they control the supply of the token."
+      },
+      {
+        "start": 2925.15,
+        "end": 2929.75,
+        "text": " And they control the treasury, whatever funds are raised."
+      },
+      {
+        "start": 2929.75,
+        "end": 2933.27,
+        "text": " I think that's phenomenal."
+      },
+      {
+        "start": 2933.27,
+        "end": 2936.47,
+        "text": " I think every company should do that."
+      },
+      {
+        "start": 2936.47,
+        "end": 2940.15,
+        "text": " And then in addition, at the team,"
+      },
+      {
+        "start": 2940.15,
+        "end": 2943.35,
+        "text": " I think a lot of founders are really put back by this."
+      },
+      {
+        "start": 2943.35,
+        "end": 2950.63,
+        "text": " But I see it as showing that I believe in the products."
+      },
+      {
+        "start": 2950.63,
+        "end": 2952.55,
+        "text": " The team gets nothing."
+      },
+      {
+        "start": 2952.55,
+        "end": 2955.31,
+        "text": " The team gets no tokens on launch."
+      },
+      {
+        "start": 2955.31,
+        "end": 2961.11,
+        "text": " You have to earn your tokens by increasing FDV."
+      },
+      {
+        "start": 2961.11,
+        "end": 2965.59,
+        "text": " And you can only do that 18 months post launch."
+      },
+      {
+        "start": 2965.59,
+        "end": 2969.47,
+        "text": " So there's an 18 month cliff and they take like a three month"
+      },
+      {
+        "start": 2969.47,
+        "end": 2975.47,
+        "text": " average, FDB, and based off of multiples of that,"
+      },
+      {
+        "start": 2975.47,
+        "end": 2977.55,
+        "text": " you can earn your token as a team."
+      },
+      {
+        "start": 2977.55,
+        "end": 2982.03,
+        "text": " So I just love how it's like the integrity play, right?"
+      },
+      {
+        "start": 2982.03,
+        "end": 2984.27,
+        "text": " If you're a trustworthy person and you're"
+      },
+      {
+        "start": 2984.27,
+        "end": 2986.27,
+        "text": " building a product that you believe in,"
+      },
+      {
+        "start": 2986.27,
+        "end": 2987.83,
+        "text": " you're going to launch on Metadow."
+      },
+      {
+        "start": 2987.83,
+        "end": 2990.47,
+        "text": " And if you don't want to, then maybe"
+      },
+      {
+        "start": 2990.47,
+        "end": 2991.95,
+        "text": " you don't believe in your products."
+      },
+      {
+        "start": 2991.95,
+        "end": 2994.99,
+        "text": " Or maybe you just want to dump on users, right?"
+      },
+      {
+        "start": 2994.99,
+        "end": 2995.99,
+        "text": " I don't know."
+      },
+      {
+        "start": 2995.99,
+        "end": 3005.12,
+        "text": " But I think if you have integrity, you're going to go on a minute out, for sure."
+      },
+      {
+        "start": 3005.12,
+        "end": 3010.0,
+        "text": " Did decision markets ever scare you, or because for me, when I heard about decision-"
+      }
+    ]
+  },
+  {
+    "start": 3525,
+    "end": 3647,
+    "segments": [
+      {
+        "start": 3525.0,
+        "end": 3529.5,
+        "text": " things for the users."
+      },
+      {
+        "start": 3529.5,
+        "end": 3530.5,
+        "text": " All right."
+      },
+      {
+        "start": 3530.5,
+        "end": 3534.5,
+        "text": " I think that covered all the questions I had."
+      },
+      {
+        "start": 3534.5,
+        "end": 3538.5,
+        "text": " It was great chatting which you put on today."
+      },
+      {
+        "start": 3538.5,
+        "end": 3544.5,
+        "text": " Is there anything else you think we missed or should have covered?"
+      },
+      {
+        "start": 3544.5,
+        "end": 3547.5,
+        "text": " If there is something that we missed,"
+      },
+      {
+        "start": 3547.5,
+        "end": 3551.5,
+        "text": " then this is your opportunity to say goodbye,"
+      },
+      {
+        "start": 3551.5,
+        "end": 3553.5,
+        "text": " say whatever is on your mind,"
+      },
+      {
+        "start": 3553.5,
+        "end": 3556.9,
+        "text": " or whatever we may have missed during this episode."
+      },
+      {
+        "start": 3556.9,
+        "end": 3558.9,
+        "text": " So, you know, the stage is yours."
+      },
+      {
+        "start": 3558.9,
+        "end": 3559.74,
+        "text": " You can say whatever."
+      },
+      {
+        "start": 3559.74,
+        "end": 3562.72,
+        "text": " And then we'll say goodbye from there."
+      },
+      {
+        "start": 3564.82,
+        "end": 3567.68,
+        "text": " Yeah, we just got a really great engineer on board."
+      },
+      {
+        "start": 3568.64,
+        "end": 3570.68,
+        "text": " My friend Fabian, he has a doctorate"
+      },
+      {
+        "start": 3570.68,
+        "end": 3572.82,
+        "text": " in communications engineering,"
+      },
+      {
+        "start": 3572.82,
+        "end": 3577.82,
+        "text": " and he's launched programs on Solana on Mayna"
+      },
+      {
+        "start": 3578.82,
+        "end": 3582.42,
+        "text": " and has been a crypto for so long,"
+      },
+      {
+        "start": 3582.42,
+        "end": 3583.98,
+        "text": " I think longer, actually longer than me,"
+      },
+      {
+        "start": 3583.98,
+        "end": 3587.02,
+        "text": " he's been in crypto since like 2011, which is insane."
+      },
+      {
+        "start": 3588.9,
+        "end": 3591.3,
+        "text": " And so I'm super excited bringing him on."
+      },
+      {
+        "start": 3591.3,
+        "end": 3594.66,
+        "text": " I think we can move really quickly with him on board."
+      },
+      {
+        "start": 3596.06,
+        "end": 3599.9,
+        "text": " And yeah, if you're interested in Fabian,"
+      },
+      {
+        "start": 3599.9,
+        "end": 3604.9,
+        "text": " I interviewed him on my podcast in my second episode."
+      },
+      {
+        "start": 3606.34,
+        "end": 3609.86,
+        "text": " So you can check that out, but just brought him on board."
+      },
+      {
+        "start": 3609.86,
+        "end": 3613.91,
+        "text": " So I'm really excited."
+      },
+      {
+        "start": 3613.91,
+        "end": 3618.91,
+        "text": " All right, I think that is it for today's episode, guys."
+      },
+      {
+        "start": 3618.91,
+        "end": 3620.63,
+        "text": " Please do check out more refinance,"
+      },
+      {
+        "start": 3620.63,
+        "end": 3621.99,
+        "text": " check out Pavan's podcast,"
+      },
+      {
+        "start": 3621.99,
+        "end": 3624.55,
+        "text": " check out all of their social platforms"
+      },
+      {
+        "start": 3625.51,
+        "end": 3627.51,
+        "text": " or all of their social media."
+      },
+      {
+        "start": 3627.51,
+        "end": 3631.91,
+        "text": " And I hope everyone had a good time"
+      },
+      {
+        "start": 3631.91,
+        "end": 3635.35,
+        "text": " and I appreciate for coming on."
+      },
+      {
+        "start": 3635.35,
+        "end": 3637.19,
+        "text": " And thank you for,"
+      },
+      {
+        "start": 3637.19,
+        "end": 3639.75,
+        "text": " thank you to Meadowdown for making this possible today."
+      },
+      {
+        "start": 3639.75,
+        "end": 3642.15,
+        "text": " And I will see you guys next time."
+      },
+      {
+        "start": 3642.15,
+        "end": 3645.31,
+        "text": " thousand percent. Thanks, Apit. Appreciate it. Take care."
+      }
+    ]
+  }
+]

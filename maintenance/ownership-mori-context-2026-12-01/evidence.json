@@ -1,0 +1,255 @@
+{
+  "resourceId": "ownership-s2-e05-mori-finance",
+  "checkedAt": "2026-12-01",
+  "sourceUrl": "https://solana.com/podcasts/ownership/episodes/ownership-podcast-s2-e05-pavan-mori-finance-e3s9044",
+  "audioSha256": "a94289c88dfe012b802283d0a9638779cfe6de580a2fee017c0b279d8090d09b",
+  "researchTranscriptSha256": "703e693c6ba1927e43341d40971e46a502e057506e67234bb9064ac901e57294",
+  "publishedSegmentsSha256": "90e1594bb43dfc713157f519aa45cd7d95cc76a6fe7e33aced77ae42fe37f9fa",
+  "reviewBoundary": "December 1 follow-up: contextual reading and targeted terminology corrections in the Mori interview; separate beam-5 ASR rechecks are not manual listening. Numeric inconsistencies and uncertain names remain; no numerical values changed. Publisher overview remains the basis of the catalog summary.",
+  "corrections": [
+    {
+      "index": 0,
+      "start": 1.36,
+      "original": "Welcome to another ownership podcast episode today. I'm joined by Pavon from Ori Finance Pavon is the next Meddao race and I'm very excited about it. It is in a very interesting product and I'm very very very excited about it. So yeah before we get started I think",
+      "replacement": "Welcome to another ownership podcast episode today. I'm joined by Pavan from Mori Finance Pavan is the next MetaDAO raise and I'm very excited about it. It is in a very interesting product and I'm very very very excited about it. So yeah before we get started I think",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 1,
+      "start": 45.34,
+      "original": "Pavon, if you could just give us a very, very short intro about what Moore Finance is, just for anybody who has inherited of it, just in 60 seconds and then we'll get into the details a little later. Sure, yeah. So, Moore brings options to Solana and we've been live since August. We launched at Moundown in Salt Lake City this year.",
+      "replacement": "Pavan, if you could just give us a very, very short intro about what Mori Finance is, just for anybody who has inherited of it, just in 60 seconds and then we'll get into the details a little later. Sure, yeah. So, Mori brings options to Solana and we've been live since August. We launched at Moundown in Salt Lake City this year.",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 3,
+      "start": 106,
+      "original": "This is very interesting to me because I think options provide us a very a much better way to speculate Compared to perps it's much more sophisticated, but we'll get to that Just in a bit Pawn tell us a little bit about your background like who are you? Where did you get started? How does how are you?",
+      "replacement": "This is very interesting to me because I think options provide us a very a much better way to speculate Compared to perps it's much more sophisticated, but we'll get to that Just in a bit Pavan tell us a little bit about your background like who are you? Where did you get started? How does how are you?",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 10,
+      "start": 300,
+      "original": "Awesome, maybe I could market make. So I went on Coinbase Pro and I was like, okay, let me try to buy like like $3 million worth of this. And I got huge slippage. So I was talking to a friend, he was like, dude, you got to get a market making account. So I went to Cumberland and I got like a market making account. We don't work with Cumberland right now, more finance. But",
+      "replacement": "Awesome, maybe I could market make. So I went on Coinbase Pro and I was like, okay, let me try to buy like like $3 million worth of this. And I got huge slippage. So I was talking to a friend, he was like, dude, you got to get a market making account. So I went to Cumberland and I got like a market making account. We don't work with Cumberland right now, Mori Finance. But",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 13,
+      "start": 382.13,
+      "original": "for 88 cents every time it goes down. It was nuts. Because people really didn't know what a stable point was back then. I mean, people heard of USDT, but I think a lot of people were just like, what's die? So that was my start with market makers. And Morrie works with market makers. A big problem on Solana with options was liquidity. There were a few options protocols that launched.",
+      "replacement": "for 88 cents every time it goes down. It was nuts. Because people really didn't know what a stable point was back then. I mean, people heard of USDT, but I think a lot of people were just like, what's die? So that was my start with market makers. And Mori works with market makers. A big problem on Solana with options was liquidity. There were a few options protocols that launched.",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 16,
+      "start": 468.91,
+      "original": "So if you're familiar with options, there's two types. There's European and American. If you trade options on your brokerage account in the States, it's all American-styled, meaning you can exercise your options whenever. Up to expiration. European, you can only exercise on the date, on the expiration date, and that's what Morrie does.",
+      "replacement": "So if you're familiar with options, there's two types. There's European and American. If you trade options on your brokerage account in the States, it's all American-styled, meaning you can exercise your options whenever. Up to expiration. European, you can only exercise on the date, on the expiration date, and that's what Mori does.",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 19,
+      "start": 564.75,
+      "original": "Yeah, wow 2013 man. I think I was in high school at that point. Yeah, anyways Let's talk about the product sure so how does more is architecture differ? From a more established option platforms like there a bit or the Rive are you building a comprehensive options exchange or?",
+      "replacement": "Yeah, wow 2013 man. I think I was in high school at that point. Yeah, anyways Let's talk about the product sure so how does Mori’s architecture differ? From a more established option platforms like there a bit or the Rive are you building a comprehensive options exchange or?",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 20,
+      "start": 590.67,
+      "original": "Are you more focusing on a very specific segment of the market? In other words, what is Maury and what is not?",
+      "replacement": "Are you more focusing on a very specific segment of the market? In other words, what is Mori and what is not?",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 22,
+      "start": 630.1,
+      "original": "It's like you have superpowers. If you're on exchange and you want to buy a lot of the coin, or if you want to do a very specific trade, it might not be possible. For example, Pengu. That's just one example. We have Pengu options on Maury. But if you want to do options with Pengu, you can't. Or let's say Orca.",
+      "replacement": "It's like you have superpowers. If you're on exchange and you want to buy a lot of the coin, or if you want to do a very specific trade, it might not be possible. For example, Pengu. That's just one example. We have Pengu options on Mori. But if you want to do options with Pengu, you can't. Or let's say Orca.",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 25,
+      "start": 717.95,
+      "original": "And so what when more is is we're giving that market making ability to anyone. So if there's a coin that you want options on, we can provide it to you. And that's our sauce. That's our secret sauce. Derives awesome. They are the clear winner, but they don't have every coin. And.",
+      "replacement": "And so what Mori is is we're giving that market making ability to anyone. So if there's a coin that you want options on, we can provide it to you. And that's our sauce. That's our secret sauce. Derives awesome. They are the clear winner, but they don't have every coin. And.",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 27,
+      "start": 776.69,
+      "original": "right then you can get it. And yeah, you can get the liquidity for the majors, but as soon as you go out to the altcoins, it becomes much harder. Also, our interface is simpler, I would say. I think it can be better. And I've been talking to users and talking to friends about ways of improving that. But yeah, that's Maureen and Utch-El.",
+      "replacement": "right then you can get it. And yeah, you can get the liquidity for the majors, but as soon as you go out to the altcoins, it becomes much harder. Also, our interface is simpler, I would say. I think it can be better. And I've been talking to users and talking to friends about ways of improving that. But yeah, that's Mori in a nutshell.",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 40,
+      "start": 1144.4,
+      "original": "And whatever is the best price, whatever is the best quote, shows up on your side. And you can choose it or request a new quote for a different strike, an expiration. Yeah, so that's how it works. Yeah, so market makers, as you've mentioned, are very integral to more of these liquidity model. How do you onboard them?",
+      "replacement": "And whatever is the best price, whatever is the best quote, shows up on your side. And you can choose it or request a new quote for a different strike, an expiration. Yeah, so that's how it works. Yeah, so market makers, as you've mentioned, are very integral to Mori’s liquidity model. How do you onboard them?",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 41,
+      "start": 1175.36,
+      "original": "Has it been a challenge to bring them on board or and what are their incentives to come and you know make on on Morrie? Yeah, so um It hasn't been a challenge because I personally just had market making house, right? So um Me talking to them is pretty easy. They're good to talk to me, right like",
+      "replacement": "Has it been a challenge to bring them on board or and what are their incentives to come and you know make on on Mori? Yeah, so um It hasn't been a challenge because I personally just had market making house, right? So um Me talking to them is pretty easy. They're good to talk to me, right like",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 96,
+      "start": 2759.89,
+      "original": "That's really cool. We generate revenue. We have profit. I'm not promising anything, but like that profit can be rolled back to help the token, right? And we chose MediDao specifically because we thought there was a lot of integrity with it. I think there's a lot of people out there trying to extract value.",
+      "replacement": "That's really cool. We generate revenue. We have profit. I'm not promising anything, but like that profit can be rolled back to help the token, right? And we chose MetaDAO specifically because we thought there was a lot of integrity with it. I think there's a lot of people out there trying to extract value.",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 100,
+      "start": 2882.42,
+      "original": "That's the only way to launch a token. Low FDB, very low FDB and high float because liquidity is important. And then two, you want the people that believe in you to be able to get in early, right? You want to reward them because they're going to use your products and they're going to give you feedback and they're going to grow the company, right? The users will.",
+      "replacement": "That's the only way to launch a token. Low FDV, very low FDV and high float because liquidity is important. And then two, you want the people that believe in you to be able to get in early, right? You want to reward them because they're going to use your products and they're going to give you feedback and they're going to grow the company, right? The users will.",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 101,
+      "start": 2912.32,
+      "original": "What I love about Medi-Dao is that the token holders control the treasury and the liquidity. I mean, they control the supply and they control the supply of the token and they control the treasury, whatever funds are raised. I think that's phenomenal. I think every company should do that. And then in addition, as a team, I think a lot of founders are really put back by this.",
+      "replacement": "What I love about MetaDAO is that the token holders control the treasury and the liquidity. I mean, they control the supply and they control the supply of the token and they control the treasury, whatever funds are raised. I think that's phenomenal. I think every company should do that. And then in addition, as a team, I think a lot of founders are really put back by this.",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 102,
+      "start": 2943.26,
+      "original": "But I see it as like showing that I believe in the products. The team gets nothing. The team gets no tokens on launch. You have to earn your tokens by increasing FDB. And you can only do that 18 months post launch. So there's an 18 month cliff and they take like a three month average FDB. And.",
+      "replacement": "But I see it as like showing that I believe in the products. The team gets nothing. The team gets no tokens on launch. You have to earn your tokens by increasing FDV. And you can only do that 18 months post launch. So there's an 18 month cliff and they take like a three month average FDV. And.",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 103,
+      "start": 2973.34,
+      "original": "based off of multiples of that, you can earn your token as a team. So I just love how it's like the integrity play. If you're a trustworthy person and you're building a product that you believe in, you're going to launch on MediDao. And if you don't want to, then maybe you don't believe in your products. Or maybe you just want to dump on users. I don't know. But I think if you",
+      "replacement": "based off of multiples of that, you can earn your token as a team. So I just love how it's like the integrity play. If you're a trustworthy person and you're building a product that you believe in, you're going to launch on MetaDAO. And if you don't want to, then maybe you don't believe in your products. Or maybe you just want to dump on users. I don't know. But I think if you",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 104,
+      "start": 3000,
+      "original": "having integrity, you're going to go on mid as out for sure. Did decision markets ever scare you? Or because for me, when I heard about decision markets, I kind of just got a nerd sniped because of how cool it is. So I'm wondering if you felt the same or if it was a little strange or what your initial reaction to it was. Oh, yeah, I totally was like nerding it. I was like, this is so neat. So that was my first reaction to it. I was like, how does this work?",
+      "replacement": "having integrity, you're going to go on MetaDAO for sure. Did decision markets ever scare you? Or because for me, when I heard about decision markets, I kind of just got a nerd sniped because of how cool it is. So I'm wondering if you felt the same or if it was a little strange or what your initial reaction to it was. Oh, yeah, I totally was like nerding it. I was like, this is so neat. So that was my first reaction to it. I was like, how does this work?",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 105,
+      "start": 3031.1,
+      "original": "That's so neat. And then, you know, my question, I had questions, right? Like, okay, so if they can liquidate the treasury, we'll token holders give us a chance to grow the company, right? And that was a question that I had, right? And then after thinking about it more, I was like, okay, well, it incentivizes the founder to go with a low FDB.",
+      "replacement": "That's so neat. And then, you know, my question, I had questions, right? Like, okay, so if they can liquidate the treasury, we'll token holders give us a chance to grow the company, right? And that was a question that I had, right? And then after thinking about it more, I was like, okay, well, it incentivizes the founder to go with a low FDV.",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 107,
+      "start": 3090.16,
+      "original": "And that's been missing in crypto for so long. It's always been retail last, but Medadow is like retail first. And I think that's freaking awesome. I wanna be a part of that. I wanna be a part of that story. All right. Thank you. I really like that answer. It's very wholesome. So I think we're starting to get to the end of the episode.",
+      "replacement": "And that's been missing in crypto for so long. It's always been retail last, but MetaDAO is like retail first. And I think that's freaking awesome. I wanna be a part of that. I wanna be a part of that story. All right. Thank you. I really like that answer. It's very wholesome. So I think we're starting to get to the end of the episode.",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 108,
+      "start": 3121.17,
+      "original": "So I just have a couple more questions. Sure. To segue away from Mattedow and back to Morrie. What do you think is the biggest risk to Morrie today? Yeah, so building Morrie, I wanted to avoid smart contract risk and Oracle risk. I wanted to remove that. So that's gone.",
+      "replacement": "So I just have a couple more questions. Sure. To segue away from MetaDAO and back to Mori. What do you think is the biggest risk to Mori today? Yeah, so building Mori, I wanted to avoid smart contract risk and Oracle risk. I wanted to remove that. So that's gone.",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 109,
+      "start": 3151.3,
+      "original": "Like I mentioned, DeFi front and C by back end. I was worried about liquidity when I was building that. Because at first I was deciding on how the architecture would be. And then we solved for that. We have liquidity for the users. So the market makers are there. And so I think the biggest risk for Maury is if",
+      "replacement": "Like I mentioned, DeFi front and CeFi back end. I was worried about liquidity when I was building that. Because at first I was deciding on how the architecture would be. And then we solved for that. We have liquidity for the users. So the market makers are there. And so I think the biggest risk for Mori is if",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 111,
+      "start": 3215.82,
+      "original": "I want people to think, hey, I just bought some soul, but it's cool, like, getting some yield with this covered call. And then, let's say soul's going down and they're like, oh shit, like, what do I do? It's okay, I just bought this put via Phantom and Phantom used to build their code from us, right? So to integrate more refinance into",
+      "replacement": "I want people to think, hey, I just bought some soul, but it's cool, like, getting some yield with this covered call. And then, let's say soul's going down and they're like, oh shit, like, what do I do? It's okay, I just bought this put via Phantom and Phantom used to build their code from us, right? So to integrate Mori Finance into",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 115,
+      "start": 3334.45,
+      "original": "For the last question, and this is just, you can just give your personal opinion. What are you most excited about when it comes to Morrie? What is the most exciting thing that you personally are excited about regarding Morrie Finance? Is it the trading or is it a feature, raise anything?",
+      "replacement": "For the last question, and this is just, you can just give your personal opinion. What are you most excited about when it comes to Mori? What is the most exciting thing that you personally are excited about regarding Mori Finance? Is it the trading or is it a feature, raise anything?",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 116,
+      "start": 3363.92,
+      "original": "I think the coolest thing is hearing what people want to do, right? Like what coins do they want added in? I think that's really cool. I think hearing from people from, so the reason why we're raising on Meditow is for builder codes, right? We want builder codes to be live. We have talked to Imperium Perps and Orca.",
+      "replacement": "I think the coolest thing is hearing what people want to do, right? Like what coins do they want added in? I think that's really cool. I think hearing from people from, so the reason why we're raising on MetaDAO is for builder codes, right? We want builder codes to be live. We have talked to Imperium Perps and Orca.",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 120,
+      "start": 3472.99,
+      "original": "the strikes and explorations. I'm like, oh, why this strike and expiration? And they'll explain to me, oh, this date is right before this event or right before this unlock or whatever. They always have their reasons. And it's like, I've been in the space for so long. And it's like I'm finally part of this super alpha group, learning from all the users of Maureen, just from the feedback.",
+      "replacement": "the strikes and explorations. I'm like, oh, why this strike and expiration? And they'll explain to me, oh, this date is right before this event or right before this unlock or whatever. They always have their reasons. And it's like, I've been in the space for so long. And it's like I'm finally part of this super alpha group, learning from all the users of Mori, just from the feedback.",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 125,
+      "start": 3600.02,
+      "original": "I interviewed him on my on my podcast in our second episode, so you can check out But just brought him on board. So I'm really excited All right, I think that is it for today's episode guys Please do check out more refinance check out the violence podcast check out all of their social platforms or all of their social media and I hope",
+      "replacement": "I interviewed him on my on my podcast in our second episode, so you can check out But just brought him on board. So I'm really excited All right, I think that is it for today's episode guys Please do check out Mori Finance check out the violence podcast check out all of their social platforms or all of their social media and I hope",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    },
+    {
+      "index": 126,
+      "start": 3630.51,
+      "original": "everyone at a good time and I appreciate the mom for coming on and thank you for thank you to Meadowdown for making this possible today and I will see you guys next time. That was a perfect time. Thanks a bit. Appreciate it. Take care.",
+      "replacement": "everyone at a good time and I appreciate the mom for coming on and thank you for thank you to MetaDAO for making this possible today and I will see you guys next time. That was a perfect time. Thanks a bit. Appreciate it. Take care.",
+      "method": "Contextual terminology normalization after reading surrounding interview. Not manual listening or independent verification."
+    }
+  ],
+  "unresolved": [
+    {
+      "start": 131.15,
+      "issue": "CTO followed by Chief Learning Officer; acquisition amount $7.50 million remains uncertain. Recheck repeated both; no correction justified."
+    },
+    {
+      "start": 2134.1,
+      "issue": "Put premium changes from 4k to 5k in the next segment. Preserve spoken-example inconsistency pending stronger evidence."
+    },
+    {
+      "start": 3563.57,
+      "issue": "Fabian spelling and personal history not independently confirmed."
+    }
+  ],
+  "audioRechecks": {
+    "method": "Local base.en / faster-whisper 1.2.1 / CPU int8 / sequential beam5 / VAD enabled / no vocabulary prompt. Separate decode of original official RSS audio. Machine comparison only; no manual listening.",
+    "sha256": "93582301e508573298cea2480a5f406b0b60f252327f6bdbcbaac812add59f21",
+    "intervals": [
+      {
+        "start": 0,
+        "end": 104
+      },
+      {
+        "start": 128,
+        "end": 163
+      },
+      {
+        "start": 2100,
+        "end": 2195
+      },
+      {
+        "start": 2875,
+        "end": 3010
+      },
+      {
+        "start": 3525,
+        "end": 3647
+      }
+    ],
+    "result": "FDV supported at 2886 and 2955 seconds. Acquisition amount and CTO/Chief Learning Officer mismatch repeated; no numeric edit. 4k/5k premium discrepancy also repeated; not resolved."
+  }
+}

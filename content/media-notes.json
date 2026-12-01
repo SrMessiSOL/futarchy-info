@@ -7083,7 +7083,7 @@
   {
     "resourceId": "ownership-s2-e05-mori-finance",
     "reviewMethod": "Publisher overview plus complete official audio processing and structural transcript audit.",
-    "reviewBoundary": "Official RSS enclosure fully downloaded, byte count checked, decoded and transcribed locally in five-minute chunks. Every generated segment structurally scanned for timing and severe repetition. Not complete manual reading, listening, name/number verification or proof of complete speech coverage. VAD may omit speech; uncertain names, numbers and ASR errors remain. Publisher overview remains the basis of catalog summaries. Contextual terminology corrections are recorded separately and are not audio confirmation.",
+    "reviewBoundary": "Official RSS enclosure fully downloaded, byte count checked, decoded and transcribed locally in five-minute chunks. Every generated segment structurally scanned for timing and severe repetition. Not complete manual reading, listening, name/number verification or proof of complete speech coverage. VAD may omit speech; uncertain names, numbers and ASR errors remain. Publisher overview remains the basis of catalog summaries. Contextual terminology corrections are recorded separately and are not audio confirmation. December 1 follow-up: contextual reading and targeted terminology corrections in the Mori interview; separate beam-5 ASR rechecks are not manual listening. Numeric inconsistencies and uncertain names remain; no numerical values changed. Publisher overview remains the basis of the catalog summary.",
     "checkedAt": "2026-12-01",
     "sections": [],
     "transcript": {

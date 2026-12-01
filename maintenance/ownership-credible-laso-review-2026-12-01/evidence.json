@@ -1,0 +1,451 @@
+{
+  "checkedAt": "2026-12-01",
+  "method": "Complete contextual reading of all available caption text for two raised projects; targeted terminology/spelling corrections, not manual audio listening or independent claim verification.",
+  "previousRelease": {
+    "pr": 124,
+    "mergedSha": "944f5ed3a341b21fcb42cedda392fe296edcfa90",
+    "deploymentRun": 46740698664,
+    "conclusion": "success",
+    "liveCheck": "Loyal, Ordr and Rip Cars readers, exact JSON and all123 corrected text download passages matched merged main."
+  },
+  "recordings": [
+    {
+      "resourceId": "ownership-report-10-recording",
+      "sourceUrl": "https://www.youtube.com/watch?v=Bwb8AU8OvXc",
+      "captionSourceSha256": "efb7908e706db5459d3add6fa31b98e73b773c31a43f1ed0d5b52f6a1ee5595d",
+      "researchTranscriptSha256": "efb7908e706db5459d3add6fa31b98e73b773c31a43f1ed0d5b52f6a1ee5595d",
+      "segmentCount": 603,
+      "originalPublishedSegmentsSha256": "8f6bfd892efd3ef9279f5b4e5f6e5f7497e76736273681b828ba4248ebc45321",
+      "publishedSegmentsSha256": "3f9b142615b7a0a008d2e5cd040471d62269213738c62b8ad97669b83f8eb13e",
+      "previousReviewEvidencePath": null,
+      "publisherContext": {
+        "title": "Ownership Report #10: Credible’s Plan to Open Global Payments Through MetaDAO",
+        "descriptionSha256": "9d8524a4806cee54911ce450cfdd2205c7e9406e697096e369dcfeb6bc3d65c4",
+        "currentDuration": 1585,
+        "boundary": "Official publisher title/overview/chapter metadata provides spelling context, not audio confirmation or independent claim validation."
+      },
+      "corrections": [
+        {
+          "index": 4,
+          "start": 11,
+          "original": "pun intended tree here our next MetaDAO",
+          "replacement": "pun intended Shrii here our next MetaDAO",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 5,
+          "start": 14,
+          "original": "race. They just announced their race",
+          "replacement": "raise. They just announced their raise",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 8,
+          "start": 22,
+          "original": "want to welcome Shri",
+          "replacement": "want to welcome Shrii",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 20,
+          "start": 54,
+          "original": "right into the details of the race.",
+          "replacement": "right into the details of the raise.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 21,
+          "start": 56,
+          "original": "tree, if you could just break down in",
+          "replacement": "Shrii, if you could just break down in",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 23,
+          "start": 60,
+          "original": "details of the race, what credible is in",
+          "replacement": "details of the raise, what credible is in",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 77,
+          "start": 203,
+          "original": "including the funds the PCs as well as",
+          "replacement": "including the funds the VCs as well as",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 85,
+          "start": 222,
+          "original": "comets",
+          "replacement": "commits",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 94,
+          "start": 249,
+          "original": "of our uh like maximum race amount.",
+          "replacement": "of our uh like maximum raise amount.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 120,
+          "start": 326,
+          "original": ">> detail would be connected to FTP?",
+          "replacement": ">> detail would be connected to FDV?",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 133,
+          "start": 362,
+          "original": "launch at a very high FTV. So by",
+          "replacement": "launch at a very high FDV. So by",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 134,
+          "start": 364,
+          "original": "launching at a discounted FDVS let's say",
+          "replacement": "launching at a discounted FDV let's say",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 139,
+          "start": 380,
+          "original": ">> And talking about FTV what was the",
+          "replacement": ">> And talking about FDV what was the",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 141,
+          "start": 387,
+          "original": "and the FTV that you guys chose? Uh are",
+          "replacement": "and the FDV that you guys chose? Uh are",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 153,
+          "start": 422,
+          "original": "merchant on record and infra based kind",
+          "replacement": "merchant of record and infra based kind",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 164,
+          "start": 452,
+          "original": "focus and like uh accuring this revenue",
+          "replacement": "focus and like uh accruing this revenue",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 244,
+          "start": 665,
+          "original": "or any regulatory uncertaintities or",
+          "replacement": "or any regulatory uncertainties or",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 271,
+          "start": 734,
+          "original": "the MS and so on the merchant on records",
+          "replacement": "the MS and so on the merchants of record",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 343,
+          "start": 920,
+          "original": "production market was a new space for",
+          "replacement": "prediction market was a new space for",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 349,
+          "start": 934,
+          "original": "works, what kind of pain to payout ratio",
+          "replacement": "works, what kind of pay-in to payout ratio",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 425,
+          "start": 1124,
+          "original": "know banking infrastructure merchant on",
+          "replacement": "know banking infrastructure merchant of",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 428,
+          "start": 1133,
+          "original": "you know mors uh merchant on records",
+          "replacement": "you know mors uh merchants of record",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 484,
+          "start": 1273,
+          "original": "you know there's genius act the",
+          "replacement": "you know there's GENIUS Act the",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 501,
+          "start": 1317,
+          "original": "regulatory uh uncertaintities uh in",
+          "replacement": "regulatory uh uncertainties uh in",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 507,
+          "start": 1336,
+          "original": "is more around like merchant on record",
+          "replacement": "is more around like merchant of record",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 509,
+          "start": 1340,
+          "original": "up merchant record you have to basically",
+          "replacement": "up merchant of record you have to basically",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 515,
+          "start": 1357,
+          "original": "merchant on record or not these kind of",
+          "replacement": "merchant of record or not these kind of",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 572,
+          "start": 1504,
+          "original": "that's it for today. Um Shri, do you",
+          "replacement": "that's it for today. Um Shrii, do you",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 581,
+          "start": 1528,
+          "original": "know what Medora has been doing in the",
+          "replacement": "know what MetaDAO has been doing in the",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 596,
+          "start": 1566,
+          "original": "questions uh regarding the race or in",
+          "replacement": "questions uh regarding the raise or in",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 599,
+          "start": 1573,
+          "original": "then and um thank you Shri for coming on",
+          "replacement": "then and um thank you Shrii for coming on",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        }
+      ],
+      "unresolved": [
+        {
+          "index": 167,
+          "issue": "FTZ acronym unclear in revenue-locking sentence; not inferred as FDV."
+        },
+        {
+          "index": 271,
+          "issue": "MS shorthand and MOS at278, M at511 and IRS at361 unclear; retain without inferring legal entity or licensing scope."
+        },
+        {
+          "index": 541,
+          "issue": "16 trillion Stripe comparison is preserved as a guest claim, not verified financial data."
+        },
+        {
+          "index": 273,
+          "issue": "Gross fees versus blended20bips and volume/revenue figures require independent evidence; no units or figures harmonized."
+        },
+        {
+          "index": 349,
+          "issue": "Pay-in/payout terminology repaired, but underwriting ratios and requirements remain guest claims."
+        }
+      ]
+    },
+    {
+      "resourceId": "ownership-report-8-recording",
+      "sourceUrl": "https://www.youtube.com/watch?v=oWPBc8O6Q8w",
+      "captionSourceSha256": "dee96aaf4f110b3781a6240abb52e46ebede8e69b43dad5cd0e8ccec39bff43d",
+      "researchTranscriptSha256": "dee96aaf4f110b3781a6240abb52e46ebede8e69b43dad5cd0e8ccec39bff43d",
+      "segmentCount": 940,
+      "originalPublishedSegmentsSha256": "bbd00a357f130d66effe57e8ea777952d8457cde2f7d916915e62b25cc1c94bd",
+      "publishedSegmentsSha256": "f2e2012e0089def171f3f329c00fec29a8ee559e15346ae8155b0bf96c6a3a64",
+      "previousReviewEvidencePath": null,
+      "publisherContext": {
+        "title": "Ownership Report #8: How Laso Finance Is Building Private Payments for Humans and AI",
+        "descriptionSha256": "110364d578cd3633f662af47eb8804e8ea0bb40e6485c24c4366a467d7237678",
+        "currentDuration": 2532,
+        "boundary": "Official publisher title/overview/chapter metadata provides spelling context, not audio confirmation or independent claim validation."
+      },
+      "corrections": [
+        {
+          "index": 110,
+          "start": 524,
+          "original": "these pumped out fund launches where you",
+          "replacement": "these pump.fun launches where you",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 121,
+          "start": 544,
+          "original": "the Salana Coliseum hackathon which",
+          "replacement": "the Solana Colosseum hackathon which",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 124,
+          "start": 550,
+          "original": "the Salana Coliseum Accelerator in July.",
+          "replacement": "the Solana Colosseum Accelerator in July.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 183,
+          "start": 704,
+          "original": "running the the pools meteoro pools AMMs",
+          "replacement": "running the the pools Meteora pools AMMs",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 187,
+          "start": 718,
+          "original": "on the success of of of the race. Uh",
+          "replacement": "on the success of of of the raise. Uh",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 292,
+          "start": 992,
+          "original": "gratefulness of giving back peace. there",
+          "replacement": "gratefulness of giving back piece. there",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 349,
+          "start": 1128,
+          "original": "in the last finance telegram you'll know",
+          "replacement": "in the Laso Finance telegram you'll know",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 439,
+          "start": 1346,
+          "original": "afloat for our cycle whatever we're",
+          "replacement": "float for our cycle whatever we're",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 443,
+          "start": 1355,
+          "original": "100 USDC we have preunded US dollars",
+          "replacement": "100 USDC we have prefunded US dollars",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 447,
+          "start": 1368,
+          "original": "us 100 DC, we uh let our issuer know to",
+          "replacement": "us 100 USDC, we uh let our issuer know to",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 510,
+          "start": 1520,
+          "original": ">> Yeah, the revenue is all accured on",
+          "replacement": ">> Yeah, the revenue is all accrued on",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 576,
+          "start": 1679,
+          "original": "bit more about Locust in a second.",
+          "replacement": "bit more about Locus in a second.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 597,
+          "start": 1722,
+          "original": "parody for that to make it better to",
+          "replacement": "parity for that to make it better to",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 623,
+          "start": 1782,
+          "original": "did with with Proph3t at Medad releasing",
+          "replacement": "did with with Proph3t at MetaDAO releasing",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 629,
+          "start": 1793,
+          "original": "that'll be coming in Q3 is a Gentic",
+          "replacement": "that'll be coming in Q3 is agentic",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 671,
+          "start": 1893,
+          "original": "can get to to getting to parody with",
+          "replacement": "can get to to getting to parity with",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 776,
+          "start": 2149,
+          "original": "been a user for last for the past three",
+          "replacement": "been a user for Laso for the past three",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 847,
+          "start": 2311,
+          "original": "and enabled by this race.",
+          "replacement": "and enabled by this raise.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 915,
+          "start": 2470,
+          "original": "final day, the day before the race,",
+          "replacement": "final day, the day before the raise,",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        }
+      ],
+      "unresolved": [
+        {
+          "index": 0,
+          "issue": "Intro captions0-17 are repeated D fragments; retain as publisher output, not an assertion of recovered intelligible speech."
+        },
+        {
+          "index": 19,
+          "issue": "Host alias David Penis retained as captioned; do not infer a legal name."
+        },
+        {
+          "index": 573,
+          "issue": "Pulsia Psia A company name/spelling unclear; preserve until audio or stronger primary identification."
+        },
+        {
+          "index": 721,
+          "issue": "CLA checkout-product name unclear; not expanded by association."
+        },
+        {
+          "index": 767,
+          "issue": "100 p.m. lacks punctuation; digits and stated ICO dates remain unchanged, not inferred execution."
+        },
+        {
+          "index": 366,
+          "issue": "120% revenue phrasing, gross margin and volume estimates retained without reconciling calculations."
+        },
+        {
+          "index": 788,
+          "issue": "Agent FBO accounts and reloadable card BIN plans are proposed roadmap statements, not confirmed launch."
+        }
+      ]
+    }
+  ]
+}

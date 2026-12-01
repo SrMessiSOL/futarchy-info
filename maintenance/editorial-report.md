@@ -1,3 +1,7 @@
+# Mori transcript context follow-up: December 1, 2026
+
+29 terminology corrections in the Mori founder interview, with five targeted machine audio rechecks (491 seconds). No numerical edits. Evidence and unresolved passages: maintenance/ownership-mori-context-2026-12-01/. Security release PR115 deployed successfully; all nine recent transcript readers and agent downloads verified live. This correction batch awaits review and merge.
+
 # Ownership recovery: December 1, 2026
 
 PR #113 merged as 44757d3a8bc92cfceddd73ed0affc699fbdd6ea9. Production deployment 46711329787 succeeded. All 21 additions match merged titles, dates, URLs, source URLs and descriptions in both the main library and individual production JSON endpoints (HTTP 200).

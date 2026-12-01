@@ -303429,19 +303429,19 @@
     "audioSha256": "a94289c88dfe012b802283d0a9638779cfe6de580a2fee017c0b279d8090d09b",
     "researchTranscriptSha256": "703e693c6ba1927e43341d40971e46a502e057506e67234bb9064ac901e57294",
     "warning": "Machine transcription with limited spelling corrections. May contain invented or repeated passages and inaccurate names, numbers or timestamps. Not a verified verbatim record.",
-    "reviewBoundary": "Official RSS enclosure fully downloaded, byte count checked, decoded and transcribed locally in five-minute chunks. Every generated segment structurally scanned for timing and severe repetition. Not complete manual reading, listening, name/number verification or proof of complete speech coverage. VAD may omit speech; uncertain names, numbers and ASR errors remain. Publisher overview remains the basis of catalog summaries. Contextual terminology corrections are recorded separately and are not audio confirmation.",
+    "reviewBoundary": "Official RSS enclosure fully downloaded, byte count checked, decoded and transcribed locally in five-minute chunks. Every generated segment structurally scanned for timing and severe repetition. Not complete manual reading, listening, name/number verification or proof of complete speech coverage. VAD may omit speech; uncertain names, numbers and ASR errors remain. Publisher overview remains the basis of catalog summaries. Contextual terminology corrections are recorded separately and are not audio confirmation. December 1 follow-up: contextual reading and targeted terminology corrections in the Mori interview; separate beam-5 ASR rechecks are not manual listening. Numeric inconsistencies and uncertain names remain; no numerical values changed. Publisher overview remains the basis of the catalog summary.",
     "timestampAdjustments": "Timestamps retained at microsecond precision; overrun end times clipped to measured audio duration with originalEnd retained; out-of-range starts omitted.",
     "omittedOutOfRangeSegments": 0,
     "segments": [
       {
         "start": 1.36,
         "end": 45.34,
-        "text": "Welcome to another ownership podcast episode today. I'm joined by Pavon from Ori Finance Pavon is the next Meddao race and I'm very excited about it. It is in a very interesting product and I'm very very very excited about it. So yeah before we get started I think"
+        "text": "Welcome to another ownership podcast episode today. I'm joined by Pavan from Mori Finance Pavan is the next MetaDAO raise and I'm very excited about it. It is in a very interesting product and I'm very very very excited about it. So yeah before we get started I think"
       },
       {
         "start": 45.34,
         "end": 74,
-        "text": "Pavon, if you could just give us a very, very short intro about what Moore Finance is, just for anybody who has inherited of it, just in 60 seconds and then we'll get into the details a little later. Sure, yeah. So, Moore brings options to Solana and we've been live since August. We launched at Moundown in Salt Lake City this year."
+        "text": "Pavan, if you could just give us a very, very short intro about what Mori Finance is, just for anybody who has inherited of it, just in 60 seconds and then we'll get into the details a little later. Sure, yeah. So, Mori brings options to Solana and we've been live since August. We launched at Moundown in Salt Lake City this year."
       },
       {
         "start": 74,
@@ -303451,7 +303451,7 @@
       {
         "start": 106,
         "end": 131.15,
-        "text": "This is very interesting to me because I think options provide us a very a much better way to speculate Compared to perps it's much more sophisticated, but we'll get to that Just in a bit Pawn tell us a little bit about your background like who are you? Where did you get started? How does how are you?"
+        "text": "This is very interesting to me because I think options provide us a very a much better way to speculate Compared to perps it's much more sophisticated, but we'll get to that Just in a bit Pavan tell us a little bit about your background like who are you? Where did you get started? How does how are you?"
       },
       {
         "start": 131.15,
@@ -303486,7 +303486,7 @@
       {
         "start": 300,
         "end": 328.72,
-        "text": "Awesome, maybe I could market make. So I went on Coinbase Pro and I was like, okay, let me try to buy like like $3 million worth of this. And I got huge slippage. So I was talking to a friend, he was like, dude, you got to get a market making account. So I went to Cumberland and I got like a market making account. We don't work with Cumberland right now, more finance. But"
+        "text": "Awesome, maybe I could market make. So I went on Coinbase Pro and I was like, okay, let me try to buy like like $3 million worth of this. And I got huge slippage. So I was talking to a friend, he was like, dude, you got to get a market making account. So I went to Cumberland and I got like a market making account. We don't work with Cumberland right now, Mori Finance. But"
       },
       {
         "start": 328.72,
@@ -303501,7 +303501,7 @@
       {
         "start": 382.13,
         "end": 411.63,
-        "text": "for 88 cents every time it goes down. It was nuts. Because people really didn't know what a stable point was back then. I mean, people heard of USDT, but I think a lot of people were just like, what's die? So that was my start with market makers. And Morrie works with market makers. A big problem on Solana with options was liquidity. There were a few options protocols that launched."
+        "text": "for 88 cents every time it goes down. It was nuts. Because people really didn't know what a stable point was back then. I mean, people heard of USDT, but I think a lot of people were just like, what's die? So that was my start with market makers. And Mori works with market makers. A big problem on Solana with options was liquidity. There were a few options protocols that launched."
       },
       {
         "start": 411.63,
@@ -303516,7 +303516,7 @@
       {
         "start": 468.91,
         "end": 498.54,
-        "text": "So if you're familiar with options, there's two types. There's European and American. If you trade options on your brokerage account in the States, it's all American-styled, meaning you can exercise your options whenever. Up to expiration. European, you can only exercise on the date, on the expiration date, and that's what Morrie does."
+        "text": "So if you're familiar with options, there's two types. There's European and American. If you trade options on your brokerage account in the States, it's all American-styled, meaning you can exercise your options whenever. Up to expiration. European, you can only exercise on the date, on the expiration date, and that's what Mori does."
       },
       {
         "start": 498.54,
@@ -303531,12 +303531,12 @@
       {
         "start": 564.75,
         "end": 590.67,
-        "text": "Yeah, wow 2013 man. I think I was in high school at that point. Yeah, anyways Let's talk about the product sure so how does more is architecture differ? From a more established option platforms like there a bit or the Rive are you building a comprehensive options exchange or?"
+        "text": "Yeah, wow 2013 man. I think I was in high school at that point. Yeah, anyways Let's talk about the product sure so how does Mori’s architecture differ? From a more established option platforms like there a bit or the Rive are you building a comprehensive options exchange or?"
       },
       {
         "start": 590.67,
         "end": 599.73,
-        "text": "Are you more focusing on a very specific segment of the market? In other words, what is Maury and what is not?"
+        "text": "Are you more focusing on a very specific segment of the market? In other words, what is Mori and what is not?"
       },
       {
         "start": 600,
@@ -303546,7 +303546,7 @@
       {
         "start": 630.1,
         "end": 658.58,
-        "text": "It's like you have superpowers. If you're on exchange and you want to buy a lot of the coin, or if you want to do a very specific trade, it might not be possible. For example, Pengu. That's just one example. We have Pengu options on Maury. But if you want to do options with Pengu, you can't. Or let's say Orca."
+        "text": "It's like you have superpowers. If you're on exchange and you want to buy a lot of the coin, or if you want to do a very specific trade, it might not be possible. For example, Pengu. That's just one example. We have Pengu options on Mori. But if you want to do options with Pengu, you can't. Or let's say Orca."
       },
       {
         "start": 658.93,
@@ -303561,7 +303561,7 @@
       {
         "start": 717.95,
         "end": 747.1,
-        "text": "And so what when more is is we're giving that market making ability to anyone. So if there's a coin that you want options on, we can provide it to you. And that's our sauce. That's our secret sauce. Derives awesome. They are the clear winner, but they don't have every coin. And."
+        "text": "And so what Mori is is we're giving that market making ability to anyone. So if there's a coin that you want options on, we can provide it to you. And that's our sauce. That's our secret sauce. Derives awesome. They are the clear winner, but they don't have every coin. And."
       },
       {
         "start": 747.1,
@@ -303571,7 +303571,7 @@
       {
         "start": 776.69,
         "end": 808.21,
-        "text": "right then you can get it. And yeah, you can get the liquidity for the majors, but as soon as you go out to the altcoins, it becomes much harder. Also, our interface is simpler, I would say. I think it can be better. And I've been talking to users and talking to friends about ways of improving that. But yeah, that's Maureen and Utch-El."
+        "text": "right then you can get it. And yeah, you can get the liquidity for the majors, but as soon as you go out to the altcoins, it becomes much harder. Also, our interface is simpler, I would say. I think it can be better. And I've been talking to users and talking to friends about ways of improving that. But yeah, that's Mori in a nutshell."
       },
       {
         "start": 808.21,
@@ -303636,12 +303636,12 @@
       {
         "start": 1144.4,
         "end": 1175.36,
-        "text": "And whatever is the best price, whatever is the best quote, shows up on your side. And you can choose it or request a new quote for a different strike, an expiration. Yeah, so that's how it works. Yeah, so market makers, as you've mentioned, are very integral to more of these liquidity model. How do you onboard them?"
+        "text": "And whatever is the best price, whatever is the best quote, shows up on your side. And you can choose it or request a new quote for a different strike, an expiration. Yeah, so that's how it works. Yeah, so market makers, as you've mentioned, are very integral to Mori’s liquidity model. How do you onboard them?"
       },
       {
         "start": 1175.36,
         "end": 1200,
-        "text": "Has it been a challenge to bring them on board or and what are their incentives to come and you know make on on Morrie? Yeah, so um It hasn't been a challenge because I personally just had market making house, right? So um Me talking to them is pretty easy. They're good to talk to me, right like"
+        "text": "Has it been a challenge to bring them on board or and what are their incentives to come and you know make on on Mori? Yeah, so um It hasn't been a challenge because I personally just had market making house, right? So um Me talking to them is pretty easy. They're good to talk to me, right like"
       },
       {
         "start": 1200.18,
@@ -303916,7 +303916,7 @@
       {
         "start": 2759.89,
         "end": 2792.02,
-        "text": "That's really cool. We generate revenue. We have profit. I'm not promising anything, but like that profit can be rolled back to help the token, right? And we chose MediDao specifically because we thought there was a lot of integrity with it. I think there's a lot of people out there trying to extract value."
+        "text": "That's really cool. We generate revenue. We have profit. I'm not promising anything, but like that profit can be rolled back to help the token, right? And we chose MetaDAO specifically because we thought there was a lot of integrity with it. I think there's a lot of people out there trying to extract value."
       },
       {
         "start": 2792.14,
@@ -303936,32 +303936,32 @@
       {
         "start": 2882.42,
         "end": 2912.32,
-        "text": "That's the only way to launch a token. Low FDB, very low FDB and high float because liquidity is important. And then two, you want the people that believe in you to be able to get in early, right? You want to reward them because they're going to use your products and they're going to give you feedback and they're going to grow the company, right? The users will."
+        "text": "That's the only way to launch a token. Low FDV, very low FDV and high float because liquidity is important. And then two, you want the people that believe in you to be able to get in early, right? You want to reward them because they're going to use your products and they're going to give you feedback and they're going to grow the company, right? The users will."
       },
       {
         "start": 2912.32,
         "end": 2943.26,
-        "text": "What I love about Medi-Dao is that the token holders control the treasury and the liquidity. I mean, they control the supply and they control the supply of the token and they control the treasury, whatever funds are raised. I think that's phenomenal. I think every company should do that. And then in addition, as a team, I think a lot of founders are really put back by this."
+        "text": "What I love about MetaDAO is that the token holders control the treasury and the liquidity. I mean, they control the supply and they control the supply of the token and they control the treasury, whatever funds are raised. I think that's phenomenal. I think every company should do that. And then in addition, as a team, I think a lot of founders are really put back by this."
       },
       {
         "start": 2943.26,
         "end": 2973.34,
-        "text": "But I see it as like showing that I believe in the products. The team gets nothing. The team gets no tokens on launch. You have to earn your tokens by increasing FDB. And you can only do that 18 months post launch. So there's an 18 month cliff and they take like a three month average FDB. And."
+        "text": "But I see it as like showing that I believe in the products. The team gets nothing. The team gets no tokens on launch. You have to earn your tokens by increasing FDV. And you can only do that 18 months post launch. So there's an 18 month cliff and they take like a three month average FDV. And."
       },
       {
         "start": 2973.34,
         "end": 3000,
-        "text": "based off of multiples of that, you can earn your token as a team. So I just love how it's like the integrity play. If you're a trustworthy person and you're building a product that you believe in, you're going to launch on MediDao. And if you don't want to, then maybe you don't believe in your products. Or maybe you just want to dump on users. I don't know. But I think if you"
+        "text": "based off of multiples of that, you can earn your token as a team. So I just love how it's like the integrity play. If you're a trustworthy person and you're building a product that you believe in, you're going to launch on MetaDAO. And if you don't want to, then maybe you don't believe in your products. Or maybe you just want to dump on users. I don't know. But I think if you"
       },
       {
         "start": 3000,
         "end": 3031.1,
-        "text": "having integrity, you're going to go on mid as out for sure. Did decision markets ever scare you? Or because for me, when I heard about decision markets, I kind of just got a nerd sniped because of how cool it is. So I'm wondering if you felt the same or if it was a little strange or what your initial reaction to it was. Oh, yeah, I totally was like nerding it. I was like, this is so neat. So that was my first reaction to it. I was like, how does this work?"
+        "text": "having integrity, you're going to go on MetaDAO for sure. Did decision markets ever scare you? Or because for me, when I heard about decision markets, I kind of just got a nerd sniped because of how cool it is. So I'm wondering if you felt the same or if it was a little strange or what your initial reaction to it was. Oh, yeah, I totally was like nerding it. I was like, this is so neat. So that was my first reaction to it. I was like, how does this work?"
       },
       {
         "start": 3031.1,
         "end": 3061.97,
-        "text": "That's so neat. And then, you know, my question, I had questions, right? Like, okay, so if they can liquidate the treasury, we'll token holders give us a chance to grow the company, right? And that was a question that I had, right? And then after thinking about it more, I was like, okay, well, it incentivizes the founder to go with a low FDB."
+        "text": "That's so neat. And then, you know, my question, I had questions, right? Like, okay, so if they can liquidate the treasury, we'll token holders give us a chance to grow the company, right? And that was a question that I had, right? And then after thinking about it more, I was like, okay, well, it incentivizes the founder to go with a low FDV."
       },
       {
         "start": 3062.54,
@@ -303971,17 +303971,17 @@
       {
         "start": 3090.16,
         "end": 3121.17,
-        "text": "And that's been missing in crypto for so long. It's always been retail last, but Medadow is like retail first. And I think that's freaking awesome. I wanna be a part of that. I wanna be a part of that story. All right. Thank you. I really like that answer. It's very wholesome. So I think we're starting to get to the end of the episode."
+        "text": "And that's been missing in crypto for so long. It's always been retail last, but MetaDAO is like retail first. And I think that's freaking awesome. I wanna be a part of that. I wanna be a part of that story. All right. Thank you. I really like that answer. It's very wholesome. So I think we're starting to get to the end of the episode."
       },
       {
         "start": 3121.17,
         "end": 3151.3,
-        "text": "So I just have a couple more questions. Sure. To segue away from Mattedow and back to Morrie. What do you think is the biggest risk to Morrie today? Yeah, so building Morrie, I wanted to avoid smart contract risk and Oracle risk. I wanted to remove that. So that's gone."
+        "text": "So I just have a couple more questions. Sure. To segue away from MetaDAO and back to Mori. What do you think is the biggest risk to Mori today? Yeah, so building Mori, I wanted to avoid smart contract risk and Oracle risk. I wanted to remove that. So that's gone."
       },
       {
         "start": 3151.3,
         "end": 3183.76,
-        "text": "Like I mentioned, DeFi front and C by back end. I was worried about liquidity when I was building that. Because at first I was deciding on how the architecture would be. And then we solved for that. We have liquidity for the users. So the market makers are there. And so I think the biggest risk for Maury is if"
+        "text": "Like I mentioned, DeFi front and CeFi back end. I was worried about liquidity when I was building that. Because at first I was deciding on how the architecture would be. And then we solved for that. We have liquidity for the users. So the market makers are there. And so I think the biggest risk for Mori is if"
       },
       {
         "start": 3185.74,
@@ -303991,7 +303991,7 @@
       {
         "start": 3215.82,
         "end": 3246.29,
-        "text": "I want people to think, hey, I just bought some soul, but it's cool, like, getting some yield with this covered call. And then, let's say soul's going down and they're like, oh shit, like, what do I do? It's okay, I just bought this put via Phantom and Phantom used to build their code from us, right? So to integrate more refinance into"
+        "text": "I want people to think, hey, I just bought some soul, but it's cool, like, getting some yield with this covered call. And then, let's say soul's going down and they're like, oh shit, like, what do I do? It's okay, I just bought this put via Phantom and Phantom used to build their code from us, right? So to integrate Mori Finance into"
       },
       {
         "start": 3246.29,
@@ -304011,12 +304011,12 @@
       {
         "start": 3334.45,
         "end": 3363.76,
-        "text": "For the last question, and this is just, you can just give your personal opinion. What are you most excited about when it comes to Morrie? What is the most exciting thing that you personally are excited about regarding Morrie Finance? Is it the trading or is it a feature, raise anything?"
+        "text": "For the last question, and this is just, you can just give your personal opinion. What are you most excited about when it comes to Mori? What is the most exciting thing that you personally are excited about regarding Mori Finance? Is it the trading or is it a feature, raise anything?"
       },
       {
         "start": 3363.92,
         "end": 3393.78,
-        "text": "I think the coolest thing is hearing what people want to do, right? Like what coins do they want added in? I think that's really cool. I think hearing from people from, so the reason why we're raising on Meditow is for builder codes, right? We want builder codes to be live. We have talked to Imperium Perps and Orca."
+        "text": "I think the coolest thing is hearing what people want to do, right? Like what coins do they want added in? I think that's really cool. I think hearing from people from, so the reason why we're raising on MetaDAO is for builder codes, right? We want builder codes to be live. We have talked to Imperium Perps and Orca."
       },
       {
         "start": 3393.78,
@@ -304036,7 +304036,7 @@
       {
         "start": 3472.99,
         "end": 3501.98,
-        "text": "the strikes and explorations. I'm like, oh, why this strike and expiration? And they'll explain to me, oh, this date is right before this event or right before this unlock or whatever. They always have their reasons. And it's like, I've been in the space for so long. And it's like I'm finally part of this super alpha group, learning from all the users of Maureen, just from the feedback."
+        "text": "the strikes and explorations. I'm like, oh, why this strike and expiration? And they'll explain to me, oh, this date is right before this event or right before this unlock or whatever. They always have their reasons. And it's like, I've been in the space for so long. And it's like I'm finally part of this super alpha group, learning from all the users of Mori, just from the feedback."
       },
       {
         "start": 3501.98,
@@ -304061,12 +304061,12 @@
       {
         "start": 3600.02,
         "end": 3630.35,
-        "text": "I interviewed him on my on my podcast in our second episode, so you can check out But just brought him on board. So I'm really excited All right, I think that is it for today's episode guys Please do check out more refinance check out the violence podcast check out all of their social platforms or all of their social media and I hope"
+        "text": "I interviewed him on my on my podcast in our second episode, so you can check out But just brought him on board. So I'm really excited All right, I think that is it for today's episode guys Please do check out Mori Finance check out the violence podcast check out all of their social platforms or all of their social media and I hope"
       },
       {
         "start": 3630.51,
         "end": 3645.71,
-        "text": "everyone at a good time and I appreciate the mom for coming on and thank you for thank you to Meadowdown for making this possible today and I will see you guys next time. That was a perfect time. Thanks a bit. Appreciate it. Take care."
+        "text": "everyone at a good time and I appreciate the mom for coming on and thank you for thank you to MetaDAO for making this possible today and I will see you guys next time. That was a perfect time. Thanks a bit. Appreciate it. Take care."
       }
     ],
     "qualityAudit": {
@@ -304075,7 +304075,7 @@
       "untranscribedIntervals": [],
       "chronologySorted": false,
       "repairedIntervals": [],
-      "publishedSegmentsSha256": "e3d18b4835e9046c2b8ac983469d14d853f3753c7d0b39173930ce35af8dd7f4"
+      "publishedSegmentsSha256": "90e1594bb43dfc713157f519aa45cd7d95cc76a6fe7e33aced77ae42fe37f9fa"
     }
   },
   {

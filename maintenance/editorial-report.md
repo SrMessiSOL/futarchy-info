@@ -1,3 +1,7 @@
+# Umbra and token-transparency Forum caption review: December 1, 2026
+
+Read all 2,269 available segments in Report #5/Forum #1 in context; 127 corrected segments, unchanged numeric strings/timestamps and 76 other transcripts. Text review using publisher context, not manual audio listening or independent claim verification. Loyal and Jurassic corrections/readers/downloads verified live after PR #126. Caption contextual-review queue: 13 to 11 assets; Radio #4/#13 distinct audio remains unresolved. Evidence: maintenance/ownership-umbra-forum-review-2026-12-01/. New corrections await review and merge.
+
 # Loyal and Jurassic caption review: December 1, 2026
 
 Read all 1,790 available segments in Reports #2/#4 in context; 104 corrected segments, unchanged numeric strings/timestamps and 76 other transcripts. Text review using publisher context, not manual audio listening or independent claim verification. Credible and Laso corrections/readers/downloads verified live after PR #125. Caption contextual-review queue: 15 to 13 assets; Radio #4/#13 distinct audio remains unresolved. Evidence: maintenance/ownership-loyal-jurassic-review-2026-12-01/. New corrections await review and merge.

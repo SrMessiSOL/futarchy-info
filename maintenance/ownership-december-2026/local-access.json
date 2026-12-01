@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-12-01",
+  "environment": "local production build",
+  "ids": [
+    "ownership-s2-e06-sanctum",
+    "ownership-s2-e05-mori-finance",
+    "ownership-s2-e04-spout-finance",
+    "ownership-s2-e03-over-computer",
+    "ownership-report-19-recording",
+    "ownership-report-20-recording",
+    "ownership-report-21-recording",
+    "ownership-report-22-recording",
+    "ownership-s2-e02-inner-table"
+  ],
+  "verified": [
+    "main catalog transcript metadata",
+    "reader HTTP 200",
+    "text attachment",
+    "exact JSON payload and attachment"
+  ]
+}

@@ -7066,5 +7066,122 @@
         ]
       }
     ]
+  },
+  {
+    "resourceId": "ownership-s2-e06-sanctum",
+    "reviewMethod": "Publisher overview plus complete official audio processing and structural transcript audit.",
+    "reviewBoundary": "Official RSS enclosure fully downloaded, byte count checked, decoded and transcribed locally in five-minute chunks. Every generated segment structurally scanned for timing and severe repetition. Not complete manual reading, listening, name/number verification or proof of complete speech coverage. VAD may omit speech; uncertain names, numbers and ASR errors remain. Publisher overview remains the basis of catalog summaries. Contextual terminology corrections are recorded separately and are not audio confirmation.",
+    "checkedAt": "2026-12-01",
+    "sections": [],
+    "transcript": {
+      "status": "available",
+      "sha256": "d4cde32eff8996c5953b982fbb205b2fb91a67a5fc66f06788bb05f5f2e918c1",
+      "textUrl": "/api/transcripts/ownership-s2-e06-sanctum",
+      "jsonUrl": "/api/transcripts/ownership-s2-e06-sanctum?format=json"
+    }
+  },
+  {
+    "resourceId": "ownership-s2-e05-mori-finance",
+    "reviewMethod": "Publisher overview plus complete official audio processing and structural transcript audit.",
+    "reviewBoundary": "Official RSS enclosure fully downloaded, byte count checked, decoded and transcribed locally in five-minute chunks. Every generated segment structurally scanned for timing and severe repetition. Not complete manual reading, listening, name/number verification or proof of complete speech coverage. VAD may omit speech; uncertain names, numbers and ASR errors remain. Publisher overview remains the basis of catalog summaries. Contextual terminology corrections are recorded separately and are not audio confirmation.",
+    "checkedAt": "2026-12-01",
+    "sections": [],
+    "transcript": {
+      "status": "available",
+      "sha256": "703e693c6ba1927e43341d40971e46a502e057506e67234bb9064ac901e57294",
+      "textUrl": "/api/transcripts/ownership-s2-e05-mori-finance",
+      "jsonUrl": "/api/transcripts/ownership-s2-e05-mori-finance?format=json"
+    }
+  },
+  {
+    "resourceId": "ownership-s2-e04-spout-finance",
+    "reviewMethod": "Publisher overview plus complete official audio processing and structural transcript audit.",
+    "reviewBoundary": "Official RSS enclosure fully downloaded, byte count checked, decoded and transcribed locally in five-minute chunks. Every generated segment structurally scanned for timing and severe repetition. Not complete manual reading, listening, name/number verification or proof of complete speech coverage. VAD may omit speech; uncertain names, numbers and ASR errors remain. Publisher overview remains the basis of catalog summaries. Contextual terminology corrections are recorded separately and are not audio confirmation.",
+    "checkedAt": "2026-12-01",
+    "sections": [],
+    "transcript": {
+      "status": "available",
+      "sha256": "6af0a4ad46ee23df75803909c3b5b8935092d1bd33019077652e1bc42647179a",
+      "textUrl": "/api/transcripts/ownership-s2-e04-spout-finance",
+      "jsonUrl": "/api/transcripts/ownership-s2-e04-spout-finance?format=json"
+    }
+  },
+  {
+    "resourceId": "ownership-s2-e03-over-computer",
+    "reviewMethod": "Publisher overview plus complete official audio processing and structural transcript audit.",
+    "reviewBoundary": "Official RSS enclosure fully downloaded, byte count checked, decoded and transcribed locally in five-minute chunks. Every generated segment structurally scanned for timing and severe repetition. Not complete manual reading, listening, name/number verification or proof of complete speech coverage. VAD may omit speech; uncertain names, numbers and ASR errors remain. Publisher overview remains the basis of catalog summaries. Contextual terminology corrections are recorded separately and are not audio confirmation.",
+    "checkedAt": "2026-12-01",
+    "sections": [],
+    "transcript": {
+      "status": "available",
+      "sha256": "e28f04429a9ec73e3648247fa15dfb321eec831d65eaffaffb513f316ddb42bd",
+      "textUrl": "/api/transcripts/ownership-s2-e03-over-computer",
+      "jsonUrl": "/api/transcripts/ownership-s2-e03-over-computer?format=json"
+    }
+  },
+  {
+    "resourceId": "ownership-report-19-recording",
+    "reviewMethod": "Publisher overview/chapter review and public automatic-caption recovery.",
+    "reviewBoundary": "Publisher overview and chapter guide reviewed. The complete available public English automatic-caption export was recovered, but captions have not been fully read or manually checked against the audio. Recognition errors, uncertain names and numbers, missed speech and timing errors may remain. No independent validation of the speakers’ business, legal or financial claims.",
+    "checkedAt": "2026-12-01",
+    "sections": [],
+    "transcript": {
+      "status": "available",
+      "sha256": "25b790e47b0f03abe149159de1f935bc96da86562c3c3f31501a1c80d771253a",
+      "textUrl": "/api/transcripts/ownership-report-19-recording",
+      "jsonUrl": "/api/transcripts/ownership-report-19-recording?format=json"
+    }
+  },
+  {
+    "resourceId": "ownership-report-20-recording",
+    "reviewMethod": "Publisher overview/chapter review and public automatic-caption recovery.",
+    "reviewBoundary": "Publisher overview and chapter guide reviewed. The complete available public English automatic-caption export was recovered, but captions have not been fully read or manually checked against the audio. Recognition errors, uncertain names and numbers, missed speech and timing errors may remain. No independent validation of the speakers’ business, legal or financial claims.",
+    "checkedAt": "2026-12-01",
+    "sections": [],
+    "transcript": {
+      "status": "available",
+      "sha256": "256c01f6e77e0ab7369aa766aa5e0810826fe15100caa737009bf78628d61412",
+      "textUrl": "/api/transcripts/ownership-report-20-recording",
+      "jsonUrl": "/api/transcripts/ownership-report-20-recording?format=json"
+    }
+  },
+  {
+    "resourceId": "ownership-report-21-recording",
+    "reviewMethod": "Publisher overview/chapter review and public automatic-caption recovery.",
+    "reviewBoundary": "Publisher overview and chapter guide reviewed. The complete available public English automatic-caption export was recovered, but captions have not been fully read or manually checked against the audio. Recognition errors, uncertain names and numbers, missed speech and timing errors may remain. No independent validation of the speakers’ business, legal or financial claims.",
+    "checkedAt": "2026-12-01",
+    "sections": [],
+    "transcript": {
+      "status": "available",
+      "sha256": "c86c83e2e7a1635476e4070015b2a168f80232d4842d0bc439076958c2fd09b5",
+      "textUrl": "/api/transcripts/ownership-report-21-recording",
+      "jsonUrl": "/api/transcripts/ownership-report-21-recording?format=json"
+    }
+  },
+  {
+    "resourceId": "ownership-report-22-recording",
+    "reviewMethod": "Publisher overview/chapter review and public automatic-caption recovery.",
+    "reviewBoundary": "Publisher overview and chapter guide reviewed. The complete available public English automatic-caption export was recovered, but captions have not been fully read or manually checked against the audio. Recognition errors, uncertain names and numbers, missed speech and timing errors may remain. No independent validation of the speakers’ business, legal or financial claims.",
+    "checkedAt": "2026-12-01",
+    "sections": [],
+    "transcript": {
+      "status": "available",
+      "sha256": "c7ccc3fd6362fa5be592a7696e9e3a94739e2b853ff8176f1ee7328adcbe3522",
+      "textUrl": "/api/transcripts/ownership-report-22-recording",
+      "jsonUrl": "/api/transcripts/ownership-report-22-recording?format=json"
+    }
+  },
+  {
+    "resourceId": "ownership-s2-e02-inner-table",
+    "reviewMethod": "Publisher overview/chapter review and public automatic-caption recovery.",
+    "reviewBoundary": "Publisher overview and chapter guide reviewed. The complete available public English automatic-caption export was recovered, but captions have not been fully read or manually checked against the audio. Recognition errors, uncertain names and numbers, missed speech and timing errors may remain. No independent validation of the speakers’ business, legal or financial claims.",
+    "checkedAt": "2026-12-01",
+    "sections": [],
+    "transcript": {
+      "status": "available",
+      "sha256": "30e7671db4f4d2e9498e0e48d9c53b59d69bc07681a98d219096d2d295442aac",
+      "textUrl": "/api/transcripts/ownership-s2-e02-inner-table",
+      "jsonUrl": "/api/transcripts/ownership-s2-e02-inner-table?format=json"
+    }
   }
 ]

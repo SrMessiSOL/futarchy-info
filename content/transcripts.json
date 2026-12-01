@@ -208722,7 +208722,7 @@
     "captionSourceSha256": "00c25aafefe77194b111bccbf28a0e39ba53df195f4f938d9d7896193560d6f9",
     "researchTranscriptSha256": "00c25aafefe77194b111bccbf28a0e39ba53df195f4f938d9d7896193560d6f9",
     "warning": "Machine transcription with targeted editorial corrections. May contain invented or repeated passages, inaccurate names, numbers and timestamps. Not a verified verbatim record.",
-    "reviewBoundary": "Publisher metadata and descriptions reviewed previously. Complete available English YouTube automatic caption track recovered in the normal browser on 2026-10-12. It has not been fully read, corrected or manually checked against audio. Publisher-track availability does not establish complete or accurate speech coverage.",
+    "reviewBoundary": "All available published caption text was read in context on December 1, 2026, with targeted terminology corrections recorded in the review evidence. This is not a manual audio review. Uncertain names, numerical claims, missing speech and timing errors remain possible. Guest product, business, legal, environmental and health claims are not independently verified. Publisher timestamps and inferred intervals remain unchanged.",
     "timestampAdjustments": "YouTube export supplies start timestamps only. End timestamps are the next segment start, with the last bounded by displayed video duration; they are inferred intervals, not original caption end times.",
     "omittedOutOfRangeSegments": 0,
     "segments": [
@@ -208758,7 +208758,7 @@
       },
       {
         "start": 15,
-        "text": "You know, race just started. Going well",
+        "text": "You know, raise just started. Going well",
         "end": 17
       },
       {
@@ -208768,7 +208768,7 @@
       },
       {
         "start": 20,
-        "text": ">> Yeah, I mean um I know the race did just",
+        "text": ">> Yeah, I mean um I know the raise did just",
         "end": 24
       },
       {
@@ -208873,7 +208873,7 @@
       },
       {
         "start": 72,
-        "text": "just a TLDDR about the race as well and",
+        "text": "just a TL;DR about the raise as well and",
         "end": 74
       },
       {
@@ -208893,7 +208893,7 @@
       },
       {
         "start": 81,
-        "text": "strategy game which is built on Salana.",
+        "text": "strategy game which is built on Solana.",
         "end": 83
       },
       {
@@ -209068,7 +209068,7 @@
       },
       {
         "start": 158,
-        "text": "wants to participate in the rays has uh",
+        "text": "wants to participate in the raise has uh",
         "end": 161
       },
       {
@@ -209083,7 +209083,7 @@
       },
       {
         "start": 166,
-        "text": "rays. This ma mechanic uh that the rays",
+        "text": "raise. This ma mechanic uh that the raise",
         "end": 170
       },
       {
@@ -209093,12 +209093,12 @@
       },
       {
         "start": 172,
-        "text": "your usual MetaDAO rays and this is the",
+        "text": "your usual MetaDAO raise and this is the",
         "end": 176
       },
       {
         "start": 176,
-        "text": "first Backable rays which is the",
+        "text": "first Backable raise which is the",
         "end": 179
       },
       {
@@ -209113,7 +209113,7 @@
       },
       {
         "start": 184,
-        "text": "mechanics of the rays. What are what is",
+        "text": "mechanics of the raise. What are what is",
         "end": 186
       },
       {
@@ -209818,7 +209818,7 @@
       },
       {
         "start": 488,
-        "text": "Um, so obviously we have like a gatcher",
+        "text": "Um, so obviously we have like a gacha",
         "end": 490
       },
       {
@@ -211158,7 +211158,7 @@
       },
       {
         "start": 1030,
-        "text": "focusing on Martin and Growth with us",
+        "text": "focusing on marketing and growth with us",
         "end": 1032
       },
       {
@@ -211833,7 +211833,7 @@
       },
       {
         "start": 1328,
-        "text": "Cynica different than any other crypto",
+        "text": "The Syndicate different than any other crypto",
         "end": 1330
       },
       {
@@ -211843,7 +211843,7 @@
       },
       {
         "start": 1332,
-        "text": "because the the syndicica does have",
+        "text": "because the the Syndicate does have",
         "end": 1334
       },
       {
@@ -212088,17 +212088,17 @@
       },
       {
         "start": 1427,
-        "text": "syncs. First thing you do is go, \"What",
+        "text": "sinks. First thing you do is go, \"What",
         "end": 1428
       },
       {
         "start": 1428,
-        "text": "are the syncs? How can we put more token",
+        "text": "are the sinks? How can we put more token",
         "end": 1430
       },
       {
         "start": 1430,
-        "text": "syncs into this game?\" You don't have",
+        "text": "sinks into this game?\" You don't have",
         "end": 1432
       },
       {
@@ -213038,7 +213038,7 @@
       "untranscribedIntervals": [],
       "chronologySorted": false,
       "repairedIntervals": [],
-      "publishedSegmentsSha256": "af53dc1ac48448a6ed2553c745e5f15b8a0500c8fc80fc73d2e80c93d30b990a",
+      "publishedSegmentsSha256": "b4d5d1fb5a541fb2138fab41f6b7901835daa459b6b6aa8ccaf697135f75b846",
       "terminologyReview": {
         "checkedAt": "2026-10-13",
         "changedSegments": 7,
@@ -213057,7 +213057,13 @@
           "https://www.backable.biz/docs/whats-new"
         ]
       }
-    ]
+    ],
+    "contextualReview": {
+      "checkedAt": "2026-12-01",
+      "method": "complete-contextual-text-review",
+      "manualAudioReview": false,
+      "evidencePath": "maintenance/ownership-funded-caption-review-2026-12-01/evidence.json"
+    }
   },
   {
     "resourceId": "ownership-report-17-recording",
@@ -213077,7 +213083,7 @@
     "captionSourceSha256": "111eeac73788d81837aaa235b05bdde28c7ead2d84d2c61cf519be894d192df3",
     "researchTranscriptSha256": "111eeac73788d81837aaa235b05bdde28c7ead2d84d2c61cf519be894d192df3",
     "warning": "Machine transcription with targeted editorial corrections. May contain invented or repeated passages, inaccurate names, numbers and timestamps. Not a verified verbatim record.",
-    "reviewBoundary": "Publisher metadata and descriptions reviewed previously. Complete available English YouTube automatic caption track recovered in the normal browser on 2026-10-12. It has not been fully read, corrected or manually checked against audio. Publisher-track availability does not establish complete or accurate speech coverage.",
+    "reviewBoundary": "All available published caption text was read in context on December 1, 2026, with targeted terminology corrections recorded in the review evidence. This is not a manual audio review. Uncertain names, numerical claims, missing speech and timing errors remain possible. Guest product, business, legal, environmental and health claims are not independently verified. Publisher timestamps and inferred intervals remain unchanged.",
     "timestampAdjustments": "YouTube export supplies start timestamps only. End timestamps are the next segment start, with the last bounded by displayed video duration; they are inferred intervals, not original caption end times.",
     "omittedOutOfRangeSegments": 0,
     "segments": [
@@ -213103,7 +213109,7 @@
       },
       {
         "start": 12,
-        "text": "Hive Bits. Hive Bits recently completed",
+        "text": "HiveBits. HiveBits recently completed",
         "end": 16
       },
       {
@@ -213168,7 +213174,7 @@
       },
       {
         "start": 51,
-        "text": "So, as I said, like my name is Namana.",
+        "text": "So, as I said, like my name is Nemanja.",
         "end": 55
       },
       {
@@ -213208,7 +213214,7 @@
       },
       {
         "start": 72,
-        "text": "Hive Bits. You guys are tokenizing bees.",
+        "text": "HiveBits. You guys are tokenizing bees.",
         "end": 76
       },
       {
@@ -213228,7 +213234,7 @@
       },
       {
         "start": 87,
-        "text": "when we met in Bgrade, I think you guys",
+        "text": "when we met in Belgrade, I think you guys",
         "end": 90
       },
       {
@@ -213343,7 +213349,7 @@
       },
       {
         "start": 147,
-        "text": "Montenegian capital of local beekeeping",
+        "text": "Montenegrin capital of local beekeeping",
         "end": 149
       },
       {
@@ -213423,7 +213429,7 @@
       },
       {
         "start": 188,
-        "text": "like as a small investor NFD node",
+        "text": "like as a small investor NFT node",
         "end": 190
       },
       {
@@ -213468,7 +213474,7 @@
       },
       {
         "start": 210,
-        "text": "device it device that we put below the",
+        "text": "device, IoT device that we put below the",
         "end": 212
       },
       {
@@ -213478,7 +213484,7 @@
       },
       {
         "start": 214,
-        "text": "got this hive as a note tokenized",
+        "text": "got this hive as a node tokenized",
         "end": 215
       },
       {
@@ -213653,7 +213659,7 @@
       },
       {
         "start": 293,
-        "text": "different kinds of harder to to measure",
+        "text": "different kinds of hardware to to measure",
         "end": 295
       },
       {
@@ -213843,7 +213849,7 @@
       },
       {
         "start": 378,
-        "text": "harder we can go up to 300 up to 500",
+        "text": "hardware we can go up to 300 up to 500",
         "end": 381
       },
       {
@@ -214183,12 +214189,12 @@
       },
       {
         "start": 546,
-        "text": "with NFDs. So we connected and collect",
+        "text": "with NFTs. So we connected and collect",
         "end": 548
       },
       {
         "start": 548,
-        "text": "first uh community around small NFD",
+        "text": "first uh community around small NFT",
         "end": 551
       },
       {
@@ -214228,12 +214234,12 @@
       },
       {
         "start": 566,
-        "text": "uh then uh during last uh Salana uh",
+        "text": "uh then uh during last uh Solana uh",
         "end": 570
       },
       {
         "start": 570,
-        "text": "during last colosum competition we've",
+        "text": "during last Colosseum competition we've",
         "end": 573
       },
       {
@@ -215493,7 +215499,7 @@
       },
       {
         "start": 1172,
-        "text": "chose MetaDAO, why you chose Fardio.",
+        "text": "chose MetaDAO, why you chose Futardio.",
         "end": 1175
       },
       {
@@ -215618,7 +215624,7 @@
       },
       {
         "start": 1234,
-        "text": "learn about MetaDAO and photo and how it",
+        "text": "learn about MetaDAO and Futardio and how it",
         "end": 1237
       },
       {
@@ -215718,12 +215724,12 @@
       },
       {
         "start": 1280,
-        "text": "us especially in this uh super team",
+        "text": "us especially in this uh Superteam",
         "end": 1282
       },
       {
         "start": 1282,
-        "text": "balcon",
+        "text": "Balkan",
         "end": 1284
       },
       {
@@ -215858,7 +215864,7 @@
       },
       {
         "start": 1347,
-        "text": "prepared also the super team balcon was",
+        "text": "prepared also the Superteam Balkan was",
         "end": 1350
       },
       {
@@ -215893,7 +215899,7 @@
       },
       {
         "start": 1365,
-        "text": "honest like when we started the the race",
+        "text": "honest like when we started the the raise",
         "end": 1366
       },
       {
@@ -216208,7 +216214,7 @@
       },
       {
         "start": 1522,
-        "text": "think that methodologist just uh give us",
+        "text": "think that MetaDAO just uh give us",
         "end": 1524
       },
       {
@@ -216478,7 +216484,7 @@
       },
       {
         "start": 1657,
-        "text": "say thank you to whole super team balcon",
+        "text": "say thank you to whole Superteam Balkan",
         "end": 1661
       },
       {
@@ -216528,7 +216534,7 @@
       },
       {
         "start": 1688,
-        "text": "listening. Thank you, Nmana, for for",
+        "text": "listening. Thank you, Nemanja, for for",
         "end": 1690
       },
       {
@@ -216603,7 +216609,7 @@
       "untranscribedIntervals": [],
       "chronologySorted": false,
       "repairedIntervals": [],
-      "publishedSegmentsSha256": "f2d3aaf43134c511a62a0d03a76045108dac292413a5b4262b9cd1a0d9188ade",
+      "publishedSegmentsSha256": "dedaed9db5bece9a451ea07a8c936947b716587f4a22100396ffaaf97a1a99f0",
       "terminologyReview": {
         "checkedAt": "2026-10-13",
         "changedSegments": 12,
@@ -216623,7 +216629,13 @@
           "https://metadao.fi/companies/laso-finance"
         ]
       }
-    ]
+    ],
+    "contextualReview": {
+      "checkedAt": "2026-12-01",
+      "method": "complete-contextual-text-review",
+      "manualAudioReview": false,
+      "evidencePath": "maintenance/ownership-funded-caption-review-2026-12-01/evidence.json"
+    }
   },
   {
     "resourceId": "ownership-report-16-recording",

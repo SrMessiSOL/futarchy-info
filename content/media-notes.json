@@ -2409,8 +2409,8 @@
   {
     "resourceId": "ownership-report-17-recording",
     "checkedAt": "2026-10-12",
-    "reviewMethod": "Publisher metadata and description review; English automatic caption recovery",
-    "reviewBoundary": "Publisher metadata and descriptions reviewed previously. Complete available English YouTube automatic caption track recovered in the normal browser on 2026-10-12. It has not been fully read, corrected or manually checked against audio. Publisher-track availability does not establish complete or accurate speech coverage.",
+    "reviewMethod": "Publisher context and complete contextual reading of available caption text; no manual audio listening.",
+    "reviewBoundary": "All available published caption text was read in context on December 1, 2026, with targeted terminology corrections recorded in the review evidence. This is not a manual audio review. Uncertain names, numerical claims, missing speech and timing errors remain possible. Guest product, business, legal, environmental and health claims are not independently verified. Publisher timestamps and inferred intervals remain unchanged.",
     "sections": [],
     "transcript": {
       "status": "available",
@@ -2435,8 +2435,8 @@
   {
     "resourceId": "ownership-report-18-recording",
     "checkedAt": "2026-10-12",
-    "reviewMethod": "Publisher metadata and description review; English automatic caption recovery",
-    "reviewBoundary": "Publisher metadata and descriptions reviewed previously. Complete available English YouTube automatic caption track recovered in the normal browser on 2026-10-12. It has not been fully read, corrected or manually checked against audio. Publisher-track availability does not establish complete or accurate speech coverage.",
+    "reviewMethod": "Publisher context and complete contextual reading of available caption text; no manual audio listening.",
+    "reviewBoundary": "All available published caption text was read in context on December 1, 2026, with targeted terminology corrections recorded in the review evidence. This is not a manual audio review. Uncertain names, numerical claims, missing speech and timing errors remain possible. Guest product, business, legal, environmental and health claims are not independently verified. Publisher timestamps and inferred intervals remain unchanged.",
     "sections": [],
     "transcript": {
       "status": "available",

@@ -1,0 +1,380 @@
+{
+  "checkedAt": "2026-12-01",
+  "method": "Complete contextual reading of available Report17 and18 caption texts with selected terminology corrections. No manual audio listening or independent validation of product, financial, legal, environmental or health claims.",
+  "previousRelease": {
+    "pr": 122,
+    "mergedSha": "c47c497d20b838ffe4a69c385e7deb4af5dd8f6c",
+    "deploymentRun": 46735299326,
+    "conclusion": "success",
+    "liveCheck": "All nine recent production readers, exact JSON and text/JSON downloads matched the merge, including Jurassic corrections."
+  },
+  "recordings": [
+    {
+      "resourceId": "ownership-report-17-recording",
+      "sourceUrl": "https://www.youtube.com/watch?v=GCdttBbFeNI",
+      "captionSourceSha256": "111eeac73788d81837aaa235b05bdde28c7ead2d84d2c61cf519be894d192df3",
+      "researchTranscriptSha256": "111eeac73788d81837aaa235b05bdde28c7ead2d84d2c61cf519be894d192df3",
+      "segmentCount": 703,
+      "originalPublishedSegmentsSha256": "f2d3aaf43134c511a62a0d03a76045108dac292413a5b4262b9cd1a0d9188ade",
+      "publishedSegmentsSha256": "dedaed9db5bece9a451ea07a8c936947b716587f4a22100396ffaaf97a1a99f0",
+      "previousReviewEvidencePath": null,
+      "publisherContext": {
+        "title": "Ownership Report #17: Inside HiveBits’ Tokenized Beehive Network",
+        "descriptionSha256": "92bfb7f10ce7cd14fbd789f616885a03fc9ccd6c7c4e9bb3746d5dc0b5d45e4d",
+        "boundary": "Official publisher metadata retrieved in normal public extraction. It establishes editorial context, not verified speech or claim accuracy."
+      },
+      "corrections": [
+        {
+          "index": 4,
+          "start": 12,
+          "original": "Hive Bits. Hive Bits recently completed",
+          "replacement": "HiveBits. HiveBits recently completed",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 17,
+          "start": 51,
+          "original": "So, as I said, like my name is Namana.",
+          "replacement": "So, as I said, like my name is Nemanja.",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 25,
+          "start": 72,
+          "original": "Hive Bits. You guys are tokenizing bees.",
+          "replacement": "HiveBits. You guys are tokenizing bees.",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 29,
+          "start": 87,
+          "original": "when we met in Bgrade, I think you guys",
+          "replacement": "when we met in Belgrade, I think you guys",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 52,
+          "start": 147,
+          "original": "Montenegian capital of local beekeeping",
+          "replacement": "Montenegrin capital of local beekeeping",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 68,
+          "start": 188,
+          "original": "like as a small investor NFD node",
+          "replacement": "like as a small investor NFT node",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 77,
+          "start": 210,
+          "original": "device it device that we put below the",
+          "replacement": "device, IoT device that we put below the",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 79,
+          "start": 214,
+          "original": "got this hive as a note tokenized",
+          "replacement": "got this hive as a node tokenized",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 114,
+          "start": 293,
+          "original": "different kinds of harder to to measure",
+          "replacement": "different kinds of hardware to to measure",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 152,
+          "start": 378,
+          "original": "harder we can go up to 300 up to 500",
+          "replacement": "hardware we can go up to 300 up to 500",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 220,
+          "start": 546,
+          "original": "with NFDs. So we connected and collect",
+          "replacement": "with NFTs. So we connected and collect",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 221,
+          "start": 548,
+          "original": "first uh community around small NFD",
+          "replacement": "first uh community around small NFT",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 229,
+          "start": 566,
+          "original": "uh then uh during last uh Salana uh",
+          "replacement": "uh then uh during last uh Solana uh",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 230,
+          "start": 570,
+          "original": "during last colosum competition we've",
+          "replacement": "during last Colosseum competition we've",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 482,
+          "start": 1172,
+          "original": "chose MetaDAO, why you chose Fardio.",
+          "replacement": "chose MetaDAO, why you chose Futardio.",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 507,
+          "start": 1234,
+          "original": "learn about MetaDAO and photo and how it",
+          "replacement": "learn about MetaDAO and Futardio and how it",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 527,
+          "start": 1280,
+          "original": "us especially in this uh super team",
+          "replacement": "us especially in this uh Superteam",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 528,
+          "start": 1282,
+          "original": "balcon",
+          "replacement": "Balkan",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 555,
+          "start": 1347,
+          "original": "prepared also the super team balcon was",
+          "replacement": "prepared also the Superteam Balkan was",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 562,
+          "start": 1365,
+          "original": "honest like when we started the the race",
+          "replacement": "honest like when we started the the raise",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 625,
+          "start": 1522,
+          "original": "think that methodologist just uh give us",
+          "replacement": "think that MetaDAO just uh give us",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 679,
+          "start": 1657,
+          "original": "say thank you to whole super team balcon",
+          "replacement": "say thank you to whole Superteam Balkan",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 689,
+          "start": 1688,
+          "original": "listening. Thank you, Nmana, for for",
+          "replacement": "listening. Thank you, Nemanja, for for",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        }
+      ],
+      "unresolved": [
+        {
+          "index": 53,
+          "issue": "Cofounder Sisha name uncertain; no invented spelling."
+        },
+        {
+          "index": 153,
+          "issue": "300/500 hives, bees and80% efficiency wording remain guest statements and caption uncertainties; no arithmetic rewrite."
+        },
+        {
+          "index": 240,
+          "issue": "November presale timeline may conflict with upload chronology; not changed to a guessed month."
+        },
+        {
+          "index": 280,
+          "issue": "Apitherapy-centre phrases and health claims need audio/factual checks; retained as guest statements."
+        },
+        {
+          "index": 436,
+          "issue": "BAM product wording unclear; no replacement inferred."
+        },
+        {
+          "index": 532,
+          "issue": "metadatership wording unresolved; no guessed expansion."
+        }
+      ]
+    },
+    {
+      "resourceId": "ownership-report-18-recording",
+      "sourceUrl": "https://www.youtube.com/watch?v=FCMaFUDzyCY",
+      "captionSourceSha256": "00c25aafefe77194b111bccbf28a0e39ba53df195f4f938d9d7896193560d6f9",
+      "researchTranscriptSha256": "00c25aafefe77194b111bccbf28a0e39ba53df195f4f938d9d7896193560d6f9",
+      "segmentCount": 861,
+      "originalPublishedSegmentsSha256": "af53dc1ac48448a6ed2553c745e5f15b8a0500c8fc80fc73d2e80c93d30b990a",
+      "publishedSegmentsSha256": "b4d5d1fb5a541fb2138fab41f6b7901835daa459b6b6aa8ccaf697135f75b846",
+      "previousReviewEvidencePath": null,
+      "publisherContext": {
+        "title": "Ownership Report #18: The Syndicate’s $GANG Raise, Revenue and Roadmap",
+        "descriptionSha256": "6abe4e8dc16646e316a7d30e697efe6040b1ecf6170dae459a0cffd0eea04bce",
+        "boundary": "Official publisher metadata retrieved in normal public extraction. It establishes editorial context, not verified speech or claim accuracy."
+      },
+      "corrections": [
+        {
+          "index": 6,
+          "start": 15,
+          "original": "You know, race just started. Going well",
+          "replacement": "You know, raise just started. Going well",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 8,
+          "start": 20,
+          "original": ">> Yeah, I mean um I know the race did just",
+          "replacement": ">> Yeah, I mean um I know the raise did just",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 29,
+          "start": 72,
+          "original": "just a TLDDR about the race as well and",
+          "replacement": "just a TL;DR about the raise as well and",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 33,
+          "start": 81,
+          "original": "strategy game which is built on Salana.",
+          "replacement": "strategy game which is built on Solana.",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 68,
+          "start": 158,
+          "original": "wants to participate in the rays has uh",
+          "replacement": "wants to participate in the raise has uh",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 71,
+          "start": 166,
+          "original": "rays. This ma mechanic uh that the rays",
+          "replacement": "raise. This ma mechanic uh that the raise",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 73,
+          "start": 172,
+          "original": "your usual MetaDAO rays and this is the",
+          "replacement": "your usual MetaDAO raise and this is the",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 74,
+          "start": 176,
+          "original": "first Backable rays which is the",
+          "replacement": "first Backable raise which is the",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 77,
+          "start": 184,
+          "original": "mechanics of the rays. What are what is",
+          "replacement": "mechanics of the raise. What are what is",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 218,
+          "start": 488,
+          "original": "Um, so obviously we have like a gatcher",
+          "replacement": "Um, so obviously we have like a gacha",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 486,
+          "start": 1030,
+          "original": "focusing on Martin and Growth with us",
+          "replacement": "focusing on marketing and growth with us",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 621,
+          "start": 1328,
+          "original": "Cynica different than any other crypto",
+          "replacement": "The Syndicate different than any other crypto",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 623,
+          "start": 1332,
+          "original": "because the the syndicica does have",
+          "replacement": "because the the Syndicate does have",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 672,
+          "start": 1427,
+          "original": "syncs. First thing you do is go, \"What",
+          "replacement": "sinks. First thing you do is go, \"What",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 673,
+          "start": 1428,
+          "original": "are the syncs? How can we put more token",
+          "replacement": "are the sinks? How can we put more token",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        },
+        {
+          "index": 674,
+          "start": 1430,
+          "original": "syncs into this game?\" You don't have",
+          "replacement": "sinks into this game?\" You don't have",
+          "method": "Contextual terminology/spelling correction based on the complete caption reading and publisher context, not audio confirmation."
+        }
+      ],
+      "unresolved": [
+        {
+          "index": 227,
+          "issue": "170 $180,000 range formatting remains uncertain; not collapsed to one amount."
+        },
+        {
+          "index": 588,
+          "issue": "12.9 million/47.5% and18/21-month statements remain spoken claims, not reconciled to settlement."
+        },
+        {
+          "index": 592,
+          "issue": "three month trap may mean TWAP; needs audio confirmation."
+        },
+        {
+          "index": 441,
+          "issue": "one double from previous weeks wording unclear; no exact growth rate invented."
+        }
+      ]
+    }
+  ],
+  "inventory": {
+    "feedUrl": "https://anchor.fm/s/10e854134/podcast/rss",
+    "feedSha256": "e4d4c070a849d0564ec3f01df1e26f000a562d060e44fa9137185aacbb89978d",
+    "rssEpisodes": 19,
+    "latestRssEpisode": {
+      "title": "Ownership Podcast S2 E06: FP (Sanctum)",
+      "date": "Wed, 18 Nov 2026 17:41:39 GMT",
+      "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S2-E06-FP-Sanctum-e3skoo9"
+    },
+    "channelUrl": "https://www.youtube.com/channel/UCfzkfM7qBSWpNnY7H7meEeQ/videos",
+    "requestedVideoLimit": 200,
+    "returnedVisibleVideos": 60,
+    "videosSha256": "6aed9a72a98ec0528b0e63a5dd360c6891a811e20f0c8a4c83e4772b28852d8e",
+    "streamsResult": "Public extraction reports no streams tab; not evidence that no X Spaces or other streams exist.",
+    "limits": "Visible public results only. No new accepted recording. Radio4/13 remain missing;33/34 are unverified leads; Report23 remains held under prior failed-raise review. No exhaustive coverage claim."
+  }
+}

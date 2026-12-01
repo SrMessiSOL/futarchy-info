@@ -1,3 +1,31 @@
+# November follow-up: reviewed December 1, 2026
+
+Extends the existing unmerged PR #113, preserving its twelve additions and stable IDs. The live Hanson baseline remains available (HTTP 200).
+
+## Nine further sources
+
+- [ACCRUE-002: Authorize DAO Termination and Redemption](https://metadao.fi/decisions/accrue-002) (2026-11-11): Displayed summary, creation date and Passed result reviewed December 1, 2026. Transaction instructions did not load. This is closure evidence, not promotion of an operating project.
+- [RAWR-002: Sell up to 6M RAWR for Fossil Inventory](https://metadao.fi/decisions/rawr-002) (2026-11-11): Summary and creation date reviewed December 1, 2026. Distinguishes the 6M sale maximum from up to 12M total issuance including the team match. Instructions did not load.
+- [FUTARDIO-007: Limit Sales to Acquire META, OMFG and SOLO](https://metadao.fi/decisions/futardio-007) (2026-11-12): Detail creation November 12 differs from index market launch November 25. Summary and Passed result reviewed December 1, 2026; instructions and executions not independently inspected.
+- [Mori Finance Commitments and Jurassic's RAWR Sale Approval](https://01resolved.com/research/mori-finance-draws-7-7m-in-commitments-and-jurassic-approves-sale-of-up-to-6m-rawr/) (2026-11-15): Full briefing read December 1, 2026. November 15 is publication. Underlying transaction execution, business metrics, contractual rights and reported control transfers were not independently audited.
+- [Rip Cars Pack Milestone and Loyal's New Deposit Routes](https://01resolved.com/research/rip-cars-passes-50-000-packs-opened-and-loyal-adds-ethereum-and-tron-deposits/) (2026-11-22): Full briefing read December 1, 2026. November 22 is publication; underlying app functionality, reported counts, financial calculations and referenced market executions were not independently tested.
+- [Rip Cars LEGO Plans and Credible's October Payments](https://01resolved.com/research/rip-cars-announces-lego-gacha-and-credible-reports-229-6m-in-october-payments/) (2026-11-29): Full briefing read December 1, 2026. December 1 Bricks availability is a scheduled rollout in this November 29 report, not tested deployment. Credible revenue is an estimate; ACCRUE redemption availability is publisher reporting, not independently verified payment completion.
+- [Ownership Podcast S2 E05: Pavan (Mori Finance)](https://solana.com/podcasts/ownership/episodes/ownership-podcast-s2-e05-pavan-mori-finance-e3s9044) (2026-11-12): Full publisher overview, November 12 publication date and 1:00:46 duration reviewed December 1, 2026. No complete audio or transcript review; no independent custody, fee or volume verification.
+- [Ownership Podcast S2 E06: FP (Sanctum)](https://solana.com/podcasts/ownership/episodes/ownership-podcast-s2-e06-fp-sanctum-e3skoo9) (2026-11-18): Full publisher overview, November 18 publication date and 47:30 duration reviewed December 1, 2026. No complete audio or transcript review; claims about wallet security and token actions are not independently validated.
+- [Backable Removes Percolator Raise and Adds Platform Moderation](https://solanacompass.com/news/metadaos-backable-removes-percolator-raise-and-drops-permissionless-for-platform-moderation) (2026-11-09): Full original article read December 1, 2026; publication November 9 at 21:25 UTC. Documents the subsequent removal rather than treating the earlier raise announcement as a completed financing.
+
+## Review boundaries and remaining gaps
+
+Official decision summaries and creation dates reviewed; outcomes do not verify execution. ACCRUE closure is treated as authorization; November 29 reporting separately describes redemption availability. No new operational promotion for ACCRUE. Interview review covers publisher overviews only, not full listening or transcription. The Percolator announcement now points readers to subsequent removal reporting.
+
+01Resolved weekly issues through November 29 were reconciled with the catalog. MetaDAO decision index and funded company directory, Ownership episode index, current automatic discovery branch and focused Hanson/Loyal/Solana Compass searches were reviewed. No new relevant Hanson source accepted in this bounded pass. New-project registry reconciliation, original X posts, Ownership Reports 20/21 and later replays, Umbra owner report and wider founder archives remain open; no comprehensive coverage or primary verification of all linked project announcements claimed. The Umbra report failed HTTP retrieval. No automation or dependency changes included.
+
+## Validation
+
+Catalog validation and git diff --check passed. Local npm run check reached tests but failed spawning workers (ENOMEM); dependency restore consumed remaining local disk space. Existing GitHub Validate library workflow will run npm run check and npm run build for the expanded PR.
+
+---
+
 # Ecosystem catch-up: October 26 to November 9, 2026
 
 Baseline: PR #107 merged October 25.

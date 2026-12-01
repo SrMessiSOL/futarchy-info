@@ -20657,16 +20657,16 @@
     "datePrecision": "day",
     "type": "news",
     "url": "https://thecoinformer.com/news/solana-percolator-abandons-community-token",
-    "description": "The Coinformer reports on Percolator's proposed PERC raise, the lack of a swap for the existing community token, and criticism of paid participation terms. The article describes a plan; no completed raise or audit is established.",
+    "description": "The Coinformer reports on Percolator's proposed PERC raise, the lack of a swap for the existing community token, and criticism of paid participation terms. The article describes a plan; no completed raise or audit is established. Subsequent November 9 reporting records Backable removing the planned raise; this entry preserves the earlier announcement as history.",
     "tags": [
       "Backable",
       "MetaDAO"
     ],
     "verification": "source-checked",
     "sourceUrl": "https://thecoinformer.com/news/solana-percolator-abandons-community-token",
-    "evidenceNote": "Full original reporting reviewed. The linked Backable page did not expose substantive terms in the accessible snapshot; launch and token terms remain attributed to the report.",
+    "evidenceNote": "Full original reporting reviewed. The linked Backable page did not expose substantive terms in the accessible snapshot; launch and token terms remain attributed to the report. Follow-up removal report reviewed December 1, 2026; the proposed financing was not treated as completed.",
     "addedAt": "2026-11-09",
-    "checkedAt": "2026-11-09"
+    "checkedAt": "2026-12-01"
   },
   {
     "id": "research-01resolved-weekly-2026-11-01",
@@ -20752,5 +20752,199 @@
     "evidenceNote": "Publisher episode date, 47:17 duration and full overview reviewed, alongside the publisher’s chapter list available through a public index. No full listening or transcript review; not a MetaDAO-funded project classification.",
     "addedAt": "2026-11-09",
     "checkedAt": "2026-11-09"
+  },
+  {
+    "id": "proposal-accrue-002",
+    "title": "ACCRUE-002: Authorize DAO Termination and Redemption",
+    "author": "ACCRUE / MetaDAO",
+    "date": "2026-11-11",
+    "dateKind": "event",
+    "datePrecision": "day",
+    "type": "article",
+    "url": "https://metadao.fi/decisions/accrue-002",
+    "description": "Authorizes terminating the DAO LLC, releasing IP and arranging liquidation and redemption through MetaDAO. The decision is marked Passed; approval alone does not establish completed dissolution or payments.",
+    "tags": [
+      "project:accrue",
+      "Governance"
+    ],
+    "verification": "source-checked",
+    "sourceUrl": "https://metadao.fi/decisions/accrue-002",
+    "evidenceNote": "Displayed summary, creation date and Passed result reviewed December 1, 2026. Transaction instructions did not load. This is closure evidence, not promotion of an operating project.",
+    "addedAt": "2026-12-01",
+    "checkedAt": "2026-12-01"
+  },
+  {
+    "id": "proposal-rawr-002",
+    "title": "RAWR-002: Sell up to 6M RAWR for Fossil Inventory",
+    "author": "Jurassic Finance / MetaDAO",
+    "date": "2026-11-11",
+    "dateKind": "event",
+    "datePrecision": "day",
+    "type": "article",
+    "url": "https://metadao.fi/decisions/rawr-002",
+    "description": "Proposal to sell up to 6 million newly minted RAWR through OTC transactions and match sold tokens in the team performance package. MetaDAO marks it Passed. Targeted proceeds and planned burns are not independently verified executions.",
+    "tags": [
+      "project:jurassic-finance",
+      "Governance"
+    ],
+    "verification": "source-checked",
+    "sourceUrl": "https://metadao.fi/decisions/rawr-002",
+    "evidenceNote": "Summary and creation date reviewed December 1, 2026. Distinguishes the 6M sale maximum from up to 12M total issuance including the team match. Instructions did not load.",
+    "addedAt": "2026-12-01",
+    "checkedAt": "2026-12-01"
+  },
+  {
+    "id": "proposal-futardio-007",
+    "title": "FUTARDIO-007: Limit Sales to Acquire META, OMFG and SOLO",
+    "author": "Futardio Cult / MetaDAO",
+    "date": "2026-11-12",
+    "dateKind": "event",
+    "datePrecision": "day",
+    "type": "article",
+    "url": "https://metadao.fi/decisions/futardio-007",
+    "description": "Proposal to mint 13.4 million FUTARDIO into limit orders against META, OMFG and SOLO above the filing reference price. MetaDAO marks it Passed; orders may remain unfilled, so approval is not evidence of acquired assets.",
+    "tags": [
+      "project:futardio-cult",
+      "Governance"
+    ],
+    "verification": "source-checked",
+    "sourceUrl": "https://metadao.fi/decisions/futardio-007",
+    "evidenceNote": "Detail creation November 12 differs from index market launch November 25. Summary and Passed result reviewed December 1, 2026; instructions and executions not independently inspected.",
+    "addedAt": "2026-12-01",
+    "checkedAt": "2026-12-01"
+  },
+  {
+    "id": "research-01resolved-weekly-2026-11-15",
+    "title": "Mori Finance Commitments and Jurassic's RAWR Sale Approval",
+    "author": "01Resolved / James and Drew",
+    "date": "2026-11-15",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "type": "article",
+    "url": "https://01resolved.com/research/mori-finance-draws-7-7m-in-commitments-and-jurassic-approves-sale-of-up-to-6m-rawr/",
+    "description": "01Resolved distinguishes accepted funds from commitments in the Mori and 1609SAT raises, and covers Jurassic's sale approval, Final's reported close, Umbra's owner reporting, P2P controls and Percolator's removal. Financial and operational claims remain attributed.",
+    "tags": [
+      "MetaDAO",
+      "Research",
+      "Decision Markets",
+      "project:jurassic-finance",
+      "project:umbra",
+      "project:p2p-protocol"
+    ],
+    "verification": "source-checked",
+    "sourceUrl": "https://01resolved.com/research/mori-finance-draws-7-7m-in-commitments-and-jurassic-approves-sale-of-up-to-6m-rawr/",
+    "evidenceNote": "Full briefing read December 1, 2026. November 15 is publication. Underlying transaction execution, business metrics, contractual rights and reported control transfers were not independently audited.",
+    "addedAt": "2026-12-01",
+    "checkedAt": "2026-12-01"
+  },
+  {
+    "id": "research-01resolved-weekly-2026-11-22",
+    "title": "Rip Cars Pack Milestone and Loyal's New Deposit Routes",
+    "author": "01Resolved / James",
+    "date": "2026-11-22",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "type": "article",
+    "url": "https://01resolved.com/research/rip-cars-passes-50-000-packs-opened-and-loyal-adds-ethereum-and-tron-deposits/",
+    "description": "01Resolved reports Rip Cars' pack milestone, Loyal's cross-chain deposit routes, P2P's Zcash integration and updates from Laso, The Syndicate and other ownership projects. Company announcements and valuation estimates are the publisher's account.",
+    "tags": [
+      "MetaDAO",
+      "Research",
+      "project:ripcars",
+      "project:loyal",
+      "project:p2p-protocol",
+      "project:the-syndicate"
+    ],
+    "verification": "source-checked",
+    "sourceUrl": "https://01resolved.com/research/rip-cars-passes-50-000-packs-opened-and-loyal-adds-ethereum-and-tron-deposits/",
+    "evidenceNote": "Full briefing read December 1, 2026. November 22 is publication; underlying app functionality, reported counts, financial calculations and referenced market executions were not independently tested.",
+    "addedAt": "2026-12-01",
+    "checkedAt": "2026-12-01"
+  },
+  {
+    "id": "research-01resolved-weekly-2026-11-29",
+    "title": "Rip Cars LEGO Plans and Credible's October Payments",
+    "author": "01Resolved / James",
+    "date": "2026-11-29",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "type": "article",
+    "url": "https://01resolved.com/research/rip-cars-announces-lego-gacha-and-credible-reports-229-6m-in-october-payments/",
+    "description": "01Resolved covers Rip Cars' announced Bricks rollout and reported Shot launch, Credible's October payments, and 1609SAT growth. It also reports Futardio, Solomon, P2P, GeSIM and ACCRUE developments. October activity and November publication are distinct.",
+    "tags": [
+      "MetaDAO",
+      "Research",
+      "project:ripcars",
+      "project:credible",
+      "project:solomon",
+      "project:gesim"
+    ],
+    "verification": "source-checked",
+    "sourceUrl": "https://01resolved.com/research/rip-cars-announces-lego-gacha-and-credible-reports-229-6m-in-october-payments/",
+    "evidenceNote": "Full briefing read December 1, 2026. December 1 Bricks availability is a scheduled rollout in this November 29 report, not tested deployment. Credible revenue is an estimate; ACCRUE redemption availability is publisher reporting, not independently verified payment completion.",
+    "addedAt": "2026-12-01",
+    "checkedAt": "2026-12-01"
+  },
+  {
+    "id": "ownership-s2-e05-mori-finance",
+    "title": "Ownership Podcast S2 E05: Pavan (Mori Finance)",
+    "author": "Ownership / 8bitpenis",
+    "date": "2026-11-12",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "type": "podcast",
+    "url": "https://solana.com/podcasts/ownership/episodes/ownership-podcast-s2-e05-pavan-mori-finance-e3s9044",
+    "description": "Pavan discusses Mori's options model, routing through market makers, covered calls, fees and founder fundraising choices. The publisher describes a DeFi interface with centralized execution; volume and roadmap statements remain guest claims.",
+    "tags": [
+      "Ownership",
+      "Interview",
+      "MetaDAO"
+    ],
+    "verification": "source-checked",
+    "sourceUrl": "https://solana.com/podcasts/ownership/episodes/ownership-podcast-s2-e05-pavan-mori-finance-e3s9044",
+    "evidenceNote": "Full publisher overview, November 12 publication date and 1:00:46 duration reviewed December 1, 2026. No complete audio or transcript review; no independent custody, fee or volume verification.",
+    "addedAt": "2026-12-01",
+    "checkedAt": "2026-12-01"
+  },
+  {
+    "id": "ownership-s2-e06-sanctum",
+    "title": "Ownership Podcast S2 E06: FP (Sanctum)",
+    "author": "Ownership / 8bitpenis",
+    "date": "2026-11-18",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "type": "podcast",
+    "url": "https://solana.com/podcasts/ownership/episodes/ownership-podcast-s2-e06-fp-sanctum-e3skoo9",
+    "description": "FP discusses Sanctum's consumer multisig wallet, staking and token changes. The publisher includes his view that futarchy is stronger at preventing bad behavior than improving decisions. Included for governance context, not as a MetaDAO-funded-project classification.",
+    "tags": [
+      "Ownership",
+      "Interview",
+      "Futarchy"
+    ],
+    "verification": "source-checked",
+    "sourceUrl": "https://solana.com/podcasts/ownership/episodes/ownership-podcast-s2-e06-fp-sanctum-e3skoo9",
+    "evidenceNote": "Full publisher overview, November 18 publication date and 47:30 duration reviewed December 1, 2026. No complete audio or transcript review; claims about wallet security and token actions are not independently validated.",
+    "addedAt": "2026-12-01",
+    "checkedAt": "2026-12-01"
+  },
+  {
+    "id": "news-compass-percolator-removal",
+    "title": "Backable Removes Percolator Raise and Adds Platform Moderation",
+    "author": "Solana Compass",
+    "date": "2026-11-09",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "type": "news",
+    "url": "https://solanacompass.com/news/metadaos-backable-removes-percolator-raise-and-drops-permissionless-for-platform-moderation",
+    "description": "Solana Compass reports Backable's removal of Percolator's planned raise and its shift from permissionless wording toward an open platform with moderation. The article presents platform and founder statements alongside criticism; allegations are attributed, not independently established.",
+    "tags": [
+      "MetaDAO",
+      "Backable"
+    ],
+    "verification": "source-checked",
+    "sourceUrl": "https://solanacompass.com/news/metadaos-backable-removes-percolator-raise-and-drops-permissionless-for-platform-moderation",
+    "evidenceNote": "Full original article read December 1, 2026; publication November 9 at 21:25 UTC. Documents the subsequent removal rather than treating the earlier raise announcement as a completed financing.",
+    "addedAt": "2026-12-01",
+    "checkedAt": "2026-12-01"
   }
 ]

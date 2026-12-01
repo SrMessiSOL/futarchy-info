@@ -1,0 +1,108 @@
+{
+  "checkedAt": "2026-12-01",
+  "method": "Targeted machine audio rechecks plus official Backable status review. Not manual listening, exhaustive inventory or independent verification of guest claims.",
+  "previousRelease": {
+    "pr": 120,
+    "mergedSha": "61e7d7c520871b98b5e1a0af9b1e2ea3d9fdf693",
+    "deploymentRun": 46729512928,
+    "conclusion": "success",
+    "liveCheck": "All nine recent readers, exact JSON and text/JSON downloads matched merged data, including five caption corrections and review metadata."
+  },
+  "recordings": [
+    {
+      "resourceId": "ownership-report-19-recording",
+      "sourceUrl": "https://www.youtube.com/watch?v=6pxQVdHyxFw",
+      "captionSourceSha256": "25b790e47b0f03abe149159de1f935bc96da86562c3c3f31501a1c80d771253a",
+      "researchTranscriptSha256": "25b790e47b0f03abe149159de1f935bc96da86562c3c3f31501a1c80d771253a",
+      "originalPublishedSegmentsSha256": "cd688f1042c4e3b94470b555f3fe96149d4d20467bea7b48a2f88bd8069b8d6e",
+      "publishedSegmentsSha256": "5fa2c7e703fc30f447947b050c6450215860bc642d96ac6d7de2e2a4b7a792bc",
+      "corrections": [
+        {
+          "index": 404,
+          "start": 763.859,
+          "original": ">> Oh, I'm talking about the the Bankless",
+          "replacement": ">> Oh, I'm talking about the the Backable",
+          "method": "Contextual Backable reference repair supported by separate machine audio recheck at761-770 seconds. The extra DAO token is not present in that recheck. Not manual listening or a certified verbatim correction."
+        },
+        {
+          "index": 405,
+          "start": 766.139,
+          "original": "DAO the the raise is",
+          "replacement": "the the raise is",
+          "method": "Contextual Backable reference repair supported by separate machine audio recheck at761-770 seconds. The extra DAO token is not present in that recheck. Not manual listening or a certified verbatim correction."
+        }
+      ]
+    }
+  ],
+  "audioRechecks": {
+    "method": "base.en / faster-whisper1.2.1 / CPU int8 / beam5 / VAD / no vocabulary prompt. Five separate official-video audio intervals; not manual listening. Recheck segments may overrun the requested crop and are evidence only, not replacements for public caption timestamps.",
+    "sha256": "dbf445b955db6eddc79a020902d6c2d0c114b08a7b714af8b51616eeedc14239",
+    "durationSeconds": 335,
+    "intervals": [
+      {
+        "source": "report19",
+        "start": 735,
+        "end": 820
+      },
+      {
+        "source": "report21",
+        "start": 25,
+        "end": 105
+      },
+      {
+        "source": "report21",
+        "start": 300,
+        "end": 385
+      },
+      {
+        "source": "report21",
+        "start": 1325,
+        "end": 1370
+      },
+      {
+        "source": "report21",
+        "start": 1705,
+        "end": 1745
+      }
+    ],
+    "sources": [
+      {
+        "name": "report19",
+        "url": "https://www.youtube.com/watch?v=6pxQVdHyxFw",
+        "bytes": 20885740,
+        "sha256": "2cb9e15924e897ebce9d86b5fbfb611d5852753cd536e5168becad0568deaa28"
+      },
+      {
+        "name": "report21",
+        "url": "https://www.youtube.com/watch?v=hPhngpmfL5o",
+        "bytes": 30325790,
+        "sha256": "5237225dd236b0781212eb6b04cf588bb02ac64e0c617ffab3216f8241292ea4"
+      }
+    ],
+    "unresolved": [
+      "1609SAT numeric brand variants remain inconsistent in ASR; no brand-number rewrite.",
+      "Report21 customer-count recheck favors550 but does not prove every spoken number;515/550 retained.",
+      "Report21 public funding recheck repeats15,000 then50,000; retained rather than silently harmonized.",
+      "Report19 supporter name remains unconfirmed; official page lists @lbolord but this does not independently establish exact speech."
+    ]
+  },
+  "projectReview": {
+    "id": "inner-table",
+    "sourceUrl": "https://backable.biz/raises/BGyEf4Ew3VYhrfJBh7aAfr1CR73YivmsGNnaNC3JibRz",
+    "outcome": "Official page reports funded,159,454 accepted; platform status only, not independent chain verification.",
+    "action": "Register funded project, add undated living source and tag the two existing media IDs. Do not substitute settlement date for a publication/trading date."
+  },
+  "eligibility": {
+    "project": "Koturo",
+    "report": "Ownership Report23",
+    "sourceUrl": "https://backable.biz/raises/ByzbmQ9Txzx95UZX7p9kjuxDTpuWEikkXY98KvnzkZC7",
+    "outcome": "Official page reports goal missed, refunds claimable, no tokens sold and team received0.",
+    "radioException": "No qualifying Radio appearance established in current guest registry; a Report appearance is insufficient.",
+    "action": "Keep Report23 outside public catalog under the user retention rule. No public project/resource record added."
+  },
+  "gaps": {
+    "radio4and13": "No distinct audio recovered. Existing Radio13-labelled backup is the already documented Radio12 duplicate.",
+    "radio34": "Secondary search surfaced an announcement lead; official X profile was403 and primary announcement/replay unverified. No recording or date added.",
+    "inventoryBoundary": "All currently public catalog Ownership video/podcast records have transcript assets. This excludes unindexed, unpublished or policy-held material and says nothing about transcript completeness."
+  }
+}

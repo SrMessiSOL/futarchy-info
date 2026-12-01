@@ -305133,7 +305133,7 @@
     "captionSourceSha256": "25b790e47b0f03abe149159de1f935bc96da86562c3c3f31501a1c80d771253a",
     "researchTranscriptSha256": "25b790e47b0f03abe149159de1f935bc96da86562c3c3f31501a1c80d771253a",
     "warning": "Publisher automatic captions. May contain inaccurate names, numbers, timestamps or omitted speech; not a verified verbatim record.",
-    "reviewBoundary": "All available published caption text was read in context on December 1, 2026, with targeted terminology corrections recorded in the review evidence. This is not a manual audio review. Uncertain names, numbers, recognition errors, missing speech and timing errors may remain. Guest business, legal, financial and security claims are not independently validated. Publisher start times and inferred intervals remain unchanged.",
+    "reviewBoundary": "All available published caption text was read in context on December 1, 2026, with targeted terminology corrections recorded in the review evidence. This is not a manual audio review. Uncertain names, numbers, recognition errors, missing speech and timing errors may remain. Guest business, legal, financial and security claims are not independently validated. Publisher start times and inferred intervals remain unchanged. Follow-up targeted audio was processed by a separate speech-recognition pass; two platform-reference caption fragments were repaired. This is a machine comparison, not manual listening. Uncertain figures and names remain.",
     "timestampAdjustments": "Publisher start times preserved; inferred intervals end at the next nonempty caption start, capped at displayed video duration. These inferred intervals do not establish continuous speech coverage.",
     "omittedOutOfRangeSegments": 0,
     "segments": [
@@ -307160,12 +307160,12 @@
       {
         "start": 763.859,
         "end": 766.139,
-        "text": ">> Oh, I'm talking about the the Bankless"
+        "text": ">> Oh, I'm talking about the the Backable"
       },
       {
         "start": 766.139,
         "end": 768.179,
-        "text": "DAO the the raise is"
+        "text": "the the raise is"
       },
       {
         "start": 768.179,
@@ -308854,13 +308854,13 @@
       "untranscribedIntervals": [],
       "chronologySorted": false,
       "repairedIntervals": [],
-      "publishedSegmentsSha256": "cd688f1042c4e3b94470b555f3fe96149d4d20467bea7b48a2f88bd8069b8d6e"
+      "publishedSegmentsSha256": "5fa2c7e703fc30f447947b050c6450215860bc642d96ac6d7de2e2a4b7a792bc"
     },
     "contextualReview": {
       "checkedAt": "2026-12-01",
       "method": "complete-contextual-text-review",
       "manualAudioReview": false,
-      "evidencePath": "maintenance/ownership-caption-context-2026-12-01/evidence.json"
+      "evidencePath": "maintenance/ownership-remaining-review-2026-12-01/evidence.json"
     }
   },
   {

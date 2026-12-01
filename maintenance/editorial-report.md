@@ -1,3 +1,7 @@
+# Ownership targeted audio and funded-project follow-up: December 1, 2026
+
+Five machine audio rechecks (335 seconds) support two Report #19 platform-caption repairs; numeric discrepancies remain flagged. Inner Table is verified as funded on Backable and linked to its two existing recordings via the project registry and one new undated company reference. Koturo Report23 remains held under the failed-project retention rule. Radio #4/#13 audio and a secondary Radio #34 lead remain unresolved. PR120’s five caption corrections are verified live. Evidence: maintenance/ownership-remaining-review-2026-12-01/. New changes await review and merge.
+
 # Five caption transcripts reviewed: December 1, 2026
 
 Complete contextual reading of 3,939 segments across Ownership Reports19–22 and Inner Table S2E02;76 corrections with numeric strings and timestamps preserved. No complete manual audio listening or factual-verification claim. Evidence and unresolved passages: maintenance/ownership-caption-context-2026-12-01/. Spout corrections verified live after PR119. Caption corrections await review and merge.

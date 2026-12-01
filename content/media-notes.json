@@ -2560,8 +2560,8 @@
   {
     "resourceId": "ownership-report-7-recording",
     "checkedAt": "2026-10-12",
-    "reviewMethod": "Publisher metadata and description review; English automatic caption recovery",
-    "reviewBoundary": "Publisher metadata and descriptions reviewed previously. Complete available English YouTube automatic caption track recovered in the normal browser on 2026-10-12. It has not been fully read, corrected or manually checked against audio. Publisher-track availability does not establish complete or accurate speech coverage. Gap audio reprocessed on 2026-10-13 with and without VAD; limited opening corrections only, not a manual listening certification.",
+    "reviewMethod": "Publisher context plus complete contextual reading of available caption text; no manual audio listening.",
+    "reviewBoundary": "All available published caption text was read in context on December 1, 2026, with targeted name and terminology corrections recorded in the evidence. This is not a manual audio review. Numbers, dates and timestamps remain unchanged; uncertain names, figures, omitted speech and timing errors may remain. Product, fundraising, security, legal and governance statements remain attributed guest claims; proposed actions are not verified execution.",
     "sections": [],
     "transcript": {
       "status": "available",

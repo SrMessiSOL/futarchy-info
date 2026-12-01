@@ -1,3 +1,7 @@
+# Solana Summit special caption review: December 1, 2026
+
+Read all 1,975 available segments in Report #7, including the Jurassic founder interview and decision-market discussions; 124 corrected segments, unchanged numeric strings/timestamps and 77 other transcripts. Text review using publisher context, not manual audio listening or independent claim verification. Skeptical views and fundraising/governance/legal claims remain attributed. Jurassic Report #9/Umbra Report #3 readers/downloads verified live after PR #128. Caption contextual-review queue: 9 to 8 assets; Radio #4/#13 distinct audio remains unresolved. Evidence: maintenance/ownership-summit-review-2026-12-01/. New corrections await review and merge.
+
 # Jurassic advisors and Umbra showcase caption review: December 1, 2026
 
 Read all 2,529 available segments in Reports #9/#3; 155 corrected segments, unchanged numeric strings/timestamps and 76 other transcripts. Text review using publisher context, not manual audio listening or independent claim verification. Showcase overview lists seven teams but caption text has five distinct presentations; speech coverage remains unresolved. Umbra Report #5/Forum #1 corrections/readers/downloads verified live after PR #127. Caption contextual-review queue: 11 to 9 assets; Radio #4/#13 distinct audio remains unresolved. Evidence: maintenance/ownership-jurassic-umbra-review-2026-12-01/. New corrections await review and merge.

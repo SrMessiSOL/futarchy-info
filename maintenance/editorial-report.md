@@ -1,3 +1,7 @@
+# Credible and Laso caption review: December 1, 2026
+
+Complete contextual reading of 1,543 available segments in Reports #10/#8; 50 corrected segments, unchanged numeric strings/timestamps and 76 other transcripts. Text review with publisher context, not manual audio listening or independent claim verification. Loyal, Ordr and Rip Cars readers/downloads verified live after PR #124. Caption contextual-review queue: 17 to 15 assets; Radio #4/#13 distinct audio remains unresolved. Evidence: maintenance/ownership-credible-laso-review-2026-12-01/. New corrections await review and merge.
+
 # Loyal, Ordr and Rip Cars caption review: December 1, 2026
 
 Read all 2,214 available caption segments in Reports #13/#12/#11 in context; 123 corrected segments, unchanged numbers/timestamps and 75 other transcripts. This is not manual audio listening or independent claim verification. HiveBits and Syndicate corrections, readers and AI downloads verified live following PR #123. Caption contextual-review queue: 20 to 17 assets; Radio #4/#13 distinct audio remains unresolved. Evidence: maintenance/ownership-loyal-ordr-ripcars-review-2026-12-01/. New corrections await review and merge.

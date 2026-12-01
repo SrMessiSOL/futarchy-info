@@ -143254,7 +143254,7 @@
     "captionSourceSha256": "efb7908e706db5459d3add6fa31b98e73b773c31a43f1ed0d5b52f6a1ee5595d",
     "researchTranscriptSha256": "efb7908e706db5459d3add6fa31b98e73b773c31a43f1ed0d5b52f6a1ee5595d",
     "warning": "Machine transcription with targeted editorial corrections. May contain invented or repeated passages, inaccurate names, numbers and timestamps. Not a verified verbatim record.",
-    "reviewBoundary": "Complete publisher description and playlist/replay metadata reviewed. Video and caption content have not received full editorial review. Summaries use attributed publisher descriptions only. Complete available English YouTube automatic caption track recovered (603 segments). It has not been fully read, corrected or manually checked against audio; completeness of the publisher track does not prove completeness or accuracy of the speech.",
+    "reviewBoundary": "All available published caption text was read in context on December 1, 2026, with targeted name and terminology corrections recorded in the evidence. This is not a manual audio review. Numbers, dates and timestamps remain unchanged; uncertain names, figures, omitted speech and timing errors may remain. Product, fundraising, security, legal and governance statements remain attributed guest claims; proposed actions are not verified execution.",
     "timestampAdjustments": "YouTube export supplies start timestamps only. End timestamps are the next segment start, with the last bounded by displayed video duration; they are inferred intervals, not original caption end times.",
     "omittedOutOfRangeSegments": 0,
     "segments": [
@@ -143280,12 +143280,12 @@
       },
       {
         "start": 11,
-        "text": "pun intended tree here our next MetaDAO",
+        "text": "pun intended Shrii here our next MetaDAO",
         "end": 14
       },
       {
         "start": 14,
-        "text": "race. They just announced their race",
+        "text": "raise. They just announced their raise",
         "end": 16
       },
       {
@@ -143300,7 +143300,7 @@
       },
       {
         "start": 22,
-        "text": "want to welcome Shri",
+        "text": "want to welcome Shrii",
         "end": 24
       },
       {
@@ -143360,12 +143360,12 @@
       },
       {
         "start": 54,
-        "text": "right into the details of the race.",
+        "text": "right into the details of the raise.",
         "end": 56
       },
       {
         "start": 56,
-        "text": "tree, if you could just break down in",
+        "text": "Shrii, if you could just break down in",
         "end": 58
       },
       {
@@ -143375,7 +143375,7 @@
       },
       {
         "start": 60,
-        "text": "details of the race, what credible is in",
+        "text": "details of the raise, what credible is in",
         "end": 63
       },
       {
@@ -143645,7 +143645,7 @@
       },
       {
         "start": 203,
-        "text": "including the funds the PCs as well as",
+        "text": "including the funds the VCs as well as",
         "end": 206
       },
       {
@@ -143685,7 +143685,7 @@
       },
       {
         "start": 222,
-        "text": "comets",
+        "text": "commits",
         "end": 226
       },
       {
@@ -143730,7 +143730,7 @@
       },
       {
         "start": 249,
-        "text": "of our uh like maximum race amount.",
+        "text": "of our uh like maximum raise amount.",
         "end": 253
       },
       {
@@ -143860,7 +143860,7 @@
       },
       {
         "start": 326,
-        "text": ">> detail would be connected to FTP?",
+        "text": ">> detail would be connected to FDV?",
         "end": 330
       },
       {
@@ -143925,12 +143925,12 @@
       },
       {
         "start": 362,
-        "text": "launch at a very high FTV. So by",
+        "text": "launch at a very high FDV. So by",
         "end": 364
       },
       {
         "start": 364,
-        "text": "launching at a discounted FDVS let's say",
+        "text": "launching at a discounted FDV let's say",
         "end": 366
       },
       {
@@ -143955,7 +143955,7 @@
       },
       {
         "start": 380,
-        "text": ">> And talking about FTV what was the",
+        "text": ">> And talking about FDV what was the",
         "end": 385
       },
       {
@@ -143965,7 +143965,7 @@
       },
       {
         "start": 387,
-        "text": "and the FTV that you guys chose? Uh are",
+        "text": "and the FDV that you guys chose? Uh are",
         "end": 390
       },
       {
@@ -144025,7 +144025,7 @@
       },
       {
         "start": 422,
-        "text": "merchant on record and infra based kind",
+        "text": "merchant of record and infra based kind",
         "end": 425
       },
       {
@@ -144080,7 +144080,7 @@
       },
       {
         "start": 452,
-        "text": "focus and like uh accuring this revenue",
+        "text": "focus and like uh accruing this revenue",
         "end": 455
       },
       {
@@ -144480,7 +144480,7 @@
       },
       {
         "start": 665,
-        "text": "or any regulatory uncertaintities or",
+        "text": "or any regulatory uncertainties or",
         "end": 668
       },
       {
@@ -144615,7 +144615,7 @@
       },
       {
         "start": 734,
-        "text": "the MS and so on the merchant on records",
+        "text": "the MS and so on the merchants of record",
         "end": 737
       },
       {
@@ -144975,7 +144975,7 @@
       },
       {
         "start": 920,
-        "text": "production market was a new space for",
+        "text": "prediction market was a new space for",
         "end": 922
       },
       {
@@ -145005,7 +145005,7 @@
       },
       {
         "start": 934,
-        "text": "works, what kind of pain to payout ratio",
+        "text": "works, what kind of pay-in to payout ratio",
         "end": 936
       },
       {
@@ -145385,7 +145385,7 @@
       },
       {
         "start": 1124,
-        "text": "know banking infrastructure merchant on",
+        "text": "know banking infrastructure merchant of",
         "end": 1127
       },
       {
@@ -145400,7 +145400,7 @@
       },
       {
         "start": 1133,
-        "text": "you know mors uh merchant on records",
+        "text": "you know mors uh merchants of record",
         "end": 1136
       },
       {
@@ -145680,7 +145680,7 @@
       },
       {
         "start": 1273,
-        "text": "you know there's genius act the",
+        "text": "you know there's GENIUS Act the",
         "end": 1274
       },
       {
@@ -145765,7 +145765,7 @@
       },
       {
         "start": 1317,
-        "text": "regulatory uh uncertaintities uh in",
+        "text": "regulatory uh uncertainties uh in",
         "end": 1320
       },
       {
@@ -145795,7 +145795,7 @@
       },
       {
         "start": 1336,
-        "text": "is more around like merchant on record",
+        "text": "is more around like merchant of record",
         "end": 1338
       },
       {
@@ -145805,7 +145805,7 @@
       },
       {
         "start": 1340,
-        "text": "up merchant record you have to basically",
+        "text": "up merchant of record you have to basically",
         "end": 1343
       },
       {
@@ -145835,7 +145835,7 @@
       },
       {
         "start": 1357,
-        "text": "merchant on record or not these kind of",
+        "text": "merchant of record or not these kind of",
         "end": 1359
       },
       {
@@ -146120,7 +146120,7 @@
       },
       {
         "start": 1504,
-        "text": "that's it for today. Um Shri, do you",
+        "text": "that's it for today. Um Shrii, do you",
         "end": 1507
       },
       {
@@ -146165,7 +146165,7 @@
       },
       {
         "start": 1528,
-        "text": "know what Medora has been doing in the",
+        "text": "know what MetaDAO has been doing in the",
         "end": 1530
       },
       {
@@ -146240,7 +146240,7 @@
       },
       {
         "start": 1566,
-        "text": "questions uh regarding the race or in",
+        "text": "questions uh regarding the raise or in",
         "end": 1568
       },
       {
@@ -146255,7 +146255,7 @@
       },
       {
         "start": 1573,
-        "text": "then and um thank you Shri for coming on",
+        "text": "then and um thank you Shrii for coming on",
         "end": 1576
       },
       {
@@ -146280,7 +146280,7 @@
       "untranscribedIntervals": [],
       "chronologySorted": false,
       "repairedIntervals": [],
-      "publishedSegmentsSha256": "8f6bfd892efd3ef9279f5b4e5f6e5f7497e76736273681b828ba4248ebc45321",
+      "publishedSegmentsSha256": "3f9b142615b7a0a008d2e5cd040471d62269213738c62b8ad97669b83f8eb13e",
       "terminologyReview": {
         "checkedAt": "2026-10-13",
         "changedSegments": 8,
@@ -146299,7 +146299,13 @@
           "https://metadao.fi/companies/laso-finance"
         ]
       }
-    ]
+    ],
+    "contextualReview": {
+      "checkedAt": "2026-12-01",
+      "method": "complete-contextual-text-review",
+      "manualAudioReview": false,
+      "evidencePath": "maintenance/ownership-credible-laso-review-2026-12-01/evidence.json"
+    }
   },
   {
     "resourceId": "ownership-report-9-recording",
@@ -152884,7 +152890,7 @@
     "captionSourceSha256": "dee96aaf4f110b3781a6240abb52e46ebede8e69b43dad5cd0e8ccec39bff43d",
     "researchTranscriptSha256": "dee96aaf4f110b3781a6240abb52e46ebede8e69b43dad5cd0e8ccec39bff43d",
     "warning": "Machine transcription with targeted editorial corrections. May contain invented or repeated passages, inaccurate names, numbers and timestamps. Not a verified verbatim record.",
-    "reviewBoundary": "Complete publisher description and playlist/replay metadata reviewed. Video and caption content have not received full editorial review. Summaries use attributed publisher descriptions only. Complete available English YouTube automatic caption track recovered (940 segments). It has not been fully read, corrected or manually checked against audio; completeness of the publisher track does not prove completeness or accuracy of the speech.",
+    "reviewBoundary": "All available published caption text was read in context on December 1, 2026, with targeted name and terminology corrections recorded in the evidence. This is not a manual audio review. Numbers, dates and timestamps remain unchanged; uncertain names, figures, omitted speech and timing errors may remain. Product, fundraising, security, legal and governance statements remain attributed guest claims; proposed actions are not verified execution.",
     "timestampAdjustments": "YouTube export supplies start timestamps only. End timestamps are the next segment start, with the last bounded by displayed video duration; they are inferred intervals, not original caption end times.",
     "omittedOutOfRangeSegments": 0,
     "segments": [
@@ -153440,7 +153446,7 @@
       },
       {
         "start": 524,
-        "text": "these pumped out fund launches where you",
+        "text": "these pump.fun launches where you",
         "end": 526
       },
       {
@@ -153495,7 +153501,7 @@
       },
       {
         "start": 544,
-        "text": "the Salana Coliseum hackathon which",
+        "text": "the Solana Colosseum hackathon which",
         "end": 546
       },
       {
@@ -153510,7 +153516,7 @@
       },
       {
         "start": 550,
-        "text": "the Salana Coliseum Accelerator in July.",
+        "text": "the Solana Colosseum Accelerator in July.",
         "end": 554
       },
       {
@@ -153805,7 +153811,7 @@
       },
       {
         "start": 704,
-        "text": "running the the pools meteoro pools AMMs",
+        "text": "running the the pools Meteora pools AMMs",
         "end": 708
       },
       {
@@ -153825,7 +153831,7 @@
       },
       {
         "start": 718,
-        "text": "on the success of of of the race. Uh",
+        "text": "on the success of of of the raise. Uh",
         "end": 721
       },
       {
@@ -154350,7 +154356,7 @@
       },
       {
         "start": 992,
-        "text": "gratefulness of giving back peace. there",
+        "text": "gratefulness of giving back piece. there",
         "end": 995
       },
       {
@@ -154635,7 +154641,7 @@
       },
       {
         "start": 1128,
-        "text": "in the last finance telegram you'll know",
+        "text": "in the Laso Finance telegram you'll know",
         "end": 1131
       },
       {
@@ -155085,7 +155091,7 @@
       },
       {
         "start": 1346,
-        "text": "afloat for our cycle whatever we're",
+        "text": "float for our cycle whatever we're",
         "end": 1348
       },
       {
@@ -155105,7 +155111,7 @@
       },
       {
         "start": 1355,
-        "text": "100 USDC we have preunded US dollars",
+        "text": "100 USDC we have prefunded US dollars",
         "end": 1360
       },
       {
@@ -155125,7 +155131,7 @@
       },
       {
         "start": 1368,
-        "text": "us 100 DC, we uh let our issuer know to",
+        "text": "us 100 USDC, we uh let our issuer know to",
         "end": 1372
       },
       {
@@ -155440,7 +155446,7 @@
       },
       {
         "start": 1520,
-        "text": ">> Yeah, the revenue is all accured on",
+        "text": ">> Yeah, the revenue is all accrued on",
         "end": 1521
       },
       {
@@ -155770,7 +155776,7 @@
       },
       {
         "start": 1679,
-        "text": "bit more about Locust in a second.",
+        "text": "bit more about Locus in a second.",
         "end": 1682
       },
       {
@@ -155875,7 +155881,7 @@
       },
       {
         "start": 1722,
-        "text": "parody for that to make it better to",
+        "text": "parity for that to make it better to",
         "end": 1723
       },
       {
@@ -156005,7 +156011,7 @@
       },
       {
         "start": 1782,
-        "text": "did with with Proph3t at Medad releasing",
+        "text": "did with with Proph3t at MetaDAO releasing",
         "end": 1784
       },
       {
@@ -156035,7 +156041,7 @@
       },
       {
         "start": 1793,
-        "text": "that'll be coming in Q3 is a Gentic",
+        "text": "that'll be coming in Q3 is agentic",
         "end": 1795
       },
       {
@@ -156245,7 +156251,7 @@
       },
       {
         "start": 1893,
-        "text": "can get to to getting to parody with",
+        "text": "can get to to getting to parity with",
         "end": 1896
       },
       {
@@ -156770,7 +156776,7 @@
       },
       {
         "start": 2149,
-        "text": "been a user for last for the past three",
+        "text": "been a user for Laso for the past three",
         "end": 2151
       },
       {
@@ -157125,7 +157131,7 @@
       },
       {
         "start": 2311,
-        "text": "and enabled by this race.",
+        "text": "and enabled by this raise.",
         "end": 2316
       },
       {
@@ -157465,7 +157471,7 @@
       },
       {
         "start": 2470,
-        "text": "final day, the day before the race,",
+        "text": "final day, the day before the raise,",
         "end": 2471
       },
       {
@@ -157595,7 +157601,7 @@
       "untranscribedIntervals": [],
       "chronologySorted": false,
       "repairedIntervals": [],
-      "publishedSegmentsSha256": "bbd00a357f130d66effe57e8ea777952d8457cde2f7d916915e62b25cc1c94bd",
+      "publishedSegmentsSha256": "f2e2012e0089def171f3f329c00fec29a8ee559e15346ae8155b0bf96c6a3a64",
       "terminologyReview": {
         "checkedAt": "2026-10-13",
         "changedSegments": 43,
@@ -157615,7 +157621,13 @@
           "https://metadao.fi/decisions/metadao-035"
         ]
       }
-    ]
+    ],
+    "contextualReview": {
+      "checkedAt": "2026-12-01",
+      "method": "complete-contextual-text-review",
+      "manualAudioReview": false,
+      "evidencePath": "maintenance/ownership-credible-laso-review-2026-12-01/evidence.json"
+    }
   },
   {
     "resourceId": "ownership-forum-1-recording",

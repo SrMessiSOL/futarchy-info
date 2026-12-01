@@ -1,6 +1,6 @@
 # over.computer transcript follow-up
 
-28 corrections repair clear MetaDAO, prop-firm, order-book, DAO and OIP references and other contextual ASR errors in Lili’s interview. Three use support from separate beam-5 machine audio rechecks. Five rechecks cover 514 seconds, not full manual listening. Before/after text, original audio/research hashes and retained ASR output are recorded in evidence.json.
+28 corrections across 27 segments repair clear MetaDAO, prop-firm, order-book, DAO and OIP references and other contextual ASR errors in Lili’s interview. Three use support from separate beam-5 machine audio rechecks. Five rechecks cover 514 seconds, not full manual listening. Before/after text, original audio/research hashes and retained ASR output are recorded in evidence.json.
 
 All numeric strings and timestamps remain unchanged. The 17% article-title figure versus surrounding 70-80% language, the unclear personal names at 1592 seconds and Ibo Lord spelling remain unresolved. None of these editorial corrections independently verifies business or investment claims. Other 77 transcript objects remain unchanged; raw research provenance is retained and the published-segment hash updated.
 

@@ -1,6 +1,6 @@
 # over.computer transcript follow-up: December 1, 2026
 
-28 contextual corrections, five targeted machine audio rechecks covering 514 seconds, unchanged numeric strings and timestamps. Evidence: maintenance/ownership-over-context-2026-12-01/. Mori corrections verified live following PR116 deployment. Radio4 and13 remain unresolved; fresh 60-video channel scan does not prove exhaustive coverage. New corrections await review and merge.
+28 contextual corrections across 27 segments, five targeted machine audio rechecks covering 514 seconds, unchanged numeric strings and timestamps. Evidence: maintenance/ownership-over-context-2026-12-01/. Mori corrections verified live following PR116 deployment. Radio4 and13 remain unresolved; fresh 60-video channel scan does not prove exhaustive coverage. New corrections await review and merge.
 
 # Mori transcript context follow-up: December 1, 2026
 

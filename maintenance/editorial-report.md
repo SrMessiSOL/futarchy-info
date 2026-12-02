@@ -1,3 +1,7 @@
+# Rip Cars / Bricks caption review: December2,2026
+
+Read all678 Report24 segments;46 corrections, unchanged numeric strings/timestamps/source hashes and78 other transcripts. Text review using publisher context, not audio confirmation. Keep vision-model/negation discrepancies and uncertain names/figures unresolved. PR134's13 sources, closure reporting,62 unique01Resolved URLs and Report24 reader/downloads verified live. Queue5 to4 caption reviews; full roster, founder X archives, Radio4/13 audio and link triage remain open. Evidence: maintenance/ripcars-bricks-review-2026-12-02/. New corrections await merge.
+
 # Freshness review through December 2, 2026
 
 Verified PR #133 live, including Roadshow #5 reader and exact AI downloads. Add13 sources:8 funded-company references,3 missing01Resolved posts,1 Hanson mechanism-design article,1 Rip Cars Report24 with678 recovered caption segments. All62 current01Resolved post URLs,19 Ownership podcast episodes and20 Backable funded listings now represented. MetaDAO42-video inventory has only a deliberately omitted promo unmatched. ACCRUE becomes historical-raise; reviewed closure reporting remains public and new promotion is held. Existing IDs/dates and78 transcript objects preserved. Evidence and explicit coverage limits: maintenance/freshness-review-2026-12-02/. Five caption reviews, Radio4/13 audio, full client-rendered roster, X archives and306 link-audit items remain open. New additions await review and merge; no exhaustive-coverage claim.

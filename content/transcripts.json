@@ -325126,7 +325126,7 @@
     "captionSourceSha256": "d3062018b4e8212435ce42858d1a2716b523ba100750c2ddc585c09a63472ddd",
     "researchTranscriptSha256": "d3062018b4e8212435ce42858d1a2716b523ba100750c2ddc585c09a63472ddd",
     "warning": "Publisher automatic captions. May contain inaccurate names, numbers, timestamps or omitted speech; not a verified verbatim record.",
-    "reviewBoundary": "Publisher overview and chapter guide reviewed. The complete available public English automatic-caption export was recovered, but captions have not been fully read or manually checked against the audio. Recognition errors, uncertain names and numbers, missed speech and timing errors may remain. No independent validation of the speakers’ business, legal or financial claims.",
+    "reviewBoundary": "All available published caption text was read in context on December 2, 2026, with targeted name and terminology corrections recorded in the evidence. This is not a manual audio review. Numbers, dates and timestamps remain unchanged; uncertain names, figures, omitted speech and timing errors may remain. Product, fundraising, security, legal and governance statements remain attributed guest claims; proposed actions are not verified execution.",
     "timestampAdjustments": "Publisher start times preserved; inferred intervals end at the next nonempty caption start, capped at displayed video duration. These inferred intervals do not establish continuous speech coverage.",
     "omittedOutOfRangeSegments": 0,
     "segments": [
@@ -325143,7 +325143,7 @@
       {
         "start": 5.44,
         "end": 9.92,
-        "text": "joined uh by David here from RIP Cars."
+        "text": "joined uh by David here from Rip Cars."
       },
       {
         "start": 9.92,
@@ -325178,7 +325178,7 @@
       {
         "start": 24,
         "end": 27.519,
-        "text": "raising uh for for RIP cars. It was just"
+        "text": "raising uh for for Rip Cars. It was just"
       },
       {
         "start": 27.519,
@@ -325258,7 +325258,7 @@
       {
         "start": 70.56,
         "end": 74.799,
-        "text": "you did ownership capital and then uh"
+        "text": "you did Ownership Capital and then uh"
       },
       {
         "start": 74.799,
@@ -325318,7 +325318,7 @@
       {
         "start": 103.84,
         "end": 105.6,
-        "text": "just I'm actually gonna sell hot wheels"
+        "text": "just I'm actually gonna sell Hot Wheels"
       },
       {
         "start": 105.6,
@@ -325348,7 +325348,7 @@
       {
         "start": 116.64,
         "end": 118.24,
-        "text": "like sell hot wheels you know what's"
+        "text": "like sell Hot Wheels you know what's"
       },
       {
         "start": 118.24,
@@ -325483,7 +325483,7 @@
       {
         "start": 189.84,
         "end": 192.239,
-        "text": "said anytime I log into RIP cars I just"
+        "text": "said anytime I log into Rip Cars I just"
       },
       {
         "start": 192.239,
@@ -325603,7 +325603,7 @@
       {
         "start": 259.199,
         "end": 262.079,
-        "text": "when building Rip cars uh and and"
+        "text": "when building Rip Cars uh and and"
       },
       {
         "start": 262.079,
@@ -325703,12 +325703,12 @@
       {
         "start": 314.479,
         "end": 317.919,
-        "text": "because again like for web to user it's"
+        "text": "because again like for Web two user it's"
       },
       {
         "start": 317.919,
         "end": 322.32,
-        "text": "hard like we because we've been in NFTTS"
+        "text": "hard like we because we've been in NFTs"
       },
       {
         "start": 322.32,
@@ -325723,12 +325723,12 @@
       {
         "start": 327.36,
         "end": 330.88,
-        "text": "doesn't go anywhere right But for web to"
+        "text": "doesn't go anywhere right But for Web two"
       },
       {
         "start": 330.88,
         "end": 333.12,
-        "text": "use and like web to users are used to"
+        "text": "use and like Web two users are used to"
       },
       {
         "start": 333.12,
@@ -325758,7 +325758,7 @@
       {
         "start": 348.08,
         "end": 351.039,
-        "text": "is something very new for web to users."
+        "text": "is something very new for Web two users."
       },
       {
         "start": 351.039,
@@ -326058,7 +326058,7 @@
       {
         "start": 514.479,
         "end": 518,
-        "text": "the hot wheels out of our facility. So"
+        "text": "the Hot Wheels out of our facility. So"
       },
       {
         "start": 518,
@@ -326188,7 +326188,7 @@
       {
         "start": 587.12,
         "end": 588.88,
-        "text": "especially like with raw minifix you"
+        "text": "especially like with raw minifigs you"
       },
       {
         "start": 588.88,
@@ -326218,7 +326218,7 @@
       {
         "start": 602.32,
         "end": 604,
-        "text": "was already in place for hot wheels on"
+        "text": "was already in place for Hot Wheels on"
       },
       {
         "start": 604,
@@ -326358,7 +326358,7 @@
       {
         "start": 686.24,
         "end": 688.72,
-        "text": "our main target audience is web street."
+        "text": "our main target audience is Web three."
       },
       {
         "start": 688.72,
@@ -326383,7 +326383,7 @@
       {
         "start": 698.8,
         "end": 702.16,
-        "text": "Oscolana being part of Metabel ecosystem"
+        "text": "on Solana being part of MetaDAO ecosystem"
       },
       {
         "start": 702.16,
@@ -326653,7 +326653,7 @@
       {
         "start": 843.839,
         "end": 848.48,
-        "text": "Um, so how many users h does RIP cars"
+        "text": "Um, so how many users h does Rip Cars"
       },
       {
         "start": 848.48,
@@ -326813,7 +326813,7 @@
       {
         "start": 930.88,
         "end": 932.48,
-        "text": "on on the web street side but then like"
+        "text": "on on the Web three side but then like"
       },
       {
         "start": 932.48,
@@ -326868,7 +326868,7 @@
       {
         "start": 961.279,
         "end": 965.44,
-        "text": "people returning to to RIP cars? How how"
+        "text": "people returning to to Rip Cars? How how"
       },
       {
         "start": 965.44,
@@ -326898,7 +326898,7 @@
       {
         "start": 978.24,
         "end": 981.12,
-        "text": "especially the whales uh that like reap"
+        "text": "especially the whales uh that like rip"
       },
       {
         "start": 981.12,
@@ -326978,7 +326978,7 @@
       {
         "start": 1019.12,
         "end": 1021.36,
-        "text": "second rib. Uh, and these campaigns"
+        "text": "second rip. Uh, and these campaigns"
       },
       {
         "start": 1021.36,
@@ -327063,7 +327063,7 @@
       {
         "start": 1062.08,
         "end": 1065.44,
-        "text": "times that you know raising a metad may"
+        "text": "times that you know raising a MetaDAO may"
       },
       {
         "start": 1065.44,
@@ -327118,7 +327118,7 @@
       {
         "start": 1086.96,
         "end": 1090.32,
-        "text": "reasons why I I I started using RIP cars"
+        "text": "reasons why I I I started using Rip Cars"
       },
       {
         "start": 1090.32,
@@ -327158,7 +327158,7 @@
       {
         "start": 1109.12,
         "end": 1112.88,
-        "text": "our ICO on Metad uh and not and and they"
+        "text": "our ICO on MetaDAO uh and not and and they"
       },
       {
         "start": 1112.88,
@@ -327168,12 +327168,12 @@
       {
         "start": 1116.48,
         "end": 1118.64,
-        "text": "it's RIP cars but just because they got"
+        "text": "it's Rip Cars but just because they got"
       },
       {
         "start": 1118.64,
         "end": 1121.52,
-        "text": "like really interested in hotels uh"
+        "text": "like really interested in Hot Wheels uh"
       },
       {
         "start": 1121.52,
@@ -327183,7 +327183,7 @@
       {
         "start": 1123.919,
         "end": 1128.16,
-        "text": "know like among the uh metadal"
+        "text": "know like among the uh MetaDAO"
       },
       {
         "start": 1128.16,
@@ -327193,7 +327193,7 @@
       {
         "start": 1132.4,
         "end": 1135.039,
-        "text": "from the metadal they might most they"
+        "text": "from the MetaDAO they might most they"
       },
       {
         "start": 1135.039,
@@ -327203,12 +327203,12 @@
       {
         "start": 1137.12,
         "end": 1139.28,
-        "text": "metadal project but they tried it"
+        "text": "MetaDAO project but they tried it"
       },
       {
         "start": 1139.28,
         "end": 1141.36,
-        "text": "because it was launched on metadal and"
+        "text": "because it was launched on MetaDAO and"
       },
       {
         "start": 1141.36,
@@ -327248,7 +327248,7 @@
       {
         "start": 1167.12,
         "end": 1170.4,
-        "text": "and then like like invenized Hot Wheels"
+        "text": "and then like like inventoried Hot Wheels"
       },
       {
         "start": 1170.4,
@@ -327303,7 +327303,7 @@
       {
         "start": 1199.6,
         "end": 1202.799,
-        "text": "a lot of metad members Solana support"
+        "text": "a lot of MetaDAO members Solana support"
       },
       {
         "start": 1202.799,
@@ -327343,7 +327343,7 @@
       {
         "start": 1223.44,
         "end": 1227.44,
-        "text": "metadow you did also uh do a a round"
+        "text": "MetaDAO you did also uh do a a round"
       },
       {
         "start": 1227.44,
@@ -327363,7 +327363,7 @@
       {
         "start": 1236.96,
         "end": 1239.6,
-        "text": "do you think metadow helped enable that"
+        "text": "do you think MetaDAO helped enable that"
       },
       {
         "start": 1239.6,
@@ -327373,7 +327373,7 @@
       {
         "start": 1244.159,
         "end": 1245.84,
-        "text": "raising on metadow and then raising"
+        "text": "raising on MetaDAO and then raising"
       },
       {
         "start": 1245.84,
@@ -327418,7 +327418,7 @@
       {
         "start": 1269.36,
         "end": 1273.84,
-        "text": "to raise so fast if we weren't on Merad."
+        "text": "to raise so fast if we weren't on MetaDAO."
       },
       {
         "start": 1273.84,
@@ -327473,7 +327473,7 @@
       {
         "start": 1305.12,
         "end": 1307.52,
-        "text": "of raising on metadal and like metadal"
+        "text": "of raising on MetaDAO and like MetaDAO"
       },
       {
         "start": 1307.52,
@@ -327828,7 +327828,7 @@
       {
         "start": 1501.76,
         "end": 1504.72,
-        "text": "advertising and retession."
+        "text": "advertising and retention."
       },
       {
         "start": 1504.72,
@@ -327963,7 +327963,7 @@
       {
         "start": 1572.08,
         "end": 1574.88,
-        "text": "web to users compared to on-ramp whereas"
+        "text": "Web two users compared to on-ramp whereas"
       },
       {
         "start": 1574.88,
@@ -328073,7 +328073,7 @@
       {
         "start": 1621.76,
         "end": 1624.88,
-        "text": "building the trust. Uh I think on ax we"
+        "text": "building the trust. Uh I think on X we"
       },
       {
         "start": 1624.88,
@@ -328088,12 +328088,12 @@
       {
         "start": 1630.08,
         "end": 1632.64,
-        "text": "supported by metad. So like being on"
+        "text": "supported by MetaDAO. So like being on"
       },
       {
         "start": 1632.64,
         "end": 1635.679,
-        "text": "metadal already gives you some kind of"
+        "text": "MetaDAO already gives you some kind of"
       },
       {
         "start": 1635.679,
@@ -328108,7 +328108,7 @@
       {
         "start": 1641.919,
         "end": 1645.52,
-        "text": "axe also creates this like trust factor"
+        "text": "X also creates this like trust factor"
       },
       {
         "start": 1645.52,
@@ -328118,7 +328118,7 @@
       {
         "start": 1648.559,
         "end": 1651.679,
-        "text": "and we haven't yet done that on ax on on"
+        "text": "and we haven't yet done that on X on on"
       },
       {
         "start": 1651.679,
@@ -328503,7 +328503,7 @@
       {
         "start": 1869.919,
         "end": 1872.48,
-        "text": "very thankful to Metadow for sponsoring"
+        "text": "very thankful to MetaDAO for sponsoring"
       },
       {
         "start": 1872.48,
@@ -328527,7 +328527,13 @@
       "untranscribedIntervals": [],
       "chronologySorted": false,
       "repairedIntervals": [],
-      "publishedSegmentsSha256": "4376dc55a3dd06b7779bc3ff7326968acd1f85e3aafe3cb82090cb8da0544d6e"
+      "publishedSegmentsSha256": "0a002ee7fe9ff4d70ef46b86a3bcb093936fec45c3384b1be87093116c018c20"
+    },
+    "contextualReview": {
+      "checkedAt": "2026-12-02",
+      "method": "complete-contextual-text-review",
+      "manualAudioReview": false,
+      "evidencePath": "maintenance/ripcars-bricks-review-2026-12-02/evidence.json"
     }
   }
 ]

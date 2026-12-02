@@ -7186,8 +7186,8 @@
   },
   {
     "resourceId": "ownership-report-24-recording",
-    "reviewMethod": "Publisher overview/chapter review and public automatic-caption recovery.",
-    "reviewBoundary": "Publisher overview and chapter guide reviewed. The complete available public English automatic-caption export was recovered, but captions have not been fully read or manually checked against the audio. Recognition errors, uncertain names and numbers, missed speech and timing errors may remain. No independent validation of the speakers’ business, legal or financial claims.",
+    "reviewMethod": "Publisher context plus complete contextual reading of available caption text; no manual audio listening.",
+    "reviewBoundary": "All available published caption text was read in context on December 2, 2026, with targeted name and terminology corrections recorded in the evidence. This is not a manual audio review. Numbers, dates and timestamps remain unchanged; uncertain names, figures, omitted speech and timing errors may remain. Product, fundraising, security, legal and governance statements remain attributed guest claims; proposed actions are not verified execution.",
     "checkedAt": "2026-12-02",
     "sections": [],
     "transcript": {

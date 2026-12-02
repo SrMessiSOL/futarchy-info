@@ -1,3 +1,7 @@
+# Roadshow #1 caption review: December 2, 2026
+
+Read all 2,930 available segments, including Umbra and historical Turbine Cash context; 227 corrected segments, unchanged numeric strings/timestamps and 77 other transcripts. Text review using publisher context, not manual audio listening or independent claim verification. Judges criticism, technical disagreements, missing digits and uncertain figures remain explicit. Caption contextual-review queue: 6 to 5 assets; Radio #4/#13 distinct audio remains unresolved. Evidence: maintenance/ownership-roadshow-one-review-2026-12-02/. New corrections await review and merge.
+
 # Roadshow #2 caption review: December 1, 2026
 
 Read all 3,153 available segments, including GeSIM/Jurassic and Umbra/Solomon context; 237 corrected segments, unchanged numeric strings/timestamps and 77 other transcripts. Text review using publisher context, not manual audio listening or independent claim verification. Opening previews and eight-team overview versus nine captioned main-show pitches remain documented coverage limits. Forum #2 reader/downloads verified live after PR #130. Caption contextual-review queue: 7 to 6 assets; Radio #4/#13 distinct audio remains unresolved. Evidence: maintenance/ownership-roadshow-two-review-2026-12-01/. New corrections await review and merge.

@@ -1,3 +1,7 @@
+# Crafts / ReFi Hub Report #6 caption review: December 2, 2026
+
+Read all 1,428 available segments; 152 corrections, unchanged numeric strings/timestamps/source hashes and 78 other transcripts. Complete contextual caption reading with publisher and primary spelling context, not audio confirmation or independent legal/financial validation. Retain uncertain figures, missing negations, asset terms and historical fundraising claims. PR #137 Alpha FC/Ryvo readers/downloads verified live. Current publisher-caption contextual-reading queue: one to zero; scoped inventory records review coverage without claiming audio completeness. Broader research, link triage and Radio #4/#13 audio remain open. Evidence: maintenance/crafts-refi-review-2026-12-02/. New corrections await review and merge.
+
 # Alpha FC and Ryvo caption review: December 2, 2026
 
 Read all 1,866 available segments across Reports #1/#15; 105 corrections, unchanged numeric strings/timestamps/source hashes and 77 other transcripts. Complete contextual reading using official publisher/primary spelling context, not audio confirmation. Preserve malformed protocol labels, uncertain names/figures, technical contradictions and attributed legal/security claims. No roster, catalog or publication-gate changes. Umia PR #136 reader/downloads verified live. Queue three to one caption review (Report #6); broader coverage gaps remain open. Evidence: maintenance/alpha-ryvo-review-2026-12-02/. New corrections await merge.

@@ -1,3 +1,7 @@
+# Institutional-perspectives Forum caption review: December 1, 2026
+
+Read all 1,507 available segments in Forum #2; 58 corrected segments, unchanged numeric strings/timestamps and 77 other transcripts. Text review using publisher context, not manual audio listening or independent financial/legal/governance claim verification. Guest disagreements and uncertain metrics remain explicit. Summit Report #7 reader/downloads verified live after PR #129. Caption contextual-review queue: 8 to 7 assets; Radio #4/#13 distinct audio remains unresolved. Evidence: maintenance/ownership-institutions-forum-review-2026-12-01/. New corrections await review and merge.
+
 # Solana Summit special caption review: December 1, 2026
 
 Read all 1,975 available segments in Report #7, including the Jurassic founder interview and decision-market discussions; 124 corrected segments, unchanged numeric strings/timestamps and 77 other transcripts. Text review using publisher context, not manual audio listening or independent claim verification. Skeptical views and fundraising/governance/legal claims remain attributed. Jurassic Report #9/Umbra Report #3 readers/downloads verified live after PR #128. Caption contextual-review queue: 9 to 8 assets; Radio #4/#13 distinct audio remains unresolved. Evidence: maintenance/ownership-summit-review-2026-12-01/. New corrections await review and merge.

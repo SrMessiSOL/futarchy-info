@@ -1,3 +1,7 @@
+# Roadshow #5 caption review: December 2, 2026
+
+Read all 2,440 available segments in the Superteam Balkan special; 154 corrected segments, unchanged numeric strings/timestamps/source hashes and 77 other transcripts. Complete contextual text review using publisher metadata, not manual audio listening or independent claim verification. Preserve uncertain names, figures, missing negations and eight-versus-seven team discrepancy. Historical pitches/rankings do not establish a raise or payment. Roadshow #1 reader and AI downloads verified live after PR #132. Caption contextual-review queue: 5 to 4 assets; distinct Radio #4/#13 audio remains unresolved. Evidence: maintenance/ownership-roadshow-five-review-2026-12-02/. New corrections await review and merge.
+
 # Roadshow #1 caption review: December 2, 2026
 
 Read all 2,930 available segments, including Umbra and historical Turbine Cash context; 227 corrected segments, unchanged numeric strings/timestamps and 77 other transcripts. Text review using publisher context, not manual audio listening or independent claim verification. Judges criticism, technical disagreements, missing digits and uncertain figures remain explicit. Caption contextual-review queue: 6 to 5 assets; Radio #4/#13 distinct audio remains unresolved. Evidence: maintenance/ownership-roadshow-one-review-2026-12-02/. New corrections await review and merge.

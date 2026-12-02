@@ -2711,8 +2711,8 @@
   {
     "resourceId": "ownership-roadshow-5-recording",
     "checkedAt": "2026-10-12",
-    "reviewMethod": "Publisher description, playlist and recording metadata; automatic caption recovery where available",
-    "reviewBoundary": "Complete publisher description and playlist/replay metadata reviewed. Video and caption content have not received full editorial review. Summaries use attributed publisher descriptions only. Complete available English YouTube automatic caption track recovered (2440 segments). It has not been fully read, corrected or manually checked against audio; completeness of the publisher track does not prove completeness or accuracy of the speech.",
+    "reviewMethod": "Publisher context plus complete contextual reading of available caption text; no manual audio listening.",
+    "reviewBoundary": "All available published caption text was read in context on December 2, 2026, with targeted name and terminology corrections recorded in the evidence. This is not a manual audio review. Numbers, dates and timestamps remain unchanged; uncertain names, figures, omitted speech and timing errors may remain. Product, fundraising, security, legal and governance statements remain attributed guest claims; proposed actions are not verified execution.",
     "sections": [],
     "transcript": {
       "status": "available",

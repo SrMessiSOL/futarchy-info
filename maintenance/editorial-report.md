@@ -1,3 +1,7 @@
+# Current product updates: December 2, 2026
+
+All five PR #140 sources verified live after deployment 46945670182. Add today’s Loyal/Backyard vault and Solomon/Launch to Seed announcements, Umbra’s November 24 founder onramping article, an undated MetaDAO allocation reference and the now-readable November 29 Atlantic article. No invented dates or unqualified execution/privacy/yield claims. Current OwnershipFM editions already represented; no duplicates. Evidence and remaining coverage limits: maintenance/december-product-updates-2026-12-02/. New sources await review and merge.
+
 # Missed November primary updates: December 2, 2026
 
 Verified PR #139 Hanson interview live after successful deployment 46944287383: rendered homepage, main-library fields and publisher transcript link in detail API. Add five dated sources recovered through normal browser reading: Credible October report (published November 22), Bricks announcement (November 27), 1609SAT post-raise growth (November 25), Jurassic first OTC completion statement (November 25) and OwnershipFM weekly recap (November 29). Keep estimates, plans and execution statements attributed; no funding-status or transcript changes. Recent OwnershipFM duplicates and existing Hanson material not re-added. Evidence and limits: maintenance/november-primary-updates-2026-12-02/. New entries await review and merge.

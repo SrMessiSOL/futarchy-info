@@ -1,3 +1,7 @@
+# Alpha FC and Ryvo caption review: December 2, 2026
+
+Read all 1,866 available segments across Reports #1/#15; 105 corrections, unchanged numeric strings/timestamps/source hashes and 77 other transcripts. Complete contextual reading using official publisher/primary spelling context, not audio confirmation. Preserve malformed protocol labels, uncertain names/figures, technical contradictions and attributed legal/security claims. No roster, catalog or publication-gate changes. Umia PR #136 reader/downloads verified live. Queue three to one caption review (Report #6); broader coverage gaps remain open. Evidence: maintenance/alpha-ryvo-review-2026-12-02/. New corrections await merge.
+
 # Umia Report #16 caption review: December 2, 2026
 
 Read all 1,298 available segments; 93 corrections, unchanged numeric strings/timestamps/source hashes and 78 other transcripts. Contextual text reading with publisher and primary spelling context, not audio confirmation. Preserve uncertain negations, identities, figures and legal/technical claims. Umia remains broader futarchy context, not a MetaDAO-funded registry addition. PR #135 corrections previously verified live. Caption queue: four to three; roster, X archives, link triage and Radio #4/#13 audio remain open. Evidence: maintenance/umia-report-review-2026-12-02/. New corrections await review and merge.

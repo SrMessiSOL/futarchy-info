@@ -135286,7 +135286,7 @@
     "captionSourceSha256": "389fa78c37960ac55283d223a6f28bb43eb09cfffbb694947fdc301c6d89f6a0",
     "researchTranscriptSha256": "389fa78c37960ac55283d223a6f28bb43eb09cfffbb694947fdc301c6d89f6a0",
     "warning": "Uncorrected publisher automatic captions. May contain repeated or invented words, inaccurate names, numbers and timestamps. No speaker identities inferred. Not a verified verbatim record.",
-    "reviewBoundary": "Complete publisher description and playlist/replay metadata reviewed. Video and caption content have not received full editorial review. Summaries use attributed publisher descriptions only. Complete available English YouTube automatic caption track recovered (808 segments). It has not been fully read, corrected or manually checked against audio; completeness of the publisher track does not prove completeness or accuracy of the speech.",
+    "reviewBoundary": "All available published caption text was read in context on December 2, 2026, with targeted name and terminology corrections recorded in the evidence. This is not a manual audio review. Numbers, dates and timestamps remain unchanged; uncertain names, figures, omitted speech and timing errors may remain. Product, fundraising, security, legal and governance statements remain attributed guest claims; proposed actions are not verified execution.",
     "timestampAdjustments": "YouTube export supplies start timestamps only. End timestamps are the next segment start, with the last bounded by displayed video duration; they are inferred intervals, not original caption end times.",
     "omittedOutOfRangeSegments": 0,
     "segments": [
@@ -135322,7 +135322,7 @@
       },
       {
         "start": 15,
-        "text": "Luca from Ryvo Network. Ryvo is the",
+        "text": "Luka from Ryvo Network. Ryvo is the",
         "end": 19
       },
       {
@@ -135337,12 +135337,12 @@
       },
       {
         "start": 24,
-        "text": "Metadao's permissionless platform",
+        "text": "MetaDAO's permissionless platform",
         "end": 26
       },
       {
         "start": 26,
-        "text": "Fintopio.",
+        "text": "Futardio.",
         "end": 28
       },
       {
@@ -135387,7 +135387,7 @@
       },
       {
         "start": 52,
-        "text": "I want to welcome Luca. Hey man, how you",
+        "text": "I want to welcome Luka. Hey man, how you",
         "end": 53
       },
       {
@@ -135417,7 +135417,7 @@
       },
       {
         "start": 63,
-        "text": "exciting to see all the all the Fintopio",
+        "text": "exciting to see all the all the Futardio",
         "end": 66
       },
       {
@@ -135447,7 +135447,7 @@
       },
       {
         "start": 79,
-        "text": "Luca, so",
+        "text": "Luka, so",
         "end": 80
       },
       {
@@ -135587,7 +135587,7 @@
       },
       {
         "start": 153,
-        "text": "before we dive deeper into what Riva is.",
+        "text": "before we dive deeper into what Ryvo is.",
         "end": 156
       },
       {
@@ -135617,7 +135617,7 @@
       },
       {
         "start": 165,
-        "text": "and how you founded Riva network, how",
+        "text": "and how you founded Ryvo network, how",
         "end": 168
       },
       {
@@ -135737,7 +135737,7 @@
       },
       {
         "start": 226,
-        "text": "done by Luxo, which is an L1 chain. It's",
+        "text": "done by LUKSO, which is an L1 chain. It's",
         "end": 229
       },
       {
@@ -136057,7 +136057,7 @@
       },
       {
         "start": 373,
-        "text": "tricky. During the call Sim hackathon,",
+        "text": "tricky. During the Colosseum hackathon,",
         "end": 376
       },
       {
@@ -136132,7 +136132,7 @@
       },
       {
         "start": 407,
-        "text": "If you visit Rivus.network,",
+        "text": "If you visit ryvo.network,",
         "end": 409
       },
       {
@@ -136257,7 +136257,7 @@
       },
       {
         "start": 457,
-        "text": "what is Rivus.network? Uh the name",
+        "text": "what is ryvo.network? Uh the name",
         "end": 459
       },
       {
@@ -136382,7 +136382,7 @@
       },
       {
         "start": 511,
-        "text": "Okay, so what is a what is River",
+        "text": "Okay, so what is a what is Ryvo",
         "end": 512
       },
       {
@@ -136542,7 +136542,7 @@
       },
       {
         "start": 590,
-        "text": "if you don't like to use Rivos service",
+        "text": "if you don't like to use Ryvo’s service",
         "end": 594
       },
       {
@@ -136562,7 +136562,7 @@
       },
       {
         "start": 599,
-        "text": "nothing is gate-capped.",
+        "text": "nothing is gatekept.",
         "end": 601
       },
       {
@@ -136757,7 +136757,7 @@
       },
       {
         "start": 687,
-        "text": "this improve upon something like X402?",
+        "text": "this improve upon something like x402?",
         "end": 690
       },
       {
@@ -136842,7 +136842,7 @@
       },
       {
         "start": 731,
-        "text": "of Rivo as an extension of XFP 2. It's",
+        "text": "of Ryvo as an extension of XFP 2. It's",
         "end": 734
       },
       {
@@ -136967,7 +136967,7 @@
       },
       {
         "start": 796,
-        "text": "these these things that the Rivo offers",
+        "text": "these these things that the Ryvo offers",
         "end": 798
       },
       {
@@ -137227,7 +137227,7 @@
       },
       {
         "start": 907,
-        "text": "assumption. It's the liveliness trust",
+        "text": "assumption. It's the liveness trust",
         "end": 910
       },
       {
@@ -137237,7 +137237,7 @@
       },
       {
         "start": 913,
-        "text": "so let's say Rivo's gateway goes down,",
+        "text": "so let's say Ryvo's gateway goes down,",
         "end": 916
       },
       {
@@ -137407,7 +137407,7 @@
       },
       {
         "start": 980,
-        "text": "It's the liveliness trust assumption. Uh",
+        "text": "It's the liveness trust assumption. Uh",
         "end": 983
       },
       {
@@ -137532,7 +137532,7 @@
       },
       {
         "start": 1044,
-        "text": "does Rivo take take care of",
+        "text": "does Ryvo take take care of",
         "end": 1047
       },
       {
@@ -137547,7 +137547,7 @@
       },
       {
         "start": 1052,
-        "text": "And, you know, does Rivo take any cut of",
+        "text": "And, you know, does Ryvo take any cut of",
         "end": 1055
       },
       {
@@ -137702,7 +137702,7 @@
       },
       {
         "start": 1117,
-        "text": "that Rivo, let's say, integrates into",
+        "text": "that Ryvo, let's say, integrates into",
         "end": 1120
       },
       {
@@ -137752,7 +137752,7 @@
       },
       {
         "start": 1140,
-        "text": "when you hold one Rivo stablecoin, let's",
+        "text": "when you hold one Ryvo stablecoin, let's",
         "end": 1143
       },
       {
@@ -137802,7 +137802,7 @@
       },
       {
         "start": 1161,
-        "text": "Rivo stable coin, you have to account",
+        "text": "Ryvo stable coin, you have to account",
         "end": 1163
       },
       {
@@ -137912,7 +137912,7 @@
       },
       {
         "start": 1204,
-        "text": "Rivo as well.",
+        "text": "Ryvo as well.",
         "end": 1206
       },
       {
@@ -137992,7 +137992,7 @@
       },
       {
         "start": 1239,
-        "text": "you we have Rivo protocol.",
+        "text": "you we have Ryvo protocol.",
         "end": 1242
       },
       {
@@ -138012,7 +138012,7 @@
       },
       {
         "start": 1248,
-        "text": "or I mean, you have uh Rivo gateway,",
+        "text": "or I mean, you have uh Ryvo gateway,",
         "end": 1251
       },
       {
@@ -138042,12 +138042,12 @@
       },
       {
         "start": 1260,
-        "text": "model? How is Rivo",
+        "text": "model? How is Ryvo",
         "end": 1264
       },
       {
         "start": 1264,
-        "text": "How How is Rivo, the token, how are",
+        "text": "How How is Ryvo, the token, how are",
         "end": 1266
       },
       {
@@ -138127,7 +138127,7 @@
       },
       {
         "start": 1302,
-        "text": "You might get into another drift",
+        "text": "You might get into another Drift",
         "end": 1305
       },
       {
@@ -138147,7 +138147,7 @@
       },
       {
         "start": 1313,
-        "text": "Solomon USDC USDV, I think it's called.",
+        "text": "Solomon USDC USDv, I think it's called.",
         "end": 1317
       },
       {
@@ -138257,7 +138257,7 @@
       },
       {
         "start": 1360,
-        "text": "like Deep Seek V4 with stable coins. And",
+        "text": "like DeepSeek V4 with stable coins. And",
         "end": 1364
       },
       {
@@ -138297,7 +138297,7 @@
       },
       {
         "start": 1378,
-        "text": "one prompt with Deep Seek costs you, you",
+        "text": "one prompt with DeepSeek costs you, you",
         "end": 1380
       },
       {
@@ -138592,7 +138592,7 @@
       },
       {
         "start": 1511,
-        "text": "uh the ISO itself. So,",
+        "text": "uh the ICO itself. So,",
         "end": 1513
       },
       {
@@ -139097,7 +139097,7 @@
       },
       {
         "start": 1749,
-        "text": "explain the the tech behind Rival,",
+        "text": "explain the the tech behind Ryvo,",
         "end": 1751
       },
       {
@@ -139282,7 +139282,7 @@
       },
       {
         "start": 1841,
-        "text": "Uh I want to thank Luca here for coming",
+        "text": "Uh I want to thank Luka here for coming",
         "end": 1843
       },
       {
@@ -139337,13 +139337,19 @@
       "untranscribedIntervals": [],
       "chronologySorted": false,
       "repairedIntervals": [],
-      "publishedSegmentsSha256": "ee501d30e564589d96e73953bb7a1d14bf3520546ce19f17ae5784cd67fbe905",
+      "publishedSegmentsSha256": "57d9a80e57960418546317d18ba710f33d9017a63e95e21b3c16601acb263dbf",
       "terminologyReview": {
         "checkedAt": "2026-10-13",
         "changedSegments": 0,
         "method": "All segments scanned for terminology candidates; candidate passages read in context. Not a fresh line-by-line review of every word, complete manual listening, or independent validation of names/numbers.",
         "evidence": "maintenance/transcript-context-review-2026-10-13/evidence.json"
       }
+    },
+    "contextualReview": {
+      "checkedAt": "2026-12-02",
+      "method": "complete-contextual-text-review",
+      "manualAudioReview": false,
+      "evidencePath": "maintenance/alpha-ryvo-review-2026-12-02/evidence.json"
     }
   },
   {
@@ -269032,7 +269038,7 @@
     "captionSourceSha256": "413a2e7cc75e00219374e3488e249a7556f57b5a4fd1c7e41b42bf7189ca7ed2",
     "researchTranscriptSha256": "413a2e7cc75e00219374e3488e249a7556f57b5a4fd1c7e41b42bf7189ca7ed2",
     "warning": "Machine transcription with targeted editorial corrections. May contain invented or repeated passages, inaccurate names, numbers and timestamps. Not a verified verbatim record.",
-    "reviewBoundary": "Publisher metadata and descriptions reviewed previously. Complete available English YouTube automatic caption track recovered in the normal browser on 2026-10-12. It has not been fully read, corrected or manually checked against audio. Publisher-track availability does not establish complete or accurate speech coverage.",
+    "reviewBoundary": "All available published caption text was read in context on December 2, 2026, with targeted name and terminology corrections recorded in the evidence. This is not a manual audio review. Numbers, dates and timestamps remain unchanged; uncertain names, figures, omitted speech and timing errors may remain. Product, fundraising, security, legal and governance statements remain attributed guest claims; proposed actions are not verified execution.",
     "timestampAdjustments": "YouTube export supplies start timestamps only. End timestamps are the next segment start, with the last bounded by displayed video duration; they are inferred intervals, not original caption end times.",
     "omittedOutOfRangeSegments": 0,
     "segments": [
@@ -269098,7 +269104,7 @@
       },
       {
         "start": 38,
-        "text": "for this great technology. Expaces are",
+        "text": "for this great technology. X Spaces are",
         "end": 40
       },
       {
@@ -269113,7 +269119,7 @@
       },
       {
         "start": 46,
-        "text": "technology. Um, of of course I'm choking",
+        "text": "technology. Um, of of course I'm joking",
         "end": 49
       },
       {
@@ -269168,7 +269174,7 @@
       },
       {
         "start": 77,
-        "text": "forum the ownership row show and this is",
+        "text": "forum the ownership Roadshow and this is",
         "end": 80
       },
       {
@@ -269198,7 +269204,7 @@
       },
       {
         "start": 92,
-        "text": "around the dows governance uh",
+        "text": "around the DAOs governance uh",
         "end": 96
       },
       {
@@ -269248,7 +269254,7 @@
       },
       {
         "start": 128,
-        "text": "public race funds you are doing and hope",
+        "text": "public raise funds you are doing and hope",
         "end": 131
       },
       {
@@ -269303,7 +269309,7 @@
       },
       {
         "start": 157,
-        "text": "at Alfredton Town FC which will be the",
+        "text": "at Alfreton Town FC which will be the",
         "end": 159
       },
       {
@@ -269328,7 +269334,7 @@
       },
       {
         "start": 175,
-        "text": "so Solana sharing the the public race.",
+        "text": "so Solana sharing the the public raise.",
         "end": 178
       },
       {
@@ -269368,7 +269374,7 @@
       },
       {
         "start": 205,
-        "text": "constitution DAO and and people token",
+        "text": "ConstitutionDAO and and people token",
         "end": 208
       },
       {
@@ -269478,7 +269484,7 @@
       },
       {
         "start": 257,
-        "text": "that can go into a Dow treasury",
+        "text": "that can go into a DAO treasury",
         "end": 260
       },
       {
@@ -269588,7 +269594,7 @@
       },
       {
         "start": 307,
-        "text": "know we saw with Rexom they started in",
+        "text": "know we saw with Wrexham they started in",
         "end": 309
       },
       {
@@ -269763,7 +269769,7 @@
       },
       {
         "start": 399,
-        "text": "clues sport clues are no-brainer you",
+        "text": "clubs sport clubs are no-brainer you",
         "end": 402
       },
       {
@@ -269783,7 +269789,7 @@
       },
       {
         "start": 411,
-        "text": "race right you are um can can you tell",
+        "text": "raise right you are um can can you tell",
         "end": 414
       },
       {
@@ -269793,7 +269799,7 @@
       },
       {
         "start": 418,
-        "text": "trying to raise how how long is the race",
+        "text": "trying to raise how how long is the raise",
         "end": 421
       },
       {
@@ -269993,7 +269999,7 @@
       },
       {
         "start": 519,
-        "text": "of support from Salana within the",
+        "text": "of support from Solana within the",
         "end": 521
       },
       {
@@ -270003,7 +270009,7 @@
       },
       {
         "start": 523,
-        "text": "Phantom, Radium and Bon and uh you know",
+        "text": "Phantom, Raydium and Bonk and uh you know",
         "end": 526
       },
       {
@@ -270183,7 +270189,7 @@
       },
       {
         "start": 608,
-        "text": "like Alfred playing against the massive",
+        "text": "like Alfreton playing against the massive",
         "end": 611
       },
       {
@@ -270233,7 +270239,7 @@
       },
       {
         "start": 629,
-        "text": "because Mlasfield, which is in our",
+        "text": "because Macclesfield, which is in our",
         "end": 631
       },
       {
@@ -270468,7 +270474,7 @@
       },
       {
         "start": 773,
-        "text": "raise is conducted, the BBI company will",
+        "text": "raise is conducted, the BVI company will",
         "end": 775
       },
       {
@@ -270618,7 +270624,7 @@
       },
       {
         "start": 839,
-        "text": "ownership point um structure?",
+        "text": "ownership coin um structure?",
         "end": 843
       },
       {
@@ -270803,7 +270809,7 @@
       },
       {
         "start": 929,
-        "text": "to make another kind of public race or",
+        "text": "to make another kind of public raise or",
         "end": 932
       },
       {
@@ -270913,12 +270919,12 @@
       },
       {
         "start": 984,
-        "text": "decide if it's a a next race or a",
+        "text": "decide if it's a a next raise or a",
         "end": 988
       },
       {
         "start": 988,
-        "text": "delusion to to get more money, let's",
+        "text": "dilution to to get more money, let's",
         "end": 990
       },
       {
@@ -271218,7 +271224,7 @@
       },
       {
         "start": 1135,
-        "text": "think about Turkey governance and how",
+        "text": "think about futarchy governance and how",
         "end": 1138
       },
       {
@@ -271248,7 +271254,7 @@
       },
       {
         "start": 1150,
-        "text": "futarch is something that I've been",
+        "text": "futarchy is something that I've been",
         "end": 1152
       },
       {
@@ -271258,7 +271264,7 @@
       },
       {
         "start": 1154,
-        "text": "a massive meta bull. I will say I think",
+        "text": "a massive META bull. I will say I think",
         "end": 1158
       },
       {
@@ -271293,7 +271299,7 @@
       },
       {
         "start": 1169,
-        "text": "all of those decisions u you know prodda",
+        "text": "all of those decisions u you know pro rata",
         "end": 1173
       },
       {
@@ -271433,12 +271439,12 @@
       },
       {
         "start": 1233,
-        "text": "futur um but at the moment we you know I",
+        "text": "futarchy um but at the moment we you know I",
         "end": 1236
       },
       {
         "start": 1236,
-        "text": "I don't see a a future governed football",
+        "text": "I don't see a a futarchy-governed football",
         "end": 1239
       },
       {
@@ -271458,7 +271464,7 @@
       },
       {
         "start": 1246,
-        "text": "operating um with futur governance at",
+        "text": "operating um with futarchy governance at",
         "end": 1249
       },
       {
@@ -271538,7 +271544,7 @@
       },
       {
         "start": 1284,
-        "text": "implement footic",
+        "text": "implement futarchy",
         "end": 1286
       },
       {
@@ -271653,12 +271659,12 @@
       },
       {
         "start": 1346,
-        "text": "a clue could be like improved by Farchy",
+        "text": "a club could be like improved by futarchy",
         "end": 1349
       },
       {
         "start": 1349,
-        "text": "and who are how a clue could use",
+        "text": "and who are how a club could use",
         "end": 1354
       },
       {
@@ -271688,7 +271694,7 @@
       },
       {
         "start": 1368,
-        "text": "like not not using foodie for for the",
+        "text": "like not not using futarchy for for the",
         "end": 1373
       },
       {
@@ -271698,12 +271704,12 @@
       },
       {
         "start": 1377,
-        "text": "Robin Hansen in the past like um saying",
+        "text": "Robin Hanson in the past like um saying",
         "end": 1382
       },
       {
         "start": 1382,
-        "text": "hey you can like simulate the future",
+        "text": "hey you can like simulate the futarchy",
         "end": 1385
       },
       {
@@ -271723,7 +271729,7 @@
       },
       {
         "start": 1392,
-        "text": "your boats you can implement and later.",
+        "text": "your votes you can implement and later.",
         "end": 1395
       },
       {
@@ -271943,12 +271949,12 @@
       },
       {
         "start": 1509,
-        "text": "from Camino if you want to join here. Uh",
+        "text": "from Kamino if you want to join here. Uh",
         "end": 1513
       },
       {
         "start": 1513,
-        "text": "Bart Bartigga from Camino or I saw",
+        "text": "Bart Bartigga from Kamino or I saw",
         "end": 1516
       },
       {
@@ -272073,7 +272079,7 @@
       },
       {
         "start": 1576,
-        "text": ">> Yeah. Yeah. So those were were Chili's",
+        "text": ">> Yeah. Yeah. So those were were Chiliz",
         "end": 1579
       },
       {
@@ -272173,17 +272179,17 @@
       },
       {
         "start": 1625,
-        "text": "you could also look at Wagme United who",
+        "text": "you could also look at WAGMI United who",
         "end": 1628
       },
       {
         "start": 1628,
-        "text": "raised about 5 mil selling NFTts and",
+        "text": "raised about 5 mil selling NFTs and",
         "end": 1631
       },
       {
         "start": 1631,
-        "text": "ended up buying and Crowley Town, those",
+        "text": "ended up buying and Crawley Town, those",
         "end": 1633
       },
       {
@@ -272203,7 +272209,7 @@
       },
       {
         "start": 1640,
-        "text": "Um, I think Chili's the example that you",
+        "text": "Um, I think Chiliz the example that you",
         "end": 1643
       },
       {
@@ -272648,7 +272654,7 @@
       },
       {
         "start": 1844,
-        "text": "we have Phantom, Radium, and Bonk",
+        "text": "we have Phantom, Raydium, and Bonk",
         "end": 1845
       },
       {
@@ -272673,7 +272679,7 @@
       },
       {
         "start": 1854,
-        "text": "sponsorship. Right now, we have Salana,",
+        "text": "sponsorship. Right now, we have Solana,",
         "end": 1856
       },
       {
@@ -272693,7 +272699,7 @@
       },
       {
         "start": 1864,
-        "text": "got named Salana Stadium, which is",
+        "text": "got named Solana Stadium, which is",
         "end": 1866
       },
       {
@@ -272728,7 +272734,7 @@
       },
       {
         "start": 1878,
-        "text": ">> Yeah, I voted as well Sana Stadium. I",
+        "text": ">> Yeah, I voted as well Solana Stadium. I",
         "end": 1881
       },
       {
@@ -272768,7 +272774,7 @@
       },
       {
         "start": 1902,
-        "text": "football clue coming from the from the",
+        "text": "football club coming from the from the",
         "end": 1905
       },
       {
@@ -272808,12 +272814,12 @@
       },
       {
         "start": 1925,
-        "text": "used to play football manager in I think",
+        "text": "used to play Football Manager in I think",
         "end": 1928
       },
       {
         "start": 1928,
-        "text": "with Wimbled on was the the club, I",
+        "text": "with Wimbledon was the the club, I",
         "end": 1930
       },
       {
@@ -272963,7 +272969,7 @@
       },
       {
         "start": 2012,
-        "text": "developmentmies?",
+        "text": "development academies?",
         "end": 2014
       },
       {
@@ -272998,7 +273004,7 @@
       },
       {
         "start": 2031,
-        "text": "clue can start racing in a table. It's",
+        "text": "club can start rising in a table. It's",
         "end": 2034
       },
       {
@@ -273088,7 +273094,7 @@
       },
       {
         "start": 2071,
-        "text": "that's you know that's moneyball. But in",
+        "text": "that's you know that's Moneyball. But in",
         "end": 2073
       },
       {
@@ -273148,7 +273154,7 @@
       },
       {
         "start": 2095,
-        "text": "club, you know, for Alfred, I don't",
+        "text": "club, you know, for Alfreton, I don't",
         "end": 2097
       },
       {
@@ -273183,7 +273189,7 @@
       },
       {
         "start": 2111,
-        "text": "brought in, Jake Buckton, is fantastic.",
+        "text": "brought in, Jake Buxton, is fantastic.",
         "end": 2113
       },
       {
@@ -273193,7 +273199,7 @@
       },
       {
         "start": 2115,
-        "text": "for him. uh he ran the academy at Darby",
+        "text": "for him. uh he ran the academy at Derby",
         "end": 2118
       },
       {
@@ -273248,7 +273254,7 @@
       },
       {
         "start": 2139,
-        "text": "series C. If you, you know, to draw",
+        "text": "Serie C. If you, you know, to draw",
         "end": 2142
       },
       {
@@ -273373,7 +273379,7 @@
       },
       {
         "start": 2200,
-        "text": "know when you look at a club like Rexom",
+        "text": "know when you look at a club like Wrexham",
         "end": 2202
       },
       {
@@ -273473,7 +273479,7 @@
       },
       {
         "start": 2247,
-        "text": "to the to the race and while we talk I",
+        "text": "to the to the raise and while we talk I",
         "end": 2251
       },
       {
@@ -273583,7 +273589,7 @@
       },
       {
         "start": 2311,
-        "text": "and in phantom purple. Um we also expect",
+        "text": "and in Phantom purple. Um we also expect",
         "end": 2314
       },
       {
@@ -273663,7 +273669,7 @@
       },
       {
         "start": 2348,
-        "text": "jerseys. I have a lot of shies of",
+        "text": "jerseys. I have a lot of shirts of",
         "end": 2350
       },
       {
@@ -273673,7 +273679,7 @@
       },
       {
         "start": 2353,
-        "text": "big fan and and have a lot of sheries.",
+        "text": "big fan and and have a lot of shirts.",
         "end": 2355
       },
       {
@@ -273683,7 +273689,7 @@
       },
       {
         "start": 2357,
-        "text": "one of the most epic shies I'm going to",
+        "text": "one of the most epic shirts I'm going to",
         "end": 2361
       },
       {
@@ -273953,7 +273959,7 @@
       },
       {
         "start": 2501,
-        "text": "Alpha FC. The race is public right now.",
+        "text": "Alpha FC. The raise is public right now.",
         "end": 2504
       },
       {
@@ -274023,7 +274029,7 @@
       },
       {
         "start": 2540,
-        "text": "fans clue of of the of the group that",
+        "text": "fans club of of the of the group that",
         "end": 2544
       },
       {
@@ -274048,7 +274054,7 @@
       },
       {
         "start": 2557,
-        "text": "glue. So I think this is bullish for the",
+        "text": "club. So I think this is bullish for the",
         "end": 2560
       },
       {
@@ -274268,7 +274274,7 @@
       },
       {
         "start": 2670,
-        "text": "retweet rely everything helps to get us",
+        "text": "retweet reply everything helps to get us",
         "end": 2673
       },
       {
@@ -274333,7 +274339,7 @@
       "untranscribedIntervals": [],
       "chronologySorted": false,
       "repairedIntervals": [],
-      "publishedSegmentsSha256": "8ef12e6622e4d60d1d65be2a2c7d0782558fbc76b5df278b9c9a69f8a0a4bc80",
+      "publishedSegmentsSha256": "13655bed996fadd68f3a576593e340220c9805e17206a598301901cb764f26b2",
       "terminologyReview": {
         "checkedAt": "2026-10-13",
         "changedSegments": 1,
@@ -274351,7 +274357,13 @@
           "https://blog.metadao.fi/the-second-futarchy-c1a9baaad14e"
         ]
       }
-    ]
+    ],
+    "contextualReview": {
+      "checkedAt": "2026-12-02",
+      "method": "complete-contextual-text-review",
+      "manualAudioReview": false,
+      "evidencePath": "maintenance/alpha-ryvo-review-2026-12-02/evidence.json"
+    }
   },
   {
     "resourceId": "ownership-forum-2-recording",

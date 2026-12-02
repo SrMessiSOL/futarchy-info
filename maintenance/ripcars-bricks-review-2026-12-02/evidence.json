@@ -1,0 +1,399 @@
+{
+  "checkedAt": "2026-12-02",
+  "method": "Complete contextual caption reading using official publisher metadata; not manual audio listening.",
+  "previousRelease": {
+    "pr": 134,
+    "mergedSha": "040bcbcaab596220d92437200a2565896ee1fa6a",
+    "deploymentRun": 46904147525,
+    "conclusion": "success",
+    "liveCheck": "All13 additions, closure reporting,62 unique01Resolved URLs and Report24 reader/exactJSON/all678TXT passages verified live."
+  },
+  "recordings": [
+    {
+      "resourceId": "ownership-report-24-recording",
+      "sourceUrl": "https://www.youtube.com/watch?v=RNTECWHjt8E",
+      "captionSourceSha256": "d3062018b4e8212435ce42858d1a2716b523ba100750c2ddc585c09a63472ddd",
+      "researchTranscriptSha256": "d3062018b4e8212435ce42858d1a2716b523ba100750c2ddc585c09a63472ddd",
+      "segmentCount": 678,
+      "originalPublishedSegmentsSha256": "4376dc55a3dd06b7779bc3ff7326968acd1f85e3aafe3cb82090cb8da0544d6e",
+      "publishedSegmentsSha256": "0a002ee7fe9ff4d70ef46b86a3bcb093936fec45c3384b1be87093116c018c20",
+      "previousReviewEvidencePath": null,
+      "publisherContext": {
+        "title": "Ownership Report #24: Inside Bricks, the LEGO Gacha From Rip Cars",
+        "descriptionSha256": "7a4499eb1356235ca83782c51fe417d5fa70b9db1a1c749401f10c681dc07c0d",
+        "currentDuration": 1885,
+        "boundary": "Official publisher title/overview/chapter metadata provides spelling context, not audio confirmation or independent claim validation."
+      },
+      "corrections": [
+        {
+          "index": 2,
+          "start": 5.44,
+          "original": "joined uh by David here from RIP Cars.",
+          "replacement": "joined uh by David here from Rip Cars.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 9,
+          "start": 24,
+          "original": "raising uh for for RIP cars. It was just",
+          "replacement": "raising uh for for Rip Cars. It was just",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 25,
+          "start": 70.56,
+          "original": "you did ownership capital and then uh",
+          "replacement": "you did Ownership Capital and then uh",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 37,
+          "start": 103.84,
+          "original": "just I'm actually gonna sell hot wheels",
+          "replacement": "just I'm actually gonna sell Hot Wheels",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 43,
+          "start": 116.64,
+          "original": "like sell hot wheels you know what's",
+          "replacement": "like sell Hot Wheels you know what's",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 70,
+          "start": 189.84,
+          "original": "said anytime I log into RIP cars I just",
+          "replacement": "said anytime I log into Rip Cars I just",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 94,
+          "start": 259.199,
+          "original": "when building Rip cars uh and and",
+          "replacement": "when building Rip Cars uh and and",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 114,
+          "start": 314.479,
+          "original": "because again like for web to user it's",
+          "replacement": "because again like for Web two user it's",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 115,
+          "start": 317.919,
+          "original": "hard like we because we've been in NFTTS",
+          "replacement": "hard like we because we've been in NFTs",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 118,
+          "start": 327.36,
+          "original": "doesn't go anywhere right But for web to",
+          "replacement": "doesn't go anywhere right But for Web two",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 119,
+          "start": 330.88,
+          "original": "use and like web to users are used to",
+          "replacement": "use and like Web two users are used to",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 125,
+          "start": 348.08,
+          "original": "is something very new for web to users.",
+          "replacement": "is something very new for Web two users.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 185,
+          "start": 514.479,
+          "original": "the hot wheels out of our facility. So",
+          "replacement": "the Hot Wheels out of our facility. So",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 211,
+          "start": 587.12,
+          "original": "especially like with raw minifix you",
+          "replacement": "especially like with raw minifigs you",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 217,
+          "start": 602.32,
+          "original": "was already in place for hot wheels on",
+          "replacement": "was already in place for Hot Wheels on",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 245,
+          "start": 686.24,
+          "original": "our main target audience is web street.",
+          "replacement": "our main target audience is Web three.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 250,
+          "start": 698.8,
+          "original": "Oscolana being part of Metabel ecosystem",
+          "replacement": "on Solana being part of MetaDAO ecosystem",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 304,
+          "start": 843.839,
+          "original": "Um, so how many users h does RIP cars",
+          "replacement": "Um, so how many users h does Rip Cars",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 336,
+          "start": 930.88,
+          "original": "on on the web street side but then like",
+          "replacement": "on on the Web three side but then like",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 347,
+          "start": 961.279,
+          "original": "people returning to to RIP cars? How how",
+          "replacement": "people returning to to Rip Cars? How how",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 353,
+          "start": 978.24,
+          "original": "especially the whales uh that like reap",
+          "replacement": "especially the whales uh that like rip",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 369,
+          "start": 1019.12,
+          "original": "second rib. Uh, and these campaigns",
+          "replacement": "second rip. Uh, and these campaigns",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 386,
+          "start": 1062.08,
+          "original": "times that you know raising a metad may",
+          "replacement": "times that you know raising a MetaDAO may",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 397,
+          "start": 1086.96,
+          "original": "reasons why I I I started using RIP cars",
+          "replacement": "reasons why I I I started using Rip Cars",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 405,
+          "start": 1109.12,
+          "original": "our ICO on Metad uh and not and and they",
+          "replacement": "our ICO on MetaDAO uh and not and and they",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 407,
+          "start": 1116.48,
+          "original": "it's RIP cars but just because they got",
+          "replacement": "it's Rip Cars but just because they got",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 408,
+          "start": 1118.64,
+          "original": "like really interested in hotels uh",
+          "replacement": "like really interested in Hot Wheels uh",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 410,
+          "start": 1123.919,
+          "original": "know like among the uh metadal",
+          "replacement": "know like among the uh MetaDAO",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 412,
+          "start": 1132.4,
+          "original": "from the metadal they might most they",
+          "replacement": "from the MetaDAO they might most they",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 414,
+          "start": 1137.12,
+          "original": "metadal project but they tried it",
+          "replacement": "MetaDAO project but they tried it",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 415,
+          "start": 1139.28,
+          "original": "because it was launched on metadal and",
+          "replacement": "because it was launched on MetaDAO and",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 423,
+          "start": 1167.12,
+          "original": "and then like like invenized Hot Wheels",
+          "replacement": "and then like like inventoried Hot Wheels",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 434,
+          "start": 1199.6,
+          "original": "a lot of metad members Solana support",
+          "replacement": "a lot of MetaDAO members Solana support",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 442,
+          "start": 1223.44,
+          "original": "metadow you did also uh do a a round",
+          "replacement": "MetaDAO you did also uh do a a round",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 446,
+          "start": 1236.96,
+          "original": "do you think metadow helped enable that",
+          "replacement": "do you think MetaDAO helped enable that",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 448,
+          "start": 1244.159,
+          "original": "raising on metadow and then raising",
+          "replacement": "raising on MetaDAO and then raising",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 457,
+          "start": 1269.36,
+          "original": "to raise so fast if we weren't on Merad.",
+          "replacement": "to raise so fast if we weren't on MetaDAO.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 468,
+          "start": 1305.12,
+          "original": "of raising on metadal and like metadal",
+          "replacement": "of raising on MetaDAO and like MetaDAO",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 539,
+          "start": 1501.76,
+          "original": "advertising and retession.",
+          "replacement": "advertising and retention.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 566,
+          "start": 1572.08,
+          "original": "web to users compared to on-ramp whereas",
+          "replacement": "Web two users compared to on-ramp whereas",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 588,
+          "start": 1621.76,
+          "original": "building the trust. Uh I think on ax we",
+          "replacement": "building the trust. Uh I think on X we",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 591,
+          "start": 1630.08,
+          "original": "supported by metad. So like being on",
+          "replacement": "supported by MetaDAO. So like being on",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 592,
+          "start": 1632.64,
+          "original": "metadal already gives you some kind of",
+          "replacement": "MetaDAO already gives you some kind of",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 595,
+          "start": 1641.919,
+          "original": "axe also creates this like trust factor",
+          "replacement": "X also creates this like trust factor",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 597,
+          "start": 1648.559,
+          "original": "and we haven't yet done that on ax on on",
+          "replacement": "and we haven't yet done that on X on on",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 674,
+          "start": 1869.919,
+          "original": "very thankful to Metadow for sponsoring",
+          "replacement": "very thankful to MetaDAO for sponsoring",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        }
+      ],
+      "unresolved": [
+        {
+          "index": 5,
+          "issue": "Host name possibly omitted; no name or digits supplied."
+        },
+        {
+          "index": 198,
+          "issue": "Caption says able to identify only one out of800, while overview says missed one. Possible omitted negation; retained pending audio."
+        },
+        {
+          "index": 210,
+          "issue": "can’t identify may be a mistaken negation; retained."
+        },
+        {
+          "index": 49,
+          "issue": "Sales and volume remain attributed guest claims."
+        },
+        {
+          "index": 438,
+          "issue": "web street collector audience unclear; retained."
+        },
+        {
+          "index": 454,
+          "issue": "Profit may refer to Proph3t; retained pending audio."
+        },
+        {
+          "index": 527,
+          "issue": "wallet gross unclear; no KPI inferred."
+        },
+        {
+          "index": 545,
+          "issue": "buy USD or USDC ambiguous; retained."
+        },
+        {
+          "index": 577,
+          "issue": "web street collector audience unclear; retained."
+        },
+        {
+          "index": 661,
+          "issue": "Favorite name omitted before Millennium Falcon; no speech supplied."
+        },
+        {
+          "index": 459,
+          "issue": "Funding amount and speed not independently reconciled."
+        }
+      ]
+    }
+  ]
+}

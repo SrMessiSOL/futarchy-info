@@ -1,0 +1,295 @@
+{
+  "checkedAt": "2026-12-02",
+  "scope": "Published assets with captionSourceSha256; complete contextual reading is distinct from audio verification or complete speech coverage.",
+  "totalTranscriptAssets": 79,
+  "publisherCaptionAssets": 28,
+  "contextuallyReviewedCaptionAssets": 28,
+  "remaining": [],
+  "otherOpenWork": [
+    "Uncertain names, numbers, missing negations and speech require targeted audio follow-up.",
+    "Radio #4/#13 distinct audio remains missing.",
+    "Full MetaDAO roster reconciliation, founder X archives and monthly link-audit triage remain open."
+  ],
+  "recordings": [
+    {
+      "resourceId": "ownership-report-15-recording",
+      "segmentCount": 808,
+      "contextualReview": {
+        "checkedAt": "2026-12-02",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/alpha-ryvo-review-2026-12-02/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-report-13-recording",
+      "segmentCount": 767,
+      "contextualReview": {
+        "checkedAt": "2026-12-01",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/ownership-loyal-ordr-ripcars-review-2026-12-01/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-report-10-recording",
+      "segmentCount": 603,
+      "contextualReview": {
+        "checkedAt": "2026-12-01",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/ownership-credible-laso-review-2026-12-01/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-report-9-recording",
+      "segmentCount": 1303,
+      "contextualReview": {
+        "checkedAt": "2026-12-01",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/ownership-jurassic-umbra-review-2026-12-01/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-report-8-recording",
+      "segmentCount": 940,
+      "contextualReview": {
+        "checkedAt": "2026-12-01",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/ownership-credible-laso-review-2026-12-01/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-forum-1-recording",
+      "segmentCount": 1066,
+      "contextualReview": {
+        "checkedAt": "2026-12-01",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/ownership-umbra-forum-review-2026-12-01/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-roadshow-5-recording",
+      "segmentCount": 2440,
+      "contextualReview": {
+        "checkedAt": "2026-12-02",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/ownership-roadshow-five-review-2026-12-02/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-roadshow-2-recording",
+      "segmentCount": 3153,
+      "contextualReview": {
+        "checkedAt": "2026-12-01",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/ownership-roadshow-two-review-2026-12-01/evidence.json"
+      }
+    },
+    {
+      "resourceId": "res-252",
+      "segmentCount": 2930,
+      "contextualReview": {
+        "checkedAt": "2026-12-02",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/ownership-roadshow-one-review-2026-12-02/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-report-18-recording",
+      "segmentCount": 861,
+      "contextualReview": {
+        "checkedAt": "2026-12-01",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/ownership-funded-caption-review-2026-12-01/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-report-17-recording",
+      "segmentCount": 703,
+      "contextualReview": {
+        "checkedAt": "2026-12-01",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/ownership-funded-caption-review-2026-12-01/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-report-16-recording",
+      "segmentCount": 1298,
+      "contextualReview": {
+        "checkedAt": "2026-12-02",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/umia-report-review-2026-12-02/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-report-12-recording",
+      "segmentCount": 630,
+      "contextualReview": {
+        "checkedAt": "2026-12-01",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/ownership-loyal-ordr-ripcars-review-2026-12-01/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-report-11-recording",
+      "segmentCount": 817,
+      "contextualReview": {
+        "checkedAt": "2026-12-01",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/ownership-loyal-ordr-ripcars-review-2026-12-01/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-report-7-recording",
+      "segmentCount": 1975,
+      "contextualReview": {
+        "checkedAt": "2026-12-01",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/ownership-summit-review-2026-12-01/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-report-6-recording",
+      "segmentCount": 1428,
+      "contextualReview": {
+        "checkedAt": "2026-12-02",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/crafts-refi-review-2026-12-02/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-report-5-recording",
+      "segmentCount": 1203,
+      "contextualReview": {
+        "checkedAt": "2026-12-01",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/ownership-umbra-forum-review-2026-12-01/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-report-4-recording",
+      "segmentCount": 791,
+      "contextualReview": {
+        "checkedAt": "2026-12-01",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/ownership-loyal-jurassic-review-2026-12-01/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-report-3-recording",
+      "segmentCount": 1226,
+      "contextualReview": {
+        "checkedAt": "2026-12-01",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/ownership-jurassic-umbra-review-2026-12-01/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-report-2-recording",
+      "segmentCount": 999,
+      "contextualReview": {
+        "checkedAt": "2026-12-01",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/ownership-loyal-jurassic-review-2026-12-01/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-report-1-recording",
+      "segmentCount": 1058,
+      "contextualReview": {
+        "checkedAt": "2026-12-02",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/alpha-ryvo-review-2026-12-02/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-forum-2-recording",
+      "segmentCount": 1507,
+      "contextualReview": {
+        "checkedAt": "2026-12-01",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/ownership-institutions-forum-review-2026-12-01/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-report-19-recording",
+      "segmentCount": 742,
+      "contextualReview": {
+        "checkedAt": "2026-12-01",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/ownership-remaining-review-2026-12-01/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-report-20-recording",
+      "segmentCount": 550,
+      "contextualReview": {
+        "checkedAt": "2026-12-01",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/ownership-jurassic-mori-audio-2026-12-01/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-report-21-recording",
+      "segmentCount": 851,
+      "contextualReview": {
+        "checkedAt": "2026-12-01",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/ownership-caption-context-2026-12-01/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-report-22-recording",
+      "segmentCount": 784,
+      "contextualReview": {
+        "checkedAt": "2026-12-01",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/ownership-caption-context-2026-12-01/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-s2-e02-inner-table",
+      "segmentCount": 1012,
+      "contextualReview": {
+        "checkedAt": "2026-12-01",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/ownership-caption-context-2026-12-01/evidence.json"
+      }
+    },
+    {
+      "resourceId": "ownership-report-24-recording",
+      "segmentCount": 678,
+      "contextualReview": {
+        "checkedAt": "2026-12-02",
+        "method": "complete-contextual-text-review",
+        "manualAudioReview": false,
+        "evidencePath": "maintenance/ripcars-bricks-review-2026-12-02/evidence.json"
+      }
+    }
+  ]
+}

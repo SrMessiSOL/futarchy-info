@@ -191130,7 +191130,7 @@
     "captionSourceSha256": "1872c9b202657e55734ee5d622e0a5a6b85e0d763ff7189d86ea998d12f0b5a0",
     "researchTranscriptSha256": "1872c9b202657e55734ee5d622e0a5a6b85e0d763ff7189d86ea998d12f0b5a0",
     "warning": "Machine transcription with targeted editorial corrections. May contain invented or repeated passages, inaccurate names, numbers and timestamps. Not a verified verbatim record.",
-    "reviewBoundary": "Complete publisher description and playlist/replay metadata reviewed. Video and caption content have not received full editorial review. Summaries use attributed publisher descriptions only. Complete available English YouTube automatic caption track recovered (2930 segments). It has not been fully read, corrected or manually checked against audio; completeness of the publisher track does not prove completeness or accuracy of the speech.",
+    "reviewBoundary": "All available published caption text was read in context on December 2, 2026, with targeted name and terminology corrections recorded in the evidence. This is not a manual audio review. Numbers, dates and timestamps remain unchanged; uncertain names, figures, omitted speech and timing errors may remain. Product, fundraising, security, legal and governance statements remain attributed guest claims; proposed actions are not verified execution.",
     "timestampAdjustments": "YouTube export supplies start timestamps only. End timestamps are the next segment start, with the last bounded by displayed video duration; they are inferred intervals, not original caption end times.",
     "omittedOutOfRangeSegments": 0,
     "segments": [
@@ -191531,12 +191531,12 @@
       },
       {
         "start": 409,
-        "text": "Marco everybody from Super Team Balcon.",
+        "text": "Marko everybody from Superteam Balkan.",
         "end": 412
       },
       {
         "start": 412,
-        "text": "And um Marco, can you please introduce",
+        "text": "And um Marko, can you please introduce",
         "end": 414
       },
       {
@@ -191596,7 +191596,7 @@
       },
       {
         "start": 440,
-        "text": "co-founder and CEO of Super Team Balcon",
+        "text": "co-founder and CEO of Superteam Balkan",
         "end": 443
       },
       {
@@ -191606,7 +191606,7 @@
       },
       {
         "start": 446,
-        "text": "is a super team, we are helping uh",
+        "text": "is a Superteam, we are helping uh",
         "end": 449
       },
       {
@@ -191661,7 +191661,7 @@
       },
       {
         "start": 476,
-        "text": "I joined salon in crypto space around",
+        "text": "I joined Solana in crypto space around",
         "end": 478
       },
       {
@@ -191676,7 +191676,7 @@
       },
       {
         "start": 483,
-        "text": "I quickly switched to the defy and",
+        "text": "I quickly switched to the DeFi and",
         "end": 485
       },
       {
@@ -191696,7 +191696,7 @@
       },
       {
         "start": 492,
-        "text": "part of the turban cache so we basically",
+        "text": "part of the Turbine Cash so we basically",
         "end": 494
       },
       {
@@ -191706,7 +191706,7 @@
       },
       {
         "start": 496,
-        "text": "salana and we also raised on MetaDAO a",
+        "text": "Solana and we also raised on MetaDAO a",
         "end": 499
       },
       {
@@ -191721,7 +191721,7 @@
       },
       {
         "start": 505,
-        "text": "thankful for every MetaDAO and shipcoin",
+        "text": "thankful for every MetaDAO and ownership coin",
         "end": 508
       },
       {
@@ -191771,7 +191771,7 @@
       },
       {
         "start": 532,
-        "text": "EAD Encrypt. Welcome, David. It's a",
+        "text": "Ika and Encrypt. Welcome, David. It's a",
         "end": 534
       },
       {
@@ -191796,27 +191796,27 @@
       },
       {
         "start": 544,
-        "text": "EAN Encrypt. We uh recently announced",
+        "text": "Ika and Encrypt. We uh recently announced",
         "end": 548
       },
       {
         "start": 548,
-        "text": "that we're um coming with eco to Salana",
+        "text": "that we're um coming with Ika to Solana",
         "end": 550
       },
       {
         "start": 550,
-        "text": "and also launching encrypt. Uh both EAN",
+        "text": "and also launching Encrypt. Uh both Ika",
         "end": 553
       },
       {
         "start": 553,
-        "text": "and encrypt are uh advanced cryptography",
+        "text": "and Encrypt are uh advanced cryptography",
         "end": 556
       },
       {
         "start": 556,
-        "text": "uh primitives for Salana developers to",
+        "text": "uh primitives for Solana developers to",
         "end": 559
       },
       {
@@ -191861,7 +191861,7 @@
       },
       {
         "start": 583,
-        "text": "at Camino and also um an investor, but",
+        "text": "at Kamino and also um an investor, but",
         "end": 586
       },
       {
@@ -191916,12 +191916,12 @@
       },
       {
         "start": 612,
-        "text": "example or or Camino back in the days",
+        "text": "example or or Kamino back in the days",
         "end": 615
       },
       {
         "start": 615,
-        "text": "and recently I joined Camino in",
+        "text": "and recently I joined Kamino in",
         "end": 618
       },
       {
@@ -192001,7 +192001,7 @@
       },
       {
         "start": 656,
-        "text": "been in Surana for about five six years",
+        "text": "been in Solana for about five six years",
         "end": 658
       },
       {
@@ -192026,12 +192026,12 @@
       },
       {
         "start": 669,
-        "text": "super team. Um that's where my roots",
+        "text": "Superteam. Um that's where my roots",
         "end": 671
       },
       {
         "start": 671,
-        "text": "started with Salana. Moved on to do a",
+        "text": "started with Solana. Moved on to do a",
         "end": 672
       },
       {
@@ -192066,7 +192066,7 @@
       },
       {
         "start": 687,
-        "text": "work and then moved on to helping Merida",
+        "text": "work and then moved on to helping MetaDAO",
         "end": 689
       },
       {
@@ -192141,12 +192141,12 @@
       },
       {
         "start": 716,
-        "text": "Oichi Ram show up crew Umbra Mohish from",
+        "text": "Oichi Ram show up Kru Umbra Mohish from",
         "end": 719
       },
       {
         "start": 719,
-        "text": "pastream and then eventually of course I",
+        "text": "Paystream and then eventually of course I",
         "end": 721
       },
       {
@@ -192246,7 +192246,7 @@
       },
       {
         "start": 769,
-        "text": "They launched on test flights. Um, and",
+        "text": "They launched on TestFlight. Um, and",
         "end": 772
       },
       {
@@ -192311,7 +192311,7 @@
       },
       {
         "start": 797,
-        "text": "going to I'm going to share it to Wukan",
+        "text": "going to I'm going to share it to Vukan",
         "end": 799
       },
       {
@@ -192336,7 +192336,7 @@
       },
       {
         "start": 806,
-        "text": "Wukan will share more details on what",
+        "text": "Vukan will share more details on what",
         "end": 808
       },
       {
@@ -192491,7 +192491,7 @@
       },
       {
         "start": 870,
-        "text": "on Test Light on iOS only currently, uh,",
+        "text": "on TestFlight on iOS only currently, uh,",
         "end": 873
       },
       {
@@ -192616,7 +192616,7 @@
       },
       {
         "start": 948,
-        "text": "be pitching is going to be Hava. And um",
+        "text": "be pitching is going to be Hobba. And um",
         "end": 952
       },
       {
@@ -192646,7 +192646,7 @@
       },
       {
         "start": 969,
-        "text": ">> Amazing. Yeah. So, what's Hoba? Hoba is",
+        "text": ">> Amazing. Yeah. So, what's Hobba? Hobba is",
         "end": 971
       },
       {
@@ -192671,7 +192671,7 @@
       },
       {
         "start": 982,
-        "text": "circumstances the loans through Hoba are",
+        "text": "circumstances the loans through Hobba are",
         "end": 984
       },
       {
@@ -192681,7 +192681,7 @@
       },
       {
         "start": 987,
-        "text": "be self-reaying",
+        "text": "be self-repaying",
         "end": 989
       },
       {
@@ -192721,7 +192721,7 @@
       },
       {
         "start": 1010,
-        "text": "overcolateralized loan. You can still",
+        "text": "overcollateralized loan. You can still",
         "end": 1012
       },
       {
@@ -192731,7 +192731,7 @@
       },
       {
         "start": 1016,
-        "text": "Hoba does differently differently we",
+        "text": "Hobba does differently differently we",
         "end": 1019
       },
       {
@@ -192791,12 +192791,12 @@
       },
       {
         "start": 1053,
-        "text": "Maybe today it's Camino at 5% borrow",
+        "text": "Maybe today it's Kamino at 5% borrow",
         "end": 1056
       },
       {
         "start": 1056,
-        "text": "APY. Maybe in 3 days is Jupland at 4%.",
+        "text": "APY. Maybe in 3 days is Jupiter Lend at 4%.",
         "end": 1060
       },
       {
@@ -192821,7 +192821,7 @@
       },
       {
         "start": 1069,
-        "text": "real secret source how we achieve the",
+        "text": "real secret sauce how we achieve the",
         "end": 1072
       },
       {
@@ -192981,7 +192981,7 @@
       },
       {
         "start": 1153,
-        "text": "it enough. This is where we see Hoba",
+        "text": "it enough. This is where we see Hobba",
         "end": 1155
       },
       {
@@ -193031,7 +193031,7 @@
       },
       {
         "start": 1180,
-        "text": "smaller teams such as Neoanks, they",
+        "text": "smaller teams such as neobanks, they",
         "end": 1183
       },
       {
@@ -193081,7 +193081,7 @@
       },
       {
         "start": 1204,
-        "text": "the whole credit stack of Salana",
+        "text": "the whole credit stack of Solana",
         "end": 1206
       },
       {
@@ -193091,7 +193091,7 @@
       },
       {
         "start": 1207,
-        "text": "overcolateralized loans which is around",
+        "text": "overcollateralized loans which is around",
         "end": 1210
       },
       {
@@ -193136,7 +193136,7 @@
       },
       {
         "start": 1231,
-        "text": "Hoba, the bill comes in, I don't know,",
+        "text": "Hobba, the bill comes in, I don't know,",
         "end": 1234
       },
       {
@@ -193161,7 +193161,7 @@
       },
       {
         "start": 1242,
-        "text": "Hoba, we and if we we see you have",
+        "text": "Hobba, we and if we we see you have",
         "end": 1245
       },
       {
@@ -193221,7 +193221,7 @@
       },
       {
         "start": 1271,
-        "text": "undercolateralized credit, which is more",
+        "text": "undercollateralized credit, which is more",
         "end": 1273
       },
       {
@@ -193241,7 +193241,7 @@
       },
       {
         "start": 1283,
-        "text": "with this self-reaying scheme. We we",
+        "text": "with this self-repaying scheme. We we",
         "end": 1286
       },
       {
@@ -193276,7 +193276,7 @@
       },
       {
         "start": 1302,
-        "text": "a per performance fee. Whatever Hoba",
+        "text": "a per performance fee. Whatever Hobba",
         "end": 1305
       },
       {
@@ -193321,7 +193321,7 @@
       },
       {
         "start": 1324,
-        "text": "AR business.",
+        "text": "ARR business.",
         "end": 1326
       },
       {
@@ -193381,7 +193381,7 @@
       },
       {
         "start": 1354,
-        "text": "employees at at Softflare, completed",
+        "text": "employees at at Solflare, completed",
         "end": 1356
       },
       {
@@ -193396,7 +193396,7 @@
       },
       {
         "start": 1365,
-        "text": "commercial teams at Softflare while it",
+        "text": "commercial teams at Solflare while it",
         "end": 1368
       },
       {
@@ -193411,7 +193411,7 @@
       },
       {
         "start": 1374,
-        "text": "place on the um cy cippher punk coliseum",
+        "text": "place on the um Cypherpunk Colosseum",
         "end": 1378
       },
       {
@@ -193476,7 +193476,7 @@
       },
       {
         "start": 1421,
-        "text": "I have 1.2 soul and I have $100 worth of",
+        "text": "I have 1.2 SOL and I have $100 worth of",
         "end": 1425
       },
       {
@@ -193561,12 +193561,12 @@
       },
       {
         "start": 1472,
-        "text": "Hoba at all times has the best borrow",
+        "text": "Hobba at all times has the best borrow",
         "end": 1474
       },
       {
         "start": 1474,
-        "text": "rates at if you go to Camino you can",
+        "text": "rates at if you go to Kamino you can",
         "end": 1477
       },
       {
@@ -193711,7 +193711,7 @@
       },
       {
         "start": 1572,
-        "text": "of the of how much Hoba borrowed is it",
+        "text": "of the of how much Hobba borrowed is it",
         "end": 1576
       },
       {
@@ -193746,7 +193746,7 @@
       },
       {
         "start": 1595,
-        "text": "info we are borrowing at Camino at 4%.",
+        "text": "info we are borrowing at Kamino at 4%.",
         "end": 1599
       },
       {
@@ -194091,12 +194091,12 @@
       },
       {
         "start": 1763,
-        "text": "Camino and put it somewhere where you",
+        "text": "Kamino and put it somewhere where you",
         "end": 1765
       },
       {
         "start": 1765,
-        "text": "will earn more than what Camino borrow",
+        "text": "will earn more than what Kamino borrow",
         "end": 1767
       },
       {
@@ -194136,7 +194136,7 @@
       },
       {
         "start": 1783,
-        "text": "aspect that Hoba solves for you like",
+        "text": "aspect that Hobba solves for you like",
         "end": 1785
       },
       {
@@ -194206,7 +194206,7 @@
       },
       {
         "start": 1821,
-        "text": "contract is on mainet but it is behind",
+        "text": "contract is on mainnet but it is behind",
         "end": 1824
       },
       {
@@ -194641,12 +194641,12 @@
       },
       {
         "start": 2041,
-        "text": "months, we have been named Salana Mobile",
+        "text": "months, we have been named Solana Mobile",
         "end": 2043
       },
       {
         "start": 2043,
-        "text": "Hackathon brand champions and we placed",
+        "text": "Hackathon grand champions and we placed",
         "end": 2046
       },
       {
@@ -194656,7 +194656,7 @@
       },
       {
         "start": 2048,
-        "text": "Coliseum Cipher Punk. Along the way, we",
+        "text": "Colosseum Cypherpunk. Along the way, we",
         "end": 2051
       },
       {
@@ -194671,12 +194671,12 @@
       },
       {
         "start": 2056,
-        "text": "Monkey Dow, Super Team Bulan, and we're",
+        "text": "MonkeDAO, Superteam Balkan, and we're",
         "end": 2059
       },
       {
         "start": 2059,
-        "text": "also partnered with Soulflare.",
+        "text": "also partnered with Solflare.",
         "end": 2063
       },
       {
@@ -194726,7 +194726,7 @@
       },
       {
         "start": 2088,
-        "text": "geoloccation locked, require extensive",
+        "text": "geolocation locked, require extensive",
         "end": 2091
       },
       {
@@ -194886,7 +194886,7 @@
       },
       {
         "start": 2182,
-        "text": "private equity angel race in the next",
+        "text": "private equity angel raise in the next",
         "end": 2185
       },
       {
@@ -194956,7 +194956,7 @@
       },
       {
         "start": 2225,
-        "text": "spend version two which refineses our",
+        "text": "spend version two which refines our",
         "end": 2227
       },
       {
@@ -195001,7 +195001,7 @@
       },
       {
         "start": 2248,
-        "text": "We also have our awardwinning Salado",
+        "text": "We also have our awardwinning Solana",
         "end": 2251
       },
       {
@@ -195126,7 +195126,7 @@
       },
       {
         "start": 2316,
-        "text": "I'm going to give the the mic to Marco.",
+        "text": "I'm going to give the the mic to Marko.",
         "end": 2319
       },
       {
@@ -195201,7 +195201,7 @@
       },
       {
         "start": 2352,
-        "text": ">> Love you too Marco. Thank you.",
+        "text": ">> Love you too Marko. Thank you.",
         "end": 2354
       },
       {
@@ -195236,7 +195236,7 @@
       },
       {
         "start": 2367,
-        "text": "love to ask uh Kendon a question. We",
+        "text": "love to ask uh Kenton a question. We",
         "end": 2369
       },
       {
@@ -195266,7 +195266,7 @@
       },
       {
         "start": 2380,
-        "text": "all over Salana and crypto space right",
+        "text": "all over Solana and crypto space right",
         "end": 2382
       },
       {
@@ -196006,7 +196006,7 @@
       },
       {
         "start": 2756,
-        "text": "Salana and ownership projects and Salana",
+        "text": "Solana and ownership projects and Solana",
         "end": 2759
       },
       {
@@ -196091,7 +196091,7 @@
       },
       {
         "start": 2799,
-        "text": "Yield Bay. Uh",
+        "text": "YieldBay. Uh",
         "end": 2802
       },
       {
@@ -196176,7 +196176,7 @@
       },
       {
         "start": 2843,
-        "text": "co-founders at um at Yield Bay. Uh with",
+        "text": "co-founders at um at YieldBay. Uh with",
         "end": 2846
       },
       {
@@ -196221,7 +196221,7 @@
       },
       {
         "start": 2866,
-        "text": "veteran EVM and Salana developer uh as",
+        "text": "veteran EVM and Solana developer uh as",
         "end": 2869
       },
       {
@@ -196241,7 +196241,7 @@
       },
       {
         "start": 2877,
-        "text": "years. Uh, before we joined Salana, we",
+        "text": "years. Uh, before we joined Solana, we",
         "end": 2880
       },
       {
@@ -196251,7 +196251,7 @@
       },
       {
         "start": 2883,
-        "text": "well. Um, later when Salana uh came",
+        "text": "well. Um, later when Solana uh came",
         "end": 2886
       },
       {
@@ -196296,7 +196296,7 @@
       },
       {
         "start": 2907,
-        "text": "personally I always use Camino um",
+        "text": "personally I always use Kamino um",
         "end": 2910
       },
       {
@@ -196371,7 +196371,7 @@
       },
       {
         "start": 2950,
-        "text": "where yield bay started. Um so we we",
+        "text": "where YieldBay started. Um so we we",
         "end": 2953
       },
       {
@@ -196386,7 +196386,7 @@
       },
       {
         "start": 2959,
-        "text": "is called yield bay. Yield bay is a very",
+        "text": "is called YieldBay. Yield bay is a very",
         "end": 2962
       },
       {
@@ -196396,7 +196396,7 @@
       },
       {
         "start": 2964,
-        "text": "dashboard for salana. Um you can simply",
+        "text": "dashboard for Solana. Um you can simply",
         "end": 2967
       },
       {
@@ -196406,7 +196406,7 @@
       },
       {
         "start": 2970,
-        "text": "your positions across commamino mura gto",
+        "text": "your positions across Kamino Meteora Jito",
         "end": 2974
       },
       {
@@ -196441,7 +196441,7 @@
       },
       {
         "start": 2990,
-        "text": "with your soul with your SPL tokens. Um",
+        "text": "with your SOL with your SPL tokens. Um",
         "end": 2993
       },
       {
@@ -196601,12 +196601,12 @@
       },
       {
         "start": 3076,
-        "text": "campaigns with uh ranging from Soulflare",
+        "text": "campaigns with uh ranging from Solflare",
         "end": 3078
       },
       {
         "start": 3078,
-        "text": "to Meteora to GTO to SNS. Yes, Nick.",
+        "text": "to Meteora to Jito to SNS. Yes, Nick.",
         "end": 3084
       },
       {
@@ -196626,7 +196626,7 @@
       },
       {
         "start": 3092,
-        "text": "years of active yield farming Salana. We",
+        "text": "years of active yield farming Solana. We",
         "end": 3094
       },
       {
@@ -196651,12 +196651,12 @@
       },
       {
         "start": 3103,
-        "text": "of Super Team Netherlands and we got a",
+        "text": "of Superteam Netherlands and we got a",
         "end": 3106
       },
       {
         "start": 3106,
-        "text": "Salana Foundation grant and we're",
+        "text": "Solana Foundation grant and we're",
         "end": 3108
       },
       {
@@ -196666,7 +196666,7 @@
       },
       {
         "start": 3110,
-        "text": "uh pretty solid um protocols on Salana",
+        "text": "uh pretty solid um protocols on Solana",
         "end": 3114
       },
       {
@@ -196871,7 +196871,7 @@
       },
       {
         "start": 3214,
-        "text": "gotten their their fans off. And um I",
+        "text": "gotten their their funds off. And um I",
         "end": 3218
       },
       {
@@ -196931,12 +196931,12 @@
       },
       {
         "start": 3239,
-        "text": "funds in GTO, some funds in Jupyter",
+        "text": "funds in Jito, some funds in Jupiter",
         "end": 3242
       },
       {
         "start": 3242,
-        "text": "Land, two different positions you can",
+        "text": "Lend, two different positions you can",
         "end": 3244
       },
       {
@@ -196961,7 +196961,7 @@
       },
       {
         "start": 3254,
-        "text": "see I have a DLM position here and I",
+        "text": "see I have a DLMM position here and I",
         "end": 3257
       },
       {
@@ -197001,12 +197001,12 @@
       },
       {
         "start": 3273,
-        "text": "assets. So for Salana it basically now",
+        "text": "assets. So for Solana it basically now",
         "end": 3275
       },
       {
         "start": 3275,
-        "text": "would be best to put it in GTO for",
+        "text": "would be best to put it in Jito for",
         "end": 3277
       },
       {
@@ -197021,7 +197021,7 @@
       },
       {
         "start": 3284,
-        "text": "later stage of yield bay we also have",
+        "text": "later stage of YieldBay we also have",
         "end": 3286
       },
       {
@@ -197121,7 +197121,7 @@
       },
       {
         "start": 3337,
-        "text": "faults for example. So this is a bit of",
+        "text": "vaults for example. So this is a bit of",
         "end": 3340
       },
       {
@@ -197146,12 +197146,12 @@
       },
       {
         "start": 3347,
-        "text": "will say I need to put it in Jupyter",
+        "text": "will say I need to put it in Jupiter",
         "end": 3349
       },
       {
         "start": 3349,
-        "text": "land or for example put it in GTO. So",
+        "text": "Lend or for example put it in Jito. So",
         "end": 3353
       },
       {
@@ -197181,7 +197181,7 @@
       },
       {
         "start": 3365,
-        "text": "dealming, different faults, everything.",
+        "text": "dealming, different vaults, everything.",
         "end": 3368
       },
       {
@@ -197226,7 +197226,7 @@
       },
       {
         "start": 3387,
-        "text": "here is all the faults and protocols",
+        "text": "here is all the vaults and protocols",
         "end": 3389
       },
       {
@@ -197241,7 +197241,7 @@
       },
       {
         "start": 3392,
-        "text": "commamino k fault u balance dropped but",
+        "text": "Kamino k vault u balance dropped but",
         "end": 3395
       },
       {
@@ -197271,7 +197271,7 @@
       },
       {
         "start": 3407,
-        "text": "fault. What's going on? It says balance",
+        "text": "vault. What's going on? It says balance",
         "end": 3409
       },
       {
@@ -197316,7 +197316,7 @@
       },
       {
         "start": 3431,
-        "text": "risk appetite you have in terms of API",
+        "text": "risk appetite you have in terms of APY",
         "end": 3434
       },
       {
@@ -197451,7 +197451,7 @@
       },
       {
         "start": 3499,
-        "text": "aren't using you? Uh I mean Salana has",
+        "text": "aren't using you? Uh I mean Solana has",
         "end": 3501
       },
       {
@@ -197481,7 +197481,7 @@
       },
       {
         "start": 3515,
-        "text": "Um and I also believe that um Eva Salana",
+        "text": "Um and I also believe that um Eva Solana",
         "end": 3521
       },
       {
@@ -197596,7 +197596,7 @@
       },
       {
         "start": 3570,
-        "text": "wallet with like one soul in it to to go",
+        "text": "wallet with like one SOL in it to to go",
         "end": 3573
       },
       {
@@ -197646,7 +197646,7 @@
       },
       {
         "start": 3597,
-        "text": "to Camino, Jupiter, wherever using Yield",
+        "text": "to Kamino, Jupiter, wherever using Yield",
         "end": 3600
       },
       {
@@ -197696,7 +197696,7 @@
       },
       {
         "start": 3624,
-        "text": "or why would I use yield pay",
+        "text": "or why would I use YieldBay",
         "end": 3627
       },
       {
@@ -197956,7 +197956,7 @@
       },
       {
         "start": 3762,
-        "text": "actual revenue that yield bay will make",
+        "text": "actual revenue that YieldBay will make",
         "end": 3765
       },
       {
@@ -198036,7 +198036,7 @@
       },
       {
         "start": 3801,
-        "text": "yield bay. What's this TVL metric? What",
+        "text": "YieldBay. What's this TVL metric? What",
         "end": 3804
       },
       {
@@ -198131,7 +198131,7 @@
       },
       {
         "start": 3845,
-        "text": "of being able to use um yield bay and",
+        "text": "of being able to use um YieldBay and",
         "end": 3848
       },
       {
@@ -198186,7 +198186,7 @@
       },
       {
         "start": 3876,
-        "text": "same uh Yubra uh from AMIA and it does a",
+        "text": "same uh Yubra uh from Umia and it does a",
         "end": 3880
       },
       {
@@ -198236,7 +198236,7 @@
       },
       {
         "start": 3906,
-        "text": "of like AI um um AI managed phones. Um",
+        "text": "of like AI um um AI managed funds. Um",
         "end": 3912
       },
       {
@@ -198256,7 +198256,7 @@
       },
       {
         "start": 3923,
-        "text": "data to track their phones and um you",
+        "text": "data to track their funds and um you",
         "end": 3927
       },
       {
@@ -198386,12 +198386,12 @@
       },
       {
         "start": 3992,
-        "text": "another Yel aggregator and we have",
+        "text": "another yield aggregator and we have",
         "end": 3994
       },
       {
         "start": 3994,
-        "text": "enough already on Salana but you also",
+        "text": "enough already on Solana but you also",
         "end": 3996
       },
       {
@@ -198416,12 +198416,12 @@
       },
       {
         "start": 4004,
-        "text": "you see uh Yel B evolving from the just",
+        "text": "you see uh YieldBay evolving from the just",
         "end": 4007
       },
       {
         "start": 4007,
-        "text": "a Yelt aggregated to something more in",
+        "text": "a yield aggregator to something more in",
         "end": 4010
       },
       {
@@ -198441,7 +198441,7 @@
       },
       {
         "start": 4016,
-        "text": "all the revenue that Yield Bay generates",
+        "text": "all the revenue that YieldBay generates",
         "end": 4018
       },
       {
@@ -198576,7 +198576,7 @@
       },
       {
         "start": 4092,
-        "text": "city only if it's like go beyond the yel",
+        "text": "city only if it's like go beyond the yield",
         "end": 4095
       },
       {
@@ -198606,7 +198606,7 @@
       },
       {
         "start": 4109,
-        "text": "for Yield Bay for coming on today. It",
+        "text": "for YieldBay for coming on today. It",
         "end": 4111
       },
       {
@@ -198656,7 +198656,7 @@
       },
       {
         "start": 4136,
-        "text": "transfers on Salana, install the Umbra",
+        "text": "transfers on Solana, install the Umbra",
         "end": 4138
       },
       {
@@ -198681,7 +198681,7 @@
       },
       {
         "start": 4148,
-        "text": "of soul to initialize the wallet. So,",
+        "text": "of SOL to initialize the wallet. So,",
         "end": 4151
       },
       {
@@ -198721,7 +198721,7 @@
       },
       {
         "start": 4180,
-        "text": "Bob and I am the founder of Dr. Ford's",
+        "text": "Bob and I am the founder of Dr. Fraudsworth’s",
         "end": 4183
       },
       {
@@ -198741,12 +198741,12 @@
       },
       {
         "start": 4194,
-        "text": "become a non-soververeign store of value",
+        "text": "become a non-sovereign store of value",
         "end": 4196
       },
       {
         "start": 4196,
-        "text": "on Salana blockchain that is run via",
+        "text": "on Solana blockchain that is run via",
         "end": 4199
       },
       {
@@ -198956,7 +198956,7 @@
       },
       {
         "start": 4293,
-        "text": "2,300 Salana in tax. We have over a,000",
+        "text": "2,300 Solana in tax. We have over a,000",
         "end": 4297
       },
       {
@@ -198966,7 +198966,7 @@
       },
       {
         "start": 4298,
-        "text": "protocol with 1,500 or over 1500 Salana",
+        "text": "protocol with 1,500 or over 1500 Solana",
         "end": 4303
       },
       {
@@ -198976,7 +198976,7 @@
       },
       {
         "start": 4305,
-        "text": "trading volume at 46,000 Salana is just",
+        "text": "trading volume at 46,000 Solana is just",
         "end": 4308
       },
       {
@@ -198991,7 +198991,7 @@
       },
       {
         "start": 4312,
-        "text": "3,000 Salana. We are completely",
+        "text": "3,000 Solana. We are completely",
         "end": 4315
       },
       {
@@ -199001,7 +199001,7 @@
       },
       {
         "start": 4317,
-        "text": "website. We're not rooted through",
+        "text": "website. We're not routed through",
         "end": 4319
       },
       {
@@ -199051,7 +199051,7 @@
       },
       {
         "start": 4338,
-        "text": "and how do we implement the futari layer",
+        "text": "and how do we implement the futarchy layer",
         "end": 4341
       },
       {
@@ -199061,7 +199061,7 @@
       },
       {
         "start": 4343,
-        "text": "the mil which stands for market",
+        "text": "the MILF which stands for market",
         "end": 4344
       },
       {
@@ -199076,7 +199076,7 @@
       },
       {
         "start": 4351,
-        "text": "a crime salana pool and a fraud Salana",
+        "text": "a crime Solana pool and a fraud Solana",
         "end": 4353
       },
       {
@@ -199091,7 +199091,7 @@
       },
       {
         "start": 4359,
-        "text": "to a Salana pool, 50% of the liquidity",
+        "text": "to a Solana pool, 50% of the liquidity",
         "end": 4361
       },
       {
@@ -199136,7 +199136,7 @@
       },
       {
         "start": 4380,
-        "text": "Salana? Are they bullish on Salana? You",
+        "text": "Solana? Are they bullish on Solana? You",
         "end": 4383
       },
       {
@@ -199186,7 +199186,7 @@
       },
       {
         "start": 4403,
-        "text": "heavier to Salana as the market moves up",
+        "text": "heavier to Solana as the market moves up",
         "end": 4406
       },
       {
@@ -199196,7 +199196,7 @@
       },
       {
         "start": 4408,
-        "text": "move that Salana over into USDC as we",
+        "text": "move that Solana over into USDC as we",
         "end": 4411
       },
       {
@@ -199211,7 +199211,7 @@
       },
       {
         "start": 4414,
-        "text": "allocate back into Salana ready for the",
+        "text": "allocate back into Solana ready for the",
         "end": 4416
       },
       {
@@ -199306,7 +199306,7 @@
       },
       {
         "start": 4458,
-        "text": "in Salana, then you would be looking at",
+        "text": "in Solana, then you would be looking at",
         "end": 4461
       },
       {
@@ -199356,7 +199356,7 @@
       },
       {
         "start": 4486,
-        "text": "pools between Salana and USDC is then to",
+        "text": "pools between Solana and USDC is then to",
         "end": 4489
       },
       {
@@ -199371,7 +199371,7 @@
       },
       {
         "start": 4494,
-        "text": "Salana from stocks to real world assets",
+        "text": "Solana from stocks to real world assets",
         "end": 4497
       },
       {
@@ -199386,12 +199386,12 @@
       },
       {
         "start": 4502,
-        "text": "and you can eventually branch the mil",
+        "text": "and you can eventually branch the MILF",
         "end": 4504
       },
       {
         "start": 4504,
-        "text": "out so that there are futi markets for",
+        "text": "out so that there are futarchy markets for",
         "end": 4507
       },
       {
@@ -199401,12 +199401,12 @@
       },
       {
         "start": 4509,
-        "text": "just have Salana and USDC. You can have",
+        "text": "just have Solana and USDC. You can have",
         "end": 4512
       },
       {
         "start": 4512,
-        "text": "Salana USDC. You can have wrapped",
+        "text": "Solana USDC. You can have wrapped",
         "end": 4514
       },
       {
@@ -199416,7 +199416,7 @@
       },
       {
         "start": 4516,
-        "text": "have X stocks. You could have Avichi or",
+        "text": "have X stocks. You could have Avici or",
         "end": 4518
       },
       {
@@ -199541,7 +199541,7 @@
       },
       {
         "start": 4581,
-        "text": "we have pers, right? we have a lot of",
+        "text": "we have perps, right? we have a lot of",
         "end": 4583
       },
       {
@@ -199871,7 +199871,7 @@
       },
       {
         "start": 4737,
-        "text": "not like perks or meme coins where you",
+        "text": "not like perps or meme coins where you",
         "end": 4740
       },
       {
@@ -199951,7 +199951,7 @@
       },
       {
         "start": 4778,
-        "text": "addicted guy or is it like a digent",
+        "text": "addicted guy or is it like a degen",
         "end": 4782
       },
       {
@@ -199981,7 +199981,7 @@
       },
       {
         "start": 4796,
-        "text": "funds, Wales, people looking to park",
+        "text": "funds, whales, people looking to park",
         "end": 4798
       },
       {
@@ -200021,7 +200021,7 @@
       },
       {
         "start": 4814,
-        "text": "and I think we do the tokconomics should",
+        "text": "and I think we do the tokenomics should",
         "end": 4817
       },
       {
@@ -200056,7 +200056,7 @@
       },
       {
         "start": 4830,
-        "text": "tokconomics and how things work, they",
+        "text": "tokenomics and how things work, they",
         "end": 4833
       },
       {
@@ -200566,7 +200566,7 @@
       },
       {
         "start": 5065,
-        "text": "interested in futarch and the",
+        "text": "interested in futarchy and the",
         "end": 5067
       },
       {
@@ -200761,7 +200761,7 @@
       },
       {
         "start": 5179,
-        "text": "from Sen Arcade. Um we bootstrapped this",
+        "text": "from Send Arcade. Um we bootstrapped this",
         "end": 5183
       },
       {
@@ -200851,7 +200851,7 @@
       },
       {
         "start": 5236,
-        "text": "10k price pool other had 50k price pool",
+        "text": "10k prize pool other had 50k prize pool",
         "end": 5239
       },
       {
@@ -201001,7 +201001,7 @@
       },
       {
         "start": 5330,
-        "text": "like um simple games like solid air",
+        "text": "like um simple games like Solitaire",
         "end": 5334
       },
       {
@@ -201101,7 +201101,7 @@
       },
       {
         "start": 5392,
-        "text": "solitire, bingo, simple things like like",
+        "text": "Solitaire, bingo, simple things like like",
         "end": 5395
       },
       {
@@ -201196,7 +201196,7 @@
       },
       {
         "start": 5449,
-        "text": "magic law for a while but basically um",
+        "text": "MagicBlock for a while but basically um",
         "end": 5453
       },
       {
@@ -201296,12 +201296,12 @@
       },
       {
         "start": 5508,
-        "text": "every PVB match and we do revenue",
+        "text": "every PVP match and we do revenue",
         "end": 5511
       },
       {
         "start": 5511,
-        "text": "sharing through daily and weekly price",
+        "text": "sharing through daily and weekly prize",
         "end": 5513
       },
       {
@@ -201326,7 +201326,7 @@
       },
       {
         "start": 5528,
-        "text": "tried to raise on um Fardio. It didn't",
+        "text": "tried to raise on um Futardio. It didn't",
         "end": 5531
       },
       {
@@ -201731,7 +201731,7 @@
       },
       {
         "start": 5758,
-        "text": "you on the seeker um I have here but uh",
+        "text": "you on the Seeker um I have here but uh",
         "end": 5763
       },
       {
@@ -201751,7 +201751,7 @@
       },
       {
         "start": 5770,
-        "text": "PVP and it's still 10 millconds I don't",
+        "text": "PVP and it's still 10 milliseconds I don't",
         "end": 5773
       },
       {
@@ -201916,7 +201916,7 @@
       },
       {
         "start": 5847,
-        "text": "10 10 millconds is amazing. What I'm",
+        "text": "10 10 milliseconds is amazing. What I'm",
         "end": 5848
       },
       {
@@ -201966,7 +201966,7 @@
       },
       {
         "start": 5865,
-        "text": "like heard of magic block or used it.",
+        "text": "like heard of MagicBlock or used it.",
         "end": 5867
       },
       {
@@ -201981,12 +201981,12 @@
       },
       {
         "start": 5872,
-        "text": ">> So you're on magic block not on Salana.",
+        "text": ">> So you're on MagicBlock not on Solana.",
         "end": 5874
       },
       {
         "start": 5874,
-        "text": ">> Yeah. Yeah. I mean so magic block",
+        "text": ">> Yeah. Yeah. I mean so MagicBlock",
         "end": 5876
       },
       {
@@ -202046,7 +202046,7 @@
       },
       {
         "start": 5903,
-        "text": "it's not on chain, it's on magic block.",
+        "text": "it's not on chain, it's on MagicBlock.",
         "end": 5906
       },
       {
@@ -202061,7 +202061,7 @@
       },
       {
         "start": 5910,
-        "text": "trusting a server run by Magic Block,",
+        "text": "trusting a server run by MagicBlock,",
         "end": 5912
       },
       {
@@ -202076,7 +202076,7 @@
       },
       {
         "start": 5916,
-        "text": "um we also run Magic Blocks validators",
+        "text": "um we also run MagicBlock validators",
         "end": 5919
       },
       {
@@ -202121,7 +202121,7 @@
       },
       {
         "start": 5938,
-        "text": "is you're trusting magic blocks which I",
+        "text": "is you're trusting MagicBlock which I",
         "end": 5940
       },
       {
@@ -202141,17 +202141,17 @@
       },
       {
         "start": 5946,
-        "text": "everything can be submitted to Salana",
+        "text": "everything can be submitted to Solana",
         "end": 5949
       },
       {
         "start": 5949,
-        "text": "after magic block theoretically cheated",
+        "text": "after MagicBlock theoretically cheated",
         "end": 5951
       },
       {
         "start": 5951,
-        "text": "right so you do trust magic block um and",
+        "text": "right so you do trust MagicBlock um and",
         "end": 5954
       },
       {
@@ -202166,7 +202166,7 @@
       },
       {
         "start": 5957,
-        "text": "it has like 10 millconds latency because",
+        "text": "it has like 10 milliseconds latency because",
         "end": 5959
       },
       {
@@ -202191,7 +202191,7 @@
       },
       {
         "start": 5968,
-        "text": "using the RPC magic block RPC. So yeah",
+        "text": "using the RPC MagicBlock RPC. So yeah",
         "end": 5973
       },
       {
@@ -202226,7 +202226,7 @@
       },
       {
         "start": 5985,
-        "text": "Okay, next up, um I want I think Marco",
+        "text": "Okay, next up, um I want I think Marko",
         "end": 5988
       },
       {
@@ -202316,7 +202316,7 @@
       },
       {
         "start": 6027,
-        "text": "with Prey like um using Moon Pay to um",
+        "text": "with Prey like um using MoonPay to um",
         "end": 6031
       },
       {
@@ -202676,7 +202676,7 @@
       },
       {
         "start": 6219,
-        "text": "on your race. So it didn't succeed but",
+        "text": "on your raise. So it didn't succeed but",
         "end": 6222
       },
       {
@@ -202751,7 +202751,7 @@
       },
       {
         "start": 6256,
-        "text": "after the race was done. If it had",
+        "text": "after the raise was done. If it had",
         "end": 6258
       },
       {
@@ -202866,7 +202866,7 @@
       },
       {
         "start": 6325,
-        "text": "fitaki automatically gives that trust",
+        "text": "futarchy automatically gives that trust",
         "end": 6328
       },
       {
@@ -202961,7 +202961,7 @@
       },
       {
         "start": 6376,
-        "text": "the race being succeeding. So yeah.",
+        "text": "the raise being succeeding. So yeah.",
         "end": 6380
       },
       {
@@ -203136,7 +203136,7 @@
       },
       {
         "start": 6476,
-        "text": "launched it with Soul and USDC both and",
+        "text": "launched it with SOL and USDC both and",
         "end": 6481
       },
       {
@@ -203151,7 +203151,7 @@
       },
       {
         "start": 6488,
-        "text": "simple PVB match like how it plays out",
+        "text": "simple PVP match like how it plays out",
         "end": 6490
       },
       {
@@ -203321,12 +203321,12 @@
       },
       {
         "start": 6588,
-        "text": "coming from Vidor from Soulflare, uh",
+        "text": "coming from Vidor from Solflare, uh",
         "end": 6592
       },
       {
         "start": 6592,
-        "text": "straight to Eigor. Um, and he is asking,",
+        "text": "straight to Igor. Um, and he is asking,",
         "end": 6597
       },
       {
@@ -203371,7 +203371,7 @@
       },
       {
         "start": 6619,
-        "text": "frauds worth. So you cannot buy it on",
+        "text": "Fraudsworth. So you cannot buy it on",
         "end": 6623
       },
       {
@@ -203436,7 +203436,7 @@
       },
       {
         "start": 6653,
-        "text": "with Titan. Once we are rooted via those",
+        "text": "with Titan. Once we are routed via those",
         "end": 6656
       },
       {
@@ -203486,7 +203486,7 @@
       },
       {
         "start": 6682,
-        "text": "anybody uh who's watching this. So Eigor",
+        "text": "anybody uh who's watching this. So Igor",
         "end": 6684
       },
       {
@@ -203511,17 +203511,17 @@
       },
       {
         "start": 6694,
-        "text": "but it not impacted us at all. As Hobbes",
+        "text": "but it not impacted us at all. As Hobba",
         "end": 6696
       },
       {
         "start": 6696,
-        "text": "integrated on lending side with Camino",
+        "text": "integrated on lending side with Kamino",
         "end": 6698
       },
       {
         "start": 6698,
-        "text": "and Jupand Drift was too risky from us.",
+        "text": "and Jupiter Lend Drift was too risky from us.",
         "end": 6701
       },
       {
@@ -203606,7 +203606,7 @@
       },
       {
         "start": 6753,
-        "text": "Lulu? Use Lulu especially for automated",
+        "text": "Lulo? Use Lulo especially for automated",
         "end": 6756
       },
       {
@@ -203616,12 +203616,12 @@
       },
       {
         "start": 6758,
-        "text": "advantage that Yieldbait offers that",
+        "text": "advantage that YieldBay offers that",
         "end": 6760
       },
       {
         "start": 6760,
-        "text": "Lulu doesn't?",
+        "text": "Lulo doesn't?",
         "end": 6762
       },
       {
@@ -203641,7 +203641,7 @@
       },
       {
         "start": 6771,
-        "text": "Yield Bay would be that we really plug",
+        "text": "YieldBay would be that we really plug",
         "end": 6773
       },
       {
@@ -203651,7 +203651,7 @@
       },
       {
         "start": 6775,
-        "text": "protocols that you have on on on Salana",
+        "text": "protocols that you have on on on Solana",
         "end": 6777
       },
       {
@@ -203931,12 +203931,12 @@
       },
       {
         "start": 6914,
-        "text": ">> I think um Igor is back from Haba. So, I",
+        "text": ">> I think um Igor is back from Hobba. So, I",
         "end": 6917
       },
       {
         "start": 6917,
-        "text": "just put him on stage. Welcome, Eigor.",
+        "text": "just put him on stage. Welcome, Igor.",
         "end": 6920
       },
       {
@@ -204426,7 +204426,7 @@
       },
       {
         "start": 7171,
-        "text": "believe that we have Marco who has",
+        "text": "believe that we have Marko who has",
         "end": 7174
       },
       {
@@ -204436,7 +204436,7 @@
       },
       {
         "start": 7177,
-        "text": "in one one second. So, hey, Marco.",
+        "text": "in one one second. So, hey, Marko.",
         "end": 7180
       },
       {
@@ -204466,12 +204466,12 @@
       },
       {
         "start": 7194,
-        "text": "Spent and Hoba. They are the part of",
+        "text": "Spend and Hobba. They are the part of",
         "end": 7196
       },
       {
         "start": 7196,
-        "text": "Super Team Balkcan. I am super proud of",
+        "text": "Superteam Balkan. I am super proud of",
         "end": 7199
       },
       {
@@ -204501,12 +204501,12 @@
       },
       {
         "start": 7210,
-        "text": "happening by colosum. Uh we met Hoba and",
+        "text": "happening by Colosseum. Uh we met Hobba and",
         "end": 7214
       },
       {
         "start": 7214,
-        "text": "we met spent through the coliseum. We",
+        "text": "we met Spend through the Colosseum. We",
         "end": 7217
       },
       {
@@ -204556,7 +204556,7 @@
       },
       {
         "start": 7238,
-        "text": "find your local super team, reach out to",
+        "text": "find your local Superteam, reach out to",
         "end": 7241
       },
       {
@@ -204596,12 +204596,12 @@
       },
       {
         "start": 7258,
-        "text": ">> Thank you, Marco. That was that was uh",
+        "text": ">> Thank you, Marko. That was that was uh",
         "end": 7260
       },
       {
         "start": 7260,
-        "text": "shout out shout out to Marco there. Yep.",
+        "text": "shout out shout out to Marko there. Yep.",
         "end": 7263
       },
       {
@@ -204611,12 +204611,12 @@
       },
       {
         "start": 7266,
-        "text": "you know go and join the coliseum, man.",
+        "text": "you know go and join the Colosseum, man.",
         "end": 7269
       },
       {
         "start": 7269,
-        "text": "And uh shout out to Super Team Balcon.",
+        "text": "And uh shout out to Superteam Balkan.",
         "end": 7271
       },
       {
@@ -204636,7 +204636,7 @@
       },
       {
         "start": 7279,
-        "text": "the Salana ecosystem. And but that being",
+        "text": "the Solana ecosystem. And but that being",
         "end": 7282
       },
       {
@@ -204711,12 +204711,12 @@
       },
       {
         "start": 7331,
-        "text": "Yield Bay.",
+        "text": "YieldBay.",
         "end": 7333
       },
       {
         "start": 7333,
-        "text": "And yeah, shout out to Yield Bay, man.",
+        "text": "And yeah, shout out to YieldBay, man.",
         "end": 7335
       },
       {
@@ -204751,7 +204751,7 @@
       },
       {
         "start": 7351,
-        "text": "third place, we had Frauds Fraud Worth",
+        "text": "third place, we had Fraudsworth",
         "end": 7354
       },
       {
@@ -204791,7 +204791,7 @@
       },
       {
         "start": 7374,
-        "text": "second place we have Hava.",
+        "text": "second place we have Hobba.",
         "end": 7379
       },
       {
@@ -204886,22 +204886,22 @@
       },
       {
         "start": 7436,
-        "text": "Oh, and and to like and to Marco's",
+        "text": "Oh, and and to like and to Marko's",
         "end": 7439
       },
       {
         "start": 7439,
-        "text": "point, like go go join Super Team Bulan.",
+        "text": "point, like go go join Superteam Balkan.",
         "end": 7442
       },
       {
         "start": 7442,
-        "text": "Like if you don't have a super team, go",
+        "text": "Like if you don't have a Superteam, go",
         "end": 7444
       },
       {
         "start": 7444,
-        "text": "join Super Team Bulan. Y'all are all",
+        "text": "join Superteam Balkan. Y'all are all",
         "end": 7447
       },
       {
@@ -205001,7 +205001,7 @@
       },
       {
         "start": 7495,
-        "text": "out Hoba and the rest of the teams. All",
+        "text": "out Hobba and the rest of the teams. All",
         "end": 7497
       },
       {
@@ -205251,7 +205251,7 @@
       },
       {
         "start": 7668,
-        "text": "guys you guys don't know how much Wukan",
+        "text": "guys you guys don't know how much Vukan",
         "end": 7670
       },
       {
@@ -205491,7 +205491,7 @@
       },
       {
         "start": 7781,
-        "text": "and my team block former. So I want to",
+        "text": "and my team Blockformer. So I want to",
         "end": 7783
       },
       {
@@ -205596,7 +205596,7 @@
       },
       {
         "start": 7824,
-        "text": "the Salana ecosystem. But that's all I'm",
+        "text": "the Solana ecosystem. But that's all I'm",
         "end": 7826
       },
       {
@@ -205696,7 +205696,7 @@
       },
       {
         "start": 7875,
-        "text": "whole Salana ecosystem.",
+        "text": "whole Solana ecosystem.",
         "end": 7877
       },
       {
@@ -205791,7 +205791,7 @@
       "untranscribedIntervals": [],
       "chronologySorted": false,
       "repairedIntervals": [],
-      "publishedSegmentsSha256": "6c9b40741b92061cc5c18f759026419a44a21b10c0bed28141cc039b8231e8cb",
+      "publishedSegmentsSha256": "9d81558ed788ff72a7e931e4201331ad993dbdb8b85ee8c2389fa11a5ebf5a1f",
       "terminologyReview": {
         "checkedAt": "2026-10-13",
         "changedSegments": 9,
@@ -205811,7 +205811,13 @@
           "https://www.backable.biz/docs/whats-new"
         ]
       }
-    ]
+    ],
+    "contextualReview": {
+      "checkedAt": "2026-12-02",
+      "method": "complete-contextual-text-review",
+      "manualAudioReview": false,
+      "evidencePath": "maintenance/ownership-roadshow-one-review-2026-12-02/evidence.json"
+    }
   },
   {
     "resourceId": "ownership-roadshow-3-recording",

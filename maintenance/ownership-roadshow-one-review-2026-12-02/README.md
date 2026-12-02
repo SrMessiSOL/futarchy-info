@@ -1,0 +1,11 @@
+# Roadshow #1 caption review
+
+December 2, 2026. Read all 2,930 available published caption segments in Ownership Roadshow #1, including Umbra's introduction/demo and historical Turbine Cash context. Correct 227 segments. No catalog date, original ID, project status or publication gate changes.
+
+Fresh official publisher title, overview and speaker/team handles were read for spelling context. Repairs include Marko, Superteam Balkan, Turbine Cash, Ika/Encrypt, Kamino, Hobba, YieldBay, Solflare, Jupiter Lend, Jito, MagicBlock, futarchy and borrowing/yield terminology. A primary Solana Media interview overview also identifies David with Ika and Encrypt: https://solana.com/podcasts/solana-is-global-with-alex-scott/episodes/revolutionizing-blockchain-with-advanced-cryptography-ika-encrypt-unveiled-e3l6335. This is spelling context, not validation of technical claims.
+
+Evidence records every original/replacement and reversible segment hash. All numeric strings, timestamps, counts and caption/research hashes remain unchanged; all 77 other transcript objects are unchanged. This is complete contextual text reading, not manual audio listening or independent financial/legal/security verification. Preserve the judges' criticisms and the onchain/rollup/trust-assumption dispute. Planned audits, launch timelines, ownership-token structures and alleged protocol capabilities remain attributed speech. Connected-wallet TVL is not silently reclassified as deposited funds. Announced rankings, media prizes and giveaways do not establish completed payment or a successful raise. Historical mixed coverage does not reactivate a closed project or change failed-project retention.
+
+Unresolved evidence includes incomplete a,000 wallet count, D5/X42 numeric captions, cashback-provider identity, contradictory team titles, LSD/LST terminology, uncertain protocol/game/person names, return projections and10millisecond latency assertions. Intro music/lyric fragments remain publisher output. No missing speech, units, digits or likely identities are invented.
+
+The publisher-caption contextual-review queue falls from6 to5 assets. No recording added. Radio #4/#13 still lack distinct recovered audio. New corrections await review and merge.

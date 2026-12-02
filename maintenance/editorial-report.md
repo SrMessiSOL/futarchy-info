@@ -1,3 +1,7 @@
+# Roadshow #2 caption review: December 1, 2026
+
+Read all 3,153 available segments, including GeSIM/Jurassic and Umbra/Solomon context; 237 corrected segments, unchanged numeric strings/timestamps and 77 other transcripts. Text review using publisher context, not manual audio listening or independent claim verification. Opening previews and eight-team overview versus nine captioned main-show pitches remain documented coverage limits. Forum #2 reader/downloads verified live after PR #130. Caption contextual-review queue: 7 to 6 assets; Radio #4/#13 distinct audio remains unresolved. Evidence: maintenance/ownership-roadshow-two-review-2026-12-01/. New corrections await review and merge.
+
 # Institutional-perspectives Forum caption review: December 1, 2026
 
 Read all 1,507 available segments in Forum #2; 58 corrected segments, unchanged numeric strings/timestamps and 77 other transcripts. Text review using publisher context, not manual audio listening or independent financial/legal/governance claim verification. Guest disagreements and uncertain metrics remain explicit. Summit Report #7 reader/downloads verified live after PR #129. Caption contextual-review queue: 8 to 7 assets; Radio #4/#13 distinct audio remains unresolved. Evidence: maintenance/ownership-institutions-forum-review-2026-12-01/. New corrections await review and merge.

@@ -1,0 +1,1784 @@
+{
+  "checkedAt": "2026-12-01",
+  "method": "Complete contextual reading of all available Roadshow2 publisher captions, prioritizing GeSIM/Jurassic and Umbra/Solomon context. Spelling and terminology corrections, not manual audio listening or independent claim verification.",
+  "previousRelease": {
+    "pr": 130,
+    "mergedSha": "0b6129cb6a46ce2674e5e5d60f9dd353cf57d907",
+    "deploymentRun": 46793486797,
+    "conclusion": "success",
+    "liveCheck": "Forum2 reader, exact JSON and all58 corrected TXT download passages matched merged main."
+  },
+  "recordings": [
+    {
+      "resourceId": "ownership-roadshow-2-recording",
+      "sourceUrl": "https://www.youtube.com/watch?v=rxyWV6nFW80",
+      "captionSourceSha256": "5cfff461c0104dfd658c0add397ca1fd11fb56717c1ef8b28f492e542f142697",
+      "researchTranscriptSha256": "5cfff461c0104dfd658c0add397ca1fd11fb56717c1ef8b28f492e542f142697",
+      "segmentCount": 3153,
+      "originalPublishedSegmentsSha256": "843b692e8d75e5d894af21ef5c3e31e05d077ffcf45d5ec1b908709dcbf603f6",
+      "publishedSegmentsSha256": "efc209cbad900d2bd943b0846d6c424110783e3da0661dbca3ef63dea0243842",
+      "previousReviewEvidencePath": null,
+      "publisherContext": {
+        "title": "Ownership Roadshow #2 | Powered by @UmbraPrivacy ☁️",
+        "descriptionSha256": "e0497e089c2844f82366db514d7732c77ccbc84b9741363cdfea619dc003aa13",
+        "currentDuration": 8298,
+        "boundary": "Official publisher title/overview/chapter metadata provides spelling context, not audio confirmation or independent claim validation."
+      },
+      "corrections": [
+        {
+          "index": 49,
+          "start": 323,
+          "original": "um prediction markets we have pers right",
+          "replacement": "um prediction markets we have perps right",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 115,
+          "start": 480,
+          "original": "not like perks or memecoins where you",
+          "replacement": "not like perps or memecoins where you",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 166,
+          "start": 644,
+          "original": "first one we have Cal from Umbra. Uh",
+          "replacement": "first one we have Kal from Umbra. Uh",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 182,
+          "start": 678,
+          "original": ">> Thank you. Thank you, Cal. And thank",
+          "replacement": ">> Thank you. Thank you, Kal. And thank",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 188,
+          "start": 694,
+          "original": "introduce uh Joseph here. Uh welcome",
+          "replacement": "introduce uh Josip here. Uh welcome",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 189,
+          "start": 697,
+          "original": "Joseph. How you doing?",
+          "replacement": "Josip. How you doing?",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 191,
+          "start": 702,
+          "original": "the bill station in Bgrade.",
+          "replacement": "the build station in Belgrade.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 195,
+          "start": 712,
+          "original": "founder on Salana. So a developer but",
+          "replacement": "founder on Solana. So a developer but",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 202,
+          "start": 729,
+          "original": "competitions, won at Coliseum, raised",
+          "replacement": "competitions, won at Colosseum, raised",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 208,
+          "start": 743,
+          "original": "judge. Uh this is Millian right here and",
+          "replacement": "judge. Uh this is Milian right here and",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 210,
+          "start": 748,
+          "original": "handsome man. We got Millian joining him",
+          "replacement": "handsome man. We got Milian joining him",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 211,
+          "start": 750,
+          "original": "from Arum. Millian, please introduce",
+          "replacement": "from Arcium. Milian, please introduce",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 214,
+          "start": 757,
+          "original": "Um always a pleasure. I I am Millian. I",
+          "replacement": "Um always a pleasure. I I am Milian. I",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 215,
+          "start": 760,
+          "original": "work for Archium. Um me myself, I mostly",
+          "replacement": "work for Arcium. Um me myself, I mostly",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 216,
+          "start": 764,
+          "original": "do marketing at Archium, but we're an",
+          "replacement": "do marketing at Arcium, but we're an",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 222,
+          "start": 779,
+          "original": ">> Thank you, Million. Thank you. Thank you",
+          "replacement": ">> Thank you, Milian. Thank you. Thank you",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 225,
+          "start": 786,
+          "original": "BlockMates.",
+          "replacement": "Blocmates.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 230,
+          "start": 795,
+          "original": "Blockmates. We do crypto media in",
+          "replacement": "Blocmates. We do crypto media in",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 253,
+          "start": 862,
+          "original": "Dow treasuries neo banks etc. And uh",
+          "replacement": "DAO treasuries neobanks etc. And uh",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 277,
+          "start": 925,
+          "original": "Churches, co-founder and CEO of GSI. So",
+          "replacement": "Charchit, co-founder and CEO of GeSIM. So",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 280,
+          "start": 935,
+          "original": "they did the RPC provider locked two",
+          "replacement": "they did the RPC provider logged two",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 295,
+          "start": 979,
+          "original": "name on it, your carrier locks,",
+          "replacement": "name on it, your carrier logs,",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 298,
+          "start": 987,
+          "original": "from GSM has actually did that. So, GSIM",
+          "replacement": "from GeSIM has actually did that. So, GeSIM",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 300,
+          "start": 994,
+          "original": "permissionless ESIM where no KYC, no",
+          "replacement": "permissionless eSIM where no KYC, no",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 316,
+          "start": 1044,
+          "original": "even uh V from GSIM. Yep. And uh",
+          "replacement": "even uh V from GeSIM. Yep. And uh",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 319,
+          "start": 1058,
+          "original": "the first beta version on the seeker and",
+          "replacement": "the first beta version on the Seeker and",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 334,
+          "start": 1102,
+          "original": "You just need to come in by the eim by",
+          "replacement": "You just need to come in buy the eSIM by",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 390,
+          "start": 1262,
+          "original": "like source the eim cards uh for users",
+          "replacement": "like source the eSIM cards uh for users",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 397,
+          "start": 1282,
+          "original": "provide is just the eim. We provide e",
+          "replacement": "provide is just the eSIM. We provide e",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 398,
+          "start": 1284,
+          "original": "sim uh permissionless eim could work as",
+          "replacement": "sim uh permissionless eSIM could work as",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 405,
+          "start": 1304,
+          "original": "we outsource eims from multiple",
+          "replacement": "we outsource eSIMs from multiple",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 409,
+          "start": 1317,
+          "original": "we provide one of the cheapest eims",
+          "replacement": "we provide one of the cheapest eSIMs",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 427,
+          "start": 1377,
+          "original": "existing eim providers like uh Aeropay.",
+          "replacement": "existing eSIM providers like uh Aeropay.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 430,
+          "start": 1385,
+          "original": "existing eims. So are you able to use",
+          "replacement": "existing eSIMs. So are you able to use",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 431,
+          "start": 1388,
+          "original": "this with other eim plans or existing",
+          "replacement": "this with other eSIM plans or existing",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 436,
+          "start": 1401,
+          "original": "companies provide EIMS and still they",
+          "replacement": "companies provide eSIMs and still they",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 438,
+          "start": 1406,
+          "original": "positioning. They see EIM as uh oneoff",
+          "replacement": "positioning. They see eSIM as uh oneoff",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 441,
+          "start": 1416,
+          "original": "present EIM as uh your complete telecom",
+          "replacement": "present eSIM as uh your complete telecom",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 459,
+          "start": 1464,
+          "original": "eims without KYC, some don't. But if I",
+          "replacement": "eSIMs without KYC, some don't. But if I",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 469,
+          "start": 1489,
+          "original": ">> Uh Joseph uh like I have researched uh",
+          "replacement": ">> Uh Josip uh like I have researched uh",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 474,
+          "start": 1505,
+          "original": "because those ESIMs are considered as",
+          "replacement": "because those eSIMs are considered as",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 475,
+          "start": 1509,
+          "original": "foreign uh foreign EIM or foreign SIMs",
+          "replacement": "foreign uh foreign eSIM or foreign SIMs",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 492,
+          "start": 1561,
+          "original": "Trashit from Gim. Thank you for the",
+          "replacement": "Charchit from GeSIM. Thank you for the",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 497,
+          "start": 1574,
+          "original": "participant Vlad from Prop Trade. Um",
+          "replacement": "participant Vlad from ProbTrade. Um",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 503,
+          "start": 1588,
+          "original": "and uh technical person behind the prop",
+          "replacement": "and uh technical person behind the ProbTrade",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 504,
+          "start": 1591,
+          "original": "trade. So building prediction markets",
+          "replacement": " So building prediction markets",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 508,
+          "start": 1600,
+          "original": "similar way like unis swap did with",
+          "replacement": "similar way like Uniswap did with",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 510,
+          "start": 1606,
+          "original": "salana from two days ago. So uh we have",
+          "replacement": "Solana from two days ago. So uh we have",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 521,
+          "start": 1636,
+          "original": "on Salana Salana launched only two days",
+          "replacement": "on Solana Solana launched only two days",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 525,
+          "start": 1644,
+          "original": "Dflow uh KCHI and also the poly market",
+          "replacement": "DFlow uh Kalshi and also the Polymarket",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 534,
+          "start": 1667,
+          "original": "with analyzed revenue potential about",
+          "replacement": "with annualized revenue potential about",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 543,
+          "start": 1690,
+          "original": "poly market multi outcome event consist",
+          "replacement": "Polymarket multi outcome event consist",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 560,
+          "start": 1732,
+          "original": "to unis swap poolool that consists of m",
+          "replacement": "to Uniswap pool that consists of m",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 577,
+          "start": 1773,
+          "original": "So first of all we did the unis swap",
+          "replacement": "So first of all we did the Uniswap",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 579,
+          "start": 1777,
+          "original": "books on the poly market uh and uh we",
+          "replacement": "books on the Polymarket uh and uh we",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 580,
+          "start": 1781,
+          "original": "did the pump fun move. So we allowed",
+          "replacement": "did the pump.fun move. So we allowed",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 598,
+          "start": 1826,
+          "original": "think also pump fund moments can happen",
+          "replacement": "think also pump.fun moments can happen",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 602,
+          "start": 1838,
+          "original": "and Salana is the perfect chain for it",
+          "replacement": "and Solana is the perfect chain for it",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 603,
+          "start": 1840,
+          "original": "because uh while poly market can polygon",
+          "replacement": "because uh while Polymarket can polygon",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 605,
+          "start": 1845,
+          "original": "salana you can do like five blocks in",
+          "replacement": "Solana you can do like five blocks in",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 608,
+          "start": 1852,
+          "original": "salana prediction market so for with the",
+          "replacement": "Solana prediction market so for with the",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 615,
+          "start": 1871,
+          "original": "balcon is not there. Uh so regarding the",
+          "replacement": "Balkan is not there. Uh so regarding the",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 640,
+          "start": 1940,
+          "original": "fund but for prediction markets",
+          "replacement": "fun but for prediction markets",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 677,
+          "start": 2030,
+          "original": "front end for Kali and Poly market.",
+          "replacement": "front end for Kalshi and Polymarket.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 680,
+          "start": 2036,
+          "original": "trading terminal. So for poly market",
+          "replacement": "trading terminal. So for Polymarket",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 681,
+          "start": 2038,
+          "original": "then we added Khi uh so for adding Kali",
+          "replacement": "then we added Kalshi uh so for adding Kalshi",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 683,
+          "start": 2043,
+          "original": "needed to build up Salana and so we have",
+          "replacement": "needed to build up Solana and so we have",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 685,
+          "start": 2049,
+          "original": "migrate between like poly market proxy",
+          "replacement": "migrate between like Polymarket proxy",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 686,
+          "start": 2051,
+          "original": "to the salana wallets and vice versa and",
+          "replacement": "to the Solana wallets and vice versa and",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 690,
+          "start": 2060,
+          "original": "that he wants and when we added Salana",
+          "replacement": "that he wants and when we added Solana",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 691,
+          "start": 2063,
+          "original": "it's and when the coliseum started and",
+          "replacement": "it's and when the Colosseum started and",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 695,
+          "start": 2072,
+          "original": "poly market as as well as facing like",
+          "replacement": "Polymarket as as well as facing like",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 708,
+          "start": 2104,
+          "original": "sets apart yours from the other Amen mod",
+          "replacement": "sets apart yours from the other AMM mod",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 714,
+          "start": 2120,
+          "original": "issues. Uh we also look at the unis swap",
+          "replacement": "issues. Uh we also look at the Uniswap",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 731,
+          "start": 2174,
+          "original": "fees that we're taking but Molly market",
+          "replacement": "fees that we're taking but Polymarket",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 823,
+          "start": 2425,
+          "original": "uh for prop trade. Thank you for joining",
+          "replacement": "uh for ProbTrade. Thank you for joining",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 844,
+          "start": 2480,
+          "original": "few users, I built a secret app and then",
+          "replacement": "few users, I built a Seeker app and then",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 846,
+          "start": 2488,
+          "original": "one of the devs from the RM team, Ariant",
+          "replacement": "one of the devs from the Arcium team, Arihant",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 849,
+          "start": 2495,
+          "original": "Swiss had privacy cache on it. So that's",
+          "replacement": "Swish had Privacy Cash on it. So that's",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 853,
+          "start": 2505,
+          "original": "titan for private payments. So switch",
+          "replacement": "titan for private payments. So Swish",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 866,
+          "start": 2537,
+          "original": "auto. Uh let switch choose for me. I can",
+          "replacement": "auto. Uh let Swish choose for me. I can",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 870,
+          "start": 2551,
+          "original": "that switch already chooses that it uh",
+          "replacement": "that Swish already chooses that it uh",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 875,
+          "start": 2563,
+          "original": "and then it chooses magic block and then",
+          "replacement": "and then it chooses MagicBlock and then",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 876,
+          "start": 2565,
+          "original": "on top of that if magic block fails",
+          "replacement": "on top of that if MagicBlock fails",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 877,
+          "start": 2567,
+          "original": "maybe it will choose privacy cache. So",
+          "replacement": "maybe it will choose Privacy Cash. So",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 915,
+          "start": 2678,
+          "original": "don't exist on switch. I will create a",
+          "replacement": "don't exist on Swish. I will create a",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 936,
+          "start": 2729,
+          "original": "to the question where how Swiss would",
+          "replacement": "to the question where how Swish would",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 946,
+          "start": 2754,
+          "original": "no fees to switch. What I would do is",
+          "replacement": "no fees to Swish. What I would do is",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 947,
+          "start": 2757,
+          "original": "probably white label switch APIs because",
+          "replacement": "probably white label Swish APIs because",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1019,
+          "start": 2921,
+          "original": "someone through magic block and then it",
+          "replacement": "someone through MagicBlock and then it",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1023,
+          "start": 2934,
+          "original": "Amra pool here, right? I was also",
+          "replacement": "Umbra pool here, right? I was also",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1024,
+          "start": 2936,
+          "original": "speaking to the magic block team for",
+          "replacement": "speaking to the MagicBlock team for",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1029,
+          "start": 2947,
+          "original": "send it and as you saw for Amra I have",
+          "replacement": "send it and as you saw for Umbra I have",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1031,
+          "start": 2951,
+          "original": "sort of a UX tradeoff that switch will",
+          "replacement": "sort of a UX tradeoff that Swish will",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1046,
+          "start": 2988,
+          "original": "like magic blocks, you'd lose amount",
+          "replacement": "like MagicBlock, you'd lose amount",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1048,
+          "start": 2992,
+          "original": "cach or ombra. So then how would you",
+          "replacement": "Cash or Umbra. So then how would you",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1064,
+          "start": 3032,
+          "original": "multiple boner wallets to handle",
+          "replacement": "multiple burner wallets to handle",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1096,
+          "start": 3119,
+          "original": "ago for uh Cippher Punk Hackathon",
+          "replacement": "ago for uh Cypherpunk Hackathon",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1137,
+          "start": 3250,
+          "original": "can be used for system as a service",
+          "replacement": "can be used for software as a service",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1152,
+          "start": 3289,
+          "original": "then builds just the usage right and",
+          "replacement": "then bills just the usage right and",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1164,
+          "start": 3322,
+          "original": "So Tributo is built currently on those",
+          "replacement": "So Tributary is built currently on those",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1248,
+          "start": 3535,
+          "original": "beady work uh to get this as a standard.",
+          "replacement": "BD work uh to get this as a standard.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1257,
+          "start": 3558,
+          "original": "Salana, right? especially since this is",
+          "replacement": "Solana, right? especially since this is",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1263,
+          "start": 3574,
+          "original": "users automatically just by building",
+          "replacement": "users automatically just by billing",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1269,
+          "start": 3589,
+          "original": "until that's built out. So, you're going",
+          "replacement": "until that's billed out. So, you're going",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1316,
+          "start": 3693,
+          "original": "protocol infrastructure for Salana",
+          "replacement": "protocol infrastructure for Solana",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1341,
+          "start": 3745,
+          "original": "to design a preced deck, something like",
+          "replacement": "to design a pre-seed deck, something like",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1382,
+          "start": 3835,
+          "original": "will. So as a a system as a service",
+          "replacement": "will. So as a a software as a service",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1411,
+          "start": 3912,
+          "original": "picture, which is Tabux.",
+          "replacement": "picture, which is Telebux.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1418,
+          "start": 3938,
+          "original": "Okay. Uh, hi, I'm Duchan. Thanks for",
+          "replacement": "Okay. Uh, hi, I'm Dusan. Thanks for",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1420,
+          "start": 3943,
+          "original": "about uh, Telebox. Tabox is a tool that,",
+          "replacement": "about uh, Telebux. Telebux is a tool that,",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1438,
+          "start": 3993,
+          "original": "Tabbox is here to uh remove that",
+          "replacement": "Telebux is here to uh remove that",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1467,
+          "start": 4067,
+          "original": "under the same roof called Tabox. So all",
+          "replacement": "under the same roof called Telebux. So all",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1470,
+          "start": 4076,
+          "original": "all lives inside Telabox.",
+          "replacement": "all lives inside Telebux.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1471,
+          "start": 4080,
+          "original": "With Telebox, you can turn the Telegram",
+          "replacement": "With Telebux, you can turn the Telegram",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1479,
+          "start": 4098,
+          "original": "also lives uh in Telab CRM. So it can",
+          "replacement": "also lives uh in Telebux CRM. So it can",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1485,
+          "start": 4116,
+          "original": "Uh with the mass send feature on Tabox,",
+          "replacement": "Uh with the mass send feature on Telebux,",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1494,
+          "start": 4138,
+          "original": "way before creating Tabux. With Telab,",
+          "replacement": "way before creating Telebux. With Telebux,",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1500,
+          "start": 4154,
+          "original": "About the business model, uh, Telebox",
+          "replacement": "About the business model, uh, Telebux",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1523,
+          "start": 4210,
+          "original": ">> Yeah. Uh so uh Telbox apart from that",
+          "replacement": ">> Yeah. Uh so uh Telebux apart from that",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1529,
+          "start": 4229,
+          "original": "pull the data from notion to Tabox CRM.",
+          "replacement": "pull the data from notion to Telebux CRM.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1532,
+          "start": 4237,
+          "original": "events directly in Talabox.",
+          "replacement": "events directly in Telebux.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1575,
+          "start": 4354,
+          "original": "Salana uh it also solves the problem for",
+          "replacement": "Solana uh it also solves the problem for",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1584,
+          "start": 4380,
+          "original": "Thank you to Talibugs for the pitch.",
+          "replacement": "Thank you to Telebux for the pitch.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1623,
+          "start": 4460,
+          "original": "We did launch today with Fardio. We",
+          "replacement": "We did launch today with Futardio. We",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1640,
+          "start": 4495,
+          "original": "with Tardio. These are going to be",
+          "replacement": "with Futardio. These are going to be",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1657,
+          "start": 4535,
+          "original": "follow to retweet Salana follow Solana",
+          "replacement": "follow to retweet Solana follow Solana",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1658,
+          "start": 4538,
+          "original": "retweet whole Salana foundation is crazy",
+          "replacement": "retweet whole Solana foundation is crazy",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1660,
+          "start": 4541,
+          "original": "about us Abas from Umbra Taylor Fox",
+          "replacement": "about us Abbas from Umbra Taylor Fox",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1663,
+          "start": 4549,
+          "original": "both Jurassic and me and Mukan's",
+          "replacement": "both Jurassic and me and Vukan's",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1666,
+          "start": 4557,
+          "original": "to say the 200 square race was awesome",
+          "replacement": "to say the 200 square raise was awesome",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1668,
+          "start": 4563,
+          "original": "participating in a coliseum and we're",
+          "replacement": "participating in a Colosseum and we're",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1670,
+          "start": 4567,
+          "original": "race where we raise a dinosaur. So you",
+          "replacement": "raise where we raise a dinosaur. So you",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1689,
+          "start": 4614,
+          "original": "Me and Van have both been in crypto",
+          "replacement": "Me and Vukan have both been in crypto",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1696,
+          "start": 4630,
+          "original": "also my content goat, founder of block",
+          "replacement": "also my content goat, founder of Blockformer",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1697,
+          "start": 4632,
+          "original": "former. He gained like hundreds of",
+          "replacement": " He gained like hundreds of",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1701,
+          "start": 4642,
+          "original": "streamflow jupiter software and more",
+          "replacement": "Streamflow Jupiter Solflare and more",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1803,
+          "start": 4887,
+          "original": "on fario. So the dinosaur wound won't be",
+          "replacement": "on Futardio. So the dinosaur wound won't be",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1806,
+          "start": 4895,
+          "original": "registered in Kim Islands does not mean",
+          "replacement": "registered in Cayman Islands does not mean",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1857,
+          "start": 5016,
+          "original": "That was great. Uh congrats in the race,",
+          "replacement": "That was great. Uh congrats in the raise,",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1861,
+          "start": 5027,
+          "original": "Uh who's building not market. So,",
+          "replacement": "Uh who's building not.market. So,",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1891,
+          "start": 5109,
+          "original": "share. If we look at poly market as an",
+          "replacement": "share. If we look at Polymarket as an",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1903,
+          "start": 5142,
+          "original": "pools on matura. We provide single-sided",
+          "replacement": "pools on Meteora. We provide single-sided",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1910,
+          "start": 5164,
+          "original": "in a way where essentially if TG happens",
+          "replacement": "in a way where essentially if TGE happens",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1915,
+          "start": 5176,
+          "original": "there's no TG that happens then people",
+          "replacement": "there's no TGE that happens then people",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1932,
+          "start": 5217,
+          "original": "supportive. Super Team UEIE um SNS has",
+          "replacement": "supportive. Superteam UAE um SNS has",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2040,
+          "start": 5475,
+          "original": "everyone. Then there's pers which is",
+          "replacement": "everyone. Then there's perps which is",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2041,
+          "start": 5477,
+          "original": "basically you know hyperlquid and other",
+          "replacement": "basically you know Hyperliquid and other",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2055,
+          "start": 5512,
+          "original": "TG happens people get the token and this",
+          "replacement": "TGE happens people get the token and this",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2078,
+          "start": 5575,
+          "original": "thank you to Net Market and we can have",
+          "replacement": "thank you to not.market and we can have",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2080,
+          "start": 5581,
+          "original": "which is uh going to be Val Grid and",
+          "replacement": "which is uh going to be Valgrid and",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2098,
+          "start": 5642,
+          "original": "you to Val Grid. I am Gates, one of the",
+          "replacement": "you to Valgrid. I am Gates, one of the",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2103,
+          "start": 5651,
+          "original": "is Vagrit? To truly understand Vagrit,",
+          "replacement": "is Valgrid? To truly understand Valgrid,",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2116,
+          "start": 5678,
+          "original": "then why Vagrit? What do we have to",
+          "replacement": "then why Valgrid? What do we have to",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2119,
+          "start": 5684,
+          "original": "is that Vagrit works on any device",
+          "replacement": "is that Valgrid works on any device",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2139,
+          "start": 5725,
+          "original": "initially Val Grid started as a single",
+          "replacement": "initially Valgrid started as a single",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2149,
+          "start": 5748,
+          "original": "from Valer. No VPS or anything like",
+          "replacement": "from Valgrid. No VPS or anything like",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2186,
+          "start": 5832,
+          "original": "hop on Velgar, describe the bot you",
+          "replacement": "hop on Valgrid, describe the bot you",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2209,
+          "start": 5889,
+          "original": "Velgard is raising May 9th, which is",
+          "replacement": "Valgrid is raising May 9th, which is",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2244,
+          "start": 5964,
+          "original": "They would go to Val Grid and then",
+          "replacement": "They would go to Valgrid and then",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2248,
+          "start": 5970,
+          "original": "bot they want. Think of it as replet for",
+          "replacement": "bot they want. Think of it as Replit for",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2301,
+          "start": 6083,
+          "original": "article on how to design a better PC",
+          "replacement": "article on how to design a better pitch",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2399,
+          "start": 6311,
+          "original": "a pitch tech look at it and they don't",
+          "replacement": "a pitch deck look at it and they don't",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2424,
+          "start": 6371,
+          "original": "uh we're building seedless a pirate and",
+          "replacement": "uh we're building seedless a private and",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2425,
+          "start": 6373,
+          "original": "pass wallet. So currently there are 20",
+          "replacement": "passkey wallet. So currently there are 20",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2429,
+          "start": 6384,
+          "original": "million like people coming to Salana",
+          "replacement": "million like people coming to Solana",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2433,
+          "start": 6391,
+          "original": "want to swap and they want to stick",
+          "replacement": "want to swap and they want to stake",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2437,
+          "start": 6401,
+          "original": "uh the wall of seed phase 12 watt 24",
+          "replacement": "uh the wall of seed phrase 12 word 24",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2438,
+          "start": 6405,
+          "original": "watts like about like let's say 61% give",
+          "replacement": "words like about like let's say 61% give",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2441,
+          "start": 6414,
+          "original": "61% only 43 recognizes a seat phase",
+          "replacement": "61% only 43 recognizes a seed phrase",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2447,
+          "start": 6438,
+          "original": "currently uh Phantom, backpack, Soflex,",
+          "replacement": "currently uh Phantom, backpack, Solflare,",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2448,
+          "start": 6440,
+          "original": "Jupyter mobile, they all use seed",
+          "replacement": "Jupiter mobile, they all use seed",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2453,
+          "start": 6454,
+          "original": "live on Salana",
+          "replacement": "live on Solana",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2456,
+          "start": 6462,
+          "original": "to mainet better laser kits were able",
+          "replacement": "to mainnet beta LazorKit were able",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2457,
+          "start": 6466,
+          "original": "laser kit were able to like authenticate",
+          "replacement": "LazorKit were able to like authenticate",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2458,
+          "start": 6468,
+          "original": "web authentication into Sana defaultly",
+          "replacement": "web authentication into Solana defaultly",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2459,
+          "start": 6471,
+          "original": "and seless was built on top of all this.",
+          "replacement": "and Seedless was built on top of all this.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2461,
+          "start": 6476,
+          "original": "use private Pasci wallet with gasless on",
+          "replacement": "use private passkey wallet with gasless on",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2463,
+          "start": 6482,
+          "original": "currently live on Salana mainet better",
+          "replacement": "currently live on Solana mainnet beta",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2468,
+          "start": 6496,
+          "original": "are live on minute beta and uh we went",
+          "replacement": "are live on mainnet beta and uh we went",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2489,
+          "start": 6557,
+          "original": "public minute which is like launching on",
+          "replacement": "public mainnet which is like launching on",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2490,
+          "start": 6559,
+          "original": "iOS and Sika on up next and yeah",
+          "replacement": "iOS and Seeker on up next and yeah",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2499,
+          "start": 6590,
+          "original": "part of software phantom or maybe like",
+          "replacement": "part of Solflare phantom or maybe like",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2504,
+          "start": 6600,
+          "original": "that Phantom and Software already won.",
+          "replacement": "that Phantom and Solflare already won.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2507,
+          "start": 6606,
+          "original": "Phantom Software. Like maybe it's a",
+          "replacement": "Phantom Solflare. Like maybe it's a",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2524,
+          "start": 6648,
+          "original": "infrastructure which is laser kit. Laser",
+          "replacement": "infrastructure which is LazorKit. LazorKit",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2525,
+          "start": 6651,
+          "original": "kit is the SDK and like API while seless",
+          "replacement": "is the SDK and like API while Seedless",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2557,
+          "start": 6741,
+          "original": "laser kit did it carried most of like",
+          "replacement": "LazorKit did it carried most of like",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2560,
+          "start": 6748,
+          "original": "So uh laser kit have their own like uh",
+          "replacement": "So uh LazorKit have their own like uh",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2562,
+          "start": 6753,
+          "original": "course device and this has been done",
+          "replacement": "cross-device and this has been done",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2583,
+          "start": 6808,
+          "original": "develop like a pas technology for",
+          "replacement": "develop like a passkey technology for",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2587,
+          "start": 6817,
+          "original": ">> Okay. that I I would see like how Salan",
+          "replacement": ">> Okay. that I I would see like how Solana",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2600,
+          "start": 6842,
+          "original": "minute testing going on right now. So,",
+          "replacement": "mainnet testing going on right now. So,",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2608,
+          "start": 6855,
+          "original": "which is laser kit. So they like kit and",
+          "replacement": "which is LazorKit. So they like kit and",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2629,
+          "start": 6915,
+          "original": "have Cal here uh from Umbra so that he",
+          "replacement": "have Kal here uh from Umbra so that he",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2639,
+          "start": 6939,
+          "original": "going to let Cal give a 30 second uh",
+          "replacement": "going to let Kal give a 30 second uh",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2654,
+          "start": 6969,
+          "original": "It's powered by Ram's MPC as well as",
+          "replacement": "It's powered by Arcium's MPC as well as",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2660,
+          "start": 6985,
+          "original": "how it works as a user and then Cal",
+          "replacement": "how it works as a user and then Kal",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2668,
+          "start": 6999,
+          "original": "about a 100 bucks worth of Salana. So we",
+          "replacement": "about a 100 bucks worth of Solana. So we",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2683,
+          "start": 7030,
+          "original": "soul. Continue. And then I just have to",
+          "replacement": "SOL. Continue. And then I just have to",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2689,
+          "start": 7046,
+          "original": "he's going to have this Salana inside of",
+          "replacement": "he's going to have this Solana inside of",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2691,
+          "start": 7049,
+          "original": "done. The longer the Salana actually",
+          "replacement": "done. The longer the Solana actually",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2700,
+          "start": 7071,
+          "original": "Almost docked. But yeah, so as you can",
+          "replacement": "Almost doxxed. But yeah, so as you can",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2718,
+          "start": 7109,
+          "original": "Umbra is live on iOS test flight. It's",
+          "replacement": "Umbra is live on iOS TestFlight. It's",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2724,
+          "start": 7126,
+          "original": "so now we're going to have um Cal down.",
+          "replacement": "so now we're going to have um Kal down.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2766,
+          "start": 7234,
+          "original": "like Joseph like reviews. He just gives",
+          "replacement": "like Josip like reviews. He just gives",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2774,
+          "start": 7257,
+          "original": "It's awesome to see. Oh, we got Telebox",
+          "replacement": "It's awesome to see. Oh, we got Telebux",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2824,
+          "start": 7384,
+          "original": "Yasip uh you wanted to come up here um",
+          "replacement": "Josip uh you wanted to come up here um",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2837,
+          "start": 7418,
+          "original": "it's me blood from prop trade and if I",
+          "replacement": "it's me Vlad from ProbTrade and if I",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2838,
+          "start": 7422,
+          "original": "don't recall like the name of prop trade",
+          "replacement": "don't recall like the name of ProbTrade",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2856,
+          "start": 7463,
+          "original": "the context is simple judges at coliseum",
+          "replacement": "the context is simple judges at Colosseum",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2869,
+          "start": 7494,
+          "original": "wallet or a pesky seedless wallet",
+          "replacement": "wallet or a passkey seedless wallet",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2874,
+          "start": 7508,
+          "original": "without the critics without underscores",
+          "replacement": "without the diacritics without underscores",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2878,
+          "start": 7517,
+          "original": "coliseum it's people that raise series A",
+          "replacement": "Colosseum it's people that raise series A",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2893,
+          "start": 7554,
+          "original": "pitch tech today. Like nobody likes",
+          "replacement": "pitch deck today. Like nobody likes",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2903,
+          "start": 7571,
+          "original": "nobody actually enjoys pitch tax. It's",
+          "replacement": "nobody actually enjoys pitch decks. It's",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2914,
+          "start": 7605,
+          "original": "that coliseum?",
+          "replacement": "that Colosseum?",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2920,
+          "start": 7623,
+          "original": "making another video for the coliseum",
+          "replacement": "making another video for the Colosseum",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2926,
+          "start": 7638,
+          "original": "Yseph. Thank you for that. Um",
+          "replacement": "Josip. Thank you for that. Um",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2946,
+          "start": 7704,
+          "original": "at the seventh place we have prop.rade.",
+          "replacement": "at the seventh place we have ProbTrade.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2950,
+          "start": 7732,
+          "original": ">> we have not do market. This was uh we're",
+          "replacement": ">> we have not.market. This was uh we're",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2955,
+          "start": 7749,
+          "original": "Tabux.",
+          "replacement": "Telebux.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2956,
+          "start": 7751,
+          "original": "Congratulations to Tabux. That was a",
+          "replacement": "Congratulations to Telebux. That was a",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2968,
+          "start": 7788,
+          "original": "is no other than GSM.",
+          "replacement": "is no other than GeSIM.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2969,
+          "start": 7793,
+          "original": "So, I want to congratulate GSIM for the",
+          "replacement": "So, I want to congratulate GeSIM for the",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 2982,
+          "start": 7835,
+          "original": "to to GSM. Uh shout out to Talabbucks",
+          "replacement": "to to GeSIM. Uh shout out to Telebux",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 3032,
+          "start": 7969,
+          "original": "on Salana. At least they will be. And um",
+          "replacement": "on Solana. At least they will be. And um",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 3063,
+          "start": 8055,
+          "original": ">> Yeah. So, uh we can we can bring on Cal",
+          "replacement": ">> Yeah. So, uh we can we can bring on Kal",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 3068,
+          "start": 8070,
+          "original": "scenes and Gimm is one of them. So I",
+          "replacement": "scenes and GeSIM is one of them. So I",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 3069,
+          "start": 8073,
+          "original": "just wanted to give uh Cal here some",
+          "replacement": "just wanted to give uh Kal here some",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 3073,
+          "start": 8082,
+          "original": "GSIM.",
+          "replacement": "GeSIM.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 3076,
+          "start": 8091,
+          "original": "launch on mainet we had our SDK live for",
+          "replacement": "launch on mainnet we had our SDK live for",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 3079,
+          "start": 8098,
+          "original": "are trying to integrate I think GSIM",
+          "replacement": "are trying to integrate I think GeSIM",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 3087,
+          "start": 8114,
+          "original": "particularly see that with GSM and also",
+          "replacement": "particularly see that with GeSIM and also",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 3094,
+          "start": 8129,
+          "original": "course, Gim, congratulations on like the",
+          "replacement": "course, GeSIM, congratulations on like the",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 3100,
+          "start": 8141,
+          "original": ">> Yeah. Uh thank you so much KL. um really",
+          "replacement": ">> Yeah. Uh thank you so much Kal. um really",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 3117,
+          "start": 8193,
+          "original": "rail gun in Ethereum but I was not able",
+          "replacement": "RAILGUN in Ethereum but I was not able",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        }
+      ],
+      "unresolved": [
+        {
+          "index": 9,
+          "issue": "Opening preview contains disconnected excerpts before main introduction142; do not infer one continuous speaker or reorder/remove timestamps."
+        },
+        {
+          "index": 224,
+          "issue": "563D5 handle contains uncertain numeric text; preserve rather than changing5 to DeFi."
+        },
+        {
+          "index": 378,
+          "issue": "2030 returning customers may mean20to30; digits preserved without invented separators."
+        },
+        {
+          "index": 385,
+          "issue": "Hulafly/AOL/Aeropay competitor names uncertain; not normalized to likely eSIM companies."
+        },
+        {
+          "index": 512,
+          "issue": "D5 may mean DeFi, but numeric text retained."
+        },
+        {
+          "index": 537,
+          "issue": "Research-author names unclear; no guessed attribution."
+        },
+        {
+          "index": 711,
+          "issue": "LSTR algorithm acronym uncertain; not inferred as LMSR."
+        },
+        {
+          "index": 898,
+          "issue": "to USDC may mean2USDC; no injected amount."
+        },
+        {
+          "index": 934,
+          "issue": "Titan aggregator comparison unclear; not changed to a likely brand."
+        },
+        {
+          "index": 1159,
+          "issue": "X42 and Shaong wording unclear; not changed to x402 or invented protocol."
+        },
+        {
+          "index": 1171,
+          "issue": "mass payment-provider name unclear; retained."
+        },
+        {
+          "index": 1624,
+          "issue": "1.6million explicitly committed, not verified accepted proceeds. Repeated200/1.6figures retained."
+        },
+        {
+          "index": 1666,
+          "issue": "200square wording unclear; no inferred funding unit."
+        },
+        {
+          "index": 1681,
+          "issue": "50%TVL/50%APY retained; no LTV inference or financial-claim verification."
+        },
+        {
+          "index": 1724,
+          "issue": "Sabes/Sabis auction-house name unclear; not inferred as Sothebys."
+        },
+        {
+          "index": 1799,
+          "issue": "Legal/security/jurisdiction claims and disagreement preserved as speech, not legal validation."
+        },
+        {
+          "index": 1919,
+          "issue": "wheels/pre-tocks competitor names unclear; retained."
+        },
+        {
+          "index": 2424,
+          "issue": "Seedless pitch is present despite absence from publisher eight-team list; main-show captions contain nine pitches. Do not claim roster completeness from overview alone."
+        },
+        {
+          "index": 2438,
+          "issue": "Seed-phrase statistics/6.9percent caption retained without numeric reconciliation."
+        },
+        {
+          "index": 2452,
+          "issue": "Pasi/infrastructure subject unclear; do not invent missing protocol speech."
+        },
+        {
+          "index": 2585,
+          "issue": "Jacob Cree name unclear; no inferred surname."
+        },
+        {
+          "index": 3027,
+          "issue": "Epic Central incubated project name unclear; not normalized to a likely options protocol."
+        },
+        {
+          "index": 2932,
+          "issue": "Spoken rankings retained; no inference of raise success, grant payment or investment from show placement."
+        }
+      ]
+    }
+  ]
+}

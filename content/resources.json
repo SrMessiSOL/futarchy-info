@@ -21508,5 +21508,113 @@
     "addedAt": "2026-12-02",
     "checkedAt": "2026-12-02",
     "evidenceNote": "Full expanded recap and displayed November 29, 2026 publication timestamp read through the normal browser. Distinct written weekly reporting, not a Radio/Report announcement or a duplicate recording edition. Clustell and Salmon fundraising previews are not treated as completed raises, registry additions or proof of Ownership Radio appearances. Quoted APY and financial statements are not independently verified."
+  },
+  {
+    "id": "loyal-backyard-vault-december-2026",
+    "title": "Loyal Announces USDC Vault in Backyard Yield Manager",
+    "author": "Loyal",
+    "date": "2026-12-02",
+    "type": "news",
+    "url": "https://x.com/loyal_hq/status/2128182009231237179",
+    "description": "Loyal says its USDC vault is live in Backyard’s Yield Manager, using Kamino lending loops and position rebalancing similar to EarnMax. The announcement also describes YARD incentives. Advertised APYs are variable company claims; integration availability, strategy limits and returns were not independently tested.",
+    "tags": [
+      "MetaDAO",
+      "project:loyal",
+      "Product Update"
+    ],
+    "evidenceNote": "Full expanded written announcement and displayed December 2, 2026 publication timestamp read in the normal browser. Quoted base APY and YARD rewards are promotional snapshots, not guaranteed returns. Embedded image, vault contracts, risk controls and operational execution were not independently verified. This fuller current announcement is distinct from the November 26 integration preview covered in the weekly recap.",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://x.com/loyal_hq/status/2128182009231237179",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "solomon-usdv-launch-to-seed-2026",
+    "title": "Solomon Announces USDv Role in Launch to Seed",
+    "author": "Solomon Labs",
+    "date": "2026-12-02",
+    "type": "news",
+    "url": "https://x.com/solomon_labs/status/2128182739790594458",
+    "description": "Solomon announces that USDv will be the primary stable quote token for Seedplex’s one-month Launch to Seed accelerator. The linked publisher post describes a community-first launch and company-formation pathway. This records an announced role, not proof of integration execution, completed funding or guaranteed dollar stability.",
+    "tags": [
+      "MetaDAO",
+      "project:solomon",
+      "Product Update"
+    ],
+    "evidenceNote": "Full company statement, visible quoted Seedplex launch overview and displayed December 2, 2026 timestamp read through the normal browser. Future-tense stable-quote role retained. No application, wallet connection, product transaction, token-backing audit or accelerator outcome verification performed. Embedded video not reviewed; Seedplex is not added to the funded-project registry.",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://x.com/solomon_labs/status/2128182739790594458",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "umbra-founder-private-onramping-2026",
+    "title": "Introducing Fully Private Onramping",
+    "author": "Abbas / Umbra and Nimbus",
+    "date": "2026-11-24",
+    "type": "article",
+    "url": "https://x.com/Abbasshaikh/status/2125304305842585747",
+    "description": "Abbas explains Private Onramp’s proposed privacy boundary: card purchases or cross-chain deposits route through one-time Solana addresses into an Umbra shielded balance. The article describes Onramper identity checks, NEAR Intents routing, recoverable local keys and fees. Onchain recipient privacy is not anonymity from payment providers; security and implementation claims remain attributed.",
+    "tags": [
+      "MetaDAO",
+      "project:umbra",
+      "Founder Article",
+      "Privacy"
+    ],
+    "evidenceNote": "Complete available founder article and displayed November 24, 2026 publication timestamp read through the normal browser. Reviewed the card/onramp, any-chain, address recovery and fees sections. Provider KYC is explicitly described; no claim of fiat-provider anonymity. No wallet signing, deposit, key export, code audit, fee simulation or privacy testing performed. Described support does not establish every token or chain is available.",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://x.com/Abbasshaikh/status/2125304305842585747",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "metadao-allocation-ownership-score-reference",
+    "title": "MetaDAO Allocation: Ownership Score and Aligned Parties",
+    "author": "MetaDAO",
+    "date": null,
+    "dateKind": "unknown",
+    "datePrecision": "unknown",
+    "undatedReference": true,
+    "type": "article",
+    "url": "https://metadao.com/docs/whats-new",
+    "description": "MetaDAO documents time-weighted allocation, an early-fill boost, Ownership Score and reserved allocations for Aligned Parties. The score changes an oversubscribed raise’s allocation weights. This is a living protocol reference describing rules as of October 2026; the page does not establish an exact publication or activation date.",
+    "tags": [
+      "MetaDAO",
+      "Fundraising",
+      "Documentation"
+    ],
+    "evidenceNote": "Complete main allocation reference reviewed December 2, 2026, including worked examples and eligibility explanations. As of October 2026 is the stated rules context, not an exact publication date. Keep date null; no date inferred from crawl or sitemap metadata. Documentation describes intended rules, not independently verified deployed code or a guarantee for every raise.",
+    "verification": "source-checked",
+    "sourceUrl": "https://metadao.com/docs/whats-new",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "atlantic-tragedy-prediction-markets-2026",
+    "title": "The Tragedy of Prediction Markets",
+    "author": "Marc Novicoff / The Atlantic",
+    "date": "2026-11-29",
+    "type": "article",
+    "url": "https://www.theatlantic.com/ideas/2026/11/prediction-markets-economics-gambling/689543/",
+    "description": "Novicoff contrasts forecasting accuracy with practical decision use and sports-betting incentives. Reporting includes Hanson and discusses conditional markets. Claims about adoption, performance and regulation remain attributed; this is commentary rather than a MetaDAO-specific assessment.",
+    "tags": [
+      "Robin Hanson",
+      "Decision Markets",
+      "Prediction Markets",
+      "Analysis"
+    ],
+    "evidenceNote": "Full visible article, byline and November 29 date read in the normal browser. Previously blocked lead resolved without bypass. Linked studies and legal claims not independently verified.",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://www.theatlantic.com/ideas/2026/11/prediction-markets-economics-gambling/689543/",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
   }
 ]

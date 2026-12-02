@@ -24,3 +24,7 @@ OwnershipFM's latest full show remains the already-cataloged Report #24 from the
 Existing IDs preserved; only the specified Bricks description/evidence note changes among earlier resources. Transcripts, project registry, publication gates and schedules unchanged. No paid work, merge or deployment of this PR. New changes await review and merge.
 
 Validation: npm run check passed (62 tests and TypeScript), npm run build and git diff --check passed. Local production main-library/detail APIs expose all four additions and the updated Bricks record with exact expected fields; two living references retain null dates. Only the specified existing Bricks record changes; all other earlier resources, transcript assets and registry files remain unchanged.
+
+## GitHub validation repair
+
+Initial PR validation 46977030467 passed content checks and the production build, then failed the artifact download fixture with Artifact not found. Apply the exact pending Dependabot #111 downloader upgrade (v4 to v8) in CI and the optional editorial workflow, matching the current official uploader/downloader examples. No trigger, permission, schedule or optional-workflow activation changes. A fresh GitHub run must verify the zipped nested-file upload/download/content comparison; local build success alone does not prove this repair.

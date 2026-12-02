@@ -21426,7 +21426,7 @@
     "date": "2026-11-27",
     "url": "https://x.com/ripcars/status/2126381219281805520",
     "type": "news",
-    "description": "Rip Cars announces Bricks, a LEGO collectible-pack product on Solana, with a planned December 1 launch and an early-access list. The team describes authenticated, tokenized sets and minifigures. This November announcement records the launch plan; it does not independently establish delivery or authentication quality.",
+    "description": "Rip Cars announced Bricks, a LEGO collectible-pack product on Solana, on November 27 with a planned December 1 launch. Its December 1 follow-up says the product is live. Authentication, tokenization and availability remain company claims; no product transaction or inventory audit was performed.",
     "tags": [
       "MetaDAO",
       "project:ripcars",
@@ -21438,7 +21438,7 @@
     "sourceUrl": "https://x.com/ripcars/status/2126381219281805520",
     "addedAt": "2026-12-02",
     "checkedAt": "2026-12-02",
-    "evidenceNote": "Full written announcement and displayed November 27, 2026 publication timestamp read in the normal browser. December 1 is the announced launch date, not this post publication date. Embedded video not reviewed; no independent product execution, inventory or authentication checks. Distinct primary announcement, not a duplicate of the already-cataloged Report #24 interview."
+    "evidenceNote": "Full written announcement and displayed November 27, 2026 publication timestamp read in the normal browser. December 1 is the announced launch date, not this post publication date. Embedded video not reviewed; no independent product execution, inventory or authentication checks. Distinct primary announcement, not a duplicate of the already-cataloged Report #24 interview. December 2 follow-up review: full written December 1 live announcement read at https://x.com/ripcars/status/2127826491291705846. Original November 27 publication date and ID preserved; company-reported launch is not independently verified delivery. No second entry created for the follow-up or MetaDAO’s reshare."
   },
   {
     "id": "1609sat-post-raise-growth-november-2026",
@@ -21614,6 +21614,94 @@
     "datePrecision": "day",
     "verification": "source-checked",
     "sourceUrl": "https://www.theatlantic.com/ideas/2026/11/prediction-markets-economics-gambling/689543/",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "metadao-2-protocol-reference",
+    "title": "MetaDAO 2.0: Proposal Types and Performance Packages",
+    "author": "MetaDAO",
+    "date": null,
+    "undatedReference": true,
+    "type": "article",
+    "url": "https://metadao.com/docs/metadao-2",
+    "description": "MetaDAO documents seven proposal classes with different trading windows and thresholds, plus renegotiable founder performance packages. Earlier companies retain their rules until adopting 2.0 by proposal. The page says team replacement is not yet available. This living reference is not evidence that each company has migrated.",
+    "tags": [
+      "MetaDAO",
+      "Governance",
+      "Documentation"
+    ],
+    "evidenceNote": "Complete main documentation text, proposal table and package section reviewed December 2, 2026. No exact publication date shown, so date remains null. Described protocol behavior and availability not independently checked against program code or individual companies. Distinct written reference, not another edition of Proph3t’s existing meeting talk.",
+    "dateKind": "unknown",
+    "datePrecision": "unknown",
+    "verification": "source-checked",
+    "sourceUrl": "https://metadao.com/docs/metadao-2",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "umbra-ownership-dashboard-november-2026",
+    "title": "Umbra Announces Ownership Dashboard and Revenue Sweep",
+    "author": "Umbra Privacy",
+    "date": "2026-11-10",
+    "type": "news",
+    "url": "https://x.com/UmbraPrivacy/status/2120266244322419102",
+    "description": "Umbra announces an ownership dashboard with October metrics and team outlook. In the same thread, it says it has begun monthly treasury sweeps of Umbra and Nimbus revenue and completed the first transfer. These are company reporting statements; amounts, transaction execution and performance were not independently reconciled.",
+    "tags": [
+      "MetaDAO",
+      "project:umbra",
+      "Company Update",
+      "Transparency"
+    ],
+    "evidenceNote": "Full written lead post, company thread replies and displayed November 10, 2026 timestamp read in the normal browser. October is the reporting period, not publication. Revenue-sweep statement at https://x.com/UmbraPrivacy/status/2120266253558296652 and dashboard link at https://x.com/UmbraPrivacy/status/2120266322848444918 reviewed as thread context, not separate catalog entries. Embedded videos/images and dashboard financial records not reviewed or audited.",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://x.com/UmbraPrivacy/status/2120266244322419102",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "mori-tokens-refunds-live-2026",
+    "title": "MetaDAO Announces MORI Tokens and USDC Refunds Are Live",
+    "author": "MetaDAO",
+    "date": "2026-11-13",
+    "type": "news",
+    "url": "https://x.com/MetaDAOProject/status/2121322295473959316",
+    "description": "MetaDAO announces that MORI tokens and USDC refunds are live after Mori’s raise closed. The quoted closing announcement distinguishes $7.7M in commitments from a $250,000 cap. This records the platform’s availability statement, not an independent reconciliation of accepted proceeds, distributions or each participant’s refund.",
+    "tags": [
+      "MetaDAO",
+      "project:mori-finance",
+      "Fundraising"
+    ],
+    "evidenceNote": "Full written announcement, quoted closing post and displayed November 13, 2026 publication timestamp read in the normal browser. Closing context: https://x.com/MetaDAOProject/status/2121317375991595342. Future scheduled TGE in that quoted post is separate from this later live announcement. No first swap, recipient balances, refund totals or chain execution independently verified.",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://x.com/MetaDAOProject/status/2121322295473959316",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "eidos-futarchy-census-reference",
+    "title": "Eidos: Sourced Futarchy Census",
+    "author": "Eidos Research",
+    "date": null,
+    "undatedReference": true,
+    "type": "article",
+    "url": "https://eidos.software/census/",
+    "description": "Eidos presents a cross-engine census distinguishing tracked organizations, launched cohorts, decision-makers and counted decisions. It separates governed treasury from team-controlled funds and explains exclusions. Counts and valuations are publisher-produced snapshots, not this library’s verified funded-project roster or independently audited net asset values.",
+    "tags": [
+      "Futarchy",
+      "Decision Markets",
+      "MetaDAO",
+      "Research Reference"
+    ],
+    "evidenceNote": "Main census page, population definitions, tables and treasury/agent-count caveats read December 2, 2026. Live data cutoff timestamps are not publication dates; keep date null. Discovery: Hanson’s current post https://x.com/robinhanson/status/2128238111784394974. No reproduction of the dataset, complete methodology audit, source-account reconciliation or registry import performed.",
+    "dateKind": "unknown",
+    "datePrecision": "unknown",
+    "verification": "source-checked",
+    "sourceUrl": "https://eidos.software/census/",
     "addedAt": "2026-12-02",
     "checkedAt": "2026-12-02"
   }

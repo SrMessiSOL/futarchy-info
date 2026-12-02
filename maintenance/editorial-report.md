@@ -1,3 +1,7 @@
+# Governance and launch follow-ups: December 2, 2026
+
+Verified all five PR #141 sources live after successful automatic deployment 46975799562. Add four missing sources: MetaDAO 2.0 written reference, Umbra reporting-dashboard thread, MORI token/refund notice and the futarchy census linked by Hanson. Update Bricks with its company-reported December 1 launch, preserving the original ID/date. Hanson’s freshly reshared January article is already res-185, so no duplicate. Living references stay undated and census data does not change the funded roster. Evidence and limits: maintenance/governance-launch-followups-2026-12-02/. New changes await review and merge.
+
 # Current product updates: December 2, 2026
 
 All five PR #140 sources verified live after deployment 46945670182. Add today’s Loyal/Backyard vault and Solomon/Launch to Seed announcements, Umbra’s November 24 founder onramping article, an undated MetaDAO allocation reference and the now-readable November 29 Atlantic article. No invented dates or unqualified execution/privacy/yield claims. Current OwnershipFM editions already represented; no duplicates. Evidence and remaining coverage limits: maintenance/december-product-updates-2026-12-02/. New sources await review and merge.

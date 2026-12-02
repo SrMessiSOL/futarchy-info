@@ -21704,5 +21704,70 @@
     "sourceUrl": "https://eidos.software/census/",
     "addedAt": "2026-12-02",
     "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "ordr-trading-access-november-2026",
+    "title": "Ordr Announces Onchain Orderbook and Trading Access",
+    "author": "Ordr",
+    "date": "2026-11-30",
+    "type": "news",
+    "url": "https://x.com/ordrtrade/status/2127439389982921184",
+    "description": "Ordr introduces its Solana orderbook and links to trading access in the accompanying thread. This is a company product-availability announcement, distinct from the earlier token raise. Trading execution, supported markets, performance and the claim of a fully onchain design were not independently tested.",
+    "tags": [
+      "MetaDAO",
+      "project:ordr",
+      "Product Update"
+    ],
+    "evidenceNote": "Complete written lead post, displayed November 30, 2026 timestamp and company Start Trading reply read through the normal browser. Reply: https://x.com/ordrtrade/status/2127439392721797150. Embedded 43-second video not reviewed. No wallet connection, trade, code audit or throughput test performed. Countdown teasers and token-trading notices not imported as separate product launches.",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://x.com/ordrtrade/status/2127439389982921184",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "avici-web3auth-login-notice-2026",
+    "title": "Avici Reports Web3Auth Login Disruption",
+    "author": "Avici",
+    "date": "2026-11-09",
+    "type": "article",
+    "url": "https://x.com/avici/status/2119774913670349118",
+    "description": "In its November 9 notice, Avici estimates that a Web3Auth disruption blocked login for about 2% of active users and paused new signups. It says card spending was unaffected and describes device-key recovery updates. Provider assurances and statements about funds are attributed; this historical notice does not establish current outage status or confirmed recovery.",
+    "tags": [
+      "MetaDAO",
+      "project:avici",
+      "Company Update",
+      "Security"
+    ],
+    "evidenceNote": "Full expanded company notice and November 9, 2026 publication timestamp read in the normal browser. No independent affected-user count, SDK audit, fund-safety assessment or recovery test. Company says some updates may not restore everyone’s access; no recovery completion inferred from the notice or absence of later indexed results. Read-only review; no software installation, account access, support message or key operation performed.",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://x.com/avici/status/2119774913670349118",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "founder-avici-taking-shape-2026",
+    "title": "Taking Shape: Avici’s 12th Founder Update",
+    "author": "Ram / Avici",
+    "date": "2026-10-16",
+    "type": "article",
+    "url": "https://x.com/RamXBT/status/2111166577773044211",
+    "description": "Ram reviews Avici’s product metrics, referral incentives, withdrawals and link payments, then describes a V3 consumer-finance direction. He discusses revenue diversification, rebuilding after an earlier exploit, a slower update cadence and planned annual reporting. Metrics and alignment claims remain founder-reported; plans, audits and future reporting are not treated as completed outcomes.",
+    "tags": [
+      "MetaDAO",
+      "project:avici",
+      "Founder Article",
+      "Company Update"
+    ],
+    "evidenceNote": "Complete available founder article and displayed October 16, 2026 publication timestamp read through the normal browser. Newest article in the bounded visible Articles tab; the September update was already cataloged. October publication is not a new December release. Earlier exploit discussion is not conflated with November’s Web3Auth notice. Embedded posts read as article context, not full linked-source/video reviews. Financial metrics, supply/incentive assertions and awaited audit/reporting not independently validated.",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://x.com/RamXBT/status/2111166577773044211",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
   }
 ]

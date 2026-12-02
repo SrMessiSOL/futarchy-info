@@ -1,3 +1,7 @@
+# Funded-project source review: December 2, 2026
+
+Verified PR #142 four sources and Bricks follow-up live after successful automatic deployment 46997015395. Add Ordr’s November 30 product/trading-access announcement, Avici’s November 9 login-service notice and its missing October 16 founder report. Preserve historical publication dates, attribution, incident chronology and unverified recovery/launch boundaries. Current OwnershipFM alternatives already cataloged; Hanson search found no new verified recent interview. Evidence: maintenance/raised-product-review-2026-12-02/. All prior entries/transcripts/registry unchanged; new additions await review and merge.
+
 # Governance and launch follow-ups: December 2, 2026
 
 Verified all five PR #141 sources live after successful automatic deployment 46975799562. Add four missing sources: MetaDAO 2.0 written reference, Umbra reporting-dashboard thread, MORI token/refund notice and the futarchy census linked by Hanson. Update Bricks with its company-reported December 1 launch, preserving the original ID/date. Hanson’s freshly reshared January article is already res-185, so no duplicate. Living references stay undated and census data does not change the funded roster. Evidence and limits: maintenance/governance-launch-followups-2026-12-02/. New changes await review and merge.

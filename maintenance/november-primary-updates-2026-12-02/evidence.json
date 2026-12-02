@@ -1,0 +1,82 @@
+{
+  "checkedAt": "2026-12-02",
+  "method": "Normal read-only Chrome browser. Source pages became readable through the existing browser after public HTTP/web-tool access failures. No protection bypass, posting or account changes.",
+  "productionVerification": {
+    "checkedAt": "2026-12-02T18:51:47.953Z",
+    "pr": 139,
+    "merge": "81325a456d1583fdc825497ad38a810e17ec6dce",
+    "deploymentRun": 46944287383,
+    "checks": [
+      "homepage contains title",
+      "main-library fields exact",
+      "detail API links publisher transcript"
+    ]
+  },
+  "sources": [
+    {
+      "resourceId": "credible-october-2026-update",
+      "url": "https://x.com/crediblefin/status/2124460267291680841",
+      "publicationDate": "2026-11-22",
+      "reviewBoundary": "Complete available article text and displayed November 22, 2026 publication timestamp read through the normal browser. October is the reporting period, not publication. Embedded videos, charts and linked financial statements were not independently reviewed. Revenue is explicitly an estimate from volume and take rate, not audited net income; FINTRAC registration was not independently checked."
+    },
+    {
+      "resourceId": "ripcars-bricks-announcement-2026",
+      "url": "https://x.com/ripcars/status/2126381219281805520",
+      "publicationDate": "2026-11-27",
+      "reviewBoundary": "Full written announcement and displayed November 27, 2026 publication timestamp read in the normal browser. December 1 is the announced launch date, not this post publication date. Embedded video not reviewed; no independent product execution, inventory or authentication checks. Distinct primary announcement, not a duplicate of the already-cataloged Report #24 interview."
+    },
+    {
+      "resourceId": "1609sat-post-raise-growth-november-2026",
+      "url": "https://x.com/1609SAT/status/2125569588687720799",
+      "publicationDate": "2026-11-25",
+      "reviewBoundary": "Full expanded company post and displayed November 25, 2026 publication timestamp read in the normal browser. User counts, paying customers, treasury-spending statement and legal-registration status are company-reported. Roughly $7,000 MRR is a projection for the month, not recognized or independently verified revenue. No product launch or completed legal registration inferred."
+    },
+    {
+      "resourceId": "jurassic-rawr-002-first-otc-round-2026",
+      "url": "https://x.com/JurassicFi/status/2125652517774045631",
+      "publicationDate": "2026-11-25",
+      "reviewBoundary": "Full written company statement and displayed November 25, 2026 timestamp read through the normal browser. November 11 proposal creation and later approval are already cataloged separately. Completion and treasury receipt remain attributed statements; embedded image not independently interpreted, and no transaction, price, mint, burn or total-round reconciliation performed."
+    },
+    {
+      "resourceId": "ownership-ecosystem-recap-2026-11-29",
+      "url": "https://x.com/ownershipfm/status/2127130540138508491",
+      "publicationDate": "2026-11-29",
+      "reviewBoundary": "Full expanded recap and displayed November 29, 2026 publication timestamp read through the normal browser. Distinct written weekly reporting, not a Radio/Report announcement or a duplicate recording edition. Clustell and Salmon fundraising previews are not treated as completed raises, registry additions or proof of Ownership Radio appearances. Quoted APY and financial statements are not independently verified."
+    }
+  ],
+  "ownershipRecentPosts": {
+    "profile": "https://x.com/ownershipfm",
+    "screenedVisibleWindow": "November 29 through December 2, plus pinned November 18 Sanctum podcast",
+    "decisions": [
+      {
+        "url": "https://x.com/ownershipfm/status/2127905121799741675",
+        "decision": "Report #24 full edition already represented by ownership-report-24-recording"
+      },
+      {
+        "url": "https://x.com/ownershipfm/status/2127905305875099717",
+        "decision": "Report #24 YouTube pointer; no duplicate entry"
+      },
+      {
+        "url": "https://x.com/ownershipfm/status/2127825791408877818",
+        "decision": "Report #24 broadcast edition; same show"
+      },
+      {
+        "url": "https://x.com/ownershipfm/status/2127713264096440617",
+        "decision": "Report #24 reminder; retain the show instead"
+      },
+      {
+        "url": "https://x.com/ownershipfm/status/2127371807712047371",
+        "decision": "Mori excerpt; complete podcast already represented"
+      },
+      {
+        "url": "https://x.com/ownershipfm/status/2123116543081156846",
+        "decision": "Pinned Sanctum podcast already represented"
+      }
+    ]
+  },
+  "otherDiscovery": {
+    "metadao": "Current public decisions index begins FUTARDIO-007; surfaced November proposals already represented. Full client-rendered roster not reconciled in this pass.",
+    "hanson": "Current archive through December 1 and recent interview search screened; results principally already-cataloged interviews or cultural/AI topics. No additional directly relevant interview verified this pass. Existing Eidos lead is an alternate publisher-domain edition of already-cataloged Chromatic analysis and is not added.",
+    "unresolved": "The Atlantic full article, broader founder X archives and distinct Radio #4/#13 audio remain gaps."
+  }
+}

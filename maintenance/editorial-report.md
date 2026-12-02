@@ -1,3 +1,7 @@
+# Missed November primary updates: December 2, 2026
+
+Verified PR #139 Hanson interview live after successful deployment 46944287383: rendered homepage, main-library fields and publisher transcript link in detail API. Add five dated sources recovered through normal browser reading: Credible October report (published November 22), Bricks announcement (November 27), 1609SAT post-raise growth (November 25), Jurassic first OTC completion statement (November 25) and OwnershipFM weekly recap (November 29). Keep estimates, plans and execution statements attributed; no funding-status or transcript changes. Recent OwnershipFM duplicates and existing Hanson material not re-added. Evidence and limits: maintenance/november-primary-updates-2026-12-02/. New entries await review and merge.
+
 # Missed recent updates: December 2, 2026
 
 Verified PR #138 live (Report #6 reader, exact JSON and all 152 corrected text passages). Add one missed November 9 Hanson interview covering MetaDAO and decision markets; link to the publisher transcript. Document its November 6 companion-header discrepancy separately from the episode publication date. Refreshed OwnershipFM inventory remains 61 videos and 19 matched podcast episodes; no new full episode since the earlier inventory. Funded-project primary indices and latest MetaDAO/Hanson material screened; blocked recent X announcements retained as leads. Old transcripts untouched. Evidence and limits: maintenance/recent-updates-2026-12-02/. New addition awaits review and merge.

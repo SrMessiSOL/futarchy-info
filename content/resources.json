@@ -21396,5 +21396,117 @@
     "addedAt": "2026-12-02",
     "checkedAt": "2026-12-02",
     "evidenceNote": "Publisher overview, chapter guide and relevant transcript sections (9:40–31:24) reviewed December 2, 2026. November 9 publication is explicit on the original episode and its Apple distribution page. The companion transcript header says November 6; this discrepancy is retained rather than substituted for the episode publication date. No complete audio listening, independent adoption-count audit or third-party transcript republication. Read the publisher transcript at sourceUrl."
+  },
+  {
+    "id": "credible-october-2026-update",
+    "title": "Credible October 2026 Update",
+    "author": "Credible",
+    "date": "2026-11-22",
+    "url": "https://x.com/crediblefin/status/2124460267291680841",
+    "type": "article",
+    "description": "Credible reports $229.6M in October payment volume, $1.5788B cumulatively and estimated revenue of $459,200 at a 20-basis-point take rate. The company also discusses Canadian MSB registration, BDT support and transparency reporting. Figures and regulatory statements are company claims, not independently audited findings.",
+    "tags": [
+      "MetaDAO",
+      "project:credible",
+      "Company Update",
+      "Payments"
+    ],
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://x.com/crediblefin/status/2124460267291680841",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02",
+    "evidenceNote": "Complete available article text and displayed November 22, 2026 publication timestamp read through the normal browser. October is the reporting period, not publication. Embedded videos, charts and linked financial statements were not independently reviewed. Revenue is explicitly an estimate from volume and take rate, not audited net income; FINTRAC registration was not independently checked."
+  },
+  {
+    "id": "ripcars-bricks-announcement-2026",
+    "title": "Rip Cars Announces Bricks LEGO Gacha",
+    "author": "Rip Cars",
+    "date": "2026-11-27",
+    "url": "https://x.com/ripcars/status/2126381219281805520",
+    "type": "news",
+    "description": "Rip Cars announces Bricks, a LEGO collectible-pack product on Solana, with a planned December 1 launch and an early-access list. The team describes authenticated, tokenized sets and minifigures. This November announcement records the launch plan; it does not independently establish delivery or authentication quality.",
+    "tags": [
+      "MetaDAO",
+      "project:ripcars",
+      "Product Update"
+    ],
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://x.com/ripcars/status/2126381219281805520",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02",
+    "evidenceNote": "Full written announcement and displayed November 27, 2026 publication timestamp read in the normal browser. December 1 is the announced launch date, not this post publication date. Embedded video not reviewed; no independent product execution, inventory or authentication checks. Distinct primary announcement, not a duplicate of the already-cataloged Report #24 interview."
+  },
+  {
+    "id": "1609sat-post-raise-growth-november-2026",
+    "title": "1609SAT Reports Post-Raise Growth and Admissions Plans",
+    "author": "1609SAT",
+    "date": "2026-11-25",
+    "url": "https://x.com/1609SAT/status/2125569588687720799",
+    "type": "article",
+    "description": "1609SAT reports growth from 15,000 to 18,000 users and from more than 550 to more than 650 paying customers after its MetaDAO raise. It projects roughly $7,000 monthly recurring revenue and says treasury capital remains unspent while legal registration is completed. An admissions product is a stated plan, not a verified launch.",
+    "tags": [
+      "MetaDAO",
+      "project:1609sat",
+      "Company Update"
+    ],
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://x.com/1609SAT/status/2125569588687720799",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02",
+    "evidenceNote": "Full expanded company post and displayed November 25, 2026 publication timestamp read in the normal browser. User counts, paying customers, treasury-spending statement and legal-registration status are company-reported. Roughly $7,000 MRR is a projection for the month, not recognized or independently verified revenue. No product launch or completed legal registration inferred."
+  },
+  {
+    "id": "jurassic-rawr-002-first-otc-round-2026",
+    "title": "Jurassic Reports 70,000 USDC in First RAWR-002 OTC Round",
+    "author": "Jurassic Finance",
+    "date": "2026-11-25",
+    "url": "https://x.com/JurassicFi/status/2125652517774045631",
+    "type": "news",
+    "description": "Jurassic says the first OTC round under RAWR-002 is complete, totaling 70,000 USDC, with proceeds sent to its MetaDAO treasury. This is a subsequent company execution statement, distinct from proposal approval. The reported transfer, sale prices and remaining issuance were not independently reconciled onchain.",
+    "tags": [
+      "MetaDAO",
+      "project:jurassic-finance",
+      "Governance",
+      "Company Update"
+    ],
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://x.com/JurassicFi/status/2125652517774045631",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02",
+    "evidenceNote": "Full written company statement and displayed November 25, 2026 timestamp read through the normal browser. November 11 proposal creation and later approval are already cataloged separately. Completion and treasury receipt remain attributed statements; embedded image not independently interpreted, and no transaction, price, mint, burn or total-round reconciliation performed."
+  },
+  {
+    "id": "ownership-ecosystem-recap-2026-11-29",
+    "title": "OwnershipFM Weekly Ecosystem Recap: Bricks, 1609SAT and Jurassic OTC",
+    "author": "OwnershipFM",
+    "date": "2026-11-29",
+    "url": "https://x.com/ownershipfm/status/2127130540138508491",
+    "type": "news",
+    "description": "OwnershipFM recaps Bricks, 1609SAT growth, Jurassic OTC proceeds, Solomon’s Project 0 integration, Loyal incentives and Umbra private onramping. Product and financial statements remain attributed reporting. The post also previews upcoming raises; those previews do not establish completed funding or add companies to the funded roster.",
+    "tags": [
+      "Ownership",
+      "MetaDAO",
+      "project:ripcars",
+      "project:1609sat",
+      "project:jurassic-finance",
+      "project:solomon",
+      "project:loyal",
+      "project:umbra"
+    ],
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://x.com/ownershipfm/status/2127130540138508491",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02",
+    "evidenceNote": "Full expanded recap and displayed November 29, 2026 publication timestamp read through the normal browser. Distinct written weekly reporting, not a Radio/Report announcement or a duplicate recording edition. Clustell and Salmon fundraising previews are not treated as completed raises, registry additions or proof of Ownership Radio appearances. Quoted APY and financial statements are not independently verified."
   }
 ]

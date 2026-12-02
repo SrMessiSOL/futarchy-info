@@ -216703,18 +216703,18 @@
     "captionSourceSha256": "b4be363f8788ab683c23d81a1020e280e965e9584e24ce9aef62c684147c131b",
     "researchTranscriptSha256": "b4be363f8788ab683c23d81a1020e280e965e9584e24ce9aef62c684147c131b",
     "warning": "Machine transcription with targeted editorial corrections. May contain invented or repeated passages, inaccurate names, numbers and timestamps. Not a verified verbatim record.",
-    "reviewBoundary": "Publisher metadata and descriptions reviewed previously. Complete available English YouTube automatic caption track recovered in the normal browser on 2026-10-12. It has not been fully read, corrected or manually checked against audio. Publisher-track availability does not establish complete or accurate speech coverage.",
+    "reviewBoundary": "All available published caption text was read in context on December 2, 2026, with targeted name and terminology corrections recorded in the evidence. This is not a manual audio review. Numbers, dates and timestamps remain unchanged; uncertain names, figures, omitted speech and timing errors may remain. Product, fundraising, security, legal and governance statements remain attributed guest claims; proposed actions are not verified execution.",
     "timestampAdjustments": "YouTube export supplies start timestamps only. End timestamps are the next segment start, with the last bounded by displayed video duration; they are inferred intervals, not original caption end times.",
     "omittedOutOfRangeSegments": 0,
     "segments": [
       {
         "start": 0,
-        "text": "Hello everyone, this is Onus Report and",
+        "text": "Hello everyone, this is Ownership Report and",
         "end": 6
       },
       {
         "start": 6,
-        "text": "today we are joined by Umeia.",
+        "text": "today we are joined by Umia.",
         "end": 12
       },
       {
@@ -216739,7 +216739,7 @@
       },
       {
         "start": 26,
-        "text": "Umeia. Uh I'm very excited for this one",
+        "text": "Umia. Uh I'm very excited for this one",
         "end": 28
       },
       {
@@ -216769,7 +216769,7 @@
       },
       {
         "start": 42,
-        "text": "welcome uh Oxytocin Fra and NFT boy to",
+        "text": "welcome uh Oxytocin Fra and NFTboi to",
         "end": 46
       },
       {
@@ -216799,7 +216799,7 @@
       },
       {
         "start": 59,
-        "text": "think um NFC boy, are you here? I I see",
+        "text": "think um NFTboi, are you here? I I see",
         "end": 64
       },
       {
@@ -216834,7 +216834,7 @@
       },
       {
         "start": 78,
-        "text": "you guys uh define what UMIA is and what",
+        "text": "you guys uh define what Umia is and what",
         "end": 81
       },
       {
@@ -216859,7 +216859,7 @@
       },
       {
         "start": 93,
-        "text": "So what is UMIA and um yeah what what's",
+        "text": "So what is Umia and um yeah what what's",
         "end": 98
       },
       {
@@ -216879,7 +216879,7 @@
       },
       {
         "start": 105,
-        "text": "UMIA is to bring to the market a",
+        "text": "Umia is to bring to the market a",
         "end": 108
       },
       {
@@ -216914,7 +216914,7 @@
       },
       {
         "start": 127,
-        "text": "we've built it uh with a funer first",
+        "text": "we've built it uh with a founder-first",
         "end": 129
       },
       {
@@ -216924,7 +216924,7 @@
       },
       {
         "start": 131,
-        "text": "funders full flexibility to be where",
+        "text": "founders full flexibility to be where",
         "end": 133
       },
       {
@@ -217054,7 +217054,7 @@
       },
       {
         "start": 198,
-        "text": "part that we had a near C20 token or a",
+        "text": "part that we had an ERC-20 token or a",
         "end": 200
       },
       {
@@ -217204,12 +217204,12 @@
       },
       {
         "start": 276,
-        "text": "other um Dows be it on optimism be it on",
+        "text": "other um DAOs be it on Optimism be it on",
         "end": 280
       },
       {
         "start": 280,
-        "text": "arbitrum and that was the idea that I",
+        "text": "Arbitrum and that was the idea that I",
         "end": 282
       },
       {
@@ -217264,7 +217264,7 @@
       },
       {
         "start": 303,
-        "text": "opposed to the pinky pork promise that",
+        "text": "opposed to the pinky promise that",
         "end": 306
       },
       {
@@ -217309,7 +217309,7 @@
       },
       {
         "start": 323,
-        "text": "trust and rock the promise, rock the",
+        "text": "trust and rug the promise, rug the",
         "end": 326
       },
       {
@@ -217319,7 +217319,7 @@
       },
       {
         "start": 327,
-        "text": "with the UMIA framework, we make sure",
+        "text": "with the Umia framework, we make sure",
         "end": 329
       },
       {
@@ -217364,7 +217364,7 @@
       },
       {
         "start": 357,
-        "text": ">> I I've recently started seeing Umeia",
+        "text": ">> I I've recently started seeing Umia",
         "end": 359
       },
       {
@@ -217399,7 +217399,7 @@
       },
       {
         "start": 375,
-        "text": "that Rubian came to be, I think, is very",
+        "text": "that Umia came to be, I think, is very",
         "end": 378
       },
       {
@@ -217434,7 +217434,7 @@
       },
       {
         "start": 392,
-        "text": "chain bound um which is the laboratory",
+        "text": "Chainbound um which is the laboratory",
         "end": 395
       },
       {
@@ -217504,12 +217504,12 @@
       },
       {
         "start": 427,
-        "text": "traders and searchers and me people",
+        "text": "traders and searchers and MEV people",
         "end": 430
       },
       {
         "start": 430,
-        "text": "called fiber and I think we very",
+        "text": "called Fiber and I think we very",
         "end": 432
       },
       {
@@ -217899,7 +217899,7 @@
       },
       {
         "start": 604,
-        "text": "industry across Ross value acral across",
+        "text": "industry across Ross value accrual across",
         "end": 608
       },
       {
@@ -217919,7 +217919,7 @@
       },
       {
         "start": 613,
-        "text": "framework and all this stuff and UMIA in",
+        "text": "framework and all this stuff and Umia in",
         "end": 616
       },
       {
@@ -217984,7 +217984,7 @@
       },
       {
         "start": 651,
-        "text": "the name oxytosing comes from. Trying to",
+        "text": "the name Oxytocin comes from. Trying to",
         "end": 653
       },
       {
@@ -218079,7 +218079,7 @@
       },
       {
         "start": 695,
-        "text": "yesterday. Um there was a boat from a",
+        "text": "yesterday. Um there was a vote from a",
         "end": 699
       },
       {
@@ -218134,7 +218134,7 @@
       },
       {
         "start": 727,
-        "text": "one took one vote system simply were not",
+        "text": "one token one vote system simply were not",
         "end": 729
       },
       {
@@ -218224,7 +218224,7 @@
       },
       {
         "start": 764,
-        "text": "Marcus? I think that's a very",
+        "text": "markets? I think that's a very",
         "end": 766
       },
       {
@@ -218289,7 +218289,7 @@
       },
       {
         "start": 793,
-        "text": "futur? What was that decision like? I",
+        "text": "futarchy? What was that decision like? I",
         "end": 797
       },
       {
@@ -218419,7 +218419,7 @@
       },
       {
         "start": 865,
-        "text": "sort of call it swath analysis of the",
+        "text": "sort of call it SWOT analysis of the",
         "end": 869
       },
       {
@@ -218434,7 +218434,7 @@
       },
       {
         "start": 876,
-        "text": "have a strong opinionated tokconomic",
+        "text": "have a strong opinionated tokenomics",
         "end": 880
       },
       {
@@ -218574,7 +218574,7 @@
       },
       {
         "start": 947,
-        "text": "TLDDR is we think it's a great starting",
+        "text": "TLDR is we think it's a great starting",
         "end": 949
       },
       {
@@ -218639,7 +218639,7 @@
       },
       {
         "start": 976,
-        "text": "my experience with future at the",
+        "text": "my experience with futarchy at the",
         "end": 978
       },
       {
@@ -218689,7 +218689,7 @@
       },
       {
         "start": 999,
-        "text": "was like okay future turkey is cooked",
+        "text": "was like okay futarchy is cooked",
         "end": 1001
       },
       {
@@ -218709,7 +218709,7 @@
       },
       {
         "start": 1006,
-        "text": "chamber team we start talking about this",
+        "text": "Chainbound team we start talking about this",
         "end": 1008
       },
       {
@@ -218799,7 +218799,7 @@
       },
       {
         "start": 1062,
-        "text": "NFC boy, by the way, if you're here, um",
+        "text": "NFTboi, by the way, if you're here, um",
         "end": 1065
       },
       {
@@ -218844,7 +218844,7 @@
       },
       {
         "start": 1085,
-        "text": "bowl forever. And when I first looked at",
+        "text": "bull forever. And when I first looked at",
         "end": 1087
       },
       {
@@ -219054,7 +219054,7 @@
       },
       {
         "start": 1183,
-        "text": "obviously as frosts said I think that we",
+        "text": "obviously as Fra said I think that we",
         "end": 1185
       },
       {
@@ -219064,7 +219064,7 @@
       },
       {
         "start": 1187,
-        "text": "the growth curve of of futarch and there",
+        "text": "the growth curve of of futarchy and there",
         "end": 1190
       },
       {
@@ -219209,7 +219209,7 @@
       },
       {
         "start": 1260,
-        "text": "uh we met um is our general council um",
+        "text": "uh we met um is our general counsel um",
         "end": 1264
       },
       {
@@ -219219,7 +219219,7 @@
       },
       {
         "start": 1267,
-        "text": "council we have met X and DX um and uh",
+        "text": "counsel we have MetaLeX and DX um and uh",
         "end": 1271
       },
       {
@@ -219419,7 +219419,7 @@
       },
       {
         "start": 1379,
-        "text": ">> Well I feel like fries are um mastermind",
+        "text": ">> Well I feel like Fra are um mastermind",
         "end": 1382
       },
       {
@@ -219619,7 +219619,7 @@
       },
       {
         "start": 1482,
-        "text": "One is protect the capital locator,",
+        "text": "One is protect the capital allocator,",
         "end": 1485
       },
       {
@@ -219709,7 +219709,7 @@
       },
       {
         "start": 1535,
-        "text": "our atomia and going to be like I like",
+        "text": "our Umia and going to be like I like",
         "end": 1536
       },
       {
@@ -219919,12 +219919,12 @@
       },
       {
         "start": 1643,
-        "text": "like an UMIA? I could use these decision",
+        "text": "like an Umia? I could use these decision",
         "end": 1646
       },
       {
         "start": 1646,
-        "text": "markets without launching an UMIA. Is",
+        "text": "markets without launching an Umia. Is",
         "end": 1648
       },
       {
@@ -219949,7 +219949,7 @@
       },
       {
         "start": 1661,
-        "text": "you launch on UMIA and on top you can",
+        "text": "you launch on Umia and on top you can",
         "end": 1663
       },
       {
@@ -219989,7 +219989,7 @@
       },
       {
         "start": 1696,
-        "text": "not just Umeia but anybody who's trying",
+        "text": "not just Umia but anybody who's trying",
         "end": 1699
       },
       {
@@ -220139,7 +220139,7 @@
       },
       {
         "start": 1784,
-        "text": "example tokconomic um and uh and initial",
+        "text": "example tokenomics um and uh and initial",
         "end": 1790
       },
       {
@@ -220204,7 +220204,7 @@
       },
       {
         "start": 1817,
-        "text": "UMIA as as as a as a as a as a as a",
+        "text": "Umia as as as a as a as a as a as a",
         "end": 1820
       },
       {
@@ -220264,7 +220264,7 @@
       },
       {
         "start": 1850,
-        "text": "Apple project on a realistic closing FTV",
+        "text": "Apple project on a realistic closing FDV",
         "end": 1853
       },
       {
@@ -220314,7 +220314,7 @@
       },
       {
         "start": 1875,
-        "text": "unis swap team that that built the logic",
+        "text": "Uniswap team that that built the logic",
         "end": 1877
       },
       {
@@ -220424,7 +220424,7 @@
       },
       {
         "start": 1937,
-        "text": "team either by the UMIA like we don't",
+        "text": "team either by the Umia like we don't",
         "end": 1940
       },
       {
@@ -220529,7 +220529,7 @@
       },
       {
         "start": 1990,
-        "text": "use the zkls proofs to allow people to",
+        "text": "use the zkTLS proofs to allow people to",
         "end": 1994
       },
       {
@@ -220589,7 +220589,7 @@
       },
       {
         "start": 2026,
-        "text": "they provide a ZKTLS proof of um uh",
+        "text": "they provide a zkTLS proof of um uh",
         "end": 2030
       },
       {
@@ -220654,7 +220654,7 @@
       },
       {
         "start": 2063,
-        "text": "uh I don't bridge many times from Salana",
+        "text": "uh I don't bridge many times from Solana",
         "end": 2067
       },
       {
@@ -220809,7 +220809,7 @@
       },
       {
         "start": 2140,
-        "text": "basically what an UMIA is, then you",
+        "text": "basically what an Umia is, then you",
         "end": 2143
       },
       {
@@ -220834,12 +220834,12 @@
       },
       {
         "start": 2152,
-        "text": "what is the OMI extension that runs with",
+        "text": "what is the Umia extension that runs with",
         "end": 2155
       },
       {
         "start": 2155,
-        "text": "ZTLS the possibility of verifying that",
+        "text": "zkTLS the possibility of verifying that",
         "end": 2158
       },
       {
@@ -220904,7 +220904,7 @@
       },
       {
         "start": 2189,
-        "text": "that with OMIA and team permission to be",
+        "text": "that with Umia and team permission to be",
         "end": 2192
       },
       {
@@ -220924,7 +220924,7 @@
       },
       {
         "start": 2200,
-        "text": "like this. Um Onumia, we have um decided",
+        "text": "like this. Um On Umia, we have um decided",
         "end": 2204
       },
       {
@@ -220974,7 +220974,7 @@
       },
       {
         "start": 2227,
-        "text": "like UMIA that is about starting new",
+        "text": "like Umia that is about starting new",
         "end": 2230
       },
       {
@@ -221064,7 +221064,7 @@
       },
       {
         "start": 2273,
-        "text": "ZKTs round without even disclosing who",
+        "text": "zkTLS round without even disclosing who",
         "end": 2275
       },
       {
@@ -221074,7 +221074,7 @@
       },
       {
         "start": 2277,
-        "text": "participates in which echor round and",
+        "text": "participates in which Echo round and",
         "end": 2278
       },
       {
@@ -221089,7 +221089,7 @@
       },
       {
         "start": 2284,
-        "text": "you have participated in an eth global",
+        "text": "you have participated in an ETHGlobal",
         "end": 2285
       },
       {
@@ -221114,7 +221114,7 @@
       },
       {
         "start": 2295,
-        "text": "of this early vid. So with this, we're",
+        "text": "of this early bid. So with this, we're",
         "end": 2298
       },
       {
@@ -221174,7 +221174,7 @@
       },
       {
         "start": 2321,
-        "text": "the VM.",
+        "text": "the EVM.",
         "end": 2323
       },
       {
@@ -221394,12 +221394,12 @@
       },
       {
         "start": 2434,
-        "text": "launching. Um we are launching on base",
+        "text": "launching. Um we are launching on Base",
         "end": 2437
       },
       {
         "start": 2437,
-        "text": "uh for the UMIA token. Um that's",
+        "text": "uh for the Umia token. Um that's",
         "end": 2440
       },
       {
@@ -221424,7 +221424,7 @@
       },
       {
         "start": 2453,
-        "text": "say mainnet Robin Hood Monad Binance",
+        "text": "say mainnet Robinhood Monad Binance",
         "end": 2456
       },
       {
@@ -221434,12 +221434,12 @@
       },
       {
         "start": 2459,
-        "text": "for us to deploy are places with unis",
+        "text": "for us to deploy are places with Uniswap",
         "end": 2462
       },
       {
         "start": 2462,
-        "text": "swap v4 hooks but we can also build",
+        "text": "v4 hooks but we can also build",
         "end": 2464
       },
       {
@@ -221569,7 +221569,7 @@
       },
       {
         "start": 2522,
-        "text": "if you're using UMIA's platform. Uh it's",
+        "text": "if you're using Umia's platform. Uh it's",
         "end": 2524
       },
       {
@@ -221579,12 +221579,12 @@
       },
       {
         "start": 2527,
-        "text": "we chose Bass, there's a number of",
+        "text": "we chose Base, there's a number of",
         "end": 2528
       },
       {
         "start": 2528,
-        "text": "different reasons. The Bass team has",
+        "text": "different reasons. The Base team has",
         "end": 2531
       },
       {
@@ -221619,7 +221619,7 @@
       },
       {
         "start": 2545,
-        "text": "things. base felt like an obvious answer",
+        "text": "things. Base felt like an obvious answer",
         "end": 2548
       },
       {
@@ -221674,7 +221674,7 @@
       },
       {
         "start": 2578,
-        "text": "first launch beyond Umeia will be? Have",
+        "text": "first launch beyond Umia will be? Have",
         "end": 2582
       },
       {
@@ -221754,7 +221754,7 @@
       },
       {
         "start": 2621,
-        "text": "premise of UMIA itself on the you know",
+        "text": "premise of Umia itself on the you know",
         "end": 2623
       },
       {
@@ -221834,7 +221834,7 @@
       },
       {
         "start": 2655,
-        "text": "where something like UMIA or ownership",
+        "text": "where something like Umia or ownership",
         "end": 2657
       },
       {
@@ -221964,7 +221964,7 @@
       },
       {
         "start": 2716,
-        "text": "would love if uh either Fraud or Oxy",
+        "text": "would love if uh either Fra or Oxy",
         "end": 2720
       },
       {
@@ -221979,7 +221979,7 @@
       },
       {
         "start": 2724,
-        "text": "builders to to launch on Umeia like what",
+        "text": "builders to to launch on Umia like what",
         "end": 2729
       },
       {
@@ -222039,7 +222039,7 @@
       },
       {
         "start": 2762,
-        "text": "they changed a lot of working flaws of",
+        "text": "they changed a lot of workflows of",
         "end": 2766
       },
       {
@@ -222104,7 +222104,7 @@
       },
       {
         "start": 2795,
-        "text": "the first aspect the the eye changing",
+        "text": "the first aspect the the AI changing",
         "end": 2797
       },
       {
@@ -222114,7 +222114,7 @@
       },
       {
         "start": 2800,
-        "text": "that now technical mode of like getting",
+        "text": "that now technical moat of like getting",
         "end": 2803
       },
       {
@@ -222169,7 +222169,7 @@
       },
       {
         "start": 2827,
-        "text": "backing like we're using the the UMIA",
+        "text": "backing like we're using the the Umia",
         "end": 2829
       },
       {
@@ -222464,7 +222464,7 @@
       },
       {
         "start": 2976,
-        "text": "bare market, but I don't know what",
+        "text": "bear market, but I don't know what",
         "end": 2978
       },
       {
@@ -222609,7 +222609,7 @@
       },
       {
         "start": 3045,
-        "text": "with NFT boy and then fraud and then",
+        "text": "with NFTboi and then Fra and then",
         "end": 3048
       },
       {
@@ -222709,7 +222709,7 @@
       },
       {
         "start": 3094,
-        "text": "genuinely I think futur is um and we",
+        "text": "genuinely I think futarchy is um and we",
         "end": 3098
       },
       {
@@ -222869,7 +222869,7 @@
       },
       {
         "start": 3172,
-        "text": "we're all accessible. We just won XDM",
+        "text": "we're all accessible. We just one X DM",
         "end": 3175
       },
       {
@@ -222944,7 +222944,7 @@
       },
       {
         "start": 3205,
-        "text": "working on DVM.",
+        "text": "working on EVM.",
         "end": 3207
       },
       {
@@ -222999,7 +222999,7 @@
       },
       {
         "start": 3244,
-        "text": "as women but rather as a as a niche",
+        "text": "as Umia but rather as a as a niche",
         "end": 3246
       },
       {
@@ -223129,7 +223129,7 @@
       },
       {
         "start": 3314,
-        "text": "to really thank the UMIA team for",
+        "text": "to really thank the Umia team for",
         "end": 3316
       },
       {
@@ -223144,12 +223144,12 @@
       },
       {
         "start": 3320,
-        "text": "about a different iteration of um a few",
+        "text": "about a different iteration of um a",
         "end": 3324
       },
       {
         "start": 3324,
-        "text": "turkey decision markets and and what we",
+        "text": "futarchy decision markets and and what we",
         "end": 3327
       },
       {
@@ -223204,7 +223204,7 @@
       "untranscribedIntervals": [],
       "chronologySorted": false,
       "repairedIntervals": [],
-      "publishedSegmentsSha256": "e476334f74ed68ee1d1331cded47abbd396594e1d8b8d917c8f28c5bdedb208d",
+      "publishedSegmentsSha256": "8d466b0e583d8ba786a06132a6d8f8a13037270aaba32330ffcfe74ef4053f61",
       "terminologyReview": {
         "checkedAt": "2026-10-13",
         "changedSegments": 19,
@@ -223232,7 +223232,13 @@
           "https://www.youtube.com/watch?v=NwqGg5E4mr0"
         ]
       }
-    ]
+    ],
+    "contextualReview": {
+      "checkedAt": "2026-12-02",
+      "method": "complete-contextual-text-review",
+      "manualAudioReview": false,
+      "evidencePath": "maintenance/umia-report-review-2026-12-02/evidence.json"
+    }
   },
   {
     "resourceId": "ownership-report-12-recording",

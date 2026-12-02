@@ -1,0 +1,752 @@
+{
+  "checkedAt": "2026-12-02",
+  "method": "Complete contextual reading of all available Umia Report16 captions, using official publisher overview and Umia website for spelling context; not manual audio listening.",
+  "previousRelease": {
+    "pr": 135,
+    "mergedSha": "90e3867dac632982d3b16e29ad96a1a4b4499215",
+    "deploymentRun": 46907151402,
+    "conclusion": "success",
+    "liveCheck": "Report24 reader, exactJSON and all46 correctedTXT passages verified live."
+  },
+  "recordings": [
+    {
+      "resourceId": "ownership-report-16-recording",
+      "sourceUrl": "https://www.youtube.com/watch?v=NwqGg5E4mr0",
+      "captionSourceSha256": "b4be363f8788ab683c23d81a1020e280e965e9584e24ce9aef62c684147c131b",
+      "researchTranscriptSha256": "b4be363f8788ab683c23d81a1020e280e965e9584e24ce9aef62c684147c131b",
+      "segmentCount": 1298,
+      "originalPublishedSegmentsSha256": "e476334f74ed68ee1d1331cded47abbd396594e1d8b8d917c8f28c5bdedb208d",
+      "publishedSegmentsSha256": "8d466b0e583d8ba786a06132a6d8f8a13037270aaba32330ffcfe74ef4053f61",
+      "previousReviewEvidencePath": null,
+      "publisherContext": {
+        "title": "Ownership Report #16: Umia’s Vision for Internet Capital Markets",
+        "descriptionSha256": "42c009239c9a5a0b9a16d92238c3cf5a39987d4e05f3b8c378bcac7d90649074",
+        "currentDuration": 3351,
+        "boundary": "Official publisher title/overview/chapter metadata provides spelling context, not audio confirmation or independent claim validation."
+      },
+      "corrections": [
+        {
+          "index": 0,
+          "start": 0,
+          "original": "Hello everyone, this is Onus Report and",
+          "replacement": "Hello everyone, this is Ownership Report and",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1,
+          "start": 6,
+          "original": "today we are joined by Umeia.",
+          "replacement": "today we are joined by Umia.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 6,
+          "start": 26,
+          "original": "Umeia. Uh I'm very excited for this one",
+          "replacement": "Umia. Uh I'm very excited for this one",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 12,
+          "start": 42,
+          "original": "welcome uh Oxytocin Fra and NFT boy to",
+          "replacement": "welcome uh Oxytocin Fra and NFTboi to",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 18,
+          "start": 59,
+          "original": "think um NFC boy, are you here? I I see",
+          "replacement": "think um NFTboi, are you here? I I see",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 25,
+          "start": 78,
+          "original": "you guys uh define what UMIA is and what",
+          "replacement": "you guys uh define what Umia is and what",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 30,
+          "start": 93,
+          "original": "So what is UMIA and um yeah what what's",
+          "replacement": "So what is Umia and um yeah what what's",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 34,
+          "start": 105,
+          "original": "UMIA is to bring to the market a",
+          "replacement": "Umia is to bring to the market a",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 41,
+          "start": 127,
+          "original": "we've built it uh with a funer first",
+          "replacement": "we've built it uh with a founder-first",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 43,
+          "start": 131,
+          "original": "funders full flexibility to be where",
+          "replacement": "founders full flexibility to be where",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 69,
+          "start": 198,
+          "original": "part that we had a near C20 token or a",
+          "replacement": "part that we had an ERC-20 token or a",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 99,
+          "start": 276,
+          "original": "other um Dows be it on optimism be it on",
+          "replacement": "other um DAOs be it on Optimism be it on",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 100,
+          "start": 280,
+          "original": "arbitrum and that was the idea that I",
+          "replacement": "Arbitrum and that was the idea that I",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 111,
+          "start": 303,
+          "original": "opposed to the pinky pork promise that",
+          "replacement": "opposed to the pinky promise that",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 120,
+          "start": 323,
+          "original": "trust and rock the promise, rock the",
+          "replacement": "trust and rug the promise, rug the",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 122,
+          "start": 327,
+          "original": "with the UMIA framework, we make sure",
+          "replacement": "with the Umia framework, we make sure",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 131,
+          "start": 357,
+          "original": ">> I I've recently started seeing Umeia",
+          "replacement": ">> I I've recently started seeing Umia",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 138,
+          "start": 375,
+          "original": "that Rubian came to be, I think, is very",
+          "replacement": "that Umia came to be, I think, is very",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 145,
+          "start": 392,
+          "original": "chain bound um which is the laboratory",
+          "replacement": "Chainbound um which is the laboratory",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 159,
+          "start": 427,
+          "original": "traders and searchers and me people",
+          "replacement": "traders and searchers and MEV people",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 160,
+          "start": 430,
+          "original": "called fiber and I think we very",
+          "replacement": "called Fiber and I think we very",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 238,
+          "start": 604,
+          "original": "industry across Ross value acral across",
+          "replacement": "industry across Ross value accrual across",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 242,
+          "start": 613,
+          "original": "framework and all this stuff and UMIA in",
+          "replacement": "framework and all this stuff and Umia in",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 255,
+          "start": 651,
+          "original": "the name oxytosing comes from. Trying to",
+          "replacement": "the name Oxytocin comes from. Trying to",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 274,
+          "start": 695,
+          "original": "yesterday. Um there was a boat from a",
+          "replacement": "yesterday. Um there was a vote from a",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 285,
+          "start": 727,
+          "original": "one took one vote system simply were not",
+          "replacement": "one token one vote system simply were not",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 303,
+          "start": 764,
+          "original": "Marcus? I think that's a very",
+          "replacement": "markets? I think that's a very",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 316,
+          "start": 793,
+          "original": "futur? What was that decision like? I",
+          "replacement": "futarchy? What was that decision like? I",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 342,
+          "start": 865,
+          "original": "sort of call it swath analysis of the",
+          "replacement": "sort of call it SWOT analysis of the",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 345,
+          "start": 876,
+          "original": "have a strong opinionated tokconomic",
+          "replacement": "have a strong opinionated tokenomics",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 373,
+          "start": 947,
+          "original": "TLDDR is we think it's a great starting",
+          "replacement": "TLDR is we think it's a great starting",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 386,
+          "start": 976,
+          "original": "my experience with future at the",
+          "replacement": "my experience with futarchy at the",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 396,
+          "start": 999,
+          "original": "was like okay future turkey is cooked",
+          "replacement": "was like okay futarchy is cooked",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 400,
+          "start": 1006,
+          "original": "chamber team we start talking about this",
+          "replacement": "Chainbound team we start talking about this",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 418,
+          "start": 1062,
+          "original": "NFC boy, by the way, if you're here, um",
+          "replacement": "NFTboi, by the way, if you're here, um",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 427,
+          "start": 1085,
+          "original": "bowl forever. And when I first looked at",
+          "replacement": "bull forever. And when I first looked at",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 469,
+          "start": 1183,
+          "original": "obviously as frosts said I think that we",
+          "replacement": "obviously as Fra said I think that we",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 471,
+          "start": 1187,
+          "original": "the growth curve of of futarch and there",
+          "replacement": "the growth curve of of futarchy and there",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 500,
+          "start": 1260,
+          "original": "uh we met um is our general council um",
+          "replacement": "uh we met um is our general counsel um",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 502,
+          "start": 1267,
+          "original": "council we have met X and DX um and uh",
+          "replacement": "counsel we have MetaLeX and DX um and uh",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 542,
+          "start": 1379,
+          "original": ">> Well I feel like fries are um mastermind",
+          "replacement": ">> Well I feel like Fra are um mastermind",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 582,
+          "start": 1482,
+          "original": "One is protect the capital locator,",
+          "replacement": "One is protect the capital allocator,",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 600,
+          "start": 1535,
+          "original": "our atomia and going to be like I like",
+          "replacement": "our Umia and going to be like I like",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 642,
+          "start": 1643,
+          "original": "like an UMIA? I could use these decision",
+          "replacement": "like an Umia? I could use these decision",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 643,
+          "start": 1646,
+          "original": "markets without launching an UMIA. Is",
+          "replacement": "markets without launching an Umia. Is",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 648,
+          "start": 1661,
+          "original": "you launch on UMIA and on top you can",
+          "replacement": "you launch on Umia and on top you can",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 656,
+          "start": 1696,
+          "original": "not just Umeia but anybody who's trying",
+          "replacement": "not just Umia but anybody who's trying",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 686,
+          "start": 1784,
+          "original": "example tokconomic um and uh and initial",
+          "replacement": "example tokenomics um and uh and initial",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 699,
+          "start": 1817,
+          "original": "UMIA as as as a as a as a as a as a",
+          "replacement": "Umia as as as a as a as a as a as a",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 711,
+          "start": 1850,
+          "original": "Apple project on a realistic closing FTV",
+          "replacement": "Apple project on a realistic closing FDV",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 721,
+          "start": 1875,
+          "original": "unis swap team that that built the logic",
+          "replacement": "Uniswap team that that built the logic",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 743,
+          "start": 1937,
+          "original": "team either by the UMIA like we don't",
+          "replacement": "team either by the Umia like we don't",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 764,
+          "start": 1990,
+          "original": "use the zkls proofs to allow people to",
+          "replacement": "use the zkTLS proofs to allow people to",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 776,
+          "start": 2026,
+          "original": "they provide a ZKTLS proof of um uh",
+          "replacement": "they provide a zkTLS proof of um uh",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 789,
+          "start": 2063,
+          "original": "uh I don't bridge many times from Salana",
+          "replacement": "uh I don't bridge many times from Solana",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 820,
+          "start": 2140,
+          "original": "basically what an UMIA is, then you",
+          "replacement": "basically what an Umia is, then you",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 825,
+          "start": 2152,
+          "original": "what is the OMI extension that runs with",
+          "replacement": "what is the Umia extension that runs with",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 826,
+          "start": 2155,
+          "original": "ZTLS the possibility of verifying that",
+          "replacement": "zkTLS the possibility of verifying that",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 839,
+          "start": 2189,
+          "original": "that with OMIA and team permission to be",
+          "replacement": "that with Umia and team permission to be",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 843,
+          "start": 2200,
+          "original": "like this. Um Onumia, we have um decided",
+          "replacement": "like this. Um On Umia, we have um decided",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 853,
+          "start": 2227,
+          "original": "like UMIA that is about starting new",
+          "replacement": "like Umia that is about starting new",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 871,
+          "start": 2273,
+          "original": "ZKTs round without even disclosing who",
+          "replacement": "zkTLS round without even disclosing who",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 873,
+          "start": 2277,
+          "original": "participates in which echor round and",
+          "replacement": "participates in which Echo round and",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 876,
+          "start": 2284,
+          "original": "you have participated in an eth global",
+          "replacement": "you have participated in an ETHGlobal",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 881,
+          "start": 2295,
+          "original": "of this early vid. So with this, we're",
+          "replacement": "of this early bid. So with this, we're",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 893,
+          "start": 2321,
+          "original": "the VM.",
+          "replacement": "the EVM.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 937,
+          "start": 2434,
+          "original": "launching. Um we are launching on base",
+          "replacement": "launching. Um we are launching on Base",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 938,
+          "start": 2437,
+          "original": "uh for the UMIA token. Um that's",
+          "replacement": "uh for the Umia token. Um that's",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 943,
+          "start": 2453,
+          "original": "say mainnet Robin Hood Monad Binance",
+          "replacement": "say mainnet Robinhood Monad Binance",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 945,
+          "start": 2459,
+          "original": "for us to deploy are places with unis",
+          "replacement": "for us to deploy are places with Uniswap",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 946,
+          "start": 2462,
+          "original": "swap v4 hooks but we can also build",
+          "replacement": "v4 hooks but we can also build",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 972,
+          "start": 2522,
+          "original": "if you're using UMIA's platform. Uh it's",
+          "replacement": "if you're using Umia's platform. Uh it's",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 974,
+          "start": 2527,
+          "original": "we chose Bass, there's a number of",
+          "replacement": "we chose Base, there's a number of",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 975,
+          "start": 2528,
+          "original": "different reasons. The Bass team has",
+          "replacement": "different reasons. The Base team has",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 982,
+          "start": 2545,
+          "original": "things. base felt like an obvious answer",
+          "replacement": "things. Base felt like an obvious answer",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 993,
+          "start": 2578,
+          "original": "first launch beyond Umeia will be? Have",
+          "replacement": "first launch beyond Umia will be? Have",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1009,
+          "start": 2621,
+          "original": "premise of UMIA itself on the you know",
+          "replacement": "premise of Umia itself on the you know",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1025,
+          "start": 2655,
+          "original": "where something like UMIA or ownership",
+          "replacement": "where something like Umia or ownership",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1051,
+          "start": 2716,
+          "original": "would love if uh either Fraud or Oxy",
+          "replacement": "would love if uh either Fra or Oxy",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1054,
+          "start": 2724,
+          "original": "builders to to launch on Umeia like what",
+          "replacement": "builders to to launch on Umia like what",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1066,
+          "start": 2762,
+          "original": "they changed a lot of working flaws of",
+          "replacement": "they changed a lot of workflows of",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1079,
+          "start": 2795,
+          "original": "the first aspect the the eye changing",
+          "replacement": "the first aspect the the AI changing",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1081,
+          "start": 2800,
+          "original": "that now technical mode of like getting",
+          "replacement": "that now technical moat of like getting",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1092,
+          "start": 2827,
+          "original": "backing like we're using the the UMIA",
+          "replacement": "backing like we're using the the Umia",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1151,
+          "start": 2976,
+          "original": "bare market, but I don't know what",
+          "replacement": "bear market, but I don't know what",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1180,
+          "start": 3045,
+          "original": "with NFT boy and then fraud and then",
+          "replacement": "with NFTboi and then Fra and then",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1200,
+          "start": 3094,
+          "original": "genuinely I think futur is um and we",
+          "replacement": "genuinely I think futarchy is um and we",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1232,
+          "start": 3172,
+          "original": "we're all accessible. We just won XDM",
+          "replacement": "we're all accessible. We just one X DM",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1247,
+          "start": 3205,
+          "original": "working on DVM.",
+          "replacement": "working on EVM.",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1258,
+          "start": 3244,
+          "original": "as women but rather as a as a niche",
+          "replacement": "as Umia but rather as a as a niche",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1284,
+          "start": 3314,
+          "original": "to really thank the UMIA team for",
+          "replacement": "to really thank the Umia team for",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1287,
+          "start": 3320,
+          "original": "about a different iteration of um a few",
+          "replacement": "about a different iteration of um a",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        },
+        {
+          "index": 1288,
+          "start": 3324,
+          "original": "turkey decision markets and and what we",
+          "replacement": "futarchy decision markets and and what we",
+          "method": "Contextual terminology/spelling correction using surrounding captions and publisher context, not audio confirmation."
+        }
+      ],
+      "unresolved": [
+        {
+          "index": 12,
+          "issue": "Fra kept as the spoken nickname; publisher also identifies Moncesco. No full identity inferred."
+        },
+        {
+          "index": 53,
+          "issue": "on the right risk wording unclear; retained."
+        },
+        {
+          "index": 162,
+          "issue": "blocks route competitor spelling not inferred without stronger source confirmation."
+        },
+        {
+          "index": 173,
+          "issue": "industry defying/defining unclear; retained."
+        },
+        {
+          "index": 238,
+          "issue": "Ross value accrual fragment partly unclear; no missing concept reconstructed."
+        },
+        {
+          "index": 417,
+          "issue": "0ero to1 numeric text preserved."
+        },
+        {
+          "index": 453,
+          "issue": "ask model acronym unclear; no SaaS/FaaS inference."
+        },
+        {
+          "index": 502,
+          "issue": "DX legal provider unclear; not expanded by association."
+        },
+        {
+          "index": 615,
+          "issue": "highly liquid markets may mean illiquid; meaning not reversed without audio."
+        },
+        {
+          "index": 725,
+          "issue": "solve me may refer to MEV; retained pending audio."
+        },
+        {
+          "index": 737,
+          "issue": "temper wording unresolved and speaker self-correction preserved."
+        },
+        {
+          "index": 777,
+          "issue": "100k code-credit example remains as captioned; no units or provider supplied."
+        },
+        {
+          "index": 839,
+          "issue": "team permission phrasing unclear; no missing words added."
+        },
+        {
+          "index": 873,
+          "issue": "Privacy claim wording appears contradictory; no negation inserted."
+        },
+        {
+          "index": 890,
+          "issue": "T-W acronym unclear; not inferred as TWAP."
+        },
+        {
+          "index": 1028,
+          "issue": "BTOC acronym retained; no numeric B2C expansion."
+        },
+        {
+          "index": 549,
+          "issue": "Five/ten-year examples and all other figures remain guest speech, not verified terms."
+        }
+      ]
+    }
+  ]
+}

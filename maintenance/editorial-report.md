@@ -1,3 +1,7 @@
+# Missed recent updates: December 2, 2026
+
+Verified PR #138 live (Report #6 reader, exact JSON and all 152 corrected text passages). Add one missed November 9 Hanson interview covering MetaDAO and decision markets; link to the publisher transcript. Document its November 6 companion-header discrepancy separately from the episode publication date. Refreshed OwnershipFM inventory remains 61 videos and 19 matched podcast episodes; no new full episode since the earlier inventory. Funded-project primary indices and latest MetaDAO/Hanson material screened; blocked recent X announcements retained as leads. Old transcripts untouched. Evidence and limits: maintenance/recent-updates-2026-12-02/. New addition awaits review and merge.
+
 # Crafts / ReFi Hub Report #6 caption review: December 2, 2026
 
 Read all 1,428 available segments; 152 corrections, unchanged numeric strings/timestamps/source hashes and 78 other transcripts. Complete contextual caption reading with publisher and primary spelling context, not audio confirmation or independent legal/financial validation. Retain uncertain figures, missing negations, asset terms and historical fundraising claims. PR #137 Alpha FC/Ryvo readers/downloads verified live. Current publisher-caption contextual-reading queue: one to zero; scoped inventory records review coverage without claiming audio completeness. Broader research, link triage and Radio #4/#13 audio remain open. Evidence: maintenance/crafts-refi-review-2026-12-02/. New corrections await review and merge.

@@ -20640,7 +20640,9 @@
     "description": "Solana Compass reports about $7.9 million in 1609SAT commitments against a $100,000 cap and the opening of Mori Finance's curated round. The commitments do not represent accepted proceeds, and Mori's opening does not establish its final result.",
     "tags": [
       "MetaDAO",
-      "Backable"
+      "Backable",
+      "project:mori-finance",
+      "project:1609sat"
     ],
     "verification": "source-checked",
     "sourceUrl": "https://solanacompass.com/news/metadaos-1609sat-raise-closes-79x-oversubscribed-with-79m-committed-as-mori-finance-raise-opens",
@@ -20703,7 +20705,9 @@
     "tags": [
       "MetaDAO",
       "Decision Markets",
-      "Research"
+      "Research",
+      "project:mori-finance",
+      "project:1609sat"
     ],
     "verification": "source-checked",
     "sourceUrl": "https://01resolved.com/research/1609sat-draws-6-9m-in-commitments-and-metadao-names-mori-finance-its-next-curated-raise/",
@@ -20829,7 +20833,8 @@
       "Decision Markets",
       "project:jurassic-finance",
       "project:umbra",
-      "project:p2p-protocol"
+      "project:p2p-protocol",
+      "project:mori-finance"
     ],
     "verification": "source-checked",
     "sourceUrl": "https://01resolved.com/research/mori-finance-draws-7-7m-in-commitments-and-jurassic-approves-sale-of-up-to-6m-rawr/",
@@ -20877,13 +20882,15 @@
       "project:ripcars",
       "project:credible",
       "project:solomon",
-      "project:gesim"
+      "project:gesim",
+      "project:accrue",
+      "project:1609sat"
     ],
     "verification": "source-checked",
     "sourceUrl": "https://01resolved.com/research/rip-cars-announces-lego-gacha-and-credible-reports-229-6m-in-october-payments/",
-    "evidenceNote": "Full briefing read December 1, 2026. December 1 Bricks availability is a scheduled rollout in this November 29 report, not tested deployment. Credible revenue is an estimate; ACCRUE redemption availability is publisher reporting, not independently verified payment completion.",
+    "evidenceNote": "Full briefing read December 1, 2026. December 1 Bricks availability is a scheduled rollout in this November 29 report, not tested deployment. Credible revenue is an estimate; ACCRUE redemption availability is publisher reporting, not independently verified payment completion. Historical-reporting recheck December 2: ACCRUE coverage reports redemption after liquidation authorization, not a promotional operating update.",
     "addedAt": "2026-12-01",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
   },
   {
     "id": "ownership-s2-e05-mori-finance",
@@ -20898,7 +20905,8 @@
     "tags": [
       "Ownership",
       "Interview",
-      "MetaDAO"
+      "MetaDAO",
+      "project:mori-finance"
     ],
     "verification": "source-checked",
     "sourceUrl": "https://solana.com/podcasts/ownership/episodes/ownership-podcast-s2-e05-pavan-mori-finance-e3s9044",
@@ -20999,7 +21007,8 @@
     "description": "1609SAT’s founders discuss the SAT-prep product, acquisition channels, reported traction and planned use of raise proceeds. This records their pre-close pitch, not final settlement. Customer, revenue and growth figures remain attributed claims.",
     "tags": [
       "Ownership",
-      "MetaDAO"
+      "MetaDAO",
+      "project:1609sat"
     ],
     "dateKind": "publication",
     "datePrecision": "day",
@@ -21019,7 +21028,8 @@
     "description": "Pavan discusses Mori’s covered calls, centralized execution, custody, fees and fundraising terms. The publisher identifies this as a shorter companion to the later long-form podcast. Product, volume and partner statements remain attributed; discussions and plans do not establish signed integrations.",
     "tags": [
       "Ownership",
-      "MetaDAO"
+      "MetaDAO",
+      "project:mori-finance"
     ],
     "dateKind": "publication",
     "datePrecision": "day",
@@ -21071,5 +21081,297 @@
     "addedAt": "2026-12-01",
     "checkedAt": "2026-12-01",
     "evidenceNote": "Official Backable company page reviewed December 1, 2026. It reports the raise funded, with $159,454 committed and accepted against a $150,000 goal and $250,000 cap. Funding is platform-reported, not independently reconciled to chain execution. This living profile has no established original publication or first-trading timestamp; no date invented. Founder business/legal claims not independently verified."
+  },
+  {
+    "id": "company-mori-finance",
+    "title": "Mori Finance: official company and raise record",
+    "author": "Mori Finance / MetaDAO",
+    "date": null,
+    "dateKind": "unknown",
+    "datePrecision": "unknown",
+    "undatedReference": true,
+    "type": "article",
+    "url": "https://metadao.com/companies/mori-finance",
+    "description": "Options access for Solana token holders through a DeFi interface and centralized execution. The profile reports $250,000 raised and discloses custody, counterparty and market-maker concentration risk.",
+    "tags": [
+      "MetaDAO",
+      "Company",
+      "project:mori-finance"
+    ],
+    "evidenceNote": "Official platform status, accepted amount, product overview and disclosures reviewed December 2, 2026. Platform-reported accepted proceeds: $250,000. Business, legal and operational statements remain attributed. This living reference has no established original publication or first-trading timestamp; no date invented.",
+    "verification": "source-checked",
+    "sourceUrl": "https://metadao.com/companies/mori-finance",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "company-1609sat",
+    "title": "1609SAT: official company and raise record",
+    "author": "1609SAT / MetaDAO",
+    "date": null,
+    "dateKind": "unknown",
+    "datePrecision": "unknown",
+    "undatedReference": true,
+    "type": "article",
+    "url": "https://metadao.com/companies/1609sat",
+    "description": "AI-assisted SAT preparation with practice tests, mistake analysis and coaching. MetaDAO reports $100,000 raised; the much larger commitment total reported during the sale is not accepted funding.",
+    "tags": [
+      "MetaDAO",
+      "Company",
+      "project:1609sat"
+    ],
+    "evidenceNote": "Official platform status, accepted amount, product overview and disclosures reviewed December 2, 2026. Platform-reported accepted proceeds: $100,000. Business, legal and operational statements remain attributed. This living reference has no established original publication or first-trading timestamp; no date invented.",
+    "verification": "source-checked",
+    "sourceUrl": "https://metadao.com/companies/1609sat",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "company-final-wallet",
+    "title": "Final: official company and raise record",
+    "author": "Final / Backable",
+    "date": null,
+    "dateKind": "unknown",
+    "datePrecision": "unknown",
+    "undatedReference": true,
+    "type": "article",
+    "url": "https://backable.biz/raises/6N8A8XhebDimbCBXamamSTPPFcpwAVWDPUVQmo3DC7MA",
+    "description": "Multichain financial-account project using Ika dWallets. Backable reports $50,857.71 accepted, split between treasury and liquidity. Product capabilities and self-custody assertions remain founder claims.",
+    "tags": [
+      "MetaDAO",
+      "Company",
+      "project:final-wallet"
+    ],
+    "evidenceNote": "Official platform status, accepted amount, product overview and disclosures reviewed December 2, 2026. Platform-reported accepted proceeds: $50,857.71. Business, legal and operational statements remain attributed. This living reference has no established original publication or first-trading timestamp; no date invented.",
+    "verification": "source-checked",
+    "sourceUrl": "https://backable.biz/raises/6N8A8XhebDimbCBXamamSTPPFcpwAVWDPUVQmo3DC7MA",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "company-cope",
+    "title": "Cope: official company and raise record",
+    "author": "Cope / Backable",
+    "date": null,
+    "dateKind": "unknown",
+    "datePrecision": "unknown",
+    "undatedReference": true,
+    "type": "article",
+    "url": "https://backable.biz/raises/PbXeyj6LK7zHcUpAo5NjVSmmmBbBNmRGCWgyrsKrYez",
+    "description": "A proposed Solana synthetic-perpetuals venue. Backable reports $50,000 accepted from a larger oversubscribed sale. Leverage, execution and cashback statements describe the founder’s design, not independently verified live capabilities.",
+    "tags": [
+      "MetaDAO",
+      "Company",
+      "project:cope"
+    ],
+    "evidenceNote": "Official platform status, accepted amount, product overview and disclosures reviewed December 2, 2026. Platform-reported accepted proceeds: $50,000. Business, legal and operational statements remain attributed. This living reference has no established original publication or first-trading timestamp; no date invented.",
+    "verification": "source-checked",
+    "sourceUrl": "https://backable.biz/raises/PbXeyj6LK7zHcUpAo5NjVSmmmBbBNmRGCWgyrsKrYez",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "company-mimikrew",
+    "title": "MimiKrew: official company and raise record",
+    "author": "MimiKrew / Backable",
+    "date": null,
+    "dateKind": "unknown",
+    "datePrecision": "unknown",
+    "undatedReference": true,
+    "type": "article",
+    "url": "https://backable.biz/raises/GNdWZYqnTZPLxAQ8VivUqQ3PE4i7KHnXL2TzjprbzTut",
+    "description": "Collective Pokémon pack-opening project with pooled contributions and proportional payouts. Backable reports $20,000 accepted, distinct from commitments; the raise record describes a product still being built.",
+    "tags": [
+      "MetaDAO",
+      "Company",
+      "project:mimikrew"
+    ],
+    "evidenceNote": "Official platform status, accepted amount, product overview and disclosures reviewed December 2, 2026. Platform-reported accepted proceeds: $20,000. Business, legal and operational statements remain attributed. This living reference has no established original publication or first-trading timestamp; no date invented.",
+    "verification": "source-checked",
+    "sourceUrl": "https://backable.biz/raises/GNdWZYqnTZPLxAQ8VivUqQ3PE4i7KHnXL2TzjprbzTut",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "company-drawup",
+    "title": "DrawUp: official company and raise record",
+    "author": "DrawUp / Backable",
+    "date": null,
+    "dateKind": "unknown",
+    "datePrecision": "unknown",
+    "undatedReference": true,
+    "type": "article",
+    "url": "https://backable.biz/raises/6JchnoE9U6yVuKqCAc8EmDK5Y8KGaYyGhaXK9ACfcvDw",
+    "description": "A randomized prop-firm evaluation-challenge product. Backable reports $20,000 accepted and distinguishes that from roughly $348,000 committed. Its roadmap and proposed partnership are not evidence of a shipped product or signed agreement.",
+    "tags": [
+      "MetaDAO",
+      "Company",
+      "project:drawup"
+    ],
+    "evidenceNote": "Official platform status, accepted amount, product overview and disclosures reviewed December 2, 2026. Platform-reported accepted proceeds: $20,000. Business, legal and operational statements remain attributed. This living reference has no established original publication or first-trading timestamp; no date invented.",
+    "verification": "source-checked",
+    "sourceUrl": "https://backable.biz/raises/6JchnoE9U6yVuKqCAc8EmDK5Y8KGaYyGhaXK9ACfcvDw",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "company-orendal",
+    "title": "Orendal: official company and raise record",
+    "author": "Orendal / Backable",
+    "date": null,
+    "dateKind": "unknown",
+    "datePrecision": "unknown",
+    "undatedReference": true,
+    "type": "article",
+    "url": "https://backable.biz/raises/GQnX6vt9VBtGpsLyyrXJkjpVroFAAtCQjySvx1hii6iT",
+    "description": "Token-launch research and comparison project. Backable marks the raise funded with $20,000 accepted. The profile distinguishes an internal beta from planned public access, alerts and wider coverage.",
+    "tags": [
+      "MetaDAO",
+      "Company",
+      "project:orendal"
+    ],
+    "evidenceNote": "Official platform status, accepted amount, product overview and disclosures reviewed December 2, 2026. Platform-reported accepted proceeds: $20,000. Business, legal and operational statements remain attributed. This living reference has no established original publication or first-trading timestamp; no date invented.",
+    "verification": "source-checked",
+    "sourceUrl": "https://backable.biz/raises/GQnX6vt9VBtGpsLyyrXJkjpVroFAAtCQjySvx1hii6iT",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "company-defi-drones",
+    "title": "DeFi Drones: official company and raise record",
+    "author": "DeFi Drones / Backable",
+    "date": null,
+    "dateKind": "unknown",
+    "datePrecision": "unknown",
+    "undatedReference": true,
+    "type": "article",
+    "url": "https://backable.biz/raises/BauKKwgxSzRTJPMYWFVCFQgAaspvPnCzX1RgyKr9SuQS",
+    "description": "A proposed yield-funded prize game on Solana. Backable reports $10,000 accepted; the founder lists a demo while deposit and prize programs remain planned. The no-loss description does not establish guaranteed principal protection.",
+    "tags": [
+      "MetaDAO",
+      "Company",
+      "project:defi-drones"
+    ],
+    "evidenceNote": "Official platform status, accepted amount, product overview and disclosures reviewed December 2, 2026. Platform-reported accepted proceeds: $10,000. Business, legal and operational statements remain attributed. This living reference has no established original publication or first-trading timestamp; no date invented.",
+    "verification": "source-checked",
+    "sourceUrl": "https://backable.biz/raises/BauKKwgxSzRTJPMYWFVCFQgAaspvPnCzX1RgyKr9SuQS",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "research-01resolved-weekly-2026-10-19",
+    "title": "Umbra V2, Solomon Liquidity and MimiKrew’s Raise",
+    "date": "2026-10-19",
+    "type": "article",
+    "author": "01Resolved / James and Drew",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "url": "https://01resolved.com/research/umbra-launches-v2-and-private-yield-dollars-solomon-approves-700k-liquidity-move-and-mimikrew-raises-20k/",
+    "description": "The weekly briefing covers Umbra V2 and uUSDv, Solomon’s liquidity decision, MimiKrew’s accepted funding and Backable’s permissionless reopening. The article’s live proposal snapshots and planned raises describe its publication date, not current outcomes.",
+    "tags": [
+      "MetaDAO",
+      "Research",
+      "Decision Markets",
+      "project:umbra",
+      "project:solomon",
+      "project:mimikrew"
+    ],
+    "evidenceNote": "Complete article read December 2, 2026; publication date corroborated by the publisher RSS. Archived snapshots remain historical, not current project metrics. No independent transaction, legal-rights or operational audit.",
+    "verification": "source-checked",
+    "sourceUrl": "https://01resolved.com/research/umbra-launches-v2-and-private-yield-dollars-solomon-approves-700k-liquidity-move-and-mimikrew-raises-20k/",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "research-01resolved-october-platform-upgrade",
+    "title": "01Resolved October Platform Upgrade",
+    "date": "2026-10-24",
+    "type": "article",
+    "author": "01Resolved / James and Drew",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "url": "https://01resolved.com/research/01resolved-october-platform-upgrade/",
+    "description": "The publisher explains treasury-backing charts, operating metrics, holder analysis, performance packages and financial calculation breakdowns. Allowance projections, token unlocks and claimed tokens are distinct measures; these analytics are not an independent audit.",
+    "tags": [
+      "MetaDAO",
+      "Research",
+      "Decision Markets",
+      "Research"
+    ],
+    "evidenceNote": "Complete article read December 2, 2026; publication date corroborated by the publisher RSS. Archived snapshots remain historical, not current project metrics. No independent transaction, legal-rights or operational audit.",
+    "verification": "source-checked",
+    "sourceUrl": "https://01resolved.com/research/01resolved-october-platform-upgrade/",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "research-01resolved-weekly-2026-10-25",
+    "title": "Jurassic’s Deaton Acquisition, Umbra’s Budget and New Raises",
+    "date": "2026-10-25",
+    "type": "article",
+    "author": "01Resolved / James and Drew",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "url": "https://01resolved.com/research/jurassic-acquires-600k-triceratops-umbra-raises-budget-to-150k-and-01resolved-upgrades-analytics/",
+    "description": "01Resolved reports Jurassic’s fossil acquisition, Umbra’s approved budget, the Inner Table and DrawUp raises, Loyal’s EarnMax release and Orendal’s funding. Business metrics and execution reports remain attributed; proposal approval alone does not prove execution.",
+    "tags": [
+      "MetaDAO",
+      "Research",
+      "Decision Markets",
+      "project:jurassic-finance",
+      "project:umbra",
+      "project:inner-table",
+      "project:drawup",
+      "project:orendal",
+      "project:loyal"
+    ],
+    "evidenceNote": "Complete article read December 2, 2026; publication date corroborated by the publisher RSS. Archived snapshots remain historical, not current project metrics. No independent transaction, legal-rights or operational audit.",
+    "verification": "source-checked",
+    "sourceUrl": "https://01resolved.com/research/jurassic-acquires-600k-triceratops-umbra-raises-budget-to-150k-and-01resolved-upgrades-analytics/",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "hanson-lexicographic-proxy-futarchy-2026",
+    "title": "Without A Sacred Quest, Our Civilization Falls",
+    "author": "Robin Hanson",
+    "date": "2026-10-31",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "type": "article",
+    "url": "https://www.overcomingbias.com/p/without-a-sacred-quest-our-civilization",
+    "description": "Hanson proposes lexicographic futarchy: a hierarchy of outcome measures for decisions where a higher-priority measure cannot clearly distinguish the options. A November 1 addition describes proxy futarchy. This is a theoretical governance proposal, not evidence of adoption by MetaDAO.",
+    "tags": [
+      "Robin Hanson",
+      "Futarchy",
+      "Decision Markets",
+      "Theory"
+    ],
+    "evidenceNote": "Complete main article read December 2, 2026. October 31 publication confirmed by the publisher and RSS; November 1 is an expressly marked addition, not the original publication date. Included for substantive mechanism design, rather than an incidental prediction-market mention.",
+    "verification": "source-checked",
+    "sourceUrl": "https://www.overcomingbias.com/p/without-a-sacred-quest-our-civilization",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "ownership-report-24-recording",
+    "title": "Ownership Report #24: Inside Bricks, the LEGO Gacha From Rip Cars",
+    "author": "OwnershipFM / 8bitpenis",
+    "date": "2026-12-01",
+    "type": "video",
+    "url": "https://www.youtube.com/watch?v=RNTECWHjt8E",
+    "description": "Rip Cars founder David discusses Bricks, its planned LEGO collectible packs, inventory, retention and fundraising. Sales, trading volume, valuation models and implementation timelines remain guest claims; the interview does not independently verify them.",
+    "tags": [
+      "Ownership",
+      "MetaDAO",
+      "project:ripcars"
+    ],
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://www.youtube.com/watch?v=RNTECWHjt8E",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02",
+    "evidenceNote": "Publisher overview, chapter guide, channel identity, upload date and public English automatic-caption export reviewed December 2, 2026. Caption recovery is not full caption reading or manual listening. Claims and numbers not independently validated. Upload date is separate from fundraising and event dates. Companion/condensed editions are identified in the description where applicable."
   }
 ]

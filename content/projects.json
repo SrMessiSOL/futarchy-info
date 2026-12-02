@@ -246,9 +246,10 @@
     ],
     "companyUrl": "https://metadao.fi/companies/accrue",
     "resourceId": "company-accrue",
-    "coverage": "raise",
-    "checkedAt": "2026-10-08",
-    "website": null
+    "coverage": "historical-raise",
+    "checkedAt": "2026-12-02",
+    "website": null,
+    "evidenceNote": "ACCRUE-002 is Passed; the company interface shows Migrated / Redeem ACCRUE. Historical funded coverage is retained. November 11 is proposal creation, not a verified liquidation-completion date; actual redemption and legal execution not independently inspected."
   },
   {
     "id": "superclaw",
@@ -1149,5 +1150,111 @@
     "resourceId": "company-inner-table",
     "coverage": "raise",
     "checkedAt": "2026-12-01"
+  },
+  {
+    "id": "mori-finance",
+    "name": "Mori Finance",
+    "aliases": [
+      "Mori Finance",
+      "Mori"
+    ],
+    "companyUrl": "https://metadao.com/companies/mori-finance",
+    "resourceId": "company-mori-finance",
+    "coverage": "raise",
+    "checkedAt": "2026-12-02",
+    "website": "https://mori.finance/",
+    "evidenceNote": "Official platform reports funded/accepted proceeds as of December 2, 2026; not an independent transaction audit or proof of product delivery."
+  },
+  {
+    "id": "1609sat",
+    "name": "1609SAT",
+    "aliases": [
+      "1609SAT"
+    ],
+    "companyUrl": "https://metadao.com/companies/1609sat",
+    "resourceId": "company-1609sat",
+    "coverage": "raise",
+    "checkedAt": "2026-12-02",
+    "website": "https://1609sat.com/",
+    "evidenceNote": "Official platform reports funded/accepted proceeds as of December 2, 2026; not an independent transaction audit or proof of product delivery."
+  },
+  {
+    "id": "final-wallet",
+    "name": "Final",
+    "aliases": [
+      "Final",
+      "Final Wallet"
+    ],
+    "companyUrl": "https://backable.biz/raises/6N8A8XhebDimbCBXamamSTPPFcpwAVWDPUVQmo3DC7MA",
+    "resourceId": "company-final-wallet",
+    "coverage": "raise",
+    "checkedAt": "2026-12-02",
+    "website": "https://finalwallet.app/",
+    "evidenceNote": "Official platform reports funded/accepted proceeds as of December 2, 2026; not an independent transaction audit or proof of product delivery."
+  },
+  {
+    "id": "cope",
+    "name": "Cope",
+    "aliases": [
+      "Cope"
+    ],
+    "companyUrl": "https://backable.biz/raises/PbXeyj6LK7zHcUpAo5NjVSmmmBbBNmRGCWgyrsKrYez",
+    "resourceId": "company-cope",
+    "coverage": "raise",
+    "checkedAt": "2026-12-02",
+    "website": "https://cope.market/",
+    "evidenceNote": "Official platform reports funded/accepted proceeds as of December 2, 2026; not an independent transaction audit or proof of product delivery."
+  },
+  {
+    "id": "mimikrew",
+    "name": "MimiKrew",
+    "aliases": [
+      "MimiKrew"
+    ],
+    "companyUrl": "https://backable.biz/raises/GNdWZYqnTZPLxAQ8VivUqQ3PE4i7KHnXL2TzjprbzTut",
+    "resourceId": "company-mimikrew",
+    "coverage": "raise",
+    "checkedAt": "2026-12-02",
+    "website": "https://mimikrew.xyz/",
+    "evidenceNote": "Official platform reports funded/accepted proceeds as of December 2, 2026; not an independent transaction audit or proof of product delivery."
+  },
+  {
+    "id": "drawup",
+    "name": "DrawUp",
+    "aliases": [
+      "DrawUp"
+    ],
+    "companyUrl": "https://backable.biz/raises/6JchnoE9U6yVuKqCAc8EmDK5Y8KGaYyGhaXK9ACfcvDw",
+    "resourceId": "company-drawup",
+    "coverage": "raise",
+    "checkedAt": "2026-12-02",
+    "website": "https://drawup.xyz/",
+    "evidenceNote": "Official platform reports funded/accepted proceeds as of December 2, 2026; not an independent transaction audit or proof of product delivery."
+  },
+  {
+    "id": "orendal",
+    "name": "Orendal",
+    "aliases": [
+      "Orendal"
+    ],
+    "companyUrl": "https://backable.biz/raises/GQnX6vt9VBtGpsLyyrXJkjpVroFAAtCQjySvx1hii6iT",
+    "resourceId": "company-orendal",
+    "coverage": "raise",
+    "checkedAt": "2026-12-02",
+    "website": null,
+    "evidenceNote": "Official platform reports funded/accepted proceeds as of December 2, 2026; not an independent transaction audit or proof of product delivery."
+  },
+  {
+    "id": "defi-drones",
+    "name": "DeFi Drones",
+    "aliases": [
+      "DeFi Drones"
+    ],
+    "companyUrl": "https://backable.biz/raises/BauKKwgxSzRTJPMYWFVCFQgAaspvPnCzX1RgyKr9SuQS",
+    "resourceId": "company-defi-drones",
+    "coverage": "raise",
+    "checkedAt": "2026-12-02",
+    "website": "https://defidrones.com/",
+    "evidenceNote": "Official platform reports funded/accepted proceeds as of December 2, 2026; not an independent transaction audit or proof of product delivery."
   }
 ]

@@ -1,0 +1,612 @@
+{
+  "checkedAt": "2026-12-02",
+  "ownership": {
+    "channelUrl": "https://www.youtube.com/channel/UCfzkfM7qBSWpNnY7H7meEeQ/videos",
+    "videoCount": 61,
+    "feedEpisodes": [
+      {
+        "title": "Ownership Podcast S2 E06: FP (Sanctum)",
+        "date": "Wed, 18 Nov 2026 17:41:39 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S2-E06-FP-Sanctum-e3skoo9",
+        "catalogIds": [
+          "ownership-s2-e06-sanctum"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S2 E05: Pavan (Mori Finance)",
+        "date": "Thu, 12 Nov 2026 12:40:53 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S2-E05-Pavan-Mori-Finance-e3s9044",
+        "catalogIds": [
+          "ownership-s2-e05-mori-finance"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S2 E04: Marc Ryan (Spout Finance)",
+        "date": "Mon, 02 Nov 2026 15:31:25 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S2-E04-Marc-Ryan-Spout-Finance-e3rjqi2",
+        "catalogIds": [
+          "ownership-s2-e04-spout-finance"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S2 E03: Lili (over.computer)",
+        "date": "Mon, 26 Oct 2026 23:34:03 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S2-E03-Lili-over-computer-e3r55ao",
+        "catalogIds": [
+          "ownership-s2-e03-over-computer"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S2 E02: Kirat (The Inner Table)",
+        "date": "Mon, 19 Oct 2026 15:55:01 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S2-E02-Kirat-The-Inner-Table-e3qod99",
+        "catalogIds": [
+          "ownership-s2-e02-inner-table"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S2 E01: Tim (The Syndicate)",
+        "date": "Mon, 05 Oct 2026 17:34:48 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S2-E01-Tim-The-Syndicate-e3purr9",
+        "catalogIds": [
+          "ownership-backfill-0"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S1 E12: Tony (Epicentral)",
+        "date": "Mon, 20 Jul 2026 20:24:50 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S1-E12-Tony-Epicentral-e3mashp",
+        "catalogIds": [
+          "ownership-backfill-1"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S1 E11: Shrii (Credible)",
+        "date": "Mon, 13 Jul 2026 23:05:22 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S1-E11-Shrii-Credible-e3m1tcq",
+        "catalogIds": [
+          "ownership-backfill-2"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S1 E10: Ranga (Solomon Labs)",
+        "date": "Mon, 13 Jul 2026 22:29:48 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S1-E10-Ranga-Solomon-Labs-e3m1s3b",
+        "catalogIds": [
+          "ownership-backfill-3"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S1 E9: Hunter (Laso)",
+        "date": "Mon, 29 Jun 2026 16:40:07 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S1-E9-Hunter-Laso-e3lealb",
+        "catalogIds": [
+          "ownership-backfill-4"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S1 E8: Arad (Lightcone)",
+        "date": "Mon, 25 May 2026 15:57:13 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S1-E8-Arad-Lightcone-e3jse3e",
+        "catalogIds": [
+          "ownership-backfill-5"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S1 E7: Proph3t (MetaDAO)",
+        "date": "Wed, 22 Apr 2026 21:37:33 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S1-E7-Proph3t-MetaDAO-e3iaen4",
+        "catalogIds": [
+          "ownership-backfill-6"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S1 E6: Maushish (Paystream)",
+        "date": "Mon, 30 Mar 2026 15:00:00 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S1-E6-Maushish-Paystream-e3h62nf",
+        "catalogIds": [
+          "res-260"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S1 E5: Sheldon (P2P.me)",
+        "date": "Mon, 23 Mar 2026 19:08:21 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S1-E5-Sheldon-P2P-me-e3gs8a3",
+        "catalogIds": [
+          "res-259"
+        ]
+      },
+      {
+        "title": "Ownership S1 E4: Chris (Loyal)",
+        "date": "Mon, 16 Mar 2026 19:53:28 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-S1-E4-Chris-Loyal-e3ghnna",
+        "catalogIds": [
+          "res-258"
+        ]
+      },
+      {
+        "title": "Ownership S1E3: Kru (Umbra)",
+        "date": "Wed, 04 Mar 2026 21:27:32 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-S1E3-Kru-Umbra-e3fuqkg",
+        "catalogIds": [
+          "res-199"
+        ]
+      },
+      {
+        "title": "Ownership S1E2: rakka (Omnipair)",
+        "date": "Fri, 27 Feb 2026 13:01:30 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-S1E2-rakka-Omnipair-e3fmoq2",
+        "catalogIds": [
+          "res-257"
+        ]
+      },
+      {
+        "title": "Ownership S1E0: 8bitpenis (Ownership)",
+        "date": "Fri, 20 Feb 2026 11:48:22 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-S1E0-8bitpenis-Ownership-e3fbsfu",
+        "catalogIds": [
+          "res-250"
+        ]
+      },
+      {
+        "title": "Ownership S1 E1: Anas (FlashTrade)",
+        "date": "Thu, 19 Feb 2026 17:34:32 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-S1-E1-Anas-FlashTrade-e3fap4m",
+        "catalogIds": [
+          "ownership-s1-e1-anas-flashtrade"
+        ]
+      }
+    ],
+    "streams": "Publisher channel reports no streams tab",
+    "newlyPublishedReport": 24,
+    "heldReport": 23,
+    "fullNumberedRadioAudioMissing": [
+      4,
+      13
+    ],
+    "priorCaptionReviewQueue": [
+      "ownership-report-15-recording",
+      "ownership-report-16-recording",
+      "ownership-report-6-recording",
+      "ownership-report-1-recording"
+    ],
+    "newCaptionReviewQueue": [
+      "ownership-report-24-recording"
+    ]
+  },
+  "metadaoChannel": {
+    "videoCount": 42,
+    "unmatched": [
+      {
+        "id": "SL6V59LBsq0",
+        "title": "Inaugural Ownership Meeting - Promo",
+        "url": "https://www.youtube.com/watch?v=SL6V59LBsq0"
+      }
+    ],
+    "boundary": "The sole unmatched promo is excluded in favor of the recorded meeting."
+  },
+  "resolved": {
+    "sitemapUrls": 62,
+    "missingUrls": []
+  },
+  "backable": {
+    "sourceUrl": "https://backable.biz/raises?filter=funded",
+    "fundedProjectIds": [
+      "the-syndicate",
+      "jurassic-finance",
+      "inner-table",
+      "ordr",
+      "hivebits",
+      "kimia",
+      "final-wallet",
+      "futardio-cult",
+      "superclaw",
+      "cope",
+      "gesim",
+      "mimikrew",
+      "drawup",
+      "orendal",
+      "predict",
+      "accrue",
+      "lfown",
+      "basket",
+      "defi-drones",
+      "areal-finance"
+    ],
+    "allRegistered": true,
+    "boundary": "Directory and raise records report funding; this is not independent chain reconciliation or evidence every funded company remains operating."
+  },
+  "sourceObservations": [
+    {
+      "key": "directory",
+      "url": "https://metadao.com/companies",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "key": "decisions",
+      "url": "https://metadao.com/decisions",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "key": "01resolved-sitemap",
+      "url": "https://01resolved.com/research/sitemap-posts.xml",
+      "finalUrl": "https://01resolved.com/research/sitemap-posts.xml",
+      "status": 200,
+      "sha256": "b2ee1ff78098903a01c0f70d081a28cfae602a8a40dfd95f1d25a0e1c179c0f5",
+      "length": 21465,
+      "title": []
+    },
+    {
+      "key": "01resolved-rss",
+      "url": "https://01resolved.com/research/rss/",
+      "finalUrl": "https://01resolved.com/research/rss/",
+      "status": 200,
+      "sha256": "2a63ac31e10bbd658a97ff7ada9d15c1058ec3ad99e6ab56aee3e8795b0e83f0",
+      "length": 336789,
+      "title": [
+        "<![CDATA[Ownership Coin Research & Decision Market Analysis | 01Resolved]]>"
+      ]
+    },
+    {
+      "key": "hanson-feed",
+      "url": "https://www.overcomingbias.com/feed",
+      "finalUrl": "https://www.overcomingbias.com/feed",
+      "status": 200,
+      "sha256": "a38416005f8742a6f61686b8bcf2c88bbf6762394fb84f683d0196b50cc78ee0",
+      "length": 108758,
+      "title": [
+        "<![CDATA[Overcoming Bias]]>"
+      ]
+    },
+    {
+      "key": "metadao-feed",
+      "url": "https://blog.metadao.fi/feed",
+      "finalUrl": "https://blog.metadao.fi/feed",
+      "status": 200,
+      "sha256": "379a79963df51d82aa80e1ca2a852007684b9539fadeed708c93f121a1d5b5d0",
+      "length": 80146,
+      "title": [
+        "<![CDATA[MetaDAO - Medium]]>"
+      ]
+    },
+    {
+      "key": "loyal-blog",
+      "url": "https://askloyal.com/blog",
+      "finalUrl": "https://askloyal.com/blog",
+      "status": 200,
+      "sha256": "cadff736635011c891ae68460b325158b47add008e5e0894704ad261fa481138",
+      "length": 59483,
+      "title": [
+        "Blog | Loyal"
+      ]
+    },
+    {
+      "key": "umbra-blog",
+      "url": "https://hub.umbraprivacy.com/",
+      "finalUrl": "https://hub.umbraprivacy.com/",
+      "status": 200,
+      "sha256": "2f272abeb1de67b272524fa414a8068ba9d09803877eacd3857718e7b64a584d",
+      "length": 328101,
+      "title": [
+        "Umbra"
+      ]
+    },
+    {
+      "key": "solomon-feed",
+      "url": "https://blog.solomonlabs.org/feed",
+      "finalUrl": "https://blog.solomonlabs.org/feed",
+      "status": 200,
+      "sha256": "2a6847eecc1a328c915941603008f889985ced3b87c96023f5c9609d2a956220",
+      "length": 325058,
+      "title": [
+        "<![CDATA[Solomon]]>"
+      ]
+    },
+    {
+      "key": "company-ripcars",
+      "url": "https://metadao.fi/companies/ripcars",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "key": "site-ripcars",
+      "url": "https://ripcars.io/",
+      "finalUrl": "https://ripcars.io/",
+      "status": 200,
+      "sha256": "879a9270b74a920dafb119589888383e25ca15441f45478753f84e2d8045ed93",
+      "length": 3326,
+      "title": [
+        "Rip Cars — Rip the pack and reveal your dream car"
+      ]
+    },
+    {
+      "key": "company-credible",
+      "url": "https://metadao.fi/companies/credible",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "key": "site-credible",
+      "url": "https://credible.finance/",
+      "finalUrl": "https://credible.finance/",
+      "status": 200,
+      "sha256": "a88d8f880c34c94b439a709b8c473aaacb64a2983e414336520e086feefa201e",
+      "length": 266218,
+      "title": [
+        "Credible, Modern Payments for Modern Businesses"
+      ]
+    },
+    {
+      "key": "company-laso-finance",
+      "url": "https://metadao.fi/companies/laso-finance",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "key": "site-laso-finance",
+      "url": "https://laso.finance/",
+      "finalUrl": "https://laso.finance/",
+      "status": 200,
+      "sha256": "11e069d8b80e9b427fe31800fb01fed205366b7c592aa98d73366c08db576a63",
+      "length": 42101,
+      "title": [
+        "Laso Finance | Crypto Prepaid Cards &amp; Gift Cards"
+      ]
+    },
+    {
+      "key": "company-avici",
+      "url": "https://metadao.fi/companies/avici",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "key": "site-avici",
+      "url": "https://avici.money/",
+      "finalUrl": "https://avici.money/",
+      "status": 200,
+      "sha256": "426713ce4766d54f472baa174eef52cbb9961ca182a908265e6d3449e06bf2f9",
+      "length": 370048,
+      "title": [
+        "Avici - Home"
+      ]
+    },
+    {
+      "key": "company-umbra",
+      "url": "https://metadao.fi/companies/umbra",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "key": "site-umbra",
+      "url": "https://www.umbraprivacy.com/",
+      "finalUrl": "https://www.umbraprivacy.com/",
+      "status": 200,
+      "sha256": "e5bbf45a7a6ff58ce5aed1a19f29c4ff0a133b89521f545419624719846a0005",
+      "length": 75494,
+      "title": [
+        "Umbra"
+      ]
+    },
+    {
+      "key": "company-solomon",
+      "url": "https://metadao.fi/companies/solomon",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "key": "site-solomon",
+      "url": "https://solomonlabs.org/",
+      "finalUrl": "https://solomonlabs.org/",
+      "status": 200,
+      "sha256": "6bee34172682a3780030a646e115bca7cfbadf136de58991aaac382251a1a448",
+      "length": 222240,
+      "title": [
+        "Solomon - The end to idle capital."
+      ]
+    },
+    {
+      "key": "company-p2p-protocol",
+      "url": "https://metadao.fi/companies/p2p-protocol",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "key": "company-omnipair",
+      "url": "https://metadao.fi/companies/omnipair",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "key": "site-omnipair",
+      "url": "https://www.omnipair.fi/",
+      "finalUrl": "https://www.omnipair.fi/",
+      "status": 200,
+      "sha256": "0db590cbe95273b03bbd589d3b8ef6ec9eade638448dd1f60a929011174c7302",
+      "length": 158765,
+      "title": [
+        "Permissionless DeFi on Solana"
+      ]
+    },
+    {
+      "key": "company-jurassic-finance",
+      "url": "https://metadao.fi/companies/jurassic-finance",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "key": "site-jurassic-finance",
+      "url": "https://app.jurassic.finance/",
+      "finalUrl": "https://app.jurassic.finance/",
+      "status": 200,
+      "sha256": "73155facef0e3a4c88e4e87a7daaf2242104baa3ec2c5e9383891c2b7be969bc",
+      "length": 2337,
+      "title": [
+        "Jurassic Finance"
+      ]
+    },
+    {
+      "key": "company-ordr",
+      "url": "https://metadao.fi/companies/ordr",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "key": "site-ordr",
+      "url": "https://www.ordrtrade.com/",
+      "finalUrl": "https://www.ordrtrade.com/",
+      "status": 200,
+      "sha256": "2b7ead9054ee96759fcfcb84e7450fc78cb9bd10aad0a7d262279d2158827448",
+      "length": 219086,
+      "title": [
+        "A Fully Onchain Orderbook DEX | ordr.trade"
+      ]
+    },
+    {
+      "key": "company-kimia",
+      "url": "https://metadao.fi/companies/kimia",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "key": "site-kimia",
+      "url": "https://kimia.live/",
+      "error": "The read operation timed out"
+    },
+    {
+      "key": "company-futardio-cult",
+      "url": "https://metadao.fi/companies/futardio-cult",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "key": "company-gesim",
+      "url": "https://metadao.fi/companies/gesim",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "key": "site-gesim",
+      "url": "https://www.gesim.xyz/",
+      "finalUrl": "https://www.gesim.xyz/",
+      "status": 200,
+      "sha256": "c5758bb39e1c325cca9cb09658fba1345e33eac8d5d885b75e08053be319f55c",
+      "length": 3171,
+      "title": [
+        "GeSIM — Live anywhere. Explain yourself to no one."
+      ]
+    },
+    {
+      "key": "company-loyal",
+      "url": "https://metadao.fi/companies/loyal",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "key": "site-loyal",
+      "url": "https://askloyal.com/",
+      "finalUrl": "https://askloyal.com/",
+      "status": 200,
+      "sha256": "3e9d5143d954d9655b3f2e31efdd675fc3b7682efd07f64931dcf4952feec4bf",
+      "length": 97337,
+      "title": [
+        "Loyal: Solana Wallet That Earns Yield Automatically"
+      ]
+    },
+    {
+      "key": "company-hivebits",
+      "url": "https://metadao.fi/companies/hivebits",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "key": "company-basket",
+      "url": "https://metadao.fi/companies/basket",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "key": "site-basket",
+      "url": "https://basketsolana.xyz/",
+      "finalUrl": "https://basketsolana.xyz/",
+      "status": 200,
+      "sha256": "a19a7bbc330e568df301704f9c09e230231f6103bc16ea0a467ffeadeb30c37a",
+      "length": 79808,
+      "title": [
+        "Basket | Conviction, composed."
+      ]
+    },
+    {
+      "key": "company-lfown",
+      "url": "https://metadao.fi/companies/lfown",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "key": "company-areal-finance",
+      "url": "https://metadao.fi/companies/areal-finance",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "key": "site-areal-finance",
+      "url": "https://areal.finance/",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "key": "company-accrue",
+      "url": "https://metadao.fi/companies/accrue",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "key": "company-superclaw",
+      "url": "https://metadao.fi/companies/superclaw",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "key": "site-superclaw",
+      "url": "https://superclaw.org/",
+      "error": "<urlopen error [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión>"
+    },
+    {
+      "key": "company-predict",
+      "url": "https://metadao.fi/companies/predict",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "key": "company-the-syndicate",
+      "url": "https://www.backable.biz/raises/EFUKEM6oaUMdCtVvgaqeV2E9baZ1ikkLng1kTakvjU7k",
+      "finalUrl": "https://backable.biz/raises/EFUKEM6oaUMdCtVvgaqeV2E9baZ1ikkLng1kTakvjU7k",
+      "status": 200,
+      "sha256": "87f2c17bf187c914649e1bae6843bf5916c702b559227f35c18581b412219123",
+      "length": 433153,
+      "title": [
+        "The Syndicate · backable"
+      ]
+    },
+    {
+      "key": "site-the-syndicate",
+      "url": "https://thesyndicate.games/",
+      "finalUrl": "https://thesyndicate.games/",
+      "status": 200,
+      "sha256": "b7ff5684c0037a0724ec24fc39fa0387f00d503b59b37dc1a66d75201ee93ff5",
+      "length": 72359,
+      "title": [
+        "The Syndicate"
+      ]
+    },
+    {
+      "key": "company-inner-table",
+      "url": "https://backable.biz/raises/BGyEf4Ew3VYhrfJBh7aAfr1CR73YivmsGNnaNC3JibRz",
+      "finalUrl": "https://backable.biz/raises/BGyEf4Ew3VYhrfJBh7aAfr1CR73YivmsGNnaNC3JibRz",
+      "status": 200,
+      "sha256": "00c0056ab505566a9aab13c34b0333e112d42105eccd8614d7b50e1f71c609fd",
+      "length": 369490,
+      "title": [
+        "The Inner Table · backable"
+      ]
+    }
+  ],
+  "limitations": [
+    "MetaDAO directory public text shows nine cards while its filter count is29; remaining client-rendered cards not fully reconciled. Public HTTP returns429 and browser tool failed to initialize.",
+    "Source observations indicate reachability/discovery checks only; no project checkedAt is refreshed solely fromHTTP200.",
+    "X archives were not fully reviewed; indexed public search results are leads, not verified dates or launch outcomes.",
+    "The monthly link audit flagged306 URLs needing review; these are not306 proven dead links.",
+    "Radio4 and13 distinct audio remains missing.",
+    "Report24 caption recovery is not full caption reading or listening.",
+    "Credible financial statements require holdings, wallet verification and NDA; not accessed.",
+    "Atlantic November29 prediction-market article is a relevance lead; full page unavailable, not added."
+  ],
+  "metadaoBlog": {
+    "sourceUrl": "https://blog.metadao.fi/feed",
+    "returnedPosts": 10,
+    "result": "All ten match existing canonical articles after removing the RSS source query; no duplicate added."
+  },
+  "hanson": {
+    "sourceUrl": "https://www.overcomingbias.com/feed",
+    "returnedPosts": 20,
+    "newRelevantArticle": "hanson-lexicographic-proxy-futarchy-2026",
+    "boundary": "Latest publication December1; selected substantive futarchy mechanism design. Other posts are wider cultural/political topics or incidental market mentions; not blanket imported."
+  }
+}

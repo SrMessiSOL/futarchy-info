@@ -7183,5 +7183,18 @@
       "textUrl": "/api/transcripts/ownership-s2-e02-inner-table",
       "jsonUrl": "/api/transcripts/ownership-s2-e02-inner-table?format=json"
     }
+  },
+  {
+    "resourceId": "ownership-report-24-recording",
+    "reviewMethod": "Publisher overview/chapter review and public automatic-caption recovery.",
+    "reviewBoundary": "Publisher overview and chapter guide reviewed. The complete available public English automatic-caption export was recovered, but captions have not been fully read or manually checked against the audio. Recognition errors, uncertain names and numbers, missed speech and timing errors may remain. No independent validation of the speakers’ business, legal or financial claims.",
+    "checkedAt": "2026-12-02",
+    "sections": [],
+    "transcript": {
+      "status": "available",
+      "sha256": "d3062018b4e8212435ce42858d1a2716b523ba100750c2ddc585c09a63472ddd",
+      "textUrl": "/api/transcripts/ownership-report-24-recording",
+      "jsonUrl": "/api/transcripts/ownership-report-24-recording?format=json"
+    }
   }
 ]

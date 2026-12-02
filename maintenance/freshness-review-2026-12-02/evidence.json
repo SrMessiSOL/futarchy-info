@@ -1,0 +1,131 @@
+{
+  "checkedAt": "2026-12-02",
+  "scope": "Bounded source/roster freshness review; not an exhaustive claim about all public sources.",
+  "mergedRelease": {
+    "pr": 133,
+    "sha": "291097c84a4c1249e6616a3632444e28d50317c2",
+    "deploymentRun": 46898881475,
+    "conclusion": "success",
+    "liveVerification": "Reader/catalog, exact JSON and all154 corrected TXT passages matched merged main."
+  },
+  "addedResourceIds": [
+    "company-mori-finance",
+    "company-1609sat",
+    "company-final-wallet",
+    "company-cope",
+    "company-mimikrew",
+    "company-drawup",
+    "company-orendal",
+    "company-defi-drones",
+    "research-01resolved-weekly-2026-10-19",
+    "research-01resolved-october-platform-upgrade",
+    "research-01resolved-weekly-2026-10-25",
+    "hanson-lexicographic-proxy-futarchy-2026",
+    "ownership-report-24-recording"
+  ],
+  "fundedProjects": [
+    {
+      "id": "mori-finance",
+      "name": "Mori Finance",
+      "sourceUrl": "https://metadao.com/companies/mori-finance",
+      "acceptedPlatformReported": 250000,
+      "website": "https://mori.finance/",
+      "boundary": "Platform-reported proceeds, not independently reconciled transactions. No first-trading date invented."
+    },
+    {
+      "id": "1609sat",
+      "name": "1609SAT",
+      "sourceUrl": "https://metadao.com/companies/1609sat",
+      "acceptedPlatformReported": 100000,
+      "website": "https://1609sat.com/",
+      "boundary": "Platform-reported proceeds, not independently reconciled transactions. No first-trading date invented."
+    },
+    {
+      "id": "final-wallet",
+      "name": "Final",
+      "sourceUrl": "https://backable.biz/raises/6N8A8XhebDimbCBXamamSTPPFcpwAVWDPUVQmo3DC7MA",
+      "acceptedPlatformReported": 50857.71,
+      "website": "https://finalwallet.app/",
+      "boundary": "Platform-reported proceeds, not independently reconciled transactions. No first-trading date invented."
+    },
+    {
+      "id": "cope",
+      "name": "Cope",
+      "sourceUrl": "https://backable.biz/raises/PbXeyj6LK7zHcUpAo5NjVSmmmBbBNmRGCWgyrsKrYez",
+      "acceptedPlatformReported": 50000,
+      "website": "https://cope.market/",
+      "boundary": "Platform-reported proceeds, not independently reconciled transactions. No first-trading date invented."
+    },
+    {
+      "id": "mimikrew",
+      "name": "MimiKrew",
+      "sourceUrl": "https://backable.biz/raises/GNdWZYqnTZPLxAQ8VivUqQ3PE4i7KHnXL2TzjprbzTut",
+      "acceptedPlatformReported": 20000,
+      "website": "https://mimikrew.xyz/",
+      "boundary": "Platform-reported proceeds, not independently reconciled transactions. No first-trading date invented."
+    },
+    {
+      "id": "drawup",
+      "name": "DrawUp",
+      "sourceUrl": "https://backable.biz/raises/6JchnoE9U6yVuKqCAc8EmDK5Y8KGaYyGhaXK9ACfcvDw",
+      "acceptedPlatformReported": 20000,
+      "website": "https://drawup.xyz/",
+      "boundary": "Platform-reported proceeds, not independently reconciled transactions. No first-trading date invented."
+    },
+    {
+      "id": "orendal",
+      "name": "Orendal",
+      "sourceUrl": "https://backable.biz/raises/GQnX6vt9VBtGpsLyyrXJkjpVroFAAtCQjySvx1hii6iT",
+      "acceptedPlatformReported": 20000,
+      "website": null,
+      "boundary": "Platform-reported proceeds, not independently reconciled transactions. No first-trading date invented."
+    },
+    {
+      "id": "defi-drones",
+      "name": "DeFi Drones",
+      "sourceUrl": "https://backable.biz/raises/BauKKwgxSzRTJPMYWFVCFQgAaspvPnCzX1RgyKr9SuQS",
+      "acceptedPlatformReported": 10000,
+      "website": "https://defidrones.com/",
+      "boundary": "Platform-reported proceeds, not independently reconciled transactions. No first-trading date invented."
+    }
+  ],
+  "lifecycle": {
+    "projectId": "accrue",
+    "outcome": "Passed termination authorization; company interface shows Migrated / Redeem",
+    "creationDate": "2026-11-11",
+    "executionVerified": false,
+    "historicalReportingRetained": [
+      "proposal-accrue-002",
+      "research-01resolved-weekly-2026-11-29"
+    ],
+    "boundary": "No previously public source is hidden. These exact reporting/closure records are reviewed exceptions; future promotion is held. Ordinary financial uses of accrue are not project references."
+  },
+  "heldSources": [
+    {
+      "url": "https://www.youtube.com/watch?v=i0bAQLb1p0E",
+      "title": "Ownership Report #23: Koturo",
+      "reason": "Backable marks Koturo claimable after missing its goal; no verified Ownership Radio appearance. A Report appearance does not meet the user retention exception. Captions recovered privately but not published.",
+      "fundingSource": "https://backable.biz/raises/ByzbmQ9Txzx95UZX7p9kjuxDTpuWEikkXY98KvnzkZC7"
+    }
+  ],
+  "publisherCaptions": [
+    {
+      "resourceId": "ownership-report-24-recording",
+      "sourceUrl": "https://www.youtube.com/watch?v=RNTECWHjt8E",
+      "publicationDate": "2026-12-01",
+      "captionSourceSha256": "d3062018b4e8212435ce42858d1a2716b523ba100750c2ddc585c09a63472ddd",
+      "publishedSegmentsSha256": "4376dc55a3dd06b7779bc3ff7326968acd1f85e3aafe3cb82090cb8da0544d6e",
+      "durationSeconds": 1885,
+      "segmentCount": 678,
+      "issues": [],
+      "reviewBoundary": "Publisher overview and chapter guide reviewed. The complete available public English automatic-caption export was recovered, but captions have not been fully read or manually checked against the audio. Recognition errors, uncertain names and numbers, missed speech and timing errors may remain. No independent validation of the speakers’ business, legal or financial claims."
+    }
+  ],
+  "validation": {
+    "existingTranscriptObjectsUnchanged": 78,
+    "newCaptionSegments": 678,
+    "localCheck": "All13 additions and both ACCRUE historical-reporting exceptions visible in main. Report24 reader, exact JSON attachment and all678 TXT passages verified. Koturo absent.",
+    "resolvedVisibilityGaps": [],
+    "resolvedUniqueUrlsVisible": 62
+  }
+}

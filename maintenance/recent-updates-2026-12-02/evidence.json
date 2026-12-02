@@ -1,0 +1,234 @@
+{
+  "checkedAt": "2026-12-02",
+  "addition": {
+    "resourceId": "hanson-justified-posteriors-2026",
+    "episodeUrl": "https://empiricrafting.substack.com/p/robin-hanson-radical-fixes-for-falling",
+    "transcriptUrl": "https://justifiedposteriors.com/transcripts/robin-hanson-radical-fixes/",
+    "publicationDate": "2026-11-09",
+    "conflictingCompanionDate": "2026-11-06",
+    "reviewBoundary": "Publisher overview, chapter guide and transcript 9:40–31:24; not full audio listening.",
+    "relevance": "Long-horizon information incentives, targeted subsidies, MetaDAO governance, manipulation and AI traders."
+  },
+  "productionVerification": {
+    "pr": 138,
+    "merge": "c8462cbd399d09b5db0170857fefd760de0d01fd",
+    "deploymentRun": 46942192951,
+    "deploymentResult": "success",
+    "checks": [
+      "reader and catalog route",
+      "exact JSON compared with merged main",
+      "all 152 corrected text passages in TXT download"
+    ]
+  },
+  "ownership": {
+    "videoCount": 61,
+    "newVideoIdsSinceEarlierInventory": [],
+    "feedCount": 19,
+    "feedEpisodes": [
+      {
+        "title": "Ownership Podcast S2 E06: FP (Sanctum)",
+        "date": "Wed, 18 Nov 2026 17:41:39 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S2-E06-FP-Sanctum-e3skoo9",
+        "catalogIds": [
+          "ownership-s2-e06-sanctum"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S2 E05: Pavan (Mori Finance)",
+        "date": "Thu, 12 Nov 2026 12:40:53 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S2-E05-Pavan-Mori-Finance-e3s9044",
+        "catalogIds": [
+          "ownership-s2-e05-mori-finance"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S2 E04: Marc Ryan (Spout Finance)",
+        "date": "Mon, 02 Nov 2026 15:31:25 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S2-E04-Marc-Ryan-Spout-Finance-e3rjqi2",
+        "catalogIds": [
+          "ownership-s2-e04-spout-finance"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S2 E03: Lili (over.computer)",
+        "date": "Mon, 26 Oct 2026 23:34:03 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S2-E03-Lili-over-computer-e3r55ao",
+        "catalogIds": [
+          "ownership-s2-e03-over-computer"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S2 E02: Kirat (The Inner Table)",
+        "date": "Mon, 19 Oct 2026 15:55:01 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S2-E02-Kirat-The-Inner-Table-e3qod99",
+        "catalogIds": [
+          "ownership-s2-e02-inner-table"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S2 E01: Tim (The Syndicate)",
+        "date": "Mon, 05 Oct 2026 17:34:48 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S2-E01-Tim-The-Syndicate-e3purr9",
+        "catalogIds": [
+          "ownership-backfill-0"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S1 E12: Tony (Epicentral)",
+        "date": "Mon, 20 Jul 2026 20:24:50 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S1-E12-Tony-Epicentral-e3mashp",
+        "catalogIds": [
+          "ownership-backfill-1"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S1 E11: Shrii (Credible)",
+        "date": "Mon, 13 Jul 2026 23:05:22 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S1-E11-Shrii-Credible-e3m1tcq",
+        "catalogIds": [
+          "ownership-backfill-2"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S1 E10: Ranga (Solomon Labs)",
+        "date": "Mon, 13 Jul 2026 22:29:48 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S1-E10-Ranga-Solomon-Labs-e3m1s3b",
+        "catalogIds": [
+          "ownership-backfill-3"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S1 E9: Hunter (Laso)",
+        "date": "Mon, 29 Jun 2026 16:40:07 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S1-E9-Hunter-Laso-e3lealb",
+        "catalogIds": [
+          "ownership-backfill-4"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S1 E8: Arad (Lightcone)",
+        "date": "Mon, 25 May 2026 15:57:13 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S1-E8-Arad-Lightcone-e3jse3e",
+        "catalogIds": [
+          "ownership-backfill-5"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S1 E7: Proph3t (MetaDAO)",
+        "date": "Wed, 22 Apr 2026 21:37:33 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S1-E7-Proph3t-MetaDAO-e3iaen4",
+        "catalogIds": [
+          "ownership-backfill-6"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S1 E6: Maushish (Paystream)",
+        "date": "Mon, 30 Mar 2026 15:00:00 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S1-E6-Maushish-Paystream-e3h62nf",
+        "catalogIds": [
+          "res-260"
+        ]
+      },
+      {
+        "title": "Ownership Podcast S1 E5: Sheldon (P2P.me)",
+        "date": "Mon, 23 Mar 2026 19:08:21 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S1-E5-Sheldon-P2P-me-e3gs8a3",
+        "catalogIds": [
+          "res-259"
+        ]
+      },
+      {
+        "title": "Ownership S1 E4: Chris (Loyal)",
+        "date": "Mon, 16 Mar 2026 19:53:28 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-S1-E4-Chris-Loyal-e3ghnna",
+        "catalogIds": [
+          "res-258"
+        ]
+      },
+      {
+        "title": "Ownership S1E3: Kru (Umbra)",
+        "date": "Wed, 04 Mar 2026 21:27:32 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-S1E3-Kru-Umbra-e3fuqkg",
+        "catalogIds": [
+          "res-199"
+        ]
+      },
+      {
+        "title": "Ownership S1E2: rakka (Omnipair)",
+        "date": "Fri, 27 Feb 2026 13:01:30 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-S1E2-rakka-Omnipair-e3fmoq2",
+        "catalogIds": [
+          "res-257"
+        ]
+      },
+      {
+        "title": "Ownership S1E0: 8bitpenis (Ownership)",
+        "date": "Fri, 20 Feb 2026 11:48:22 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-S1E0-8bitpenis-Ownership-e3fbsfu",
+        "catalogIds": [
+          "res-250"
+        ]
+      },
+      {
+        "title": "Ownership S1 E1: Anas (FlashTrade)",
+        "date": "Thu, 19 Feb 2026 17:34:32 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-S1-E1-Anas-FlashTrade-e3fap4m",
+        "catalogIds": [
+          "ownership-s1-e1-anas-flashtrade"
+        ]
+      }
+    ],
+    "streams": "Channel reports no streams tab",
+    "notes": "Alternative video/podcast editions are not separate episodes. Report 23 Koturo remains held under existing failed-raise retention policy. Distinct Radio 4/13 audio remains unresolved."
+  },
+  "primaryDiscovery": [
+    {
+      "key": "hanson",
+      "url": "https://empiricrafting.substack.com/p/robin-hanson-radical-fixes-for-falling",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "key": "credible",
+      "url": "https://blog.credible.finance/",
+      "status": 200
+    },
+    {
+      "key": "umbra",
+      "url": "https://hub.umbraprivacy.com/",
+      "status": 200
+    },
+    {
+      "key": "loyal",
+      "url": "https://askloyal.com/blog",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "key": "metadao",
+      "url": "https://blog.metadao.fi/feed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "key": "solomon",
+      "url": "https://blog.solomonlabs.org/feed",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "blockedLeads": [
+    {
+      "url": "https://x.com/crediblefin/status/2124460267291680841",
+      "topic": "October payment report"
+    },
+    {
+      "url": "https://x.com/ripcars/status/2126381219281805520",
+      "topic": "Bricks announcement"
+    },
+    {
+      "url": "https://x.com/1609SAT/status/2125569588687720799",
+      "topic": "Post-raise growth"
+    },
+    {
+      "url": "https://www.theatlantic.com/ideas/2026/11/prediction-markets-economics-gambling/689543/",
+      "topic": "The Tragedy of Prediction Markets"
+    }
+  ]
+}

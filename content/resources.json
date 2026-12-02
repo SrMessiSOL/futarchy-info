@@ -21373,5 +21373,28 @@
     "addedAt": "2026-12-02",
     "checkedAt": "2026-12-02",
     "evidenceNote": "Publisher overview, chapter guide, channel identity, upload date and public English automatic-caption export reviewed December 2, 2026. Caption recovery is not full caption reading or manual listening. Claims and numbers not independently validated. Upload date is separate from fundraising and event dates. Companion/condensed editions are identified in the description where applicable."
+  },
+  {
+    "id": "hanson-justified-posteriors-2026",
+    "title": "Robin Hanson: Radical Fixes for Falling Fertility and AI Alignment",
+    "author": "Justified Posteriors / Andrey Fradkin and Seth Benzell",
+    "date": "2026-11-09",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "type": "podcast",
+    "url": "https://empiricrafting.substack.com/p/robin-hanson-radical-fixes-for-falling",
+    "description": "Hanson discusses information incentives, market subsidies, manipulation and MetaDAO governance. The relevant sections run from 9:40 to 31:24; the wider interview covers AI and cultural evolution. His adoption figures and claims about market performance remain attributed. The publisher also offers a readable transcript.",
+    "tags": [
+      "Robin Hanson",
+      "MetaDAO",
+      "Futarchy",
+      "Decision Markets",
+      "Interview"
+    ],
+    "verification": "source-checked",
+    "sourceUrl": "https://justifiedposteriors.com/transcripts/robin-hanson-radical-fixes/",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02",
+    "evidenceNote": "Publisher overview, chapter guide and relevant transcript sections (9:40–31:24) reviewed December 2, 2026. November 9 publication is explicit on the original episode and its Apple distribution page. The companion transcript header says November 6; this discrepancy is retained rather than substituted for the episode publication date. No complete audio listening, independent adoption-count audit or third-party transcript republication. Read the publisher transcript at sourceUrl."
   }
 ]

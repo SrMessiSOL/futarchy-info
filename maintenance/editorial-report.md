@@ -1,3 +1,7 @@
+# Umia Report #16 caption review: December 2, 2026
+
+Read all 1,298 available segments; 93 corrections, unchanged numeric strings/timestamps/source hashes and 78 other transcripts. Contextual text reading with publisher and primary spelling context, not audio confirmation. Preserve uncertain negations, identities, figures and legal/technical claims. Umia remains broader futarchy context, not a MetaDAO-funded registry addition. PR #135 corrections previously verified live. Caption queue: four to three; roster, X archives, link triage and Radio #4/#13 audio remain open. Evidence: maintenance/umia-report-review-2026-12-02/. New corrections await review and merge.
+
 # Rip Cars / Bricks caption review: December2,2026
 
 Read all678 Report24 segments;46 corrections, unchanged numeric strings/timestamps/source hashes and78 other transcripts. Text review using publisher context, not audio confirmation. Keep vision-model/negation discrepancies and uncertain names/figures unresolved. PR134's13 sources, closure reporting,62 unique01Resolved URLs and Report24 reader/downloads verified live. Queue5 to4 caption reviews; full roster, founder X archives, Radio4/13 audio and link triage remain open. Evidence: maintenance/ripcars-bricks-review-2026-12-02/. New corrections await merge.

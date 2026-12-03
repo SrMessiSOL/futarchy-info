@@ -21769,5 +21769,92 @@
     "sourceUrl": "https://x.com/RamXBT/status/2111166577773044211",
     "addedAt": "2026-12-02",
     "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "gesim-magicblock-private-payments-2026",
+    "title": "GeSIM Announces MagicBlock Private Payments",
+    "author": "GeSIM",
+    "date": "2026-11-23",
+    "type": "news",
+    "url": "https://x.com/gesimxyz/status/2124832014406979740",
+    "description": "GeSIM announces a MagicBlock private-transaction integration for eSIM purchases, with availability on Seeker and Android and an iOS TestFlight edition. Privacy and platform-support statements remain company claims. The announcement does not independently establish protection from carriers, payment providers or other offchain observers.",
+    "tags": [
+      "MetaDAO",
+      "project:gesim",
+      "Product Update",
+      "Privacy"
+    ],
+    "evidenceNote": "Full written announcement and displayed November 23, 2026 timestamp read through the normal browser. Integration functionality and privacy boundaries not independently tested. No app installation, purchase, wallet transaction, telecom audit or payment-trace analysis performed. Primary company announcement is distinct from its later coverage in an existing 01Resolved weekly report.",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://x.com/gesimxyz/status/2124832014406979740",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "hivebits-container-pcb-progress-2026",
+    "title": "HiveBits Reports Container and Sensor-Board Progress",
+    "author": "HiveBits",
+    "date": "2026-12-01",
+    "type": "news",
+    "url": "https://x.com/hivebits_io/status/2127776768979300803",
+    "description": "HiveBits reports container-project preparation and says another director meeting is needed to finalize details. It says a PCB revision is in production, with final use in beehives conditional on passing tests. Humidity, temperature and weight monitoring are intended functions; completed deployment or successful testing is not established.",
+    "tags": [
+      "MetaDAO",
+      "project:hivebits",
+      "Company Update"
+    ],
+    "evidenceNote": "Complete written company post and displayed December 1, 2026 publication timestamp read through the normal browser. Embedded video not reviewed. Board production, container readiness and prospective sensor functions remain company-reported. Preserve conditional testing and remaining meeting rather than claiming delivered containers or installed working devices.",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://x.com/hivebits_io/status/2127776768979300803",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "laso-card-reissue-followup-2026",
+    "title": "Laso Reports Reissued US and Canadian Non-Reloadable Cards",
+    "author": "Laso Finance",
+    "date": "2026-11-29",
+    "type": "article",
+    "url": "https://x.com/LasoFinance/status/2127065650816319978",
+    "description": "Laso says its provider reissued affected US and Canadian non-reloadable cards after a service disruption, carrying over remaining balances and issuing new card details. Its notice describes a refresh step for affected customers and says new purchases are unaffected. This is a dated provider/company recovery statement, not independently verified restoration for every customer.",
+    "tags": [
+      "MetaDAO",
+      "project:laso-finance",
+      "Company Update",
+      "Service Incident"
+    ],
+    "evidenceNote": "Full expanded November 29, 2026 follow-up and displayed publication timestamp read in the normal browser. Quoted November 19 notice was visible only as an excerpt and is not claimed as a complete separate source review. November 12 identifies the affected issuance cutoff, not publication. No customer account, replacement balance, provider processing or spending recovery tested.",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://x.com/LasoFinance/status/2127065650816319978",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
+  },
+  {
+    "id": "laso-nov25-changelog-published-nov30-2026",
+    "title": "Laso Changelog: Held Cards, Agent Confirmations and Local Pricing",
+    "author": "Laso Finance",
+    "date": "2026-11-30",
+    "type": "article",
+    "url": "https://x.com/LasoFinance/status/2127374261442531404",
+    "description": "Laso’s changelog covers clearer held-card status, confirmations for sensitive agent actions, local-currency gift-card pricing, deposit errors and read-only bank-connection keys. The post was published November 30 and labels its release notes November 25. These are publisher-reported changes, not independent verification of deployment, access controls or security.",
+    "tags": [
+      "MetaDAO",
+      "project:laso-finance",
+      "Product Update",
+      "Changelog"
+    ],
+    "evidenceNote": "Complete expanded written changelog and displayed November 30, 2026 publication timestamp read through the normal browser. The heading 11/25/2026 is retained as the release-note label, separate from post publication. No production feature, bank API permission, key revocation or safety confirmation independently tested. No publication date inferred from the heading alone.",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://x.com/LasoFinance/status/2127374261442531404",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02"
   }
 ]

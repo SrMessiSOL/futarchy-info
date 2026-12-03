@@ -1,3 +1,7 @@
+# Funded-project discovery update: December 2, 2026
+
+Add four reviewed primary updates: GeSIM private payments (November23), HiveBits development progress (December1), Laso card reissue reporting (November29) and Laso changelog (published November30 with November25 release-note label). Preserve privacy/testing/recovery limits and separate release labels from publication. Refreshed OwnershipFM61-video/19-episode inventory has no new IDs/links; bounded Hanson/MetaDAO discovery yielded no additional verified recent source. Evidence and gaps: maintenance/funded-update-discovery-2026-12-02/. All prior records/transcripts/registry unchanged; additions await review and merge.
+
 # Funded-project source review: December 2, 2026
 
 Verified PR #142 four sources and Bricks follow-up live after successful automatic deployment 46997015395. Add Ordr’s November 30 product/trading-access announcement, Avici’s November 9 login-service notice and its missing October 16 founder report. Preserve historical publication dates, attribution, incident chronology and unverified recovery/launch boundaries. Current OwnershipFM alternatives already cataloged; Hanson search found no new verified recent interview. Evidence: maintenance/raised-product-review-2026-12-02/. All prior entries/transcripts/registry unchanged; new additions await review and merge.

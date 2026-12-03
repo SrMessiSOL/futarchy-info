@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-12-02",
+  "productionVerification": {
+    "pr": 144,
+    "merge": "0e364a65d3d8a8a4a7eb23ec5fc0a41b767d8774",
+    "deploymentRun": 47000150493,
+    "validationRun": 47000150454,
+    "result": "Both successful; all four source records match production main-library and detail fields; homepage200"
+  },
+  "additions": [
+    {
+      "resourceId": "p2p-november-metrics-2026",
+      "url": "https://x.com/P2Pdotme/status/2127726937858879716",
+      "publicationDate": "2026-12-01",
+      "reviewBoundary": "Complete written official post and displayed December 1, 2026 publication timestamp reviewed in the normal browser. Reporting period is November; publication is December 1. No underlying transaction dataset or revenue audit reviewed."
+    },
+    {
+      "resourceId": "p2p-global-compliance-reference",
+      "url": "https://p2p.me/en/global/compliance",
+      "publicationDate": null,
+      "sourceUpdatedAt": "2026-11-19",
+      "reviewBoundary": "Full global reference reviewed. November 19, 2026 is explicitly an update date; original publication remains unknown. Company legal and noncustody claims are attributed, not independently validated. Country pages, licences and smart-contract behavior were not audited."
+    }
+  ],
+  "discovery": {
+    "p2p": "Current official timeline reviewed; November full report still forthcoming. Reward post has November/October wording discrepancy and was not imported. Repetitive merchant promotion omitted.",
+    "hanson": "Bounded recent relevant search surfaced already cataloged interviews; no additional missing source verified.",
+    "ownership": "Earlier same-day refreshed inventory61 videos/19podcast episodes unchanged; not a new inventory refresh in this batch.",
+    "metadao": "Recent indexed decisions already represented; complete client-rendered directory not reconciled."
+  },
+  "remainingGaps": [
+    "Broader founder X archives",
+    "Complete company-directory reconciliation",
+    "Distinct Ownership Radio4/13 audio",
+    "Prior link-audit triage"
+  ],
+  "limits": "Two accepted written sources; no audio/transcript changes, independent product testing, financial audit or legal validation. Not exhaustive coverage."
+}

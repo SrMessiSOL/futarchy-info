@@ -1,3 +1,7 @@
+# P2P November source review: December 2, 2026
+
+Verified all four PR #144 updates live after successful automatic deployment 47000150493. Add the official December 1 P2P November metrics post and global compliance reference. Keep volume distinct from revenue and regulatory claims attributed. The reference stays undated, with November 19 recorded only as sourceUpdatedAt. Recent Hanson search yielded already represented interviews; broader founder archives and Radio #4/#13 audio remain open. Evidence: maintenance/p2p-november-review-2026-12-02/. Existing records, transcripts and roster unchanged; additions await review and merge.
+
 # Funded-project discovery update: December 2, 2026
 
 Add four reviewed primary updates: GeSIM private payments (November23), HiveBits development progress (December1), Laso card reissue reporting (November29) and Laso changelog (published November30 with November25 release-note label). Preserve privacy/testing/recovery limits and separate release labels from publication. Refreshed OwnershipFM61-video/19-episode inventory has no new IDs/links; bounded Hanson/MetaDAO discovery yielded no additional verified recent source. Evidence and gaps: maintenance/funded-update-discovery-2026-12-02/. All prior records/transcripts/registry unchanged; additions await review and merge.

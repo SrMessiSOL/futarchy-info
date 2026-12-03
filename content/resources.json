@@ -21856,5 +21856,50 @@
     "sourceUrl": "https://x.com/LasoFinance/status/2127374261442531404",
     "addedAt": "2026-12-02",
     "checkedAt": "2026-12-02"
+  },
+  {
+    "author": "P2P.me",
+    "type": "article",
+    "verification": "source-checked",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02",
+    "id": "p2p-november-metrics-2026",
+    "title": "P2P November Metrics: Volume, On-Off Ramps and Active Users",
+    "date": "2026-12-01",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "url": "https://x.com/P2Pdotme/status/2127726937858879716",
+    "description": "P2P reports $7.41 million in November volume, 52,503 on/off ramps, 7,500 active users and 12.1% monthly volume growth. These are company-reported operating metrics, not revenue or independently audited results. The post says its full November update is still forthcoming.",
+    "tags": [
+      "MetaDAO",
+      "project:p2p-protocol",
+      "Company Update"
+    ],
+    "evidenceNote": "Complete written official post and displayed December 1, 2026 publication timestamp reviewed in the normal browser. Reporting period is November; publication is December 1. No underlying transaction dataset or revenue audit reviewed.",
+    "sourceUrl": "https://x.com/P2Pdotme/status/2127726937858879716"
+  },
+  {
+    "author": "P2P.me",
+    "type": "article",
+    "verification": "source-checked",
+    "addedAt": "2026-12-02",
+    "checkedAt": "2026-12-02",
+    "id": "p2p-global-compliance-reference",
+    "title": "P2P.me: Our Approach to Compliance",
+    "date": null,
+    "dateKind": "unknown",
+    "datePrecision": "unknown",
+    "undatedReference": true,
+    "sourceUpdatedAt": "2026-11-19",
+    "url": "https://p2p.me/en/global/compliance",
+    "description": "P2P explains its protocol/interface distinction, operator responsibilities and proposed safeguards. It presents its own regulatory position and acknowledges that regulators may disagree. It says it has not applied to the described sandbox programs; these are not approvals.",
+    "tags": [
+      "MetaDAO",
+      "project:p2p-protocol",
+      "Reference",
+      "Compliance"
+    ],
+    "evidenceNote": "Full global reference reviewed. November 19, 2026 is explicitly an update date; original publication remains unknown. Company legal and noncustody claims are attributed, not independently validated. Country pages, licences and smart-contract behavior were not audited.",
+    "sourceUrl": "https://p2p.me/en/global/compliance"
   }
 ]

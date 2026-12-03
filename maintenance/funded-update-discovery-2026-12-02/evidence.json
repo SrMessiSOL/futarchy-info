@@ -1,0 +1,65 @@
+{
+  "checkedAt": "2026-12-02",
+  "reviewMethod": "Normal read-only browser for full written primary posts and displayed publication timestamps; not execution, video or independent security review.",
+  "additions": [
+    {
+      "resourceId": "gesim-magicblock-private-payments-2026",
+      "url": "https://x.com/gesimxyz/status/2124832014406979740",
+      "publicationDate": "2026-11-23",
+      "reviewBoundary": "Full written announcement and displayed November 23, 2026 timestamp read through the normal browser. Integration functionality and privacy boundaries not independently tested. No app installation, purchase, wallet transaction, telecom audit or payment-trace analysis performed. Primary company announcement is distinct from its later coverage in an existing 01Resolved weekly report."
+    },
+    {
+      "resourceId": "hivebits-container-pcb-progress-2026",
+      "url": "https://x.com/hivebits_io/status/2127776768979300803",
+      "publicationDate": "2026-12-01",
+      "reviewBoundary": "Complete written company post and displayed December 1, 2026 publication timestamp read through the normal browser. Embedded video not reviewed. Board production, container readiness and prospective sensor functions remain company-reported. Preserve conditional testing and remaining meeting rather than claiming delivered containers or installed working devices."
+    },
+    {
+      "resourceId": "laso-card-reissue-followup-2026",
+      "url": "https://x.com/LasoFinance/status/2127065650816319978",
+      "publicationDate": "2026-11-29",
+      "reviewBoundary": "Full expanded November 29, 2026 follow-up and displayed publication timestamp read in the normal browser. Quoted November 19 notice was visible only as an excerpt and is not claimed as a complete separate source review. November 12 identifies the affected issuance cutoff, not publication. No customer account, replacement balance, provider processing or spending recovery tested."
+    },
+    {
+      "resourceId": "laso-nov25-changelog-published-nov30-2026",
+      "url": "https://x.com/LasoFinance/status/2127374261442531404",
+      "publicationDate": "2026-11-30",
+      "reviewBoundary": "Complete expanded written changelog and displayed November 30, 2026 publication timestamp read through the normal browser. The heading 11/25/2026 is retained as the release-note label, separate from post publication. No production feature, bank API permission, key revocation or safety confirmation independently tested. No publication date inferred from the heading alone."
+    }
+  ],
+  "ownership": {
+    "channel": "https://www.youtube.com/channel/UCfzkfM7qBSWpNnY7H7meEeQ/videos",
+    "videoCount": 61,
+    "feedUrl": "https://anchor.fm/s/10e854134/podcast/rss",
+    "feedCount": 19,
+    "newVideoIdsComparedWithPriorSameDayInventory": [],
+    "newFeedLinksComparedWithPriorSameDayInventory": [],
+    "streams": "Channel reports no streams tab",
+    "latestFeed": [
+      {
+        "title": "Ownership Podcast S2 E06: FP (Sanctum)",
+        "date": "Wed, 18 Nov 2026 17:41:39 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S2-E06-FP-Sanctum-e3skoo9"
+      },
+      {
+        "title": "Ownership Podcast S2 E05: Pavan (Mori Finance)",
+        "date": "Thu, 12 Nov 2026 12:40:53 GMT",
+        "link": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S2-E05-Pavan-Mori-Finance-e3s9044"
+      }
+    ],
+    "boundaries": "Unchanged IDs/links do not imply every X-only recording recovered. Existing companion platforms are not separate episodes; Report23 retention and Radio4/13 audio gaps remain unchanged."
+  },
+  "otherDiscovery": {
+    "hanson": "Current archive visible through December1 and bounded recent relevant search; no new directly relevant missing interview verified. Unrelated cultural/AI topics not imported.",
+    "metadao": "Current indexed decisions surfaced already represented October/November records; no December decision established from the search. Full client-side roster remains unreconciled.",
+    "laso": "Current visible timeline yielded reissue follow-up and changelog; repetitive agent-commerce slogans not separately imported.",
+    "hivebits": "Current visible timeline yielded December1 development statement; social/ambassador posts omitted."
+  },
+  "remainingGaps": [
+    "Full founder X archives beyond visible windows",
+    "Complete MetaDAO company-directory reconciliation",
+    "Distinct Ownership Radio4/13 audio",
+    "Prior link-audit triage",
+    "Independent product and privacy testing outside editorial source checks"
+  ]
+}

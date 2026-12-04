@@ -1,3 +1,7 @@
+# December interview discovery: December 4, 2026
+
+Add The Index’s December 3 Omnipair interview from its publisher page and full RSS notes, plus the December 1 Manifold Futarchy Fund proposal as broader decision-market background. No full listening or third-party transcript publication claimed. Preserve earlier teaser versus feed date, proposed features versus execution, and fundraising offers versus completed funding. Hold Pepper Report #25: primary source is an upcoming-show announcement, not a recording or evidence of a completed raise. Existing Dusk article is already represented. Evidence and gaps: maintenance/december-interview-review-2026-12-04/. Prior catalog records, transcripts and roster unchanged; additions await review and merge.
+
 # P2P November source review: December 2, 2026
 
 Verified all four PR #144 updates live after successful automatic deployment 47000150493. Add the official December 1 P2P November metrics post and global compliance reference. Keep volume distinct from revenue and regulatory claims attributed. The reference stays undated, with November 19 recorded only as sourceUpdatedAt. Recent Hanson search yielded already represented interviews; broader founder archives and Radio #4/#13 audio remain open. Evidence: maintenance/p2p-november-review-2026-12-02/. Existing records, transcripts and roster unchanged; additions await review and merge.

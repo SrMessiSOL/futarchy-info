@@ -1,3 +1,7 @@
+# Mori and Jurassic source review: December 4, 2026
+
+Verified PR #146 Omnipair interview and Manifold proposal live after successful deployment 47268028636. Add Mori’s December 3 November wrap-up and Jurassic’s November 30 roadmap. Preserve monthly notional volume versus cumulative revenue/token buybacks, and museum/gacha plans versus completed execution. Ownership’s visible latest Report #25 remains an announcement; MetaDAO posts already represented and Hanson’s new group-adaptation article outside direct scope. Evidence and gaps: maintenance/mori-jurassic-review-2026-12-04/. Existing records, transcripts and roster unchanged; additions await review and merge.
+
 # December interview discovery: December 4, 2026
 
 Add The Index’s December 3 Omnipair interview from its publisher page and full RSS notes, plus the December 1 Manifold Futarchy Fund proposal as broader decision-market background. No full listening or third-party transcript publication claimed. Preserve earlier teaser versus feed date, proposed features versus execution, and fundraising offers versus completed funding. Hold Pepper Report #25: primary source is an upcoming-show announcement, not a recording or evidence of a completed raise. Existing Dusk article is already represented. Evidence and gaps: maintenance/december-interview-review-2026-12-04/. Prior catalog records, transcripts and roster unchanged; additions await review and merge.

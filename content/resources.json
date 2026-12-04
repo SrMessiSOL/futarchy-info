@@ -21944,5 +21944,49 @@
     ],
     "evidenceNote": "Complete primary project proposal reviewed, including date, mechanism, funding use and failure risks. Linked rulebook and trading execution not reviewed. Displayed donation offers are not treated as completed disbursement or investment performance. Broader futarchy background; no project registry or funding-status change.",
     "sourceUrl": "https://manifund.com/projects/the-manifold-futarchy-fund"
+  },
+  {
+    "type": "article",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "addedAt": "2026-12-04",
+    "checkedAt": "2026-12-04",
+    "id": "mori-november-wrapup-published-dec3-2026",
+    "title": "Mori November Wrap-Up: Volume, Buybacks and Revenue",
+    "author": "Mori Finance",
+    "date": "2026-12-03",
+    "url": "https://x.com/morifinance_/status/2128637500642238618",
+    "description": "Mori’s November graphic reports $2.1 million in monthly notional volume, 35.1K MORI bought back to date and $4.19K total revenue to date. These are company-reported figures with different reporting periods: notional volume is not revenue, and the buyback figure is tokens rather than dollars. The wrap-up was published December 3.",
+    "tags": [
+      "MetaDAO",
+      "project:mori-finance",
+      "Company Update",
+      "Monthly Report"
+    ],
+    "evidenceNote": "Full written post, displayed December 3, 2026 timestamp and attached November Wrap-Up graphic visually reviewed in the normal browser. Graphic labels distinguish monthly notional volume from cumulative buybacks and revenue. No underlying trades, buyback wallet, accounting records or independent execution audit reviewed.",
+    "sourceUrl": "https://x.com/morifinance_/status/2128637500642238618"
+  },
+  {
+    "type": "article",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "addedAt": "2026-12-04",
+    "checkedAt": "2026-12-04",
+    "id": "jurassic-museum-gacha-plans-nov30-2026",
+    "title": "Jurassic Outlines December Museum Placement and Fossil Gacha Plans",
+    "author": "Jurassic Finance",
+    "date": "2026-11-30",
+    "url": "https://x.com/JurassicFi/status/2127464227426459995",
+    "description": "Jurassic says it plans to place Deaton the Triceratops in a North American museum in December and launch fossil gacha featuring dinosaur teeth, jaws and claws. These are forward-looking company plans; the post does not establish completed museum delivery or a live gacha launch.",
+    "tags": [
+      "MetaDAO",
+      "project:jurassic-finance",
+      "Company Update",
+      "Product Roadmap"
+    ],
+    "evidenceNote": "Complete written primary post and displayed November 30, 2026 publication timestamp reviewed. Embedded video not reviewed. No museum placement, inventory or gacha functionality independently verified. Keep this dated roadmap separate from the already cataloged November 25 OTC completion statement.",
+    "sourceUrl": "https://x.com/JurassicFi/status/2127464227426459995"
   }
 ]

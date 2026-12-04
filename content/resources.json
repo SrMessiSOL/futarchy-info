@@ -21901,5 +21901,48 @@
     ],
     "evidenceNote": "Full global reference reviewed. November 19, 2026 is explicitly an update date; original publication remains unknown. Company legal and noncustody claims are attributed, not independently validated. Country pages, licences and smart-contract behavior were not audited.",
     "sourceUrl": "https://p2p.me/en/global/compliance"
+  },
+  {
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "addedAt": "2026-12-04",
+    "checkedAt": "2026-12-04",
+    "id": "index-omnipair-lending-pool-2026",
+    "title": "Omnipair: Should Lending Live Inside the Liquidity Pool?",
+    "author": "The Index Podcast / Steve Schoonebeek and Ivan Sokolenko",
+    "date": "2026-12-03",
+    "type": "podcast",
+    "url": "https://solana.com/podcasts/the-index/episodes/20199538-omnipair-should-lending-live-inside-the-liquidity-pool",
+    "description": "The Index interviews Omnipair growth lead Ivan Sokolenko about combined swaps and lending, isolated pool risk, V1 beta lessons and the planned Dusk release. Publisher notes also identify futarchy governance, security and long-tail collateral as topics. This entry is based on the publisher overview, not a full audio review.",
+    "tags": [
+      "MetaDAO",
+      "project:omnipair",
+      "Interview",
+      "Futarchy"
+    ],
+    "evidenceNote": "Solana episode page and full official Buzzsprout RSS description reviewed. Feed GUID Buzzsprout-20199538, publication December 3, 2026 at 18:00 UTC, duration 3110 seconds. November 30 X teaser is earlier promotional material, not the feed publication date. No full listening, transcript review or independent technical validation; third-party transcript permission is not assumed.",
+    "sourceUrl": "https://solana.com/podcasts/the-index/episodes/20199538-omnipair-should-lending-live-inside-the-liquidity-pool"
+  },
+  {
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "addedAt": "2026-12-04",
+    "checkedAt": "2026-12-04",
+    "id": "manifold-futarchy-fund-proposal-2026",
+    "title": "The Manifold Futarchy Fund",
+    "author": "Eli Goldfine",
+    "date": "2026-12-01",
+    "type": "article",
+    "url": "https://manifund.com/projects/the-manifold-futarchy-fund",
+    "description": "Goldfine proposes using play-money decision markets to guide a small real-money trading fund, with remaining capital intended for charity. The proposal describes trade sizing and participation, manipulation and loss risks. This is a proposed decision-market experiment, not a demonstrated result or a MetaDAO-funded company.",
+    "tags": [
+      "Futarchy",
+      "Decision Markets",
+      "Research"
+    ],
+    "evidenceNote": "Complete primary project proposal reviewed, including date, mechanism, funding use and failure risks. Linked rulebook and trading execution not reviewed. Displayed donation offers are not treated as completed disbursement or investment performance. Broader futarchy background; no project registry or funding-status change.",
+    "sourceUrl": "https://manifund.com/projects/the-manifold-futarchy-fund"
   }
 ]

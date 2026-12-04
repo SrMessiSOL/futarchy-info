@@ -1,0 +1,43 @@
+{
+  "checkedAt": "2026-12-04",
+  "additions": [
+    {
+      "resourceId": "index-omnipair-lending-pool-2026",
+      "url": "https://solana.com/podcasts/the-index/episodes/20199538-omnipair-should-lending-live-inside-the-liquidity-pool",
+      "publicationDate": "2026-12-03",
+      "reviewBoundary": "Solana episode page and full official Buzzsprout RSS description reviewed. Feed GUID Buzzsprout-20199538, publication December 3, 2026 at 18:00 UTC, duration 3110 seconds. November 30 X teaser is earlier promotional material, not the feed publication date. No full listening, transcript review or independent technical validation; third-party transcript permission is not assumed."
+    },
+    {
+      "resourceId": "manifold-futarchy-fund-proposal-2026",
+      "url": "https://manifund.com/projects/the-manifold-futarchy-fund",
+      "publicationDate": "2026-12-01",
+      "reviewBoundary": "Complete primary project proposal reviewed, including date, mechanism, funding use and failure risks. Linked rulebook and trading execution not reviewed. Displayed donation offers are not treated as completed disbursement or investment performance. Broader futarchy background; no project registry or funding-status change."
+    }
+  ],
+  "publisherFeed": {
+    "url": "https://rss.buzzsprout.com/2092514.rss",
+    "guid": "Buzzsprout-20199538",
+    "pubDate": "Thu, 03 Dec 2026 10:00:00 -0800",
+    "durationSeconds": 3110
+  },
+  "held": [
+    {
+      "url": "https://x.com/ownershipfm/status/2128535630221369347",
+      "date": "2026-12-03",
+      "reason": "Full primary announcement read. Upcoming Friday16:00UTC Pepper Report25, with raise planned December7; no completed recording or funding established. Do not publish reminder or add to funded roster."
+    }
+  ],
+  "duplicates": [
+    {
+      "id": "x-article-2092690781098152185",
+      "reason": "Full Omnipair Dusk article read; already cataloged. No duplicate added."
+    }
+  ],
+  "discoveryLimits": [
+    "Recent visible OwnershipFM and Omnipair primary timelines reviewed, not complete archives",
+    "No full new podcast audio or transcript reviewed",
+    "Funded-project feeds and archives not comprehensively reconciled",
+    "Distinct Radio4/13 audio remains missing",
+    "No new relevant Hanson source verified in bounded discovery"
+  ]
+}

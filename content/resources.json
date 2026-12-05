@@ -22140,5 +22140,48 @@
     "evidenceNote": "Complete written article, rendered formula text and displayed December 3, 2026 publication timestamp read in normal browser. Description follows the publisher’s mechanism and explicit within-slot versus across-slot distinction. Embedded graphical examples were not separately audited, and December4 companion video was not reviewed or duplicated. No source-code, ACE ordering, fill simulation, rounding, fee accounting or live trading test performed; mechanism/security properties remain team claims.",
     "addedAt": "2026-12-04",
     "checkedAt": "2026-12-04"
+  },
+  {
+    "type": "article",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "addedAt": "2026-12-04",
+    "checkedAt": "2026-12-04",
+    "id": "1609sat-founder-december-growth-2026",
+    "title": "1609SAT Founder Reports 20,000 Students and 800 Paying Customers",
+    "author": "Alikhan",
+    "date": "2026-12-01",
+    "url": "https://x.com/altalikh/status/2127808512646598714",
+    "description": "1609SAT founder Alikhan reports more than 20,000 students, 1,000 daily active users and over 800 paying customers across more than 65 countries. He says growth used no advertising spend and the raised funds had not yet been spent, and previews an AI college-admissions assistant. These are dated founder claims, not audited customer, financial or treasury figures.",
+    "tags": [
+      "MetaDAO",
+      "project:1609sat",
+      "Founder Update",
+      "Company Update"
+    ],
+    "evidenceNote": "Complete expanded founder post and displayed December 1, 2026 publication timestamp reviewed in normal browser. Official 1609SAT account links the founder post at https://x.com/1609SAT/status/2127809780429541546; its short amplification is not a duplicate catalog entry. Do not substitute paying customers for active subscriptions or infer current MRR from earlier November25 projections. No user analytics, ad accounts, treasury execution or admissions-product test performed.",
+    "sourceUrl": "https://x.com/altalikh/status/2127808512646598714"
+  },
+  {
+    "type": "article",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "addedAt": "2026-12-04",
+    "checkedAt": "2026-12-04",
+    "id": "gesim-2-seeker-release-2026",
+    "title": "GeSIM Announces Version 2.0 on Seeker",
+    "author": "GeSIM",
+    "date": "2026-11-09",
+    "url": "https://x.com/gesimxyz/status/2119823308179001621",
+    "description": "GeSIM announces version 2.0 availability on Seeker through the dApp Store, with USDC eSIM purchases and a stated no-identity-scan onboarding flow. This is the company’s November 9 release notice, not an independently tested installation, mobile-service or privacy guarantee.",
+    "tags": [
+      "MetaDAO",
+      "project:gesim",
+      "Product Update"
+    ],
+    "evidenceNote": "Full written official post and displayed November 9, 2026 publication timestamp reviewed in normal browser. Embedded video not reviewed. No app installation, dApp Store package inspection, eSIM activation, telecom verification or identity/privacy test performed. Distinct Seeker release source from the existing November23 MagicBlock payment announcement; November27 payment amplification not duplicated.",
+    "sourceUrl": "https://x.com/gesimxyz/status/2119823308179001621"
   }
 ]

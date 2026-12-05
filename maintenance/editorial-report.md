@@ -1,3 +1,7 @@
+# Founder growth and Seeker release review: December 4, 2026
+
+Verified PR #153 Ordr article live after successful deployment 47465684727. Add 1609SAT’s December1 founder growth update and GeSIM’s missing November9 Seeker2.0 release notice. Preserve dated company claims, users versus paying customers, absence of audited spending data and untested app/privacy boundaries. Save newly found November27 Recombination Nation Hanson interview as a lead only: primary notes do not yet establish futarchy content. Evidence and gaps: maintenance/founder-release-review-2026-12-04/. Prior records, transcripts and roster unchanged; additions await review and merge.
+
 # Ordr quote-defense review: December 4, 2026
 
 Verified PR #152 Solomon article live after successful deployment 47465062700. Add Ordr’s December3 full written pricing explainer. Preserve optional maker controls, charges against traders and within-slot versus across-slot limits; no independent security, ACE ordering or trading validation claimed. Companion clip not duplicated. Evidence and coverage gaps: maintenance/ordr-quote-review-2026-12-04/. Existing records, transcripts and roster unchanged; addition awaits review and merge.

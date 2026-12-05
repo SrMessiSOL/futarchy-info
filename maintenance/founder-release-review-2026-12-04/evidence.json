@@ -1,0 +1,46 @@
+{
+  "checkedAt": "2026-12-04",
+  "productionVerification": {
+    "pr": 153,
+    "merge": "d4d43c2ce2dc1a09406d272a5940dd51a7175051",
+    "deploymentRun": 47465684727,
+    "result": "Successful deployment; Ordr quote-defense exact main-library/detail fields verified live"
+  },
+  "additions": [
+    {
+      "resourceId": "1609sat-founder-december-growth-2026",
+      "url": "https://x.com/altalikh/status/2127808512646598714",
+      "date": "2026-12-01",
+      "reviewBoundary": "Complete expanded founder post and displayed December 1, 2026 publication timestamp reviewed in normal browser. Official 1609SAT account links the founder post at https://x.com/1609SAT/status/2127809780429541546; its short amplification is not a duplicate catalog entry. Do not substitute paying customers for active subscriptions or infer current MRR from earlier November25 projections. No user analytics, ad accounts, treasury execution or admissions-product test performed."
+    },
+    {
+      "resourceId": "gesim-2-seeker-release-2026",
+      "url": "https://x.com/gesimxyz/status/2119823308179001621",
+      "date": "2026-11-09",
+      "reviewBoundary": "Full written official post and displayed November 9, 2026 publication timestamp reviewed in normal browser. Embedded video not reviewed. No app installation, dApp Store package inspection, eSIM activation, telecom verification or identity/privacy test performed. Distinct Seeker release source from the existing November23 MagicBlock payment announcement; November27 payment amplification not duplicated."
+    }
+  ],
+  "hansonLead": {
+    "title": "Polymathematical Economics with Professor Robin Hanson",
+    "publisher": "Recombination Nation / Shane Simonsen",
+    "url": "https://rss.com/podcasts/zeroinputagriculture/3298386",
+    "publication": "2026-11-27T03:00:00Z",
+    "duration": "01:46:46",
+    "season": 2,
+    "episode": 55,
+    "status": "Pending primary relevance verification; not added",
+    "reviewBoundary": "Original publisher episode notes and Apple publication metadata reviewed. Notes describe economics/culture broadly. Third-party AI recap suggests futarchy discussion, but no full audio or transcript section verified; do not summarize that recap as primary review."
+  },
+  "otherDiscovery": {
+    "gesim": "November27 private-payment follow-up repeats existing MagicBlock topic; not added separately.",
+    "ownership": "No new verified full-show source in this batch; Report25 full review/funding outcome pending.",
+    "metadao": "Current bounded search yielded already represented material and unrelated price pages."
+  },
+  "remainingGaps": [
+    "Hanson interview relevant-section review",
+    "Ownership Report25 full review and Pepper funding outcome",
+    "Distinct Radio4/13 audio",
+    "Full funded-project/founder archives and directory reconciliation"
+  ],
+  "limits": "Two new primary sources. No independent product/financial verification or exhaustive coverage claim. Existing records/transcripts/registry unchanged."
+}

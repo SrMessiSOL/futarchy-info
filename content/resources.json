@@ -22052,5 +22052,27 @@
     "evidenceNote": "Full written founder post and displayed November 29, 2026 publication timestamp reviewed in normal browser. Full December 4 company follow-up also read at https://x.com/avici/status/2128927493201543184. Original record retains founder-post publication date, not follow-up date. Embedded videos not reviewed; no onboarding, app installation or feature testing performed.",
     "addedAt": "2026-12-04",
     "checkedAt": "2026-12-04"
+  },
+  {
+    "id": "laso-hermes-plugin-announcement-2026",
+    "title": "Laso Announces Verified Hermes Plugin Listing",
+    "author": "Laso Finance",
+    "date": "2026-12-04",
+    "type": "article",
+    "url": "https://x.com/LasoFinance/status/2128973312714015009",
+    "description": "Laso announces its Hermes agent plugin, and the official Hermes marketplace displays a Verified listing. The listing describes USDC-funded cards and payouts, device authorization and configurable approval controls, including exceptions and settings that permit unattended actions. Marketplace status is not an independent security audit or proof of successful payments.",
+    "tags": [
+      "MetaDAO",
+      "project:laso-finance",
+      "Product Update",
+      "Integration"
+    ],
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://x.com/LasoFinance/status/2128973312714015009",
+    "evidenceNote": "Full written announcement and displayed December 4, 2026 timestamp reviewed in normal browser, followed by full official marketplace listing and embedded README at https://hermes-agent.nousresearch.com/marketplace/laso-finance. Listing displayed Verified, version1.1.6 and reviewed-commit label427aeb4; relative Added/Updated labels were not converted to publication dates. No installation, authorization, credential creation, payment, source-code audit or security testing performed. Do not imply all operations always prompt: the listing discloses configurable bypasses and exceptions.",
+    "addedAt": "2026-12-04",
+    "checkedAt": "2026-12-04"
   }
 ]

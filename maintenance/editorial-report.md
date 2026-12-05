@@ -1,3 +1,7 @@
+# Laso Hermes integration review: December 4, 2026
+
+Verified PR #149 Avici update live after successful deployment 47462791050. Add Laso’s December 4 Hermes plugin announcement with supporting official marketplace listing/README review. Preserve marketplace Verified status as such, configurable approval limits and the absence of installation, payment or independent security testing. Relative listing dates are not publication dates. One catalog entry covers the integration; no duplicate announcement/reference pair. Evidence and gaps: maintenance/laso-hermes-review-2026-12-04/. Existing catalog records, transcripts and roster unchanged; addition awaits review and merge.
+
 # Avici V3 prelaunch review: December 4, 2026
 
 Verified PR #148 PayQR and Himora sources live after successful deployment 47457907862. Add one founder update covering Avici’s November 29 rebuild/early-onboarding statement with December 4 company feature-preview context. Preserve original date and prelaunch status; no video or product testing claimed. Ownership Report #25 now has a replay and publisher YouTube link, superseding the announcement-only gap; Pepper funding and full recording review remain pending. Evidence: maintenance/avici-v3-review-2026-12-04/. Prior records, transcripts and roster unchanged; addition awaits review and merge.

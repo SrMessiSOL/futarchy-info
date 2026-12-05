@@ -1,3 +1,7 @@
+# Syndicate Seeker partner source: December 5, 2026
+
+Verified PR #156 DeFi Drones/Orendal decisions live after successful deployment47541308404. Add missing November16 Solana Mobile Syndicate release announcement, preserving original date and combined USDC/in-game prize wording. No app, eligibility or payout audit claimed; same-day amplification and routine game reminders not duplicated. Evidence and gaps: maintenance/syndicate-seeker-review-2026-12-05/. Existing records, transcripts and registry unchanged; addition awaits review and merge.
+
 # Backable funded-project decisions: December 5, 2026
 
 Verified PR #155 Hanson interview live after successful deployment47540352964. Add DFD-001/002 development requests and ORENDAL-001 acquisition budget from complete primary summaries. Preserve creation-event dates, recorded Passed outcomes,6,667USDC combined DFD total and unenforced Orendal reporting/repayment commitments. No transfer, delivery or achieved campaign result claimed. Evidence and gaps: maintenance/backable-decisions-review-2026-12-05/. Existing records, transcripts and roster unchanged; additions await review and merge.

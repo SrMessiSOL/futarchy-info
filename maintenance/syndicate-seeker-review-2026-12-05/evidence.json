@@ -1,0 +1,28 @@
+{
+  "checkedAt": "2026-12-05",
+  "productionVerification": {
+    "pr": 156,
+    "merge": "d58f1a3ad3047b8dcb98597b888e5fb6caaf9c9c",
+    "deploymentRun": 47541308404,
+    "result": "Successful; DFD-001,DFD-002,ORENDAL-001 exact main-library/detail fields verified live"
+  },
+  "addition": {
+    "resourceId": "syndicate-seeker-solana-mobile-announcement-2026",
+    "url": "https://x.com/solanamobile/status/2122376726718132306",
+    "date": "2026-11-16",
+    "reviewBoundary": "Complete written primary partner announcement and displayed November 16, 2026 publication timestamp read in normal browser. Syndicate’s same-day amplification at https://x.com/SyndicateGameHQ/status/2122379168243429690 confirms the release framing and is not added as a second entry. Embedded videos not reviewed; no dApp Store installation, gameplay, eligibility, prize valuation or payout audit performed. Advertised combined USDC/in-game prizes are not equated with other cash-only campaign figures."
+  },
+  "otherDiscovery": {
+    "syndicate": "Current visible primary timeline reviewed. November16 partner launch notice missing. Routine season/character reminders not added. December3 God Transfusion example read but not treated as a newly launched feature or separate major release.",
+    "hanson": "Archive still leads with previously screened December1 article; no new relevant source verified.",
+    "resolved": "Index returned stale November22-first content; no completeness inference.",
+    "ownership": "No new full recording verified in bounded search. Report25 full review/funding outcome remains pending."
+  },
+  "remainingGaps": [
+    "Broader funded-company primary archives",
+    "Ownership Report25 full review and Pepper funding outcome",
+    "Radio4/13 distinct audio",
+    "Full company-directory reconciliation"
+  ],
+  "limits": "One missed partner release source, with original November date. No independent product/prize validation or exhaustive coverage claim. Existing records/transcripts/registry unchanged."
+}

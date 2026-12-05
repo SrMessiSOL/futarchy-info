@@ -1,0 +1,36 @@
+{
+  "checkedAt": "2026-12-04",
+  "productionVerification": {
+    "pr": 152,
+    "merge": "2e2dd5a1ecebf8aad81013bedc731eec7a5744e1",
+    "deploymentRun": 47465062700,
+    "result": "Successful; Solomon reward-destination article exact main-library/detail fields verified live"
+  },
+  "addition": {
+    "resourceId": "ordr-intra-slot-quote-defense-2026",
+    "url": "https://x.com/ordrtrade/status/2128492001956188293",
+    "date": "2026-12-03",
+    "reviewBoundary": "Complete written article, rendered formula text and displayed December 3, 2026 publication timestamp read in normal browser. Description follows the publisher’s mechanism and explicit within-slot versus across-slot distinction. Embedded graphical examples were not separately audited, and December4 companion video was not reviewed or duplicated. No source-code, ACE ordering, fill simulation, rounding, fee accounting or live trading test performed; mechanism/security properties remain team claims."
+  },
+  "reviewedMechanism": [
+    "Orders stored as offsets from mid",
+    "Retreat applied before impact and offset",
+    "Impact accumulates within slot, decays across slots, resets on mid update",
+    "Inventory retreat applies only to worsening trades",
+    "Publisher says same-slot splitting does not avoid charges",
+    "Adjustments and rounding move against trader"
+  ],
+  "otherDiscovery": {
+    "ordr": "November30 launch already cataloged. December4 companion clip omitted in favor of complete written article.",
+    "hanson": "Archive still leads with December1 group-adaptation article already screened outside direct scope.",
+    "metadao": "Bounded current search yielded price pages and previously represented sources, not new primary governance execution evidence.",
+    "ownership": "Report25 replay previously located; no fresh full recording/transcript review or completed Pepper raise established in this batch."
+  },
+  "remainingGaps": [
+    "Broader funded-project/founder archives",
+    "Full Report25 review and Pepper funding outcome",
+    "Radio4/13 distinct audio",
+    "Company-directory reconciliation"
+  ],
+  "limits": "One new primary written article. No independent code/security/trading validation or exhaustive coverage claim. Existing records/transcripts/registry unchanged."
+}

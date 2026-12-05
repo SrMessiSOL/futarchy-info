@@ -22118,5 +22118,27 @@
     "evidenceNote": "Complete written X article and displayed December 4, 2026 publication timestamp read in normal browser. Retain the stated separation between Chancery reserve/token authority and Solomon Platform reward rules. The platform knows the wallet pairing; public balances and metadata can leak clues. No app setup, wallet signature, payout trace, code/authority audit, reserve verification or independent privacy test performed. Last week in the introduction is not an exact original launch date.",
     "addedAt": "2026-12-04",
     "checkedAt": "2026-12-04"
+  },
+  {
+    "id": "ordr-intra-slot-quote-defense-2026",
+    "title": "Ordr: An Intra-Slot Quote Defense",
+    "author": "Team Ordr",
+    "date": "2026-12-03",
+    "type": "article",
+    "url": "https://x.com/ordrtrade/status/2128492001956188293",
+    "description": "Ordr explains mid-relative order pricing and two optional maker protections: impact charges for concentrated same-slot flow, and retreat adjustments when trades worsen inventory imbalance. The team says splitting a trade within one slot does not reduce either charge; impact fades across slots or resets with a mid update. Adjustments worsen trader prices and do not establish that makers are protected from every stale-quote loss.",
+    "tags": [
+      "MetaDAO",
+      "project:ordr",
+      "Technical",
+      "Product Update"
+    ],
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://x.com/ordrtrade/status/2128492001956188293",
+    "evidenceNote": "Complete written article, rendered formula text and displayed December 3, 2026 publication timestamp read in normal browser. Description follows the publisher’s mechanism and explicit within-slot versus across-slot distinction. Embedded graphical examples were not separately audited, and December4 companion video was not reviewed or duplicated. No source-code, ACE ordering, fill simulation, rounding, fee accounting or live trading test performed; mechanism/security properties remain team claims.",
+    "addedAt": "2026-12-04",
+    "checkedAt": "2026-12-04"
   }
 ]

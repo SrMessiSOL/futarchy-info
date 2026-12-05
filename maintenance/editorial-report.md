@@ -1,3 +1,7 @@
+# Hanson interview relevance review: December 4, 2026
+
+Resolve the pending Recombination Nation lead: official feed metadata and a selected131-second publisher-audio excerpt support adding the November27 Hanson interview. Its relevant opening passage discusses crypto futarchy governance trials and their small scale. Clearly label targeted machine-transcription reading, not full listening/review or independently verified outcomes. Do not infer MetaDAO coverage, precise global timestamps or recording date from the filename. No third-party transcript/audio published. Evidence: maintenance/hanson-recombination-review-2026-12-04/. Existing records, transcripts and roster unchanged; addition awaits review and merge.
+
 # Founder growth and Seeker release review: December 4, 2026
 
 Verified PR #153 Ordr article live after successful deployment 47465684727. Add 1609SAT’s December1 founder growth update and GeSIM’s missing November9 Seeker2.0 release notice. Preserve dated company claims, users versus paying customers, absence of audited spending data and untested app/privacy boundaries. Save newly found November27 Recombination Nation Hanson interview as a lead only: primary notes do not yet establish futarchy content. Evidence and gaps: maintenance/founder-release-review-2026-12-04/. Prior records, transcripts and roster unchanged; additions await review and merge.

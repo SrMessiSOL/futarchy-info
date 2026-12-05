@@ -22183,5 +22183,27 @@
     ],
     "evidenceNote": "Full written official post and displayed November 9, 2026 publication timestamp reviewed in normal browser. Embedded video not reviewed. No app installation, dApp Store package inspection, eSIM activation, telecom verification or identity/privacy test performed. Distinct Seeker release source from the existing November23 MagicBlock payment announcement; November27 payment amplification not duplicated.",
     "sourceUrl": "https://x.com/gesimxyz/status/2119823308179001621"
+  },
+  {
+    "id": "hanson-recombination-nation-2026",
+    "title": "Polymathematical Economics with Professor Robin Hanson",
+    "author": "Recombination Nation / Shane Simonsen and Robin Hanson",
+    "date": "2026-11-27",
+    "type": "podcast",
+    "url": "https://rss.com/podcasts/zeroinputagriculture/3298386",
+    "description": "In a targeted closing passage, Hanson discusses futarchy trials in crypto organizations, where markets constrain major decisions instead of relying solely on leaders. He describes the experiments as promising but still small. The wider interview covers economics and culture; this entry’s futarchy summary comes from a selected machine-transcribed audio excerpt, not a full interview review or proof of effective governance.",
+    "tags": [
+      "Futarchy",
+      "Decision Markets",
+      "Robin Hanson",
+      "Interview"
+    ],
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://rss.com/podcasts/zeroinputagriculture/3298386",
+    "evidenceNote": "Original publisher notes and Apple metadata reviewed in preceding discovery; official RSS reconfirmed November 27, 2026 at03:00UTC, S2E55 and6406-second duration. Relevant publisher-audio byte range98000000–100097151 retrieved as HTTP206 and decoded to131.0824375seconds; its automatic transcription was read, with the direct futarchy/crypto-governance discussion in the first54seconds. A separate earlier excerpt covered civilizational decline. Not full manual listening, complete transcription or independent governance verification. Filename date is not publication. No MetaDAO mention established in the reviewed passage. Third-party transcript/audio is not republished.",
+    "addedAt": "2026-12-04",
+    "checkedAt": "2026-12-04"
   }
 ]

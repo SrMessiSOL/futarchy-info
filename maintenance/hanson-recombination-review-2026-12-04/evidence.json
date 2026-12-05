@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-12-04",
+  "addition": {
+    "resourceId": "hanson-recombination-nation-2026",
+    "url": "https://rss.com/podcasts/zeroinputagriculture/3298386",
+    "date": "2026-11-27",
+    "reviewBoundary": "Original publisher notes and Apple metadata reviewed in preceding discovery; official RSS reconfirmed November 27, 2026 at03:00UTC, S2E55 and6406-second duration. Relevant publisher-audio byte range98000000–100097151 retrieved as HTTP206 and decoded to131.0824375seconds; its automatic transcription was read, with the direct futarchy/crypto-governance discussion in the first54seconds. A separate earlier excerpt covered civilizational decline. Not full manual listening, complete transcription or independent governance verification. Filename date is not publication. No MetaDAO mention established in the reviewed passage. Third-party transcript/audio is not republished."
+  },
+  "publisherMetadata": {
+    "feed": "https://media.rss.com/zeroinputagriculture/feed.xml",
+    "guid": "bf90ab06-f4e5-448e-814d-e3c94d7f4a6e",
+    "publication": "2026-11-27T03:00:00Z",
+    "season": 2,
+    "episode": 55,
+    "durationSeconds": 6406,
+    "enclosure": "https://content.rss.com/episodes/297868/3298386/zeroinputagriculture/2026_11_06_02_51_25_4cebfb75-3943-48e5-9e7a-6e40c2b6815a.mp3",
+    "advertisedBytes": 102496591
+  },
+  "selectedAudioReview": {
+    "byteStart": 98000000,
+    "byteEnd": 100097151,
+    "bytes": 2097152,
+    "audioExcerptSha256": "2745e0511d0aa9ded49b0c82db8aa6cc602236e44375293184fa863b648aebab",
+    "decodedDurationSeconds": 131.0824375,
+    "model": "faster-whisper base.en int8 CPU beam1 VAD",
+    "transcriptSha256": "de86ca992e852c5dec6f5f16a8e870ae4414358a90ec53a6c07f4775ab74788d",
+    "relevantExcerptRelativeSeconds": [
+      0,
+      54
+    ],
+    "timingBoundary": "Relative to decoded byte-range excerpt; no exact full-episode timestamps inferred from byte position.",
+    "method": "Read all generated text from the131-second excerpt. Automatic recognition confirms topic relevance; not manual listening. Futarchy word misspelling in ASR is understood from explicit crypto-governance/market context. No numeric performance claims imported."
+  },
+  "previousLead": "maintenance/founder-release-review-2026-12-04/evidence.json",
+  "limitations": [
+    "Earlier whole-file download was stopped because slow; partial file not treated as full audio",
+    "Third-party recap used for discovery only; primary audio passage establishes relevance",
+    "No complete recording review or transcript publication",
+    "No MetaDAO-specific discussion established in selected passage",
+    "No fresh funded-project or Ownership source added in this focused batch"
+  ]
+}

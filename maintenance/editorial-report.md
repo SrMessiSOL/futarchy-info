@@ -1,3 +1,7 @@
+# Ordr quote-defense review: December 4, 2026
+
+Verified PR #152 Solomon article live after successful deployment 47465062700. Add Ordr’s December3 full written pricing explainer. Preserve optional maker controls, charges against traders and within-slot versus across-slot limits; no independent security, ACE ordering or trading validation claimed. Companion clip not duplicated. Evidence and coverage gaps: maintenance/ordr-quote-review-2026-12-04/. Existing records, transcripts and roster unchanged; addition awaits review and merge.
+
 # Solomon reward destinations review: December 4, 2026
 
 Verified PR #151 Loyal vault explainer live after successful deployment 47464478117. Add Solomon’s December4 full article on USDv reward destinations. Preserve offchain accounting, platform-known wallet pairing, public balances/payouts and metadata limits; no independent privacy, reserve or authority verification claimed. Earlier launch timing remains inexact. Evidence and coverage gaps: maintenance/solomon-rewards-review-2026-12-04/. Existing records, transcripts and roster unchanged; addition awaits review and merge.

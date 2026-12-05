@@ -21988,5 +21988,47 @@
     ],
     "evidenceNote": "Complete written primary post and displayed November 30, 2026 publication timestamp reviewed. Embedded video not reviewed. No museum placement, inventory or gacha functionality independently verified. Keep this dated roadmap separate from the already cataloged November 25 OTC completion statement.",
     "sourceUrl": "https://x.com/JurassicFi/status/2127464227426459995"
+  },
+  {
+    "type": "article",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "addedAt": "2026-12-04",
+    "checkedAt": "2026-12-04",
+    "tags": [
+      "MetaDAO",
+      "project:p2p-protocol",
+      "Company Update"
+    ],
+    "id": "payqr-november-metrics-2026",
+    "title": "PayQR November Metrics: Payment Volume and Transactions",
+    "author": "PayQR",
+    "date": "2026-12-01",
+    "url": "https://x.com/PayQRdotPRO/status/2127608400557363388",
+    "description": "PayQR reports 77,377 USDC processed and 2,896 completed transactions in November, with 125,139 USDC cumulative volume. These are publisher-reported payment metrics, not revenue or independently audited activity. PayQR is covered as an application on P2P rails, not a separately verified MetaDAO raise.",
+    "evidenceNote": "Complete written primary post and displayed December 1, 2026 publication timestamp read in the normal browser during the preceding source check. P2P’s December 1 amplification at https://x.com/P2Pdotme/status/2127732639750672811 also reviewed on its timeline; not added as a duplicate. November reporting period is distinct from publication and cumulative volume. No transaction dataset audited.",
+    "sourceUrl": "https://x.com/PayQRdotPRO/status/2127608400557363388"
+  },
+  {
+    "type": "article",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "addedAt": "2026-12-04",
+    "checkedAt": "2026-12-04",
+    "tags": [
+      "MetaDAO",
+      "project:p2p-protocol",
+      "Company Update"
+    ],
+    "id": "p2p-himora-launch-announcement-2026",
+    "title": "P2P Announces Himora Game Availability",
+    "author": "P2P.me",
+    "date": "2026-12-03",
+    "url": "https://x.com/P2Pdotme/status/2128431026800075127",
+    "description": "P2P announces Himora as its ecosystem’s first game and says it is free to play using a P2P.me account. The post describes exploration across seven Himalayan regions and collecting varieties of stone. This is a company launch announcement; gameplay, physical fulfillment and account integration were not tested. It does not establish a separate MetaDAO-funded company.",
+    "evidenceNote": "Complete P2P written announcement, quoted Himora launch text and displayed December 3, 2026 publication timestamp read in the normal browser during the preceding source check. Quoted source: https://x.com/Himoradotapp/status/2128430023078281711. Embedded video not reviewed. No app login, gameplay, purchase or independent launch/fulfillment verification. Broader product context under the existing funded P2P project.",
+    "sourceUrl": "https://x.com/P2Pdotme/status/2128431026800075127"
   }
 ]

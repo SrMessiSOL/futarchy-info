@@ -1,3 +1,7 @@
+# Solomon reward destinations review: December 4, 2026
+
+Verified PR #151 Loyal vault explainer live after successful deployment 47464478117. Add Solomon’s December4 full article on USDv reward destinations. Preserve offchain accounting, platform-known wallet pairing, public balances/payouts and metadata limits; no independent privacy, reserve or authority verification claimed. Earlier launch timing remains inexact. Evidence and coverage gaps: maintenance/solomon-rewards-review-2026-12-04/. Existing records, transcripts and roster unchanged; addition awaits review and merge.
+
 # Loyal vault strategy review: December 4, 2026
 
 Verified PR #150 Laso Hermes update live after successful deployment 47463448345. Add Backyard’s December4 four-slide Loyal strategy explainer, distinct from the already represented vault launch. Read all graphics and preserve illustrative returns, variable rates and publisher-reported leverage/rebalancing claims without implying verified performance or safety. Evidence and gaps: maintenance/loyal-vault-review-2026-12-04/. Existing records, transcripts and registry unchanged; addition awaits review and merge.

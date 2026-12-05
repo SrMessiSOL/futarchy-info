@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-12-04",
+  "productionVerification": {
+    "pr": 151,
+    "merge": "a91b5e6d0593c8ef33c40e38bf09134be40101cd",
+    "deploymentRun": 47464478117,
+    "result": "Successful deployment; Loyal explainer exact main-library/detail fields verified after deployment completed. Initial pre-completion request did not yet show the entry."
+  },
+  "addition": {
+    "resourceId": "solomon-usdv-reward-destinations-2026",
+    "url": "https://x.com/solomon_labs/status/2128920575326196030",
+    "date": "2026-12-04",
+    "reviewBoundary": "Complete written X article and displayed December 4, 2026 publication timestamp read in normal browser. Retain the stated separation between Chancery reserve/token authority and Solomon Platform reward rules. The platform knows the wallet pairing; public balances and metadata can leak clues. No app setup, wallet signature, payout trace, code/authority audit, reserve verification or independent privacy test performed. Last week in the introduction is not an exact original launch date."
+  },
+  "articleReview": {
+    "completeWrittenText": true,
+    "topics": [
+      "Separate earning/payout wallets",
+      "Token reserve authority versus offchain reward accounting",
+      "Weekly payouts and cold-storage use case",
+      "Platform-known address pairing and metadata limits"
+    ],
+    "boundary": "Publisher architecture explanation, not independent verification. No exact earlier launch date inferred from last week."
+  },
+  "otherDiscovery": {
+    "solomon": "Current timeline includes December3 weekly-reward notice and already cataloged December2 Launch to Seed announcement. Article gives fuller context; no duplicate notice added.",
+    "hanson": "Current archive still leads with December1 group-adaptation post already screened; no new direct-scope source verified.",
+    "resolved": "Index returned stale November22-first content, not proof of archive completeness.",
+    "ownership": "Report25 replay known; full review and Pepper funding outcome still pending, not refreshed or claimed complete."
+  },
+  "remainingGaps": [
+    "Full funded-project and founder archives",
+    "Ownership Report25 full review and funding outcome",
+    "Distinct Radio4/13 audio",
+    "Company-directory reconciliation"
+  ],
+  "limits": "One new written source, no exhaustive coverage or transcript claim. Existing records/transcripts/registry unchanged."
+}

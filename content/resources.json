@@ -22096,5 +22096,27 @@
     "evidenceNote": "Full written post, displayed December 4, 2026 timestamp and all four attached graphics visually reviewed in normal browser. Slide2 explicitly labels its 2x return calculation illustrative; slide4 labels APY variable. Quoted December2 launch rates differ from the newer graphic and are not combined or presented as current guaranteed returns. No smart-contract, asset eligibility, LTV threshold, rebalance cadence, liquidation or financial performance audit. Distinct strategy explainer, not a duplicate of the existing Loyal/Backyard launch announcement.",
     "addedAt": "2026-12-04",
     "checkedAt": "2026-12-04"
+  },
+  {
+    "id": "solomon-usdv-reward-destinations-2026",
+    "title": "Your USDv and Its Rewards Can Have Different Addresses",
+    "author": "Solomon Labs",
+    "date": "2026-12-04",
+    "type": "article",
+    "url": "https://x.com/solomon_labs/status/2128920575326196030",
+    "description": "Solomon explains routing weekly USDv rewards to a different wallet while keeping principal in place. The article separates token minting/redemption from offchain reward accounting and describes cold-storage and treasury use cases. Payouts and balances remain public; Solomon retains the address pairing offchain, and timing or other transfers may reveal clues. These are publisher-described mechanics, not independently verified privacy or reserve guarantees.",
+    "tags": [
+      "MetaDAO",
+      "project:solomon",
+      "Product Update",
+      "Explainer"
+    ],
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://x.com/solomon_labs/status/2128920575326196030",
+    "evidenceNote": "Complete written X article and displayed December 4, 2026 publication timestamp read in normal browser. Retain the stated separation between Chancery reserve/token authority and Solomon Platform reward rules. The platform knows the wallet pairing; public balances and metadata can leak clues. No app setup, wallet signature, payout trace, code/authority audit, reserve verification or independent privacy test performed. Last week in the introduction is not an exact original launch date.",
+    "addedAt": "2026-12-04",
+    "checkedAt": "2026-12-04"
   }
 ]

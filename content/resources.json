@@ -22074,5 +22074,27 @@
     "evidenceNote": "Full written announcement and displayed December 4, 2026 timestamp reviewed in normal browser, followed by full official marketplace listing and embedded README at https://hermes-agent.nousresearch.com/marketplace/laso-finance. Listing displayed Verified, version1.1.6 and reviewed-commit label427aeb4; relative Added/Updated labels were not converted to publication dates. No installation, authorization, credential creation, payment, source-code audit or security testing performed. Do not imply all operations always prompt: the listing discloses configurable bypasses and exceptions.",
     "addedAt": "2026-12-04",
     "checkedAt": "2026-12-04"
+  },
+  {
+    "id": "backyard-loyal-vault-strategy-explainer-2026",
+    "title": "Backyard Explains Loyal’s Leveraged Vault Strategy",
+    "author": "Backyard Finance",
+    "date": "2026-12-04",
+    "type": "article",
+    "url": "https://x.com/backyard_fi/status/2128858075456995711",
+    "description": "Backyard’s four-slide explainer describes Loyal’s vault buying yield-bearing assets, borrowing USDC through Kamino and looping exposure up to 3x. It outlines automated withdrawal, allocation, leverage and debt-reduction rules. The slides include an illustrative leveraged-return calculation and advertised variable APY; neither establishes realized returns, guaranteed yield or independently tested risk controls.",
+    "tags": [
+      "MetaDAO",
+      "project:loyal",
+      "Product Update",
+      "Explainer"
+    ],
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://x.com/backyard_fi/status/2128858075456995711",
+    "evidenceNote": "Full written post, displayed December 4, 2026 timestamp and all four attached graphics visually reviewed in normal browser. Slide2 explicitly labels its 2x return calculation illustrative; slide4 labels APY variable. Quoted December2 launch rates differ from the newer graphic and are not combined or presented as current guaranteed returns. No smart-contract, asset eligibility, LTV threshold, rebalance cadence, liquidation or financial performance audit. Distinct strategy explainer, not a duplicate of the existing Loyal/Backyard launch announcement.",
+    "addedAt": "2026-12-04",
+    "checkedAt": "2026-12-04"
   }
 ]

@@ -1,3 +1,7 @@
+# Loyal vault strategy review: December 4, 2026
+
+Verified PR #150 Laso Hermes update live after successful deployment 47463448345. Add Backyard’s December4 four-slide Loyal strategy explainer, distinct from the already represented vault launch. Read all graphics and preserve illustrative returns, variable rates and publisher-reported leverage/rebalancing claims without implying verified performance or safety. Evidence and gaps: maintenance/loyal-vault-review-2026-12-04/. Existing records, transcripts and registry unchanged; addition awaits review and merge.
+
 # Laso Hermes integration review: December 4, 2026
 
 Verified PR #149 Avici update live after successful deployment 47462791050. Add Laso’s December 4 Hermes plugin announcement with supporting official marketplace listing/README review. Preserve marketplace Verified status as such, configurable approval limits and the absence of installation, payment or independent security testing. Relative listing dates are not publication dates. One catalog entry covers the integration; no duplicate announcement/reference pair. Evidence and gaps: maintenance/laso-hermes-review-2026-12-04/. Existing catalog records, transcripts and roster unchanged; addition awaits review and merge.

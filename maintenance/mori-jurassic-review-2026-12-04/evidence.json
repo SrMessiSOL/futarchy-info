@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-04",
+  "productionVerification": {
+    "pr": 146,
+    "merge": "ecb0376725e385a0c43edadc6ba64058145483af",
+    "deploymentRun": 47268028636,
+    "validationRun": 47268028656,
+    "result": "Both runs successful; Omnipair interview and Manifold proposal fields match production main-library/detail APIs; homepage200"
+  },
+  "additions": [
+    {
+      "resourceId": "mori-november-wrapup-published-dec3-2026",
+      "url": "https://x.com/morifinance_/status/2128637500642238618",
+      "publicationDate": "2026-12-03",
+      "reviewBoundary": "Full written post, displayed December 3, 2026 timestamp and attached November Wrap-Up graphic visually reviewed in the normal browser. Graphic labels distinguish monthly notional volume from cumulative buybacks and revenue. No underlying trades, buyback wallet, accounting records or independent execution audit reviewed."
+    },
+    {
+      "resourceId": "jurassic-museum-gacha-plans-nov30-2026",
+      "url": "https://x.com/JurassicFi/status/2127464227426459995",
+      "publicationDate": "2026-11-30",
+      "reviewBoundary": "Complete written primary post and displayed November 30, 2026 publication timestamp reviewed. Embedded video not reviewed. No museum placement, inventory or gacha functionality independently verified. Keep this dated roadmap separate from the already cataloged November 25 OTC completion statement."
+    }
+  ],
+  "moriGraphic": {
+    "novemberNotionalVolumeUSD": "2.1M",
+    "moriBoughtBackToDateTokens": "35.1K",
+    "totalRevenueToDateUSD": "4.19K",
+    "method": "Visual reading of attached company graphic, not OCR-only inference or financial audit"
+  },
+  "otherDiscovery": {
+    "metadao": "Visible recent primary posts already represented, including Bricks and MORI launch. Not complete directory reconciliation.",
+    "ownership": "Visible primary timeline still leads with upcoming Pepper Report25 announcement; no new recording verified. Report24 already cataloged.",
+    "hanson": "December1 Adaptive Goals Are Partisan full article read; group adaptation topic, no direct futarchy/decision-market/MetaDAO discussion, omitted.",
+    "credible": "Recent visible posts mostly payment-market commentary and broader Solana promotion; not imported as new company execution updates.",
+    "automation": "Pending discovery URLs screened; podcast companion URLs already represented, not imported as duplicate episodes."
+  },
+  "remainingGaps": [
+    "Complete funded-company and founder archives",
+    "Distinct Radio4/13 audio",
+    "Pepper Report25 recording and funding outcome",
+    "Company-directory reconciliation",
+    "Prior link-audit triage"
+  ],
+  "limits": "Bounded discovery, not exhaustive. No full audio review or new transcripts."
+}

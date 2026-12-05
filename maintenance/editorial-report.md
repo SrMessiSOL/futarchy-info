@@ -1,3 +1,7 @@
+# Backable funded-project decisions: December 5, 2026
+
+Verified PR #155 Hanson interview live after successful deployment47540352964. Add DFD-001/002 development requests and ORENDAL-001 acquisition budget from complete primary summaries. Preserve creation-event dates, recorded Passed outcomes,6,667USDC combined DFD total and unenforced Orendal reporting/repayment commitments. No transfer, delivery or achieved campaign result claimed. Evidence and gaps: maintenance/backable-decisions-review-2026-12-05/. Existing records, transcripts and roster unchanged; additions await review and merge.
+
 # Hanson interview relevance review: December 4, 2026
 
 Resolve the pending Recombination Nation lead: official feed metadata and a selected131-second publisher-audio excerpt support adding the November27 Hanson interview. Its relevant opening passage discusses crypto futarchy governance trials and their small scale. Clearly label targeted machine-transcription reading, not full listening/review or independently verified outcomes. Do not infer MetaDAO coverage, precise global timestamps or recording date from the filename. No third-party transcript/audio published. Evidence: maintenance/hanson-recombination-review-2026-12-04/. Existing records, transcripts and roster unchanged; addition awaits review and merge.

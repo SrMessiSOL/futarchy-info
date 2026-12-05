@@ -1,0 +1,26 @@
+{
+  "checkedAt": "2026-12-04",
+  "reviewMethod": "Normal read-only primary-source browser review in preceding turn; accessible full written posts and publication timestamps. HTTP recheck could not read X; this does not invalidate the browser review or establish source removal.",
+  "additions": [
+    {
+      "resourceId": "payqr-november-metrics-2026",
+      "url": "https://x.com/PayQRdotPRO/status/2127608400557363388",
+      "date": "2026-12-01",
+      "reviewBoundary": "Complete written primary post and displayed December 1, 2026 publication timestamp read in the normal browser during the preceding source check. P2P’s December 1 amplification at https://x.com/P2Pdotme/status/2127732639750672811 also reviewed on its timeline; not added as a duplicate. November reporting period is distinct from publication and cumulative volume. No transaction dataset audited."
+    },
+    {
+      "resourceId": "p2p-himora-launch-announcement-2026",
+      "url": "https://x.com/P2Pdotme/status/2128431026800075127",
+      "date": "2026-12-03",
+      "reviewBoundary": "Complete P2P written announcement, quoted Himora launch text and displayed December 3, 2026 publication timestamp read in the normal browser during the preceding source check. Quoted source: https://x.com/Himoradotapp/status/2128430023078281711. Embedded video not reviewed. No app login, gameplay, purchase or independent launch/fulfillment verification. Broader product context under the existing funded P2P project."
+    }
+  ],
+  "scope": "Both resources use existing project:p2p-protocol. Neither adds a funded-company registry entry. PayQR payment volume is not revenue; Himora availability is publisher-reported.",
+  "held": "Ownership Report25 remains pending verified recording, not substituted by announcement.",
+  "remainingGaps": [
+    "Full founder archives and funded-project reconciliation",
+    "Radio4/13 distinct audio",
+    "Full P2P November report was still forthcoming in last reviewed metrics post"
+  ],
+  "limits": "No audio/transcript or independent product/financial review. Existing records and roster unchanged."
+}

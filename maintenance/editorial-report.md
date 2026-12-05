@@ -1,3 +1,7 @@
+# P2P application updates: December 4, 2026
+
+Add two verified written sources from the latest source check: PayQR’s December 1 November payment metrics and P2P’s December 3 Himora launch announcement. Keep monthly versus cumulative volume separate, attribute operational claims and attach both to existing P2P ecosystem coverage without implying separate MetaDAO raises. Companion reposts are not duplicated; no gameplay, transaction audit or video review claimed. Evidence: maintenance/p2p-app-updates-2026-12-04/. Existing records, transcripts and registry unchanged; additions await review and merge.
+
 # Mori and Jurassic source review: December 4, 2026
 
 Verified PR #146 Omnipair interview and Manifold proposal live after successful deployment 47268028636. Add Mori’s December 3 November wrap-up and Jurassic’s November 30 roadmap. Preserve monthly notional volume versus cumulative revenue/token buybacks, and museum/gacha plans versus completed execution. Ownership’s visible latest Report #25 remains an announcement; MetaDAO posts already represented and Hanson’s new group-adaptation article outside direct scope. Evidence and gaps: maintenance/mori-jurassic-review-2026-12-04/. Existing records, transcripts and roster unchanged; additions await review and merge.

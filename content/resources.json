@@ -22268,5 +22268,27 @@
     ],
     "evidenceNote": "Complete proposal summary, budget, execution conditions, measurement definitions, accountability terms, November15 creation date and final Passed status reviewed December5. Date is a creation event, not publication/outcome/payment. No instructions, funds receipt, campaign placements, analytics, reports or repayments independently inspected. Do not present pilot thresholds as achieved performance or the maximum allowance as fully spent.",
     "sourceUrl": "https://backable.biz/decision/CKJbSUpCX4dUyZJisPrGHKFobuKiTsPqSwqESPVtFrMi"
+  },
+  {
+    "id": "syndicate-seeker-solana-mobile-announcement-2026",
+    "title": "Solana Mobile Announces Syndicate Availability on Seeker",
+    "author": "Solana Mobile",
+    "date": "2026-11-16",
+    "type": "article",
+    "url": "https://x.com/solanamobile/status/2122376726718132306",
+    "description": "Solana Mobile announces The Syndicate’s availability in the Solana dApp Store, with a Seeker welcome pack and an exclusive leaderboard. The notice advertises $9K in USDC and in-game prizes combined, not an all-cash pool. Availability, reward eligibility and distributions are publisher statements; installation and payouts were not independently tested.",
+    "tags": [
+      "MetaDAO",
+      "project:the-syndicate",
+      "Product Update",
+      "Seeker"
+    ],
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://x.com/solanamobile/status/2122376726718132306",
+    "evidenceNote": "Complete written primary partner announcement and displayed November 16, 2026 publication timestamp read in normal browser. Syndicate’s same-day amplification at https://x.com/SyndicateGameHQ/status/2122379168243429690 confirms the release framing and is not added as a second entry. Embedded videos not reviewed; no dApp Store installation, gameplay, eligibility, prize valuation or payout audit performed. Advertised combined USDC/in-game prizes are not equated with other cash-only campaign figures.",
+    "addedAt": "2026-12-05",
+    "checkedAt": "2026-12-05"
   }
 ]

@@ -22205,5 +22205,68 @@
     "evidenceNote": "Original publisher notes and Apple metadata reviewed in preceding discovery; official RSS reconfirmed November 27, 2026 at03:00UTC, S2E55 and6406-second duration. Relevant publisher-audio byte range98000000–100097151 retrieved as HTTP206 and decoded to131.0824375seconds; its automatic transcription was read, with the direct futarchy/crypto-governance discussion in the first54seconds. A separate earlier excerpt covered civilizational decline. Not full manual listening, complete transcription or independent governance verification. Filename date is not publication. No MetaDAO mention established in the reviewed passage. Third-party transcript/audio is not republished.",
     "addedAt": "2026-12-04",
     "checkedAt": "2026-12-04"
+  },
+  {
+    "type": "article",
+    "dateKind": "event",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "addedAt": "2026-12-05",
+    "checkedAt": "2026-12-05",
+    "id": "proposal-defi-drones-001",
+    "title": "DFD-001: Development Acceleration Request for 3,999 USDC",
+    "author": "DeFi Drones / Backable",
+    "date": "2026-11-28",
+    "url": "https://backable.biz/decision/DKGXPTZEJKeUNR6P14Kj2QD4bCBPqWd6LpKhKXJV433d",
+    "description": "DeFi Drones requests 3,999 USDC for additional developers, security review and launch infrastructure, with a plan to parallelize work and shorten the estimated development timeline. Backable records the proposal as Passed. November 28 is its creation date, not the outcome or payment date; spending and delivery are not independently verified.",
+    "tags": [
+      "MetaDAO",
+      "project:defi-drones",
+      "Governance"
+    ],
+    "evidenceNote": "Complete rendered proposal summary, creation date and final Passed status reviewed December 5. Instructions, treasury transfer and product delivery not inspected. DFD-002 describes this as the first part of a 6,667-USDC total request; keep the two decision records distinct without treating both as the full total.",
+    "sourceUrl": "https://backable.biz/decision/DKGXPTZEJKeUNR6P14Kj2QD4bCBPqWd6LpKhKXJV433d"
+  },
+  {
+    "type": "article",
+    "dateKind": "event",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "addedAt": "2026-12-05",
+    "checkedAt": "2026-12-05",
+    "id": "proposal-defi-drones-002",
+    "title": "DFD-002: Remaining 2,668 USDC for Development Acceleration",
+    "author": "DeFi Drones / Backable",
+    "date": "2026-12-01",
+    "url": "https://backable.biz/decision/2gQhkuTTJHJm1L4UY98m5aTYeYQXEjCuC5RWNSPn187z",
+    "description": "DeFi Drones requests the remaining 2,668 USDC of a 6,667-USDC development budget, following DFD-001’s 3,999 USDC. The summary attributes the split to a withdrawal limit and promises progress updates and a post-launch spending report. Backable records Passed; December 1 is proposal creation, not approval or execution. The shorter launch timeline remains a plan.",
+    "tags": [
+      "MetaDAO",
+      "project:defi-drones",
+      "Governance"
+    ],
+    "evidenceNote": "Full rendered summary, December1 creation date and final Passed status reviewed December5. The total is6,667USDC across both parts, not an additional6,667 here. No instruction, transfer, progress report, completed security review or launch execution verified.",
+    "sourceUrl": "https://backable.biz/decision/2gQhkuTTJHJm1L4UY98m5aTYeYQXEjCuC5RWNSPn187z"
+  },
+  {
+    "type": "article",
+    "dateKind": "event",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "addedAt": "2026-12-05",
+    "checkedAt": "2026-12-05",
+    "id": "proposal-orendal-001",
+    "title": "ORENDAL-001: Six-Week Acquisition Campaign Budget",
+    "author": "Orendal / Backable",
+    "date": "2026-11-15",
+    "url": "https://backable.biz/decision/CKJbSUpCX4dUyZJisPrGHKFobuKiTsPqSwqESPVtFrMi",
+    "description": "Orendal requests a one-time 8,000-USDC acquisition budget, with a 2,000-USDC pilot and expansion conditional on engagement and return-visit criteria. It commits to public reports and returning unspent funds while retaining its existing monthly withdrawal limit. Backable records Passed. Phasing and repayment are team commitments, not automatically enforced by the one-time transfer; execution is unverified.",
+    "tags": [
+      "MetaDAO",
+      "project:orendal",
+      "Governance"
+    ],
+    "evidenceNote": "Complete proposal summary, budget, execution conditions, measurement definitions, accountability terms, November15 creation date and final Passed status reviewed December5. Date is a creation event, not publication/outcome/payment. No instructions, funds receipt, campaign placements, analytics, reports or repayments independently inspected. Do not present pilot thresholds as achieved performance or the maximum allowance as fully spent.",
+    "sourceUrl": "https://backable.biz/decision/CKJbSUpCX4dUyZJisPrGHKFobuKiTsPqSwqESPVtFrMi"
   }
 ]

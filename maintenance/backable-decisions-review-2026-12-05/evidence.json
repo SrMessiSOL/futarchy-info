@@ -1,0 +1,51 @@
+{
+  "checkedAt": "2026-12-05",
+  "productionVerification": {
+    "pr": 155,
+    "merge": "0202a02377bb0330d9a746c195f214b499a22bbb",
+    "deploymentRun": 47540352964,
+    "result": "Successful deployment; Hanson interview exact main-library/detail fields verified live"
+  },
+  "additions": [
+    {
+      "resourceId": "proposal-defi-drones-001",
+      "url": "https://backable.biz/decision/DKGXPTZEJKeUNR6P14Kj2QD4bCBPqWd6LpKhKXJV433d",
+      "creationDate": "2026-11-28",
+      "outcomeObserved": "Passed",
+      "outcomeCheckedAt": "2026-12-05",
+      "reviewBoundary": "Complete rendered proposal summary, creation date and final Passed status reviewed December 5. Instructions, treasury transfer and product delivery not inspected. DFD-002 describes this as the first part of a 6,667-USDC total request; keep the two decision records distinct without treating both as the full total."
+    },
+    {
+      "resourceId": "proposal-defi-drones-002",
+      "url": "https://backable.biz/decision/2gQhkuTTJHJm1L4UY98m5aTYeYQXEjCuC5RWNSPn187z",
+      "creationDate": "2026-12-01",
+      "outcomeObserved": "Passed",
+      "outcomeCheckedAt": "2026-12-05",
+      "reviewBoundary": "Full rendered summary, December1 creation date and final Passed status reviewed December5. The total is6,667USDC across both parts, not an additional6,667 here. No instruction, transfer, progress report, completed security review or launch execution verified."
+    },
+    {
+      "resourceId": "proposal-orendal-001",
+      "url": "https://backable.biz/decision/CKJbSUpCX4dUyZJisPrGHKFobuKiTsPqSwqESPVtFrMi",
+      "creationDate": "2026-11-15",
+      "outcomeObserved": "Passed",
+      "outcomeCheckedAt": "2026-12-05",
+      "reviewBoundary": "Complete proposal summary, budget, execution conditions, measurement definitions, accountability terms, November15 creation date and final Passed status reviewed December5. Date is a creation event, not publication/outcome/payment. No instructions, funds receipt, campaign placements, analytics, reports or repayments independently inspected. Do not present pilot thresholds as achieved performance or the maximum allowance as fully spent."
+    }
+  ],
+  "datePolicy": "All three use event dates for proposal creation. No publication, outcome or execution date inferred. Recorded platform outcome is not independently audited onchain execution.",
+  "registryScope": "DeFi Drones and Orendal are existing raise entries; no roster change.",
+  "discovery": {
+    "primaryIndex": "https://backable.biz/decisions",
+    "metadao": "Backable primary decision index exposes newer permissionless-project decisions missing from catalog; full three detail summaries read via normal browser.",
+    "hanson": "Current archive still leads with December1 article already screened.",
+    "ownership": "No additional recording verified in this batch; Report25 full review/funding outcome pending."
+  },
+  "remainingGaps": [
+    "Proposal instruction and execution inspection",
+    "Other funded-project decisions and founder archives",
+    "Report25 full review and Pepper funding outcome",
+    "Radio4/13 distinct audio",
+    "Full company-directory reconciliation"
+  ],
+  "limits": "Three missing governance records, not a claim of all decisions reconciled. Existing records/transcripts/registry unchanged."
+}

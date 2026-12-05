@@ -1,3 +1,7 @@
+# Avici V3 prelaunch review: December 4, 2026
+
+Verified PR #148 PayQR and Himora sources live after successful deployment 47457907862. Add one founder update covering Avici’s November 29 rebuild/early-onboarding statement with December 4 company feature-preview context. Preserve original date and prelaunch status; no video or product testing claimed. Ownership Report #25 now has a replay and publisher YouTube link, superseding the announcement-only gap; Pepper funding and full recording review remain pending. Evidence: maintenance/avici-v3-review-2026-12-04/. Prior records, transcripts and roster unchanged; addition awaits review and merge.
+
 # P2P application updates: December 4, 2026
 
 Add two verified written sources from the latest source check: PayQR’s December 1 November payment metrics and P2P’s December 3 Himora launch announcement. Keep monthly versus cumulative volume separate, attribute operational claims and attach both to existing P2P ecosystem coverage without implying separate MetaDAO raises. Companion reposts are not duplicated; no gameplay, transaction audit or video review claimed. Evidence: maintenance/p2p-app-updates-2026-12-04/. Existing records, transcripts and registry unchanged; additions await review and merge.

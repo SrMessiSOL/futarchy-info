@@ -22030,5 +22030,27 @@
     "description": "P2P announces Himora as its ecosystem’s first game and says it is free to play using a P2P.me account. The post describes exploration across seven Himalayan regions and collecting varieties of stone. This is a company launch announcement; gameplay, physical fulfillment and account integration were not tested. It does not establish a separate MetaDAO-funded company.",
     "evidenceNote": "Complete P2P written announcement, quoted Himora launch text and displayed December 3, 2026 publication timestamp read in the normal browser during the preceding source check. Quoted source: https://x.com/Himoradotapp/status/2128430023078281711. Embedded video not reviewed. No app login, gameplay, purchase or independent launch/fulfillment verification. Broader product context under the existing funded P2P project.",
     "sourceUrl": "https://x.com/P2Pdotme/status/2128431026800075127"
+  },
+  {
+    "id": "avici-v3-rebuild-early-onboarding-2026",
+    "title": "Avici Founder Describes V3 Rebuild and Early Onboarding",
+    "author": "Ram / Avici",
+    "date": "2026-11-29",
+    "type": "article",
+    "url": "https://x.com/RamXBT/status/2127111973229760985",
+    "description": "Avici cofounder Ram says the app was rebuilt from scratch around personalized software and offers early onboarding for feedback before launch. A December 4 company follow-up previews more than 50 V3 features and asks for requests. These statements describe development and early access, not a verified public V3 release or an independently tested feature list.",
+    "tags": [
+      "MetaDAO",
+      "project:avici",
+      "Company Update",
+      "Product Roadmap"
+    ],
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "sourceUrl": "https://x.com/RamXBT/status/2127111973229760985",
+    "evidenceNote": "Full written founder post and displayed November 29, 2026 publication timestamp reviewed in normal browser. Full December 4 company follow-up also read at https://x.com/avici/status/2128927493201543184. Original record retains founder-post publication date, not follow-up date. Embedded videos not reviewed; no onboarding, app installation or feature testing performed.",
+    "addedAt": "2026-12-04",
+    "checkedAt": "2026-12-04"
   }
 ]

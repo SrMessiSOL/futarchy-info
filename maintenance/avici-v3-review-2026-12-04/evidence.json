@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-12-04",
+  "productionVerification": {
+    "pr": 148,
+    "merge": "c1bcdb29e578b8b28341bc17f52da4faeee9d17c",
+    "deploymentRun": 47457907862,
+    "result": "Successful; both PayQR/Himora main-library/detail records match merged source fields"
+  },
+  "addition": {
+    "resourceId": "avici-v3-rebuild-early-onboarding-2026",
+    "url": "https://x.com/RamXBT/status/2127111973229760985",
+    "date": "2026-11-29",
+    "followup": "https://x.com/avici/status/2128927493201543184",
+    "reviewBoundary": "Full written founder post and displayed November 29, 2026 publication timestamp reviewed in normal browser. Full December 4 company follow-up also read at https://x.com/avici/status/2128927493201543184. Original record retains founder-post publication date, not follow-up date. Embedded videos not reviewed; no onboarding, app installation or feature testing performed."
+  },
+  "ownershipFollowup": {
+    "series": "Report25 Pepper",
+    "replay": "https://x.com/i/broadcasts/2POpeYvNPRNzJK",
+    "publisherYouTubePost": "https://x.com/ownershipfm/status/2128967560142241990",
+    "publisherRedirect": "https://t.co/BLdQl0NyZk",
+    "status": "Replay and YouTube publisher post now visible on official timeline, superseding prior announcement-only gap. No full recording/transcript review. Upcoming raise not completed; no funded roster addition or public catalog entry in this batch."
+  },
+  "otherDiscovery": "01Resolved search and Hanson archive show already screened material; no additional relevant new source verified.",
+  "remainingGaps": [
+    "Pepper funding outcome and full replay review",
+    "Broader funded-company and founder archives",
+    "Radio4/13 distinct audio",
+    "Company-directory reconciliation"
+  ],
+  "limits": "Bounded primary written-source review, not full audio or product testing. Existing records/transcripts/registry unchanged."
+}

@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-04",
+  "productionVerification": {
+    "pr": 150,
+    "merge": "49d41fbc2f54fee870de037c650786ef7057d151",
+    "deploymentRun": 47463448345,
+    "result": "Successful; Laso Hermes main-library/detail fields match merged record"
+  },
+  "addition": {
+    "resourceId": "backyard-loyal-vault-strategy-explainer-2026",
+    "url": "https://x.com/backyard_fi/status/2128858075456995711",
+    "date": "2026-12-04",
+    "reviewBoundary": "Full written post, displayed December 4, 2026 timestamp and all four attached graphics visually reviewed in normal browser. Slide2 explicitly labels its 2x return calculation illustrative; slide4 labels APY variable. Quoted December2 launch rates differ from the newer graphic and are not combined or presented as current guaranteed returns. No smart-contract, asset eligibility, LTV threshold, rebalance cadence, liquidation or financial performance audit. Distinct strategy explainer, not a duplicate of the existing Loyal/Backyard launch announcement."
+  },
+  "visualReview": {
+    "slidesRead": 4,
+    "topics": [
+      "Borrowing loop and up to3x exposure",
+      "Illustrative2x calculation",
+      "Operational and protective rebalance rules",
+      "Variable APY marketing snapshot"
+    ],
+    "advertisedRates": {
+      "slide4APY": "9.18%",
+      "slide4YardIncentives": "up to10%",
+      "quotedDecember2APY": "7.46%",
+      "quotedDecember2YardIncentives": "up to10.06%"
+    },
+    "boundary": "Different source snapshots retained here for provenance; none presented as independently verified live yield."
+  },
+  "otherDiscovery": {
+    "loyal": "December2 launch already represented; current December4 partner strategy explainer is distinct.",
+    "hanson": "Archive still leads with December1 group-adaptation article already screened outside direct scope.",
+    "ownership": "Report25 replay known; full recording review and Pepper funding outcome remain pending.",
+    "metadao": "Bounded recent search yielded price aggregators and already represented updates, not new primary execution evidence."
+  },
+  "remainingGaps": [
+    "Full funded-project and founder archives",
+    "Radio4/13 distinct audio",
+    "Report25 full review and funding outcome",
+    "Company-directory reconciliation"
+  ],
+  "limits": "One accepted source; no claim of exhaustive coverage, full audio review or product/security audit. Existing records/transcripts/registry unchanged."
+}

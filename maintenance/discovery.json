@@ -318,22 +318,29 @@
       "sourceId": "01resolved",
       "discoveredAt": "2026-11-29",
       "status": "pending"
+    },
+    {
+      "url": "https://01resolved.com/research/p2p-reports-7-41m-in-november-volume-rip-cars-launches-bricks-and-mori-reaches-2-10m-in-options-volume/",
+      "title": "P2P Reports $7.41M in November Volume, Rip Cars Launches Bricks and Mori Reaches $2.10M in Options Volume",
+      "sourceId": "01resolved",
+      "discoveredAt": "2026-12-06",
+      "status": "pending"
     }
   ],
   "sources": {
     "01resolved": {
       "status": "ok",
-      "lastSuccess": "2026-12-05",
+      "lastSuccess": "2026-12-06",
       "links": 5
     },
     "metadao-decisions": {
       "status": "unavailable",
-      "lastAttempt": "2026-12-05",
+      "lastAttempt": "2026-12-06",
       "reason": "HTTP 429"
     },
     "metadao-blog": {
       "status": "unavailable",
-      "lastAttempt": "2026-12-05",
+      "lastAttempt": "2026-12-06",
       "reason": "HTTP 403"
     },
     "hanson": {
@@ -343,17 +350,17 @@
     },
     "01resolved-rss": {
       "status": "ok",
-      "lastSuccess": "2026-12-05",
+      "lastSuccess": "2026-12-06",
       "links": 15
     },
     "01resolved-archive": {
       "status": "ok",
-      "lastSuccess": "2026-12-05",
-      "links": 62
+      "lastSuccess": "2026-12-06",
+      "links": 63
     },
     "ownership-feed": {
       "status": "ok",
-      "lastSuccess": "2026-12-05",
+      "lastSuccess": "2026-12-06",
       "links": 19
     },
     "kleros-feed": {
@@ -383,17 +390,17 @@
     },
     "loyal-updates": {
       "status": "ok",
-      "lastSuccess": "2026-12-05",
+      "lastSuccess": "2026-12-06",
       "links": 9
     },
     "umbra-updates": {
       "status": "ok",
-      "lastSuccess": "2026-12-05",
+      "lastSuccess": "2026-12-06",
       "links": 7
     },
     "solomon-updates": {
       "status": "ok",
-      "lastSuccess": "2026-12-05",
+      "lastSuccess": "2026-12-06",
       "links": 14
     }
   }

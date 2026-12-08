@@ -1,0 +1,224 @@
+{
+  "checkedAt": "2026-12-08",
+  "scope": "Bounded freshness reconciliation; not exhaustive ecosystem review",
+  "existingPr": 157,
+  "additions": [
+    {
+      "id": "research-01resolved-weekly-2026-12-06",
+      "url": "https://01resolved.com/research/p2p-reports-7-41m-in-november-volume-rip-cars-launches-bricks-and-mori-reaches-2-10m-in-options-volume/",
+      "publication": "main-library"
+    },
+    {
+      "id": "metadao-proph3t-consumer-app-strategy-2026",
+      "url": "https://x.com/metaproph3t/status/2130012161091252596",
+      "publication": "main-library"
+    },
+    {
+      "id": "umbra-ten-million-private-volume-2026",
+      "url": "https://x.com/UmbraPrivacy/status/2127813945805402583",
+      "publication": "main-library"
+    },
+    {
+      "id": "hanson-low-vibes-metric-governance-2026",
+      "url": "https://www.overcomingbias.com/p/low-vibes-metric-governance",
+      "publication": "main-library"
+    },
+    {
+      "id": "ownership-radio-33-recording",
+      "url": "https://x.com/i/spaces/1nGeLMpBzaoKX",
+      "publication": "main-library"
+    },
+    {
+      "id": "ownership-radio-34-recording",
+      "url": "https://x.com/i/spaces/1pKkOXBOmWjKj",
+      "publication": "main-library"
+    },
+    {
+      "id": "ownership-radio-35-recording",
+      "url": "https://x.com/i/spaces/1YRpgvpbpNyPAd",
+      "publication": "main-library"
+    },
+    {
+      "id": "ownership-report-25-recording",
+      "url": "https://www.youtube.com/watch?v=W7xB7a7gG-c",
+      "publication": "internal-pending-funding"
+    },
+    {
+      "id": "ownership-report-26-recording",
+      "url": "https://www.youtube.com/watch?v=efjsvX3X0Pg",
+      "publication": "internal-pending-funding"
+    },
+    {
+      "id": "ownership-report-27-recording",
+      "url": "https://www.youtube.com/watch?v=Lq53HD139rY",
+      "publication": "internal-pending-funding"
+    }
+  ],
+  "recordings": [
+    {
+      "resourceId": "ownership-report-25-recording",
+      "videoId": "W7xB7a7gG-c",
+      "title": "Pepper Turns YouTube Channels Into Markets | Ownership Report #25 w/ Giuseppe",
+      "sourceUrl": "https://www.youtube.com/watch?v=W7xB7a7gG-c",
+      "date": "2026-12-04",
+      "durationSeconds": 1676,
+      "captionSourceSha256": "45ae43d30805ccf62fd0c949fb666c20112afc72b5493b5c991d09c5d9125ed4",
+      "segmentsSha256": "5fb161a081c4d39e3e69862bdc66db24e2e91baaa9f29706aa177b712639f8f9",
+      "segmentCount": 733,
+      "review": "All recovered English automatic caption text read in context December 8; not manual listening or a verified verbatim transcript. No names or financial figures silently rewritten.",
+      "hold": "Official Backable announcement December 7 says ICO open, not completed funding.",
+      "uncertainties": [
+        "Caption at 06:21 says 550 billion, while publisher description says close to $50 billion. Requires audio review; do not silently change.",
+        "Captions around 10:42 appear to invert the one-market-per-creator statement; requires audio review."
+      ],
+      "storage": "Recovered raw caption export and parsed segments retained in ignored work/freshness-2026-12-08; not published outside the resource publication gate."
+    },
+    {
+      "resourceId": "ownership-report-26-recording",
+      "videoId": "efjsvX3X0Pg",
+      "title": "Ownership Report #26: Inside Slikai’s $20K Backable Raise",
+      "sourceUrl": "https://www.youtube.com/watch?v=efjsvX3X0Pg",
+      "date": "2026-12-07",
+      "durationSeconds": 1430,
+      "captionSourceSha256": "27ef96141941f10af4c0e9d7e58c85e2aac32f09f809c3a2c4d265e1ccfaa3b2",
+      "segmentsSha256": "479db2f71b3cc44cb5004a4e17d3562481b9a9f76457ad5af8f1c5b144b4b539",
+      "segmentCount": 560,
+      "review": "All recovered English automatic caption text read in context December 8; not manual listening or a verified verbatim transcript. No names or financial figures silently rewritten.",
+      "hold": "Primary Slikai announcement advertises December 15 raise; no completed funding established.",
+      "uncertainties": [
+        "Josip rendered Ysef/Yseph/Yosip; Slikai rendered Slick Eye/Slick Hive/Slick Kai. Publisher spelling establishes intended business context, not every unclear word."
+      ],
+      "storage": "Recovered raw caption export and parsed segments retained in ignored work/freshness-2026-12-08; not published outside the resource publication gate."
+    },
+    {
+      "resourceId": "ownership-report-27-recording",
+      "videoId": "Lq53HD139rY",
+      "title": "Ownership Report #27: How Gardenly Knows When Your Plants Need Water",
+      "sourceUrl": "https://www.youtube.com/watch?v=Lq53HD139rY",
+      "date": "2026-12-07",
+      "durationSeconds": 2137,
+      "captionSourceSha256": "9c52de5d6cb101ce739e4cf5d9c16fdb67d3fdc04c30948b1980b9cb5290f04a",
+      "segmentsSha256": "da90f88c04125dbec38b2d29d3e0ad1082c0e03d81be938db99b7c2bdcfab348",
+      "segmentCount": 770,
+      "review": "All recovered English automatic caption text read in context December 8; not manual listening or a verified verbatim transcript. No names or financial figures silently rewritten.",
+      "hold": "Official MetaDAO December 7 notice says live until December 11 at 19:00 UTC. Directory labels Live; displayed contributions are not accepted proceeds.",
+      "uncertainties": [
+        "Some plant names, location and age range are unclear or differ from publisher chapter text.",
+        "More than 30 paying users in captions vs 17 subscriptions in November30 profile are different dated statements, not interchangeable."
+      ],
+      "storage": "Recovered raw caption export and parsed segments retained in ignored work/freshness-2026-12-08; not published outside the resource publication gate."
+    }
+  ],
+  "inventory": {
+    "ownershipVideos": {
+      "count": 64,
+      "sha256": "bf417890a459057076ea911c62a37f2ee17a34ad4997329cf1ed18f53c0ec291",
+      "newNumberedReports": [
+        25,
+        26,
+        27
+      ],
+      "radioReplaysFound": [
+        33,
+        34,
+        35
+      ],
+      "podcastRssEpisodes": 19,
+      "latestPodcast": "S2 E06: FP (Sanctum), November 18",
+      "streamsTab": "Not present; does not establish absence of X Spaces",
+      "duplicatePolicy": "Same numbered shows and podcasts on alternative platforms are not new records; Report24 newer YouTube upload is an alternate copy of the existing show, not a new episode."
+    },
+    "resolved": {
+      "postCount": 63,
+      "postSitemapSha256": "d82fe989407f64312d507ac36e5efeb015e5f358cc2bb3613823890e86ee52cf",
+      "previouslyRepresented": 62,
+      "missingBeforeReview": [
+        "research-01resolved-weekly-2026-12-06"
+      ],
+      "rssItems": 15,
+      "method": "Compare top-level url/loc post URLs only; image loc elements excluded; normalize www and trailing slash."
+    }
+  },
+  "sourceChecks": [
+    {
+      "id": "metadao-decisions",
+      "url": "https://metadao.fi/decisions",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "metadao-blog",
+      "url": "https://blog.metadao.fi/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "loyal-updates",
+      "url": "https://askloyal.com/blog",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "umbra-updates",
+      "url": "https://hub.umbraprivacy.com/",
+      "status": 200,
+      "bytes": 328101,
+      "sha256": "2f272abeb1de67b272524fa414a8068ba9d09803877eacd3857718e7b64a584d",
+      "review": "fetch only; not full editorial reading"
+    },
+    {
+      "id": "solomon-updates",
+      "url": "https://blog.solomonlabs.org/feed",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "browserFallback": {
+    "loyalBlog": "Latest visible August11; not evidence that the company has no newer X updates.",
+    "solomonBlog": "Latest visible August28 original USDv wind-down; not company liquidation or proof no newer updates.",
+    "metadaoBlog": "Medium shell only; archive remains incompletely reviewed.",
+    "metadaoDecisions": "Visible index newest November25 FUTARDIO007; summaries/status only, no execution audit.",
+    "companyDirectory": "30 displayed including live Gardenly. Gardenly excluded from funded additions; complete paginated roster reconciliation still pending."
+  },
+  "alreadyCovered": [
+    "p2p-november-metrics-2026",
+    "mori-november-wrapup-published-dec3-2026"
+  ],
+  "omittedHanson": {
+    "url": "https://www.overcomingbias.com/p/ai-a-perfect-storm-of-abstractions",
+    "date": "2026-12-06",
+    "reason": "Written article reviewed; no direct futarchy/decision-market/MetaDAO relevance established."
+  },
+  "remainingGaps": [
+    "Radio33/34/35 audio recovery, transcription and substantive review. Metadata listings are not content summaries.",
+    "Radio4 and distinct Radio13 audio remain unresolved; this pass did not recover them.",
+    "Report25/26/27 funding outcome checks before public promotion and transcript access.",
+    "Full current Backable roster, all funded-company primary timelines and external interviews not exhaustively reconciled.",
+    "Roadshows/Forums: no new numbered episode found in the 64-video channel inventory or bounded recent X search; older platform-only archives may contain gaps."
+  ],
+  "radioMetadata": [
+    {
+      "number": 33,
+      "id": "1nGeLMpBzaoKX",
+      "title": "Ownership Radio #33",
+      "timestamp": 1792249896,
+      "release_timestamp": 1792335921,
+      "duration": null,
+      "availability": null
+    },
+    {
+      "number": 34,
+      "id": "1pKkOXBOmWjKj",
+      "title": "Ownership Radio #34 w/ @MimiKrew",
+      "timestamp": 1792850534,
+      "release_timestamp": 1792940429,
+      "duration": null,
+      "availability": null
+    },
+    {
+      "number": 35,
+      "id": "1YRpgvpbpNyPAd",
+      "title": "Ownership Radio #35",
+      "timestamp": 1796553515,
+      "release_timestamp": 1796572819,
+      "duration": null,
+      "parserAdjustment": "Temporary in-memory 13-or-14-character ID support; public metadata only; no authentication/protection bypass."
+    }
+  ]
+}

@@ -78,4 +78,3 @@ Every accepted generated segment in this recovery was read in context, with targ
 Transcript endpoints support download=1 for text and JSON, with links in the reader and agent catalog. JSON retains nested openingPart and sourceParts provenance; text distinguishes the separate clocks and partial collection. Audio stays in the original Drive source; no large media files are committed.
 
 December 8, 2026: the user separately confirmed Ika permission to publish the full Ika x Final Wallet transcript and AI text/JSON downloads for X Space 1mdRmXZoYgzKZK (ika-final-wallet-space-2026). This single-recording authorization does not extend to other Ika recordings or change existing OwnershipFM permission. Preserve publisher attribution and the recorded machine-review limits.
-

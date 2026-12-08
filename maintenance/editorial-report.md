@@ -1,3 +1,17 @@
+# Freshness reconciliation: December 8, 2026
+
+Extend open PR #157 rather than open a second editorial PR. Seven new main-library entries: Radio #33, #34 and #35 replays; December 6 01Resolved briefing; December 7 MetaDAO founder strategy article; Umbra's $10M-volume notice; Hanson's December 5 metric-governance article. Together with the existing Syndicate addition, PR #157 contains eight public additions. Existing records and published transcripts are preserved unchanged.
+
+Three additional Reports (#25 Pepper, #26 Slikai, #27 Gardenly) are cataloged internally pending confirmed funding. All three caption exports were recovered and read; raw exports and parsed segments stay in ignored work/freshness-2026-12-08, with hashes, uncertainty and hold reasons in maintenance/freshness-review-2026-12-08/evidence.json. They are not public transcripts or funded roster additions. Gardenly and Pepper are open raises; Slikai is advertised for December15. Announcement guests are not automatically actual Radio participants.
+
+01Resolved post sitemap: 63 distinct posts, 62 already represented and one new briefing; image locations excluded. Ownership channel:64 videos (up from61), RSS:19 episodes. Alternate podcast platform links and Report24 reupload are not duplicate additions. P2P and Mori primary metrics were already included and remain unchanged. No new numbered Roadshow/Forum found in the bounded channel/recent-X review, not a claim of exhaustive coverage.
+
+Radio33/34 dates use platform broadcast-start metadata, not preceding announcement dates. Radio35 broadcast-start metadata establishes December6 at16:00:19UTC, distinct from the announced15:00 schedule. A temporary in-memory parser adjustment recovered the full14-character Space ID using public metadata; no protections bypassed. No full Radio listening or transcripts claimed. Source HTTP failures were checked through normal browser where possible; Medium archive and full paginated funded roster remain gaps. See evidence.json for checks and remaining work. No merge, deployment or schedule changes.
+
+# Syndicate Seeker partner source: December 5, 2026
+
+Verified PR #156 DeFi Drones/Orendal decisions live after successful deployment47541308404. Add missing November16 Solana Mobile Syndicate release announcement, preserving original date and combined USDC/in-game prize wording. No app, eligibility or payout audit claimed; same-day amplification and routine game reminders not duplicated. Evidence and gaps: maintenance/syndicate-seeker-review-2026-12-05/. Existing records, transcripts and registry unchanged; addition awaits review and merge.
+
 # Backable funded-project decisions: December 5, 2026
 
 Verified PR #155 Hanson interview live after successful deployment47540352964. Add DFD-001/002 development requests and ORENDAL-001 acquisition budget from complete primary summaries. Preserve creation-event dates, recorded Passed outcomes,6,667USDC combined DFD total and unenforced Orendal reporting/repayment commitments. No transfer, delivery or achieved campaign result claimed. Evidence and gaps: maintenance/backable-decisions-review-2026-12-05/. Existing records, transcripts and roster unchanged; additions await review and merge.

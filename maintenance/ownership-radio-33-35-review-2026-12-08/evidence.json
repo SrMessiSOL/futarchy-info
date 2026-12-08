@@ -1,0 +1,1731 @@
+{
+  "checkedAt": "2026-12-08",
+  "reviewMethod": "Full replay recovery; local ASR; contextual text review; structural quality scan; selected audio rechecks using different segmentation/decoding. No complete manual listening or independent factual audit.",
+  "recordings": [
+    {
+      "resourceId": "ownership-radio-33-recording",
+      "audioSha256": "fa32c5b898f48730ae6f4e9aa03e73dec35441f47a1f9e3497fcb161ad6b5872",
+      "researchTranscriptSha256": "e5a9f164d7bcd91d2fd448915f247b7c9b0ab4e5bdec9ade0371e56f7a7688b2",
+      "publishedSegmentsSha256": "fe98462638a7711398a89b582bda5afebbc688cca3dc048b7d9401c324994217",
+      "originalSegmentsSha256": "997a9b4cf57e4484ace35b99e43afe20730b683fca0c408975715f24a5a07231",
+      "segmentCount": 286,
+      "fullContextualTextRead": true,
+      "manualAudioReview": false,
+      "corrections": [
+        {
+          "index": 1,
+          "original": " to ownership radio 33 today is the 30th Sunday we have this show thank you everyone for joining I'm your message your host and thank you also to Metalow for making this possible and also thank you to Umbra for supporting us every day every month and thank you to everyone that is",
+          "replacement": " to ownership radio 33 today is the 30th Sunday we have this show thank you everyone for joining I'm your message your host and thank you also to MetaDAO for making this possible and also thank you to Umbra for supporting us every day every month and thank you to everyone that is"
+        },
+        {
+          "index": 2,
+          "original": " Showing in interested on the metallow ecosystem, looking to raise funds on Bekul or Metallow or just looking to learn about food or cheese decision making and decision markets and probably doing best and make some money. So that is why everyone is here. But also if we can make something meaningful and find some",
+          "replacement": " Showing in interested on the MetaDAO ecosystem, looking to raise funds on Backable or MetaDAO or just looking to learn about futarchy decision making and decision markets and probably doing best and make some money. So that is why everyone is here. But also if we can make something meaningful and find some"
+        },
+        {
+          "index": 3,
+          "original": " kind of solutions to problems that we have today on the crypto industry. So yeah, let's start with the show. We have a little review before we start with our guests. A lot of things that were happening on the meta-lav ecosystem, like we have these kind of these proposals that we have every week.",
+          "replacement": " kind of solutions to problems that we have today on the crypto industry. So yeah, let's start with the show. We have a little review before we start with our guests. A lot of things that were happening on the MetaDAO ecosystem, like we have these kind of these proposals that we have every week."
+        },
+        {
+          "index": 4,
+          "original": " probably at least two proposals are every week on live that you can trade. Right now we don't have too much volume or too much participation in the proposals like we would like but I think it's just matter of keep talking about it, keep educating people, you can go to metallow.fi and in the decisions you have all the",
+          "replacement": " probably at least two proposals are every week on live that you can trade. Right now we don't have too much volume or too much participation in the proposals like we would like but I think it's just matter of keep talking about it, keep educating people, you can go to metadao.fi and in the decisions you have all the"
+        },
+        {
+          "index": 5,
+          "original": " proposals that are live right now. We have one optimist Nimbus partnership proposal with Umbra and we have the liquidation of aerial finance. You know in metal you raise funds, you create a lough, you have a doubt treasury and someone of the community or the team, their selves can liquidate with a proposal all the money and redeem back to the",
+          "replacement": " proposals that are live right now. We have one optimist Nimbus partnership proposal with Umbra and we have the liquidation of Areal Finance. You know in MetaDAO you raise funds, you create a lough, you have a doubt treasury and someone of the community or the team, their selves can liquidate with a proposal all the money and redeem back to the"
+        },
+        {
+          "index": 7,
+          "original": " Fire the team and hire another team you can make almost everything with a proposal I invite you everyone to read the documentation of metalau.fi Yeah, so let's start we have two guests today. I don't know if one of them is going to show in because Some some issues on the last time but I hope they can show in I just message",
+          "replacement": " Fire the team and hire another team you can make almost everything with a proposal I invite you everyone to read the documentation of metadao.fi Yeah, so let's start we have two guests today. I don't know if one of them is going to show in because Some some issues on the last time but I hope they can show in I just message"
+        },
+        {
+          "index": 14,
+          "original": " you can show. At the same time, let's keep talking about the proposals. The aerial finance just post a tweet yesterday about the liquidation proposal. Then they just delete and post something about giving the thanks to Colin about, I don't know what that means, but",
+          "replacement": " you can show. At the same time, let's keep talking about the proposals. The Areal Finance just post a tweet yesterday about the liquidation proposal. Then they just delete and post something about giving the thanks to Colin about, I don't know what that means, but"
+        },
+        {
+          "index": 15,
+          "original": " They have a live proposal to be in liquidated right now. And I think the RIR finance is an example on how you don't boil in public, but let's talk about that in one minute. I want to talk about that with David and Senar. But Senar, are you here with me? Can you talk right now? Yeah. Hello. Hello. I can leave. Yeah. Yeah. Hey, guys. How are you doing? Pretty perfect. Pretty perfect.",
+          "replacement": " They have a live proposal to be in liquidated right now. And I think the Areal Finance is an example on how you don't boil in public, but let's talk about that in one minute. I want to talk about that with David and Sendr. But Sendr, are you here with me? Can you talk right now? Yeah. Hello. Hello. I can leave. Yeah. Yeah. Hey, guys. How are you doing? Pretty perfect. Pretty perfect."
+        },
+        {
+          "index": 18,
+          "original": " I'm curious to hear about Sander. Yeah, me too, me too. First, let me say thanks for Sander because Sander is like, we have two guests today and one of the guests had an issue at the last time, they sent me a message and we are going to spend all the show talking about Sander.",
+          "replacement": " I'm curious to hear about Sendr. Yeah, me too, me too. First, let me say thanks for Sendr because Sendr is like, we have two guests today and one of the guests had an issue at the last time, they sent me a message and we are going to spend all the show talking about Sendr."
+        },
+        {
+          "index": 19,
+          "original": " So yeah, we can also talk a bit about self custody after you're done with sender. I will talk about self custody. I saw you, a boss you made also about encryption metals and what happened there. I'm interested about that. We can talk a little about that also about cryptography. Before we start send.",
+          "replacement": " So yeah, we can also talk a bit about self custody after you're done with Sendr. I will talk about self custody. I saw you, a boss you made also about encryption metals and what happened there. I'm interested about that. We can talk a little about that also about cryptography. Before we start send."
+        },
+        {
+          "index": 20,
+          "original": " Sender or I get it. Sorry. I'm I slow sometimes with the names and and then it's sender. Yes. Yeah, sender. We are going to send. Okay, let's start start from the beginning. Can you tell me a little about the team first? Who are you and why you are going to send her and then you can tell me a little about what is sender? Okay.",
+          "replacement": " Sendr or I get it. Sorry. I'm I slow sometimes with the names and and then it's Sendr. Yes. Yeah, Sendr. We are going to send. Okay, let's start start from the beginning. Can you tell me a little about the team first? Who are you and why you are going to Sendr and then you can tell me a little about what is Sendr? Okay."
+        },
+        {
+          "index": 31,
+          "original": " telling you, okay, you need to convert stablecoins from your pesos to USDT, then USDT goes to Indian rupees, you know, so many, so much chaos for an immigrant or a freelancer. So, what we do is, you send us pesos or US dollar to sender and sender automatically convert into USDC or USDT, which is a stablecoin rails through our licensed partner that we have. And it will",
+          "replacement": " telling you, okay, you need to convert stablecoins from your pesos to USDT, then USDT goes to Indian rupees, you know, so many, so much chaos for an immigrant or a freelancer. So, what we do is, you send us pesos or US dollar to Sendr and Sendr automatically convert into USDC or USDT, which is a stablecoin rails through our licensed partner that we have. And it will"
+        },
+        {
+          "index": 65,
+          "original": " What I am trying to do is we are also building a bot on WhatsApp where you can say send money to Deepak or send money to Messi. So it will automatically connect with your wallet and it will deduct the money from your wallet and it goes directly because the account details you have to mention before in your sender account. Then it goes directly to Deepak from your wallet.",
+          "replacement": " What I am trying to do is we are also building a bot on WhatsApp where you can say send money to Deepak or send money to Messi. So it will automatically connect with your wallet and it will deduct the money from your wallet and it goes directly because the account details you have to mention before in your Sendr account. Then it goes directly to Deepak from your wallet."
+        },
+        {
+          "index": 75,
+          "original": " launching a utility token. So you can reduce the fees that a user is sending. They can hold tokens. They can also reduce less fees. For example, if you're charging 1.5% through a user, they can hold, for example, 1000 tokens and they can reduce that fees up to 1%. Then they can hold 5000 tokens. Then they can reduce the fees up to 0.5. And the idea is simple. As sender grows,",
+          "replacement": " launching a utility token. So you can reduce the fees that a user is sending. They can hold tokens. They can also reduce less fees. For example, if you're charging 1.5% through a user, they can hold, for example, 1000 tokens and they can reduce that fees up to 1%. Then they can hold 5000 tokens. Then they can reduce the fees up to 0.5. And the idea is simple. As Sendr grows,"
+        },
+        {
+          "index": 79,
+          "original": " with the token you mentioned 10 million is going to the ICO investment. You have a makeable, I don't know if you saw it, but right now you have this possibility, this chance to give to one wallet or a portion of investors, another kind of a treatment. Are you using that or are you using Shasser regular ICO where?",
+          "replacement": " with the token you mentioned 10 million is going to the ICO investment. You have a Backable, I don't know if you saw it, but right now you have this possibility, this chance to give to one wallet or a portion of investors, another kind of a treatment. Are you using that or are you using Shasser regular ICO where?"
+        },
+        {
+          "index": 80,
+          "original": " everyone is going to get the same price. I believe I'm using the simple one. But I need to talk to you regarding this. So maybe we can give more benefits to the investors. Yeah, exactly. Or you can probably, sorry, my question is about if you have previous investors that on sender that you need to",
+          "replacement": " everyone is going to get the same price. I believe I'm using the simple one. But I need to talk to you regarding this. So maybe we can give more benefits to the investors. Yeah, exactly. Or you can probably, sorry, my question is about if you have previous investors that on Sendr that you need to"
+        },
+        {
+          "index": 81,
+          "original": " Because this is very important and there is a lot of teams that have precede or something like that and they need to respect past deals so With makeable you can do it through the team allocation if the investor the previous investor asset that you have a Preced or something like that or this no, it's all boots slab actually Oh So we can do that on the team side and",
+          "replacement": " Because this is very important and there is a lot of teams that have precede or something like that and they need to respect past deals so With Backable you can do it through the team allocation if the investor the previous investor asset that you have a Preced or something like that or this no, it's all boots slab actually Oh So we can do that on the team side and"
+        },
+        {
+          "index": 83,
+          "original": " So let's talk about this later. So with all the metrics you mentioned, you are generating some volume. You are getting some revenue. Will this revenue start going to the talking treasury as soon as you raise? And how do you see FoodArchie working for a company that has this kind of regulatory and maybe you need to",
+          "replacement": " So let's talk about this later. So with all the metrics you mentioned, you are generating some volume. You are getting some revenue. Will this revenue start going to the talking treasury as soon as you raise? And how do you see futarchy working for a company that has this kind of regulatory and maybe you need to"
+        },
+        {
+          "index": 84,
+          "original": " I don't know, iterate or rotate quickly in a car. How do you see a few Darchee for this kind of company? Understand. The thing is we are totally SEC compliance because we are based in the US. So in our case, there is no revenue buybacks. They don't know yield or API or there is no investment applying returns, no profit sharing. So the token is appreciated by the usage of the platform.",
+          "replacement": " I don't know, iterate or rotate quickly in a car. How do you see a futarchy for this kind of company? Understand. The thing is we are totally SEC compliance because we are based in the US. So in our case, there is no revenue buybacks. They don't know yield or API or there is no investment applying returns, no profit sharing. So the token is appreciated by the usage of the platform."
+        },
+        {
+          "index": 86,
+          "original": " as we have a Cayman Island entity for this flight from the metallics so it won't be a problem with the US entity so this token will be on a different mode and as we are raising okay so okay okay this is getting complex for me I think we are here but we are going to try to navigate this okay so you are raising",
+          "replacement": " as we have a Cayman Island entity for this flight from the MetaLeX so it won't be a problem with the US entity so this token will be on a different mode and as we are raising okay so okay okay this is getting complex for me I think we are here but we are going to try to navigate this okay so you are raising"
+        },
+        {
+          "index": 87,
+          "original": " the token is more of like a community race. But at the same time, when you race through bankable, you are giving the IP of sender to the token holders, let's say to the DAO. And of course, you are getting almost the 50% initial supply, because then that can get diluted with the",
+          "replacement": " the token is more of like a community race. But at the same time, when you race through Backable, you are giving the IP of Sendr to the token holders, let's say to the DAO. And of course, you are getting almost the 50% initial supply, because then that can get diluted with the"
+        },
+        {
+          "index": 90,
+          "original": " Correct. But for your company, not the DAO is going to stay as a DAO, it's sender DAO and you are going to raise more for the company that is serving our idea is basically to save equity for future rounds, you know. So the idea is if we hit this target of 250k on DAO here on Backable, so we can raise more through tokens later on.",
+          "replacement": " Correct. But for your company, not the DAO is going to stay as a DAO, it's Sendr DAO and you are going to raise more for the company that is serving our idea is basically to save equity for future rounds, you know. So the idea is if we hit this target of 250k on DAO here on Backable, so we can raise more through tokens later on."
+        },
+        {
+          "index": 94,
+          "original": " May all my shots. So if you want to ask some questions to send her, I think you make the best questions here. So please go again. I mean, look, it's obviously there's a big need there. I think my main question or concern would probably be around, you know, competition, obviously a space that is where there's such a big problem and such a big",
+          "replacement": " May all my shots. So if you want to ask some questions to Sendr, I think you make the best questions here. So please go again. I mean, look, it's obviously there's a big need there. I think my main question or concern would probably be around, you know, competition, obviously a space that is where there's such a big problem and such a big"
+        },
+        {
+          "index": 100,
+          "original": " on his name. He just want to send money. He don't want to create a whole account and do the, you know, open an account having e-band then transfer from his bank account to Revolut, then from Revolut he will send money. He just want his money to be delivered to his family as fast as possible. So what we do is you send money to sender, then in 15 minutes your parents have the money. You don't need to create anything.",
+          "replacement": " on his name. He just want to send money. He don't want to create a whole account and do the, you know, open an account having e-band then transfer from his bank account to Revolut, then from Revolut he will send money. He just want his money to be delivered to his family as fast as possible. So what we do is you send money to Sendr, then in 15 minutes your parents have the money. You don't need to create anything."
+        },
+        {
+          "index": 104,
+          "original": " and mostly for what is going to be used this morning besides how much is for the team, how much is for grow, marketing, liquidity, for example, and not liquidity of the token, liquidity of sender, the company, if it needs like... Yeah, for what we can expect not in the next 12 months, but in the next three months...",
+          "replacement": " and mostly for what is going to be used this morning besides how much is for the team, how much is for grow, marketing, liquidity, for example, and not liquidity of the token, liquidity of Sendr, the company, if it needs like... Yeah, for what we can expect not in the next 12 months, but in the next three months..."
+        },
+        {
+          "index": 105,
+          "original": " Because you saw with the bankable and it's not a bankable method or problem mostly ICOs. You have this problem of for example the syndicate began is trading below the ICO price but with bankable we are watching this kind of people that can wait a little and not be so desperate and try to sell because it's not like working the token price. So what?",
+          "replacement": " Because you saw with the Backable and it's not a Backable method or problem mostly ICOs. You have this problem of for example the syndicate began is trading below the ICO price but with Backable we are watching this kind of people that can wait a little and not be so desperate and try to sell because it's not like working the token price. So what?"
+        },
+        {
+          "index": 118,
+          "original": " If I missed something or they want to give their opinion from their point of view, anything you want to say about, please go ahead yourself, Deepa or Rita. This is an open mic also. So yeah, please, if you want to tell me something more about sender, about the race, about anything, yeah, go ahead.",
+          "replacement": " If I missed something or they want to give their opinion from their point of view, anything you want to say about, please go ahead yourself, Deepa or Rita. This is an open mic also. So yeah, please, if you want to tell me something more about Sendr, about the race, about anything, yeah, go ahead."
+        },
+        {
+          "index": 119,
+          "original": " I can tell you a bit about more sender, but yeah, maybe Deepak is on here. Please, please. Nice to meet you, everyone. How are you? Pretty well, pretty well. Pretty interested about sender and the topic here is really interesting for me. Like the group of transactions. I like to talk with all the team when I have the opportunity. So welcome. Please.",
+          "replacement": " I can tell you a bit about more Sendr, but yeah, maybe Deepak is on here. Please, please. Nice to meet you, everyone. How are you? Pretty well, pretty well. Pretty interested about Sendr and the topic here is really interesting for me. Like the group of transactions. I like to talk with all the team when I have the opportunity. So welcome. Please."
+        },
+        {
+          "index": 120,
+          "original": " Give me your point of view. Why do you think sender is the company that needs to be encrypted and how do you help from your side to make it happen? First of all, thank you very much to give this platform to sender to represent us in all this space. Really, thank you so much.",
+          "replacement": " Give me your point of view. Why do you think Sendr is the company that needs to be encrypted and how do you help from your side to make it happen? First of all, thank you very much to give this platform to Sendr to represent us in all this space. Really, thank you so much."
+        },
+        {
+          "index": 121,
+          "original": " Actually the point of view to start sender when we see the pain of a layman we see how hard a Middle-class person is traveled from here to abroad and hard money he tried to send the money to the home and he Mostly was unable because he's working mostly 18 to 24 hours",
+          "replacement": " Actually the point of view to start Sendr when we see the pain of a layman we see how hard a Middle-class person is traveled from here to abroad and hard money he tried to send the money to the home and he Mostly was unable because he's working mostly 18 to 24 hours"
+        },
+        {
+          "index": 123,
+          "original": " so they can save some money and their family also grow. That is the point to start the sender. Nice, nice, nice. And let me tell you this, because I've been in the meta-alcoholicositin for more than one year right now. I started with the Umbra race. I'm sorry, yeah, meta-alcoholicos make it, I saw the way where these people are going to use sender.",
+          "replacement": " so they can save some money and their family also grow. That is the point to start the Sendr. Nice, nice, nice. And let me tell you this, because I've been in the meta-alcoholicositin for more than one year right now. I started with the Umbra race. I'm sorry, yeah, meta-alcoholicos make it, I saw the way where these people are going to use Sendr."
+        },
+        {
+          "index": 124,
+          "original": " They can own sender at the same time. They can decide if they want to spend the money of the treasury on this, on that. And I think that is, and also you are giving the token holders some kind of utility of your own product that I think that is the flywheel of ownership token. It's not only the governance token, but also it's giving you some kind of",
+          "replacement": " They can own Sendr at the same time. They can decide if they want to spend the money of the treasury on this, on that. And I think that is, and also you are giving the token holders some kind of utility of your own product that I think that is the flywheel of ownership token. It's not only the governance token, but also it's giving you some kind of"
+        },
+        {
+          "index": 127,
+          "original": " to show you all the team. Yeah, yeah. Sorry about that. No problem. We actually, when we started this sender, so it was like we applied in MIT and we were two times in MIT fintech top eight startups, 2026 and also 2022 in the end in December. And we presented our idea there and that time we were like presenting in front of Facebook and also Visa was there.",
+          "replacement": " to show you all the team. Yeah, yeah. Sorry about that. No problem. We actually, when we started this Sendr, so it was like we applied in MIT and we were two times in MIT fintech top eight startups, 2026 and also 2022 in the end in December. And we presented our idea there and that time we were like presenting in front of Facebook and also Visa was there."
+        },
+        {
+          "index": 147,
+          "original": " That was the sender team. We are going to try to send the race to the moon. Thank you very much to Sean. We have also some little time, David. I don't know if you want to have a little conversation about what you are building. I saw your post about the cryptography and the seeds that got released. Not the wallet seeds, another kind of seeds, but I'm pretty interested also in what is happening there.",
+          "replacement": " That was the Sendr team. We are going to try to send the race to the moon. Thank you very much to Sean. We have also some little time, David. I don't know if you want to have a little conversation about what you are building. I saw your post about the cryptography and the seeds that got released. Not the wallet seeds, another kind of seeds, but I'm pretty interested also in what is happening there."
+        },
+        {
+          "index": 159,
+          "original": " This is going to be like a very generic hardware wallet, but it will also have an e-commode, which means you won't have to have the full key on the hardware wallet. You'll be able to just have the user share and on authentication key, and that will only have a specific spending amount that you will define on a policy on Solana.",
+          "replacement": " This is going to be like a very generic hardware wallet, but it will also have an Ika mode, which means you won't have to have the full key on the hardware wallet. You'll be able to just have the user share and on authentication key, and that will only have a specific spending amount that you will define on a policy on Solana."
+        },
+        {
+          "index": 160,
+          "original": " and you'll be able to use things like PASKIs or UBIs as more like 2FA's or MFA in order to have more permissions, you'll be able to use these things for recovery in case you lose the device or someone steals it. So basically taking all of the problems that you had with binary hardware wallets and making them go away with a smart policy on Solana using Eco. So that's kind of what I've been working on.",
+          "replacement": " and you'll be able to use things like passkeys or UBIs as more like 2FA's or MFA in order to have more permissions, you'll be able to use these things for recovery in case you lose the device or someone steals it. So basically taking all of the problems that you had with binary hardware wallets and making them go away with a smart policy on Solana using Ika. So that's kind of what I've been working on."
+        },
+        {
+          "index": 161,
+          "original": " Nice, a lot of things I have like three different topics you mentioned. Let's go back to the first one, Leisure. So basically you telling me Leisure is relying on third party hardware manufacturing and they are talking to the people",
+          "replacement": " Nice, a lot of things I have like three different topics you mentioned. Let's go back to the first one, Ledger. So basically you telling me Ledger is relying on third party hardware manufacturing and they are talking to the people"
+        },
+        {
+          "index": 162,
+          "original": " because leisure can't even boil their own hardware. No, no, no. So, Lager is building their own hardware. What they're relying on are distributors. So, in order to sell the end device, you have ledgers in stores, you have ledgers in different e-commerce stores, and then those distributors are compromising the ledgers. Motherfuckers, okay. Great.",
+          "replacement": " because Ledger can't even boil their own hardware. No, no, no. So, Ledger is building their own hardware. What they're relying on are distributors. So, in order to sell the end device, you have ledgers in stores, you have ledgers in different e-commerce stores, and then those distributors are compromising the ledgers. Motherfuckers, okay. Great."
+        },
+        {
+          "index": 164,
+          "original": " the only time I had it I lose it I wrongs rebuild it but then I never had like a lot of money so never had to have a leisure but to be honest here I don't want to like hit your your your oversource like project I like it I",
+          "replacement": " the only time I had it I lose it I wrongs rebuild it but then I never had like a lot of money so never had to have a Ledger but to be honest here I don't want to like hit your your your oversource like project I like it I"
+        },
+        {
+          "index": 176,
+          "original": " company or just a tool that this open source and anybody can use it. I'm going to release it in open source way. As part of it, I'm also thinking about releasing something that also caters to people who don't want to manufacture their own hardware wallet and just want to have an easier self custody experience. And that will basically be based on past keys and UB keys. So you'll be able to just",
+          "replacement": " company or just a tool that this open source and anybody can use it. I'm going to release it in open source way. As part of it, I'm also thinking about releasing something that also caters to people who don't want to manufacture their own hardware wallet and just want to have an easier self custody experience. And that will basically be based on passkeys and YubiKeys. So you'll be able to just"
+        },
+        {
+          "index": 177,
+          "original": " create a spending policy or a recovery policy or any type of policy with any threshold of PASKIs and UBKIs that you own. And you'll be able, for example, to have a UB key stored somewhere that you never touch, and it has zero spending authority. But if you lose all of your other PASKIs or UBKIs, you'll be able to recover access to the account, let's say, with a six-month time lock or something like that. So if someone steals it,",
+          "replacement": " create a spending policy or a recovery policy or any type of policy with any threshold of passkeys and YubiKeys that you own. And you'll be able, for example, to have a YubiKey stored somewhere that you never touch, and it has zero spending authority. But if you lose all of your other passkeys or YubiKeys, you'll be able to recover access to the account, let's say, with a six-month time lock or something like that. So if someone steals it,"
+        },
+        {
+          "index": 186,
+          "original": " So I mean, look, obviously every rule, you know, depends on how you write the code to enforce it, right? I think that one interesting thing about ICA is the policies are like an extra level or extra layer of defense because it also cryptographically requires a user share to be there. So if I'll take an example of how a setup like that would look with ICA,",
+          "replacement": " So I mean, look, obviously every rule, you know, depends on how you write the code to enforce it, right? I think that one interesting thing about Ika is the policies are like an extra level or extra layer of defense because it also cryptographically requires a user share to be there. So if I'll take an example of how a setup like that would look with Ika,"
+        },
+        {
+          "index": 187,
+          "original": " is you would have, let's say you have like two different pass keys, one on your phone with your Apple account and one on your computer and it's synced to your Google account. And then you also have a physical UB key. So you have these three authentication keys, right? Each one of them authenticates that it's you. What you would do is you would create a D-Wallit and that D-Wallit has a user share and nothing can be signed without that user share.",
+          "replacement": " is you would have, let's say you have like two different pass keys, one on your phone with your Apple account and one on your computer and it's synced to your Google account. And then you also have a physical YubiKey. So you have these three authentication keys, right? Each one of them authenticates that it's you. What you would do is you would create a dWallet and that dWallet has a user share and nothing can be signed without that user share."
+        },
+        {
+          "index": 188,
+          "original": " And what you would do is you would encrypt the user share on chain to all of these three authentication keys. You have the two pass keys and the UB key. Each one of them will encrypt the user share on chain. So you always have access to the user share, but no one else has access. So then what you do with the policy is just an extra layer of protection in case someone somehow steals one of your pass keys or your UB key.",
+          "replacement": " And what you would do is you would encrypt the user share on chain to all of these three authentication keys. You have the two pass keys and the YubiKey. Each one of them will encrypt the user share on chain. So you always have access to the user share, but no one else has access. So then what you do with the policy is just an extra layer of protection in case someone somehow steals one of your pass keys or your YubiKey."
+        },
+        {
+          "index": 191,
+          "original": " If you have the UBI key, you can spend anything, but you can trigger a recovery, right? Like any one of the keys can trigger a recovery and it has a time lock and then you can always cancel the recovery during that time lock with any of the other keys. And then what you can do is you can say any one of the past keys can spend up to $200 a day, but if you want to spend more than them, then you need to add.",
+          "replacement": " If you have the YubiKey, you can't spend anything, but you can trigger a recovery, right? Like any one of the keys can trigger a recovery and it has a time lock and then you can always cancel the recovery during that time lock with any of the other keys. And then what you can do is you can say any one of the passkeys can spend up to $200 a day, but if you want to spend more than them, then you need to add."
+        },
+        {
+          "index": 192,
+          "original": " to add the other pesky as well. And if you want to add or remove one of these keys or do something like that in terms of permissions, then you need to have either two or even three of them and it has a time lock, etc. So you can create all these policies that people are already familiar with today with different multi-sigs. But these policies...",
+          "replacement": " to add the other passkey as well. And if you want to add or remove one of these keys or do something like that in terms of permissions, then you need to have either two or even three of them and it has a time lock, etc. So you can create all these policies that people are already familiar with today with different multi-sigs. But these policies..."
+        },
+        {
+          "index": 193,
+          "original": " Yeah, but these policies will now apply to any account on any chain. So you can store your Bitcoin under that policy, right? And you can store your Zcash under that policy or you can have a single policy that controls any of your assets and you can manage that policy only with, you know, Pascis or Yubuki.",
+          "replacement": " Yeah, but these policies will now apply to any account on any chain. So you can store your Bitcoin under that policy, right? And you can store your Zcash under that policy or you can have a single policy that controls any of your assets and you can manage that policy only with, you know, passkeys or YubiKey."
+        },
+        {
+          "index": 200,
+          "original": " to show how you do that is you use an ephemeral key. So you generate some sort of signature with your local key like your past key or your UB key. And then you use that in order to create an ephemeral key. That is the encryption or the encryption key.",
+          "replacement": " to show how you do that is you use an ephemeral key. So you generate some sort of signature with your local key like your passkey or your YubiKey. And then you use that in order to create an ephemeral key. That is the encryption or the encryption key."
+        },
+        {
+          "index": 201,
+          "original": " for storing the user share. So unless someone has access to the passkey or the UBI key, they won't be able to, the crypt, it's just like you're not able to the crypt, I mean anything today in the world, right?",
+          "replacement": " for storing the user share. So unless someone has access to the passkey or the YubiKey, they won't be able to, the crypt, it's just like you're not able to the crypt, I mean anything today in the world, right?"
+        },
+        {
+          "index": 203,
+          "original": " quantum risk and then it doesn't matter that you have the old key because it doesn't mean anything. Okay, okay. And another thing that we were talking and I mentioned you when we talk on our DMs, I think that also is a friction here and I want to learn if ICA and the wallets fix this.",
+          "replacement": " quantum risk and then it doesn't matter that you have the old key because it doesn't mean anything. Okay, okay. And another thing that we were talking and I mentioned you when we talk on our DMs, I think that also is a friction here and I want to learn if Ika and the wallets fix this."
+        },
+        {
+          "index": 206,
+          "original": " a store that provide key in some kind of secure way that, for example, with this encryption on chain, this can sign for me without prompting a wallet transaction for every action? So again, this really depends on exactly what you mean, but the whole concept of a D wallet is to solve this class of problems, right? The idea is that",
+          "replacement": " a store that provide key in some kind of secure way that, for example, with this encryption on chain, this can sign for me without prompting a wallet transaction for every action? So again, this really depends on exactly what you mean, but the whole concept of a dWallet is to solve this class of problems, right? The idea is that"
+        },
+        {
+          "index": 207,
+          "original": " You don't have to. I mean, you can if you want to have a backup of your private key, but in general, in order to sign a transaction, you don't need to use your private key at all. And this, for example, my previous like, PASKI slash UBT examples was exactly that where you can generate a signature using your PASKI plus the econetwork that is",
+          "replacement": " You don't have to. I mean, you can if you want to have a backup of your private key, but in general, in order to sign a transaction, you don't need to use your private key at all. And this, for example, my previous like, passkey slash YubiKey examples was exactly that where you can generate a signature using your passkey plus the Ika network that is"
+        },
+        {
+          "index": 218,
+          "original": " He created this ICA community repository. I can share the link, I don't know if you have access to it. But we'll love if you can take a look because I think having this kind of ICA template on the Solana official repository, the PR is already created and it's draft. I would share the link, but I think it's probably something really meaningful to have because",
+          "replacement": " He created this Ika community repository. I can share the link, I don't know if you have access to it. But we'll love if you can take a look because I think having this kind of Ika template on the Solana official repository, the PR is already created and it's draft. I would share the link, but I think it's probably something really meaningful to have because"
+        },
+        {
+          "index": 219,
+          "original": " Having the eCAD template is going to help a lot of new developers that want to create these kind of solutions. So I don't know, you saw it? If not, I can share the link with you. No, no, I haven't. I mean, also, yeah, 100% share it with me and then I'll go over it. But yeah, we're gearing up towards the main at launch very, very soon. And yeah, we're going to",
+          "replacement": " Having the Ika template is going to help a lot of new developers that want to create these kind of solutions. So I don't know, you saw it? If not, I can share the link with you. No, no, I haven't. I mean, also, yeah, 100% share it with me and then I'll go over it. But yeah, we're gearing up towards the main at launch very, very soon. And yeah, we're going to"
+        },
+        {
+          "index": 221,
+          "original": " developer outreach and making sure people understand what and how to use ICA. We're already making our documents much more agent friendly for people who want to buy code stuff with ICA. But yeah, that's the direction. That is pretty important. The the the the agent like everyone is willing with the agents right now and you have to make the documentation like friendly like okay and also.",
+          "replacement": " developer outreach and making sure people understand what and how to use Ika. We're already making our documents much more agent friendly for people who want to buy code stuff with Ika. But yeah, that's the direction. That is pretty important. The the the the agent like everyone is willing with the agents right now and you have to make the documentation like friendly like okay and also."
+        },
+        {
+          "index": 237,
+          "original": " the super teams, teams, all their projects, the projects that already raised on Metalao, but also some big projects like ICA that are boiling on Solana and are wondering how to make this space better. So I just wondering how we can bring all the people together here, like you are doing, David, that I need to say this again. Thank you, brother, because it's not easy.",
+          "replacement": " the super teams, teams, all their projects, the projects that already raised on MetaDAO, but also some big projects like Ika that are boiling on Solana and are wondering how to make this space better. So I just wondering how we can bring all the people together here, like you are doing, David, that I need to say this again. Thank you, brother, because it's not easy."
+        },
+        {
+          "index": 242,
+          "original": " And I've talked about it with some of the meta-doubt guys as well and I gave some ideas on where I think ownership should go. I think the next or the market segment that should be addressed or approached now is actually more mature companies and not necessarily new companies. Companies who have revenue but are not in the...",
+          "replacement": " And I've talked about it with some of the MetaDAO guys as well and I gave some ideas on where I think ownership should go. I think the next or the market segment that should be addressed or approached now is actually more mature companies and not necessarily new companies. Companies who have revenue but are not in the..."
+        },
+        {
+          "index": 250,
+          "original": " different protocols from E-Cal, I mean to go and approach them like saying that we are specialized in bridging P2P, whatever, where the, say in case I mean the BTC or whatever, like I mean the protocols where they can directly transfer the, I mean",
+          "replacement": " different protocols from Ika, I mean to go and approach them like saying that we are specialized in bridging P2P, whatever, where the, say in case I mean the BTC or whatever, like I mean the protocols where they can directly transfer the, I mean"
+        },
+        {
+          "index": 252,
+          "original": " to spread the ICA war or something like that? Exactly, exactly. Okay, David, do you have something like that in mind? What do you think about ambassadors? If that works? So we've been very cautious about these things. We haven't set up... When we started ICA, we had a lot of very enthusiastic, you know, kind of organic community. And I think you're one of those people.",
+          "replacement": " to spread the Ika war or something like that? Exactly, exactly. Okay, David, do you have something like that in mind? What do you think about ambassadors? If that works? So we've been very cautious about these things. We haven't set up... When we started Ika, we had a lot of very enthusiastic, you know, kind of organic community. And I think you're one of those people."
+        },
+        {
+          "index": 257,
+          "original": " where in case if they can get tie up with other protocols to tie up with the ECA then so that the business can run like. Then in case if there is anything which is fruitful which comes out then you can give them like whatever gives or",
+          "replacement": " where in case if they can get tie up with other protocols to tie up with the Ika then so that the business can run like. Then in case if there is anything which is fruitful which comes out then you can give them like whatever gives or"
+        },
+        {
+          "index": 263,
+          "original": " uh yeah, win to win deal i i may with the glide team but for example meta lao or solana foundation we can say or ika i think they only give base to the team that is working on them and i think that is like more a more serious um approach to use the base and then you have the more vision that to have an ambassador and give base",
+          "replacement": " uh yeah, win to win deal i i may with the glide team but for example MetaDAO or solana foundation we can say or ika i think they only give base to the team that is working on them and i think that is like more a more serious um approach to use the base and then you have the more vision that to have an ambassador and give base"
+        },
+        {
+          "index": 264,
+          "original": " to everyone. That is a way to create ambassadors, but you also can pay people, I know P2P.me, for example, that raised a lot of money on Metalow. They are using that money to pay ambassadors and content creation people. And I don't see that working too much, for example, on the token price side, but it's probably working on the mouth to mouth side.",
+          "replacement": " to everyone. That is a way to create ambassadors, but you also can pay people, I know P2P.me, for example, that raised a lot of money on MetaDAO. They are using that money to pay ambassadors and content creation people. And I don't see that working too much, for example, on the token price side, but it's probably working on the mouth to mouth side."
+        },
+        {
+          "index": 265,
+          "original": " and the using of the product. So you need to know about for what you are going to create the ambassador program. To talk about ICA, to onboard developers, to onboard, I don't know, retail that want to be with the token. It's like doing and how do you say this? Yeah, commercial and have on Twitter post.",
+          "replacement": " and the using of the product. So you need to know about for what you are going to create the ambassador program. To talk about Ika, to onboard developers, to onboard, I don't know, retail that want to be with the token. It's like doing and how do you say this? Yeah, commercial and have on Twitter post."
+        },
+        {
+          "index": 271,
+          "original": " some companies are going to have it and some companies not. It's just like that. I don't know if that answers your question also and thank you for joining the space, by the way. Yeah, thanks so much. I mean, my main concern is like, if somebody can give some value addition, that is by getting another protocol into ICA so that",
+          "replacement": " some companies are going to have it and some companies not. It's just like that. I don't know if that answers your question also and thank you for joining the space, by the way. Yeah, thanks so much. I mean, my main concern is like, if somebody can give some value addition, that is by getting another protocol into Ika so that"
+        },
+        {
+          "index": 272,
+          "original": " Since it's in Solana ecosystem where we can easily approach them, get in a tie up with ICA, then give the ICA product to them, basically tying up with them and giving the services of ICA to the products. That should make sense rather than giving a content creation or something like that. It should be a tie up basically.",
+          "replacement": " Since it's in Solana ecosystem where we can easily approach them, get in a tie up with Ika, then give the Ika product to them, basically tying up with them and giving the services of Ika to the products. That should make sense rather than giving a content creation or something like that. It should be a tie up basically."
+        },
+        {
+          "index": 276,
+          "original": " Because tying up with different protocols to ECA and getting business from them should be a win-win situation for basically both the protocols as well as Solana too. That's my conclusion. Yeah. Thanks. Thanks to you for joining. I really appreciate you joining here and talk with us, giving your ideas. I think that is pretty important.",
+          "replacement": " Because tying up with different protocols to Ika and getting business from them should be a win-win situation for basically both the protocols as well as Solana too. That's my conclusion. Yeah. Thanks. Thanks to you for joining. I really appreciate you joining here and talk with us, giving your ideas. I think that is pretty important."
+        },
+        {
+          "index": 279,
+          "original": " Okay, thanks. Thanks. Thanks. Thanks. We didn't follow the show like, yeah. Yeah, because we had a sender before and they were some guy related to India. That's why I asked. I've been following a card and they've really sent everybody like, yeah. Nice. Nice. Okay. Thanks for that. Thanks for that brother. Thanks. Thanks. Okay.",
+          "replacement": " Okay, thanks. Thanks. Thanks. Thanks. We didn't follow the show like, yeah. Yeah, because we had a Sendr before and they were some guy related to India. That's why I asked. I've been following a card and they've really sent everybody like, yeah. Nice. Nice. Okay. Thanks for that. Thanks for that brother. Thanks. Thanks. Okay."
+        },
+        {
+          "index": 281,
+          "original": " some ideas. We have NALI, I think NALI, I tried to approve, I also approved two times, but you are having some problems to show in this space. But we are going to close this space, I think was pretty nice. We presented sender, we have thanks David also for saving.",
+          "replacement": " some ideas. We have NALI, I think NALI, I tried to approve, I also approved two times, but you are having some problems to show in this space. But we are going to close this space, I think was pretty nice. We presented Sendr, we have thanks David also for saving."
+        },
+        {
+          "index": 283,
+          "original": " Thank you very much everyone listening to this. Thank you very much Sender team. Thank you very much David for showing in. It's being also I don't know how to pronounce that but SBC probably. Yeah and everyone listening to space you are amazing. Thank you very much really for your time for listening to this. If you want to jump and talk about what you are boiling what you are interested in the space if it's cause a fit with",
+          "replacement": " Thank you very much everyone listening to this. Thank you very much Sendr team. Thank you very much David for showing in. It's being also I don't know how to pronounce that but SBC probably. Yeah and everyone listening to space you are amazing. Thank you very much really for your time for listening to this. If you want to jump and talk about what you are boiling what you are interested in the space if it's cause a fit with"
+        },
+        {
+          "index": 284,
+          "original": " metalao even better. Yeah, this is an open mix. We are creating community here and we want to know everyone, your opinions, your thoughts, your worries, everything. So, now taking more time from you. This was Ownership Radio 33 with Sender and we have some insights from ICA with David and some topics. So...",
+          "replacement": " MetaDAO even better. Yeah, this is an open mix. We are creating community here and we want to know everyone, your opinions, your thoughts, your worries, everything. So, now taking more time from you. This was Ownership Radio 33 with Sendr and we have some insights from Ika with David and some topics. So..."
+        }
+      ],
+      "untranscribedIntervals": [
+        {
+          "start": 0,
+          "end": 297.97,
+          "status": "No reliable text recovered by the first ASR pass; silence, music and missed speech have not been distinguished by complete manual listening."
+        }
+      ],
+      "checks": [
+        {
+          "start": 0,
+          "end": 7911.552,
+          "status": "contextual-text-review",
+          "note": "All generated text read. Core MetaDAO, Backable, Areal Finance, Ika and authentication terminology corrected contextually. Personal names, regulatory statements and financial figures are not independently verified.",
+          "sources": [
+            "https://x.com/i/spaces/1nGeLMpBzaoKX"
+          ]
+        },
+        {
+          "start": 5405,
+          "end": 5453,
+          "status": "targeted-machine-audio-recheck",
+          "note": "A second ASR pass with different segmentation and decoding supports “cannot spend anything” for the recovery-only YubiKey, correcting the first pass’s reversed negation. This is a machine audio recheck, not manual listening or verification of an implemented policy.",
+          "sources": [
+            "https://x.com/i/spaces/1nGeLMpBzaoKX"
+          ]
+        },
+        {
+          "start": 4590,
+          "end": 4655,
+          "status": "targeted-machine-audio-recheck",
+          "note": "Second ASR pass supports Ika mode. Authentication-key spellings normalized; complete implementation and security guarantees not verified.",
+          "sources": [
+            "https://x.com/i/spaces/1nGeLMpBzaoKX"
+          ]
+        }
+      ],
+      "sourceUrl": "https://x.com/i/spaces/1nGeLMpBzaoKX"
+    },
+    {
+      "resourceId": "ownership-radio-34-recording",
+      "audioSha256": "86f6a03948b45faf4525697573fd994a7e5bd7bcaf6f434d6185b39d1e1c93f2",
+      "researchTranscriptSha256": "c5b71327d41e812a79881a08808f184083d88818704a60443332253d6173b635",
+      "publishedSegmentsSha256": "46bfd3e870007ec3a87c5edc4e981f4271941f990cecda1ab5da688e6869f72b",
+      "originalSegmentsSha256": "ee9a8a385f519b1febd421a4c0cb71b24b3ea8a4b2907380da81c92c87e8ca15",
+      "segmentCount": 152,
+      "fullContextualTextRead": true,
+      "manualAudioReview": false,
+      "corrections": [
+        {
+          "index": 0,
+          "original": " Welcome to Ownership Radio. This is the episode number 34, 34 weeks doing this spaces with founders, investors, the community of ownership, metalal, awakenable. We try to give some insights, alphas, educate a little about how metalal works and yeah, everything about the ecosystem.",
+          "replacement": " Welcome to Ownership Radio. This is the episode number 34, 34 weeks doing this spaces with founders, investors, the community of ownership, MetaDAO, Backable. We try to give some insights, alphas, educate a little about how MetaDAO works and yeah, everything about the ecosystem."
+        },
+        {
+          "index": 6,
+          "original": " only guest and then we give some time to talk about anything you want to talk, raising funds, privacy, self-care study, I don't know. If I gave me, we can talk anything you want. Mean coins, if you want to talk about mean coins, I can talk about mean coins, everything. But today we have one of my say favorite projects in the last weeks that is",
+          "replacement": " only guest and then we give some time to talk about anything you want to talk, raising funds, privacy, self-custody, I don't know. If I gave me, we can talk anything you want. Mean coins, if you want to talk about mean coins, I can talk about mean coins, everything. But today we have one of my say favorite projects in the last weeks that is"
+        },
+        {
+          "index": 7,
+          "original": " Mini-crew, mini-crew born from the Sparks team idea, but I see a nice founder boiling, I see some connections with the past of my own past in crypto. So pretty bullish about this project. I'm talking about mini-crew, mini-crew is a Gotcha collectible Pokemon Gotcha on Solana.",
+          "replacement": " MimiKrew, MimiKrew born from the Sparks team idea, but I see a nice founder boiling, I see some connections with the past of my own past in crypto. So pretty bullish about this project. I'm talking about MimiKrew, MimiKrew is a Gotcha collectible Pokemon Gotcha on Solana."
+        },
+        {
+          "index": 8,
+          "original": " We have been watching a lot of these narratives. They take it off. We have a flagship product or metal out for my point of view that is rip cars that is the Hot Wheels Garage on Solana. And with that intro, I think we can say hi to Mimikyu. It's the first time we talk in person and it's in public right now. So hi, welcome to Omnorship Radio Mimikyu. How are you?",
+          "replacement": " We have been watching a lot of these narratives. They take it off. We have a flagship product or MetaDAO for my point of view that is rip cars that is the Hot Wheels Garage on Solana. And with that intro, I think we can say hi to Mimikyu. It's the first time we talk in person and it's in public right now. So hi, welcome to Omnorship Radio Mimikyu. How are you?"
+        },
+        {
+          "index": 10,
+          "original": " Yeah, okay, it's a nice idea. Nobody saw that. But what about Pokemon Gacha on Solana? Go burn by decision markets. So before we start with mini-grew, can you tell me a little? You don't need to be so long, but a little about yourself when you show in crypto, why you ended up boiling.",
+          "replacement": " Yeah, okay, it's a nice idea. Nobody saw that. But what about Pokemon Gacha on Solana? Go burn by decision markets. So before we start with MimiKrew, can you tell me a little? You don't need to be so long, but a little about yourself when you show in crypto, why you ended up boiling."
+        },
+        {
+          "index": 12,
+          "original": " Then during the XIRR, so for me, it's the beauty for the best set, the best book event set ever. Then I joined the crypto. I think it's like four or five or six years ago. And I start to work with Matis from the Spark team. So he's in the chat, so hi Matis. And...",
+          "replacement": " Then during the XIRR, so for me, it's the beauty for the best set, the best book event set ever. Then I joined the crypto. I think it's like four or five or six years ago. And I start to work with Mathis from the Spark team. So he's in the chat, so hi Mathis. And..."
+        },
+        {
+          "index": 13,
+          "original": " And yes, we continue to work together for many years and now we are here and that's why I launched a MIMI crew with them because I know they are the best people in their systems to spark ideas.",
+          "replacement": " And yes, we continue to work together for many years and now we are here and that's why I launched a MimiKrew with them because I know they are the best people in their systems to spark ideas."
+        },
+        {
+          "index": 17,
+          "original": " doing this like they phone a mechanism. I think they are still experimenting, but they phone a mechanism to bring up ideas with footer Chi with decision markets. So I love it. And I want to know more about what they think about you and this idea and this project. And then yeah, we can go forward and start asking like, some alphas. I know this is just",
+          "replacement": " doing this like they phone a mechanism. I think they are still experimenting, but they phone a mechanism to bring up ideas with futarchy with decision markets. So I love it. And I want to know more about what they think about you and this idea and this project. And then yeah, we can go forward and start asking like, some alphas. I know this is just"
+        },
+        {
+          "index": 18,
+          "original": " Born as idea, but you are cooking so I want to know what you are cooking So I don't know if Matis sorry and yeah, we have Matis here and also I'm adding inviting Iwan they bought are from the Spark team Matis she and my brother nice to take with you again Hey, hey, thanks a lot for the invitation",
+          "replacement": " Born as idea, but you are cooking so I want to know what you are cooking So I don't know if Mathis sorry and yeah, we have Mathis here and also I'm adding inviting Iwan they bought are from the Spark team Mathis she and my brother nice to take with you again Hey, hey, thanks a lot for the invitation"
+        },
+        {
+          "index": 24,
+          "original": " And it's been a long time, so we work together and you wanted to try an experiment and in my opinion what the meta of framework allow much. So we build around him, like we are the builder. Okay, we can bring it to life. Meta is the best way to fundraise.",
+          "replacement": " And it's been a long time, so we work together and you wanted to try an experiment and in my opinion what the MetaDAO framework allow much. So we build around him, like we are the builder. Okay, we can bring it to life. MetaDAO is the best way to fundraise."
+        },
+        {
+          "index": 27,
+          "original": " Pokemon and all the video can see an alternative about sharing is a doing with friends. So yeah, for me it was an opener and like I said the risk was 30% of what you invest so it was like the reason he was performing was like yeah it's an opener, it's just an opener. I don't agree with you. Yeah, I mean, you want to add something? No, no, just for what Matisse said but yes, as you say,",
+          "replacement": " Pokemon and all the video can see an alternative about sharing is a doing with friends. So yeah, for me it was an opener and like I said the risk was 30% of what you invest so it was like the reason he was performing was like yeah it's an opener, it's just an opener. I don't agree with you. Yeah, I mean, you want to add something? No, no, just for what Mathis said but yes, as you say,"
+        },
+        {
+          "index": 28,
+          "original": " JG is an arena for me too, that's why I want to bring Mini-Chew alive and for the moment is the real good start because we raised on back-table like two weeks ago. I'm asking for 20k and we are like over 18x oversubscribe. We received more than 3050k if I don't, if I say right. Yeah, I should start.",
+          "replacement": " JG is an arena for me too, that's why I want to bring MimiKrew alive and for the moment is the real good start because we raised on Backable like two weeks ago. I'm asking for 20k and we are like over 18x oversubscribe. We received more than [unclear amount; ASR: 3050k] if I don't, if I say right. Yeah, I should start."
+        },
+        {
+          "index": 33,
+          "original": " quid everything to boil Mimi Grif. So, Namu is a part of my family because I love this team and they are building something really cool. So, for the moment, no, I don't work with Namu anymore because I'm my...",
+          "replacement": " quid everything to boil MimiKrew. So, Namu is a part of my family because I love this team and they are building something really cool. So, for the moment, no, I don't work with Namu anymore because I'm my..."
+        },
+        {
+          "index": 35,
+          "original": " Nomu is just a wonderful family, they help me on Nimmikru, I have a wonderful feedback from Matt, the Nimmikru, sorry, the Nomu is there and I'm always in contact with them, so it's a pleasure to work with them. But no, now I'm fully focused on Nimmikru. Nice, very nice. I love Al-Sodenomu team, and Boulish, Boulish, Nomu. Yeah, very Boulish, Nomu.",
+          "replacement": " Nomu is just a wonderful family, they help me on MimiKrew, I have a wonderful feedback from Matt, the MimiKrew, sorry, the Nomu is there and I'm always in contact with them, so it's a pleasure to work with them. But no, now I'm fully focused on MimiKrew. Nice, very nice. I love Al-Sodenomu team, and Boulish, Boulish, Nomu. Yeah, very Boulish, Nomu."
+        },
+        {
+          "index": 31,
+          "original": " with the project I want to show what I can do with MECO, I want to show I believe in this idea and I have to build the virtual first thing I can. So I'm sure it's the beginning of a good story. Nice, nice, nice. Thank you very much. And I want to ask you a little about your past because I'm in drag in it, but I also",
+          "replacement": " with the project I want to show what I can do with MimiKrew, I want to show I believe in this idea and I have to build the virtual first thing I can. So I'm sure it's the beginning of a good story. Nice, nice, nice. Thank you very much. And I want to ask you a little about your past because I'm in drag in it, but I also"
+        },
+        {
+          "index": 36,
+          "original": " What is doing something really awesome? I'm sorry. Yeah, totally agree with you. I have a lot of friends there. What is Mimi Guru? What is the name? What means? I don't know. I'm pretty ignorant here. Probably you know more than me about. But it's some related to Pokemon that I don't know. What is? Yeah, I do this thing.",
+          "replacement": " What is doing something really awesome? I'm sorry. Yeah, totally agree with you. I have a lot of friends there. What is MimiKrew? What is the name? What means? I don't know. I'm pretty ignorant here. Probably you know more than me about. But it's some related to Pokemon that I don't know. What is? Yeah, I do this thing."
+        },
+        {
+          "index": 39,
+          "original": " And that's why I called this project meaningful. It's smart. It's smart. The perfect fusion between Pokemon and the community. And this is the two main focus of my project. Nice, nice. If I can just add something like he said, because I don't know if it's an alpha or et cetera, but like he said, I think it's a great bet. Pokemon will release a movie next year.",
+          "replacement": " And that's why I called this project MimiKrew. It's smart. It's smart. The perfect fusion between Pokemon and the community. And this is the two main focus of my project. Nice, nice. If I can just add something like he said, because I don't know if it's an alpha or et cetera, but like he said, I think it's a great bet. Pokemon will release a movie next year."
+        },
+        {
+          "index": 42,
+          "original": " I need to research much about that, but I like it. Now I get the name, it's better for me. Okay. And for those that don't know what Matys said about the protection and the mechanism about metalao is I'm going to make it very simple, but you raise, you put your raise goal on on on on makeable or metalao, but let's talk about makeable that is the permissionless platform.",
+          "replacement": " I need to research much about that, but I like it. Now I get the name, it's better for me. Okay. And for those that don't know what Mathis said about the protection and the mechanism about MetaDAO is I'm going to make it very simple, but you raise, you put your raise goal on on on on Backable or MetaDAO, but let's talk about Backable that is the permissionless platform."
+        },
+        {
+          "index": 46,
+          "original": " for the tools that I need to use and everything else I need to build Mimikoo. Nice, nice, perfect, perfect, perfect. So with this monthly allowance, you can live an unboiled full-time Mimikoo. I think you are going to like, and also you have the team allocation, right? Like you, there is a team allocation set or there is not. Let's start with this question.",
+          "replacement": " for the tools that I need to use and everything else I need to build MimiKrew. Nice, nice, perfect, perfect, perfect. So with this monthly allowance, you can live an unboiled full-time MimiKrew. I think you are going to like, and also you have the team allocation, right? Like you, there is a team allocation set or there is not. Let's start with this question."
+        },
+        {
+          "index": 51,
+          "original": " In the next three months, what we can expect from Mimikiro? And what do you expect from Mimikiro also to work? So, things are moving fast for Mimikiro because we raised two weeks ago and the first project goes live tomorrow, the Mimikiro Alpha. So, tomorrow everybody can try Mimikiro. So, if you want, you can go now on Mimikiro XYZ.",
+          "replacement": " In the next three months, what we can expect from MimiKrew? And what do you expect from MimiKrew also to work? So, things are moving fast for MimiKrew because we raised two weeks ago and the first project goes live tomorrow, the MimiKrew Alpha. So, tomorrow everybody can try MimiKrew. So, if you want, you can go now on mimikrew.xyz."
+        },
+        {
+          "index": 52,
+          "original": " and you can put your mail and join the waitlist and tomorrow I have to check for the European time but I think it's at 4pm, 4.30pm UTC, the MIMICRU",
+          "replacement": " and you can put your mail and join the waitlist and tomorrow I have to check for the European time but I think it's at 4pm, 4.30pm UTC, the MimiKrew"
+        },
+        {
+          "index": 53,
+          "original": " Alpha goes live so everyone can join the pool and one hour later We are opening the first packs together. So the first full experience of mini crew our life tomorrow So that's the first time the fuck you are watching tomorrow the first like it's a pre-baked beta where the people needs to Showing the web page mini crew that XY a sit right and",
+          "replacement": " Alpha goes live so everyone can join the pool and one hour later We are opening the first packs together. So the first full experience of MimiKrew our life tomorrow So that's the first time the fuck you are watching tomorrow the first like it's a pre-baked beta where the people needs to Showing the web page MimiKrew that XY a sit right and"
+        },
+        {
+          "index": 61,
+          "original": " more more inventory, how is the plan with inventory? I think it's one of the main problems with Gacha. Or are you using another protocol for Mimi Crew? Yes, sorry, I have to explain something. I made one of big parts of Mimi Crew. So give me a few minutes to explain you the main idea of Mimi Crew and why I don't have this problem of inventory. So...",
+          "replacement": " more more inventory, how is the plan with inventory? I think it's one of the main problems with Gacha. Or are you using another protocol for MimiKrew? Yes, sorry, I have to explain something. I made one of big parts of MimiKrew. So give me a few minutes to explain you the main idea of MimiKrew and why I don't have this problem of inventory. So..."
+        },
+        {
+          "index": 63,
+          "original": " When I discover some Pokemon gacha and Solana, like collect or creep, they do all things just awesome. Why? Because for Pokemon collector, one thing is every time a problem is the shipping. When you buy one card, you have to pay for the shipping. If you buy like a...",
+          "replacement": " When I discover some Pokemon gacha and Solana, like Collector Crypt, they do all things just awesome. Why? Because for Pokemon collector, one thing is every time a problem is the shipping. When you buy one card, you have to pay for the shipping. If you buy like a..."
+        },
+        {
+          "index": 65,
+          "original": " it's just a lost. That's a big problem. And the other problem is when you own your card at home, sometimes you can have a problem like omejaking, like fire or other problem that can destroy your card or you can must them. And that's why I love Collectorfit and the other collective platform in Sorena.",
+          "replacement": " it's just a lost. That's a big problem. And the other problem is when you own your card at home, sometimes you can have a problem like omejaking, like fire or other problem that can destroy your card or you can must them. And that's why I love Collector Crypt and the other collective platform in Solana."
+        },
+        {
+          "index": 67,
+          "original": " the shipping and lost your money and wait for a long time, etc. So that's the beautiful thing I never see for Pokemon Collector. But for me, one thing is missing. As I said before, Pokemon for me is always being about sharing experience. And in Collector Creep, in Fishy Tall, or other Gatshop Pokemon and Serena, you",
+          "replacement": " the shipping and lost your money and wait for a long time, etc. So that's the beautiful thing I never see for Pokemon Collector. But for me, one thing is missing. As I said before, Pokemon for me is always being about sharing experience. And in Collector Crypt, in Fishy Tall, or other Gatshop Pokemon and Serena, you"
+        },
+        {
+          "index": 68,
+          "original": " called to just open pack alone and for me that's the problem because as Matisse said before he like the Pokemon experience we have this summer because we open pack together we just have the excitement to get to see if I get a better card than him and that's the best experience you can have if you have already opened some Pokemon pack cards with friends you know it's really really better than open Pokemon cards alone",
+          "replacement": " called to just open pack alone and for me that's the problem because as Mathis said before he like the Pokemon experience we have this summer because we open pack together we just have the excitement to get to see if I get a better card than him and that's the best experience you can have if you have already opened some Pokemon pack cards with friends you know it's really really better than open Pokemon cards alone"
+        },
+        {
+          "index": 69,
+          "original": " And that's why I want to build imagery. I just building something with, for the moment, I use the CODECTAC with IPY. So I have there inventory. So I do need an inventory. That's why I can build this gatsha without a lot of money. I just think for 2K monthly allowance. I can't do that if I need to get an inventory because you know, Pokemon Cat is really, really expensive. And...",
+          "replacement": " And that's why I want to build MimiKrew. I just building something with, for the moment, I use the Collector Crypt with API. So I have there inventory. So I do need an inventory. That's why I can build this gatsha without a lot of money. I just think for 2K monthly allowance. I can't do that if I need to get an inventory because you know, Pokemon Cat is really, really expensive. And..."
+        },
+        {
+          "index": 70,
+          "original": " So I just building the collective experience. Now with Mikru, you can pull your USDC together to buy a huge pack. If you want to buy like $1,000 pack, but you just have $20, you can't. With Mikru, you can because you can put your 20 USDC in the pool and the crew, the community can put the rest. And now you can enjoy this big experience.",
+          "replacement": " So I just building the collective experience. Now with MimiKrew, you can pull your USDC together to buy a huge pack. If you want to buy like $1,000 pack, but you just have $20, you can't. With MimiKrew, you can because you can put your 20 USDC in the pool and the crew, the community can put the rest. And now you can enjoy this big experience."
+        },
+        {
+          "index": 72,
+          "original": " of this opening. I hope is more clear now. If I say something wrong, my T-scan you correct me because my English is not perfect yet, but I think I said the main part of Memicroop. And yeah, yeah, I hope you understand. I understand everything. I think your English is better than mine. So it's perfect. You need to worry. You can speak English with whatever you want because it's pretty perfect.",
+          "replacement": " of this opening. I hope is more clear now. If I say something wrong, my T-scan you correct me because my English is not perfect yet, but I think I said the main part of MimiKrew. And yeah, yeah, I hope you understand. I understand everything. I think your English is better than mine. So it's perfect. You need to worry. You can speak English with whatever you want because it's pretty perfect."
+        },
+        {
+          "index": 73,
+          "original": " Okay, so this changed a little, my perspective from here. Like you say, I normally, this is my research. I have the interview with the founders here. And this changed the things for my point of view. So I need to ask this, because if you are using the collector group API, let's say,",
+          "replacement": " Okay, so this changed a little, my perspective from here. Like you say, I normally, this is my research. I have the interview with the founders here. And this changed the things for my point of view. So I need to ask this, because if you are using the Collector Crypt API, let's say,"
+        },
+        {
+          "index": 74,
+          "original": " I think you are probably helping them a little, okay? They bring, they provide the protocol, so they probably earn this fees. But how mimical generates revenue makes money, basically, based on this. Like you have some kind of fee, how this works. I work with the correct clips team and",
+          "replacement": " I think you are probably helping them a little, okay? They bring, they provide the protocol, so they probably earn this fees. But how MimiKrew generates revenue makes money, basically, based on this. Like you have some kind of fee, how this works. I work with the Collector Crypt team and"
+        },
+        {
+          "index": 75,
+          "original": " They allow me to get 5% fees on every pack we open. So if someone open a pack with a crew on Mini Crew, I earn 2.5% when the pack is open and 2.5% when the card has sold back. So that's why Mini Crew made revenue. And you know the crew is the ownership token of Mini Crew.",
+          "replacement": " They allow me to get 5% fees on every pack we open. So if someone open a pack with a crew on MimiKrew, I earn 2.5% when the pack is open and 2.5% when the card has sold back. So that's why MimiKrew made revenue. And you know the crew is the ownership token of MimiKrew."
+        },
+        {
+          "index": 76,
+          "original": " So every benefit from all opening, goes directly in the treasury and the treasury is owned by the crew holder. Wow, that's crazy. Okay, so basically if I buy a ripper, a booster, I open a pack on a mimic rue. I send in that money to the mimic rue treasury that if I'm calling",
+          "replacement": " So every benefit from all opening, goes directly in the treasury and the treasury is owned by the crew holder. Wow, that's crazy. Okay, so basically if I buy a ripper, a booster, I open a pack on a MimiKrew. I send in that money to the MimiKrew treasury that if I'm calling"
+        },
+        {
+          "index": 77,
+          "original": " meaningful, I indirectly benefit by it. It's why we need this kind of business companies on metal. That's crazy. That's really crazy. Absolutely. Because I just touch nothing I did because I just",
+          "replacement": " meaningful, I indirectly benefit by it. It's why we need this kind of business companies on MetaDAO. That's crazy. That's really crazy. Absolutely. Because I just touch nothing I did because I just"
+        },
+        {
+          "index": 78,
+          "original": " of my Monster Elements. Now everything that Mimikku owns is for the treasury, so it's for the ownership token. Just one important thing, I say every benefits go directly in the Mimikku treasury. But one part of the benefits is for the referral system. I think that is really important because Mimikku is the collective Pokemon gacha on SORANA. So for...",
+          "replacement": " of my Monster Elements. Now everything that MimiKrew owns is for the treasury, so it's for the ownership token. Just one important thing, I say every benefits go directly in the MimiKrew treasury. But one part of the benefits is for the referral system. I think that is really important because MimiKrew is the collective Pokemon gacha on Solana. So for..."
+        },
+        {
+          "index": 80,
+          "original": " you will get 10% of the benefits he made for MIMICRU for life. And that's for you. And you don't have any maximum, you can end with a lot of people, if you have a lot of friends, I hope that. And it's for life. That's a reference system. Don't have an experience and date.",
+          "replacement": " you will get 10% of the benefits he made for MimiKrew for life. And that's for you. And you don't have any maximum, you can end with a lot of people, if you have a lot of friends, I hope that. And it's for life. That's a reference system. Don't have an experience and date."
+        },
+        {
+          "index": 82,
+          "original": " and they don't know anything. I ask about anything about the gadgets on crypto and they don't know anything. So it's still pretty early and you don't have this skate program. I'm more bullish than before. I am really holding Mimegru. This is not financial advice but I am really holding some crew. I'm going to rip some cars of course. Okay.",
+          "replacement": " and they don't know anything. I ask about anything about the gadgets on crypto and they don't know anything. So it's still pretty early and you don't have this skate program. I'm more bullish than before. I am really holding MimiKrew. This is not financial advice but I am really holding some crew. I'm going to rip some cars of course. Okay."
+        },
+        {
+          "index": 85,
+          "original": " With Mimikru, I want to put the collective experience, that's for me the main experience of Pokemon, in the center of the opening. So instead of just opening one pack alone, you join a pool that I'm going to create a lot of different pool. The first one is open five packs. Every pack is at 500.",
+          "replacement": " With MimiKrew, I want to put the collective experience, that's for me the main experience of Pokemon, in the center of the opening. So instead of just opening one pack alone, you join a pool that I'm going to create a lot of different pool. The first one is open five packs. Every pack is at 500."
+        },
+        {
+          "index": 88,
+          "original": " this card, this card is just sold back to collector's credit, is instant. Then the pool will get the the the the proceed of this sale and maybe we can grab a wonderful charaise ad. So this pool is I've know maybe 1000 USDC on it and this",
+          "replacement": " this card, this card is just sold back to Collector Crypt, is instant. Then the pool will get the the the the proceed of this sale and maybe we can grab a wonderful charaise ad. So this pool is I've know maybe 1000 USDC on it and this"
+        },
+        {
+          "index": 91,
+          "original": " one of the cars, the five car, four cars, whatever they want. And if nobody claims this car, booing it, you sell this car to collector crypt and you get the USDC back. And then you share it like proportionally, if I put $2, and if I put $500, you get",
+          "replacement": " one of the cars, the five car, four cars, whatever they want. And if nobody claims this car, booing it, you sell this car to Collector Crypt and you get the USDC back. And then you share it like proportionally, if I put $2, and if I put $500, you get"
+        },
+        {
+          "index": 83,
+          "original": " this is crazy. Can you explain me a little more? What is the mimicry differentiation? This skew, how I... So you say with $20, I can... Like we are going to share... We can share for example a charity card that it's cost, I don't know, $2,000 and we can do it together this card and then sell together this card. It's something like that.",
+          "replacement": " this is crazy. Can you explain me a little more? What is the MimiKrew differentiation? This skew, how I... So you say with $20, I can... Like we are going to share... We can share for example a charity card that it's cost, I don't know, $2,000 and we can do it together this card and then sell together this card. It's something like that."
+        },
+        {
+          "index": 105,
+          "original": " create some private pool. So private pool is really really nice if you have a community, if you have or if you just want to open pack with your friend because sometimes you are with your friends you want to open some Pokemon Garbage, you don't have some. Then you can go on Mimi Crew, you can create your private pool and then you can set up a",
+          "replacement": " create some private pool. So private pool is really really nice if you have a community, if you have or if you just want to open pack with your friend because sometimes you are with your friends you want to open some Pokemon Garbage, you don't have some. Then you can go on MimiKrew, you can create your private pool and then you can set up a"
+        },
+        {
+          "index": 107,
+          "original": " if you want to open in life maybe in the next ownership rejo we can open one pack just with the people present in this ownership rejo that can be awesome and that's I think that's a really good part of hinikru that is the best part of hinikru that's crazy that's crazy yeah let me tell you this we probably you probably don't know but i'm working with axelito axelito",
+          "replacement": " if you want to open in life maybe in the next ownership rejo we can open one pack just with the people present in this ownership rejo that can be awesome and that's I think that's a really good part of MimiKrew that is the best part of MimiKrew that's crazy that's crazy yeah let me tell you this we probably you probably don't know but i'm working with axelito axelito"
+        },
+        {
+          "index": 108,
+          "original": " work with this board then some of the people yeah and we are working to to Matis already came to our show with La Familia we make a stream. La Familia is like the super team from Spain and they are like they have a problem with Pokemon cars let's say like that like they spend a lot of money on Gacha's and Pokemon cars they study they know how to make profit they study",
+          "replacement": " work with this board then some of the people yeah and we are working to to Mathis already came to our show with La Familia we make a stream. La Familia is like the super team from Spain and they are like they have a problem with Pokemon cars let's say like that like they spend a lot of money on Gacha's and Pokemon cars they study they know how to make profit they study"
+        },
+        {
+          "index": 110,
+          "original": " We are going to stream some of these we probably we are going to get the metal house Spanish community Pool we are going to see how but I love it brother. This is no brainer I see a nice and bright future for you and if you are ready also talking with Like collector creep is behind this",
+          "replacement": " We are going to stream some of these we probably we are going to get the MetaDAO Spanish community Pool we are going to see how but I love it brother. This is no brainer I see a nice and bright future for you and if you are ready also talking with Like Collector Crypt is behind this"
+        },
+        {
+          "index": 112,
+          "original": " the real revenue of mimic review is the health of the fees you are getting that are already deal with negotiated with collector grip. So, health of the fees go to the referral system, health to the fees are revenue. I think that is okay if you are starting like that you have the full freedom to manage the company and if",
+          "replacement": " the real revenue of MimiKrew is the health of the fees you are getting that are already deal with negotiated with Collector Crypt. So, health of the fees go to the referral system, health to the fees are revenue. I think that is okay if you are starting like that you have the full freedom to manage the company and if"
+        },
+        {
+          "index": 118,
+          "original": " What is the plan to grow the Mimicube community from the social media but also the partnerships, whatever you have in mind there? Yeah, so I love to manage community. I love the most I think.",
+          "replacement": " What is the plan to grow the MimiKrew community from the social media but also the partnerships, whatever you have in mind there? Yeah, so I love to manage community. I love the most I think."
+        },
+        {
+          "index": 121,
+          "original": " I know that this plan in my head from now, but I know a lot of wonderful people who can help me and mimic one different plan. I have I have Matisse, I have I have Absanthi's in the chat with a nice data store for me so I know I can feel I can find the best people to make this a distorial success story.",
+          "replacement": " I know that this plan in my head from now, but I know a lot of wonderful people who can help me and mimic one different plan. I have I have Mathis, I have I have Absanthi's in the chat with a nice data store for me so I know I can feel I can find the best people to make this a distorial success story."
+        },
+        {
+          "index": 124,
+          "original": " Of course. Yeah, I'm bringing some volume. Okay, and also helping you from the meta allow future decision markets, I if you need some help there. I'm totally down. Okay, so tomorrow you already gave the alpha tomorrow, everyone can start testing. We don't know how this is going to be. So please, if you have any feedback.",
+          "replacement": " Of course. Yeah, I'm bringing some volume. Okay, and also helping you from the MetaDAO future decision markets, I if you need some help there. I'm totally down. Okay, so tomorrow you already gave the alpha tomorrow, everyone can start testing. We don't know how this is going to be. So please, if you have any feedback."
+        },
+        {
+          "index": 125,
+          "original": " We can DM you directly to the mini-query account. You have a support in the web page. If something happens, you don't think anything is going to happen. You have multiple tests at this thousand of times. What can you expect? And if something happens, how people can ask you for help? I'm always available on Telegram. I pass a lot of time on Telegram.",
+          "replacement": " We can DM you directly to the MimiKrew account. You have a support in the web page. If something happens, you don't think anything is going to happen. You have multiple tests at this thousand of times. What can you expect? And if something happens, how people can ask you for help? I'm always available on Telegram. I pass a lot of time on Telegram."
+        },
+        {
+          "index": 126,
+          "original": " You can always contact me on Telegram. I can put my, maybe my name here, but also on Twitter, on X, sorry. You can send me a DM on X on the MIMICRU account and keep the account, my personal account. I always, yeah, every feedback is just amazing for me. So thank you everyone. Also, if you own some...",
+          "replacement": " You can always contact me on Telegram. I can put my, maybe my name here, but also on Twitter, on X, sorry. You can send me a DM on X on the MimiKrew account and keep the account, my personal account. I always, yeah, every feedback is just amazing for me. So thank you everyone. Also, if you own some..."
+        },
+        {
+          "index": 128,
+          "original": " someone on Solana and say, hey, look, mimicry, what he's saying. Why do you recommend or why you are boiled on Solana? I know to know why Solana, why do you think Solana is the best platform to boil this? And yeah, why Solana for mimicry? For me, it's for the community because the community on Solana is just awesome. We have a lot of different profile. We can see some DJN, we can see some",
+          "replacement": " someone on Solana and say, hey, look, MimiKrew, what he's saying. Why do you recommend or why you are boiled on Solana? I know to know why Solana, why do you think Solana is the best platform to boil this? And yeah, why Solana for MimiKrew? For me, it's for the community because the community on Solana is just awesome. We have a lot of different profile. We can see some DJN, we can see some"
+        },
+        {
+          "index": 130,
+          "original": " And this is part of boiling in public I suggest you part of the boiling in public is giving transparency is playing everything to the community is playing how What you are doing why meta-loule why Solana why why you are doing everything and give all the data possible That is the way to boil in public and that is what meta-loule is doing and I think is the example on how to do it on on",
+          "replacement": " And this is part of boiling in public I suggest you part of the boiling in public is giving transparency is playing everything to the community is playing how What you are doing why MetaDAO why Solana why why you are doing everything and give all the data possible That is the way to boil in public and that is what MetaDAO is doing and I think is the example on how to do it on on"
+        },
+        {
+          "index": 131,
+          "original": " on their own platform and with their own standards. I recommend you to check block words. They have a part for metal out, metal out project ecosystem. You have a lot of like information you can upload there and more investors are going to look about you. Like the metal ecosystem is really, really big and there is a lot of tools information. So I already also have a site that is footercheed.info.",
+          "replacement": " on their own platform and with their own standards. I recommend you to check Blockworks. They have a part for MetaDAO, MetaDAO project ecosystem. You have a lot of like information you can upload there and more investors are going to look about you. Like the metal ecosystem is really, really big and there is a lot of tools information. So I already also have a site that is futarchy.info."
+        },
+        {
+          "index": 132,
+          "original": " myself constantly fitted with information is Asian friendly so you can ask your Asian A check what is here check what how this helps mimic you on everything you can probably build a skill for it so there is a lot of information metal out is probably for me what is going to be the next way to raise money is already doing it but for me we are",
+          "replacement": " myself constantly fitted with information is Asian friendly so you can ask your Asian A check what is here check what how this helps mimic you on everything you can probably build a skill for it so there is a lot of information MetaDAO is probably for me what is going to be the next way to raise money is already doing it but for me we are"
+        },
+        {
+          "index": 133,
+          "original": " pretty early here. We are going to see probably hundreds and thousands of companies racing on makeable and metalow and using the social markets. I recommend you, I suggest you to try to see and listen, watch some videos about rubbing hands on talking about the social markets. It's a really niche topic but...",
+          "replacement": " pretty early here. We are going to see probably hundreds and thousands of companies racing on Backable and MetaDAO and using the social markets. I recommend you, I suggest you to try to see and listen, watch some videos about Robin Hanson talking about the social markets. It's a really niche topic but..."
+        },
+        {
+          "index": 135,
+          "original": " probably to grow altogether. So my last suggestion to mimic rule, but also to everyone that is listening is make partnerships between the ecosystem. You can probably bring privacy with Ombra and we can have private pools with the community where nobody knows. You can bring USDV instead of USD-C making just a swap in the backgrounds.",
+          "replacement": " probably to grow altogether. So my last suggestion to mimic rule, but also to everyone that is listening is make partnerships between the ecosystem. You can probably bring privacy with Umbra and we can have private pools with the community where nobody knows. You can bring USDV instead of USD-C making just a swap in the backgrounds."
+        },
+        {
+          "index": 136,
+          "original": " It's a lot and you are punishing with Solomon You can like probably give rip cars the structure to have the mini crew or the pools for Hot Wheels I don't know there is a lot of companies and there is a lot of things you can do you can create a pool I don't know borrowing with Omni pair. I don't know. I'm going too far right now, but yeah",
+          "replacement": " It's a lot and you are punishing with Solomon You can like probably give rip cars the structure to have the MimiKrew or the pools for Hot Wheels I don't know there is a lot of companies and there is a lot of things you can do you can create a pool I don't know borrowing with Omnipair. I don't know. I'm going too far right now, but yeah"
+        },
+        {
+          "index": 137,
+          "original": " That's just my two cents here and trying to get recorded about everything you can do on metal oven. Yeah, me and you I give you like the last minutes to add everything anything you want and also Matis if you want to add anything you want. Thank you very much everyone for showing in for listening and I encourage if anyone on the crowd is listening and want to",
+          "replacement": " That's just my two cents here and trying to get recorded about everything you can do on MetaDAO. Yeah, me and you I give you like the last minutes to add everything anything you want and also Mathis if you want to add anything you want. Thank you very much everyone for showing in for listening and I encourage if anyone on the crowd is listening and want to"
+        },
+        {
+          "index": 138,
+          "original": " showing and make some questions to Mimigru, this is the moment because I think Mimigru, we are going to have a space like after breakpoint, so probably in two months and a half, two months. You are going to be another Mimigru in two months. So Mimigru, Matis, I don't know who wants to go first, but last words before we close the space.",
+          "replacement": " showing and make some questions to MimiKrew, this is the moment because I think MimiKrew, we are going to have a space like after breakpoint, so probably in two months and a half, two months. You are going to be another MimiKrew in two months. So MimiKrew, Mathis, I don't know who wants to go first, but last words before we close the space."
+        },
+        {
+          "index": 142,
+          "original": " and to matter, I'm going to service together. Yeah, we are going to drink some beers of Corvary, we are going to drink a beer. And we are going to see David also here. I'm pretty bullish about Ika and what David is willing. I'm going to have probably some news there. We are going to have some news there also. So yeah, hope to see you there, Matis on Breakpoint and David and the whole community, anyone in the crowd. If you are going to Breakpoint, please.",
+          "replacement": " and to matter, I'm going to service together. Yeah, we are going to drink some beers of Corvary, we are going to drink a beer. And we are going to see David also here. I'm pretty bullish about Ika and what David is willing. I'm going to have probably some news there. We are going to have some news there also. So yeah, hope to see you there, Mathis on Breakpoint and David and the whole community, anyone in the crowd. If you are going to Breakpoint, please."
+        },
+        {
+          "index": 143,
+          "original": " catch me up, I want to know you and yeah, just talk a little what you are doing in what I'm doing and learn a little from you that is the point of this kind of big communities. So thank you, Matis, for your time, brother. I always like I said, I would appreciate you and your your words, what what you have to say and what you are doing with the spark and metal. I like brother. Thank you. That is you are.",
+          "replacement": " catch me up, I want to know you and yeah, just talk a little what you are doing in what I'm doing and learn a little from you that is the point of this kind of big communities. So thank you, Mathis, for your time, brother. I always like I said, I would appreciate you and your your words, what what you have to say and what you are doing with the spark and metal. I like brother. Thank you. That is you are."
+        },
+        {
+          "index": 144,
+          "original": " doing the the last work. Thank you very much. Mimi Grue, last words before we close the space. If anyone have questions or want to come to Sean to speak, it's okay. I appreciate you being here just listening. But if you want to come to speak and ask some questions to Mimi Grue, again, it's the moment. If not, we are going to close the space in probably three, five minutes. So.",
+          "replacement": " doing the the last work. Thank you very much. MimiKrew, last words before we close the space. If anyone have questions or want to come to Sean to speak, it's okay. I appreciate you being here just listening. But if you want to come to speak and ask some questions to MimiKrew, again, it's the moment. If not, we are going to close the space in probably three, five minutes. So."
+        },
+        {
+          "index": 145,
+          "original": " Now yes, Mimi Guru, please. That's worse or say Shaskwabai, anything you want. Okay, I want to thank you a lot for this invitation. This was my first space for Mimi Guru and I really have it, so thank you very much. And thank you everybody in the chat. I have a very good moment with you. I hope to see you tomorrow.",
+          "replacement": " Now yes, MimiKrew, please. That's worse or say Shaskwabai, anything you want. Okay, I want to thank you a lot for this invitation. This was my first space for MimiKrew and I really have it, so thank you very much. And thank you everybody in the chat. I have a very good moment with you. I hope to see you tomorrow."
+        },
+        {
+          "index": 146,
+          "original": " for the Alpha of MIMI crew and that is a day to follow MIMI crew and to ask me any question, give me any feedback you have that's every time a pleasure to speak with you. Thank you very much for joining. You did it really great, better than people that have been doing pitches, probably pitches a lot. So yeah, I encourage you to keep doing this, showing spaces, talk about MIMI crew. You have probably",
+          "replacement": " for the Alpha of MimiKrew and that is a day to follow MimiKrew and to ask me any question, give me any feedback you have that's every time a pleasure to speak with you. Thank you very much for joining. You did it really great, better than people that have been doing pitches, probably pitches a lot. So yeah, I encourage you to keep doing this, showing spaces, talk about MimiKrew. You have probably"
+        },
+        {
+          "index": 148,
+          "original": " It's where you connect with people in real life before you met on an event or something like that. So yeah, thanks for the time, thanks for shining, keep boiling, thanks for boiling on Solana and making it a little bit loud. Also thanks to Medallao for making this possible. Also Umbra team that is our partner with Ownership FM and we bring a lot of things with them.",
+          "replacement": " It's where you connect with people in real life before you met on an event or something like that. So yeah, thanks for the time, thanks for shining, keep boiling, thanks for boiling on Solana and making it a little bit loud. Also thanks to MetaDAO for making this possible. Also Umbra team that is our partner with Ownership FM and we bring a lot of things with them."
+        }
+      ],
+      "untranscribedIntervals": [],
+      "checks": [
+        {
+          "start": 0,
+          "end": 4240.0853125,
+          "status": "contextual-text-review",
+          "note": "All generated text read. MimiKrew, Mathis, Collector Crypt, MetaDAO, Backable and Robin Hanson spellings corrected where context supports them. The Mimikyu Pokémon reference is distinct from the project name.",
+          "sources": [
+            "https://x.com/i/spaces/1pKkOXBOmWjKj"
+          ]
+        },
+        {
+          "start": 935,
+          "end": 983,
+          "status": "unresolved-amount",
+          "note": "Two machine audio passes leave the total commitments amount unclear (ASR:3050k). Do not infer a precise total from the separately stated target or approximate oversubscription; original digits retained with an uncertainty marker.",
+          "sources": [
+            "https://x.com/i/spaces/1pKkOXBOmWjKj"
+          ]
+        },
+        {
+          "start": 2657,
+          "end": 2789,
+          "status": "uncertain-example",
+          "note": "The hypothetical pool contributions and percentages are internally inconsistent or unclear; no corrected payout arithmetic is inferred.",
+          "sources": [
+            "https://x.com/i/spaces/1pKkOXBOmWjKj"
+          ]
+        },
+        {
+          "start": 2186,
+          "end": 2246,
+          "status": "attributed-fee-claim",
+          "note": "Guest describes5% total fees split between opening/sellback. Referral statements and the host’s later interpretation are not reconciled into independently verified current rates.",
+          "sources": [
+            "https://x.com/i/spaces/1pKkOXBOmWjKj"
+          ]
+        },
+        {
+          "start": 4200,
+          "end": 4240.0853125,
+          "status": "episode-identity",
+          "note": "Closing ASR says Radio24; primary Space metadata and opening identify this recording as Radio34. Original closing words retained pending listening; no duplicate Radio24 entry created.",
+          "sources": [
+            "https://x.com/i/spaces/1pKkOXBOmWjKj"
+          ]
+        },
+        {
+          "start": 7.98,
+          "end": 271.15,
+          "status": "uncertain-timing",
+          "note": "Opening ASR segment spans more than four minutes. Its wide interval may include pauses or inaccurate boundary alignment; absence of a scanner gap does not establish continuous speech. Original timestamps retained pending dedicated alignment/listening.",
+          "sources": [
+            "https://x.com/i/spaces/1pKkOXBOmWjKj"
+          ]
+        }
+      ],
+      "sourceUrl": "https://x.com/i/spaces/1pKkOXBOmWjKj"
+    },
+    {
+      "resourceId": "ownership-radio-35-recording",
+      "audioSha256": "c0ad742134c1ad5226c9148de4098cbebcabd87a23172f63b96dd27c09e143c9",
+      "researchTranscriptSha256": "b1d8180839a8c57bb8d9229d6a2d1a446011a04c566e73d93ad092cb9d237afa",
+      "publishedSegmentsSha256": "cc97e62bec7890a7d2ae48a1cb5b13ae6c3a00a80991a9024d344972835b819f",
+      "originalSegmentsSha256": "c5d5344ce61c39cab25079bb190389ac0e0811a905e1af3d7c4a5b5bcec821fd",
+      "segmentCount": 227,
+      "fullContextualTextRead": true,
+      "manualAudioReview": false,
+      "corrections": [
+        {
+          "index": 2,
+          "original": " Okay, yeah, mary one. Sorry for that. I think I have some technical issues. Welcome to our ownership radio. This is the episode number 35. I'm Sir Messi, you host. Thank you to Metallao for making this possible. Thank you for Umbra also for making this possible. And of course, thank you for ownership for American Sports Bowl. We are going to have two friends.",
+          "replacement": " Okay, yeah, mary one. Sorry for that. I think I have some technical issues. Welcome to our ownership radio. This is the episode number 35. I'm SrMessi, you host. Thank you to MetaDAO for making this possible. Thank you for Umbra also for making this possible. And of course, thank you for ownership for [unclear words; ASR: American Sports Bowl]. We are going to have two friends."
+        },
+        {
+          "index": 3,
+          "original": " It's one tap already on the ground. The other one is Mashi Gray from Finagotchi. We have been talking a lot with them in the past episodes. Right now the market is a little bit shit. You know everything damp. We don't know really why. A lot of rumors about AI, post-plantume and a lot of things that should be updated. I don't know if all of this is real or just... You know some excuses about the...",
+          "replacement": " It's 1tap already on the ground. The other one is Magicred from Finagotchi. We have been talking a lot with them in the past episodes. Right now the market is a little bit shit. You know everything damp. We don't know really why. A lot of rumors about AI, post-plantume and a lot of things that should be updated. I don't know if all of this is real or just... You know some excuses about the..."
+        },
+        {
+          "index": 5,
+          "original": " Mashi, great, Marcic, welcome, one tap. How are you? My friend, can you listen to me? Everything is okay on your side? Yo, yo, yo, can you hear me? Yeah, I can hear you pretty well. Thank you for joining. Thank you for your time. Sorry for that introduction with a lot of silence, but yeah, X spaces is still a shit. Sorry for that. I know where it's not where it's from. Like, I know how it is.",
+          "replacement": " Mashi, great, Marcic, welcome, 1tap. How are you? My friend, can you listen to me? Everything is okay on your side? Yo, yo, yo, can you hear me? Yeah, I can hear you pretty well. Thank you for joining. Thank you for your time. Sorry for that introduction with a lot of silence, but yeah, X spaces is still a shit. Sorry for that. I know where it's not where it's from. Like, I know how it is."
+        },
+        {
+          "index": 12,
+          "original": " all the go to market for me. It's just my point of view, my opinion of course, when the market is start taking off the right, we are watching. We don't know, we could dip more, but I think it's a very lamp and a lot. And we have here with us, Masik Grit from Finagogy. How are you my brother? Nice to have you here.",
+          "replacement": " all the go to market for me. It's just my point of view, my opinion of course, when the market is start taking off the right, we are watching. We don't know, we could dip more, but I think it's a very lamp and a lot. And we have here with us, Magicred from Finagotchi. How are you my brother? Nice to have you here."
+        },
+        {
+          "index": 19,
+          "original": " are interacting. I don't know if they speak Spanish or not, but yeah, the Greek people from South Flair. Yeah, so thank you very much for joining everyone. Thank you very much for your time. And also if you are listening, you can listen this after its record. So yes, we are going to talk a little about the two guests we have here. We already introduced one tap and actually grilled a little chilled introduce, but",
+          "replacement": " are interacting. I don't know if they speak Spanish or not, but yeah, the Greek people from South Flair. Yeah, so thank you very much for joining everyone. Thank you very much for your time. And also if you are listening, you can listen this after its record. So yes, we are going to talk a little about the two guests we have here. We already introduced 1tap and actually grilled a little chilled introduce, but"
+        },
+        {
+          "index": 20,
+          "original": " We are going to talk about the project. What are they building? We already have Nashik here talking about Finagogy one time and I'm like he already said about another project with another friends and first time for one tap we got contacted by Buchanan, you know Buchanan is our partner and Walk one of the leads of ownership",
+          "replacement": " We are going to talk about the project. What are they building? We already have Nashik here talking about Finagotchi one time and I'm like he already said about another project with another friends and first time for 1tap we got contacted by Buchanan, you know Buchanan is our partner and Walk one of the leads of ownership"
+        },
+        {
+          "index": 21,
+          "original": " and also he's the CEO co-founder of Shurassic Fight. So that is our ownership token. And myself, I raised it a few weeks ago while on November, I started to wheel with on Cup here David yet, but I think he's going to to shine. David is the founder of ICA, ICA, he created his moving from Sweden to Solana.",
+          "replacement": " and also he's the CEO co-founder of JurassicFi. So that is our ownership token. And myself, I raised it a few weeks ago while on November, I started to wheel with on Cup here David yet, but I think he's going to to shine. David is the founder of Ika, Ika, he created his moving from Sui to Solana."
+        },
+        {
+          "index": 22,
+          "original": " We are going to have some news pretty soon and David has been on this ownership radio probably since the first chapter eight months ago, nine months ago, sorry. And yeah, talking like we are talking with magic and one tap it's games this idea of welding with Ika something. I started to weld a few sheets, nothing interested.",
+          "replacement": " We are going to have some news pretty soon and David has been on this ownership radio probably since the first chapter eight months ago, nine months ago, sorry. And yeah, talking like we are talking with magic and 1tap it's games this idea of welding with Ika something. I started to weld a few sheets, nothing interested."
+        },
+        {
+          "index": 23,
+          "original": " And then we are starting to talk about Circastally the trade off of coming like crypto is too complex and you need to onboard billions of people and you need to make it easier I just watch the shitty series of Netflix about FTX and all of that is pretty pretty pretty bad but at least you know part of the story",
+          "replacement": " And then we are starting to talk about self-custody the trade off of coming like crypto is too complex and you need to onboard billions of people and you need to make it easier I just watch the shitty series of Netflix about FTX and all of that is pretty pretty pretty bad but at least you know part of the story"
+        },
+        {
+          "index": 24,
+          "original": " And also I requested, I bought a book about cryptography. I started to learn cryptography things, all these narratives we are watching about. I don't know, probably some people talking about breaking Bitcoin, I think. That is also pretty damn impossible if you research a little. But yeah, so a lot of things happening. And also the metadata ecosystem is growing.",
+          "replacement": " And also I requested, I bought a book about cryptography. I started to learn cryptography things, all these narratives we are watching about. I don't know, probably some people talking about breaking Bitcoin, I think. That is also pretty damn impossible if you research a little. But yeah, so a lot of things happening. And also the MetaDAO ecosystem is growing."
+        },
+        {
+          "index": 25,
+          "original": " We have more projects launching on metal al more projects launching on makeable so I want to talk about that with the founders what I what are their point of view their opinions about metal al bacable future to decision markets and how to govern and I think is I can get some ideas from my own business also is going to be great But you know I've been with me to allow since probably one year and I think this is the time for me to test as a founder as a",
+          "replacement": " We have more projects launching on MetaDAO more projects launching on Backable so I want to talk about that with the founders what I what are their point of view their opinions about MetaDAO Backable future to decision markets and how to govern and I think is I can get some ideas from my own business also is going to be great But you know I've been with me to allow since probably one year and I think this is the time for me to test as a founder as a"
+        },
+        {
+          "index": 26,
+          "original": " Yeah, as a team and everything is working pretty well on my side. I'm boiled in some kind of wallet. We are going to talk about that also after, but I want to start with my two guests. We are going to start with one tap, then we are going to go with Finagogy and then we are going to talk about a little about final, what I'm building and we can like just brainstorm a little about everything. AI cryptography.",
+          "replacement": " Yeah, as a team and everything is working pretty well on my side. I'm boiled in some kind of wallet. We are going to talk about that also after, but I want to start with my two guests. We are going to start with 1tap, then we are going to go with Finagotchi and then we are going to talk about a little about Final, what I'm building and we can like just brainstorm a little about everything. AI cryptography."
+        },
+        {
+          "index": 27,
+          "original": " self-custodity, privacy, anything you want. So one tap to start. Again, thank you for the time for being here to share with us what you are building. Can you tell us a little about one tap, what is one tap, how it works, and who is building? Yeah, so one tap is a high frequency price prediction game on Solana.",
+          "replacement": " self-custodity, privacy, anything you want. So 1tap to start. Again, thank you for the time for being here to share with us what you are building. Can you tell us a little about 1tap, what is 1tap, how it works, and who is building? Yeah, so 1tap is a high frequency price prediction game on Solana."
+        },
+        {
+          "index": 29,
+          "original": " So, one tap literally has no servers. I mean, we do have the indexer and the keepers, but the product itself, it's like really, I'll just say, it's...",
+          "replacement": " So, 1tap literally has no servers. I mean, we do have the indexer and the keepers, but the product itself, it's like really, I'll just say, it's..."
+        },
+        {
+          "index": 31,
+          "original": " but I'm just like enjoying, you know, like building it and yeah. Okay, okay. Nice, nice, perfect. And okay, so you are boiling a prediction price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price, price",
+          "replacement": "But I'm just like enjoying, you know, like, building it, and, yeah. Okay, okay. Nice, nice, perfect. And, okay, so you are building a prediction price, price creation game, sorry, on top of MagicBlock that MagicBlock gives you, we are going to talk a little about that, about the advantage, about building with."
+        },
+        {
+          "index": 30,
+          "original": " It's really built on time and the reason for that is the whole race of the Magic Block and the amazing technology that these guys are building. So thanks to them, we were able to make this product so neat and beautiful. I don't want to brag about that.",
+          "replacement": " It's really built on time and the reason for that is the whole race of the MagicBlock and the amazing technology that these guys are building. So thanks to them, we were able to make this product so neat and beautiful. I don't want to brag about that."
+        },
+        {
+          "index": 32,
+          "original": " a bigger protocol that is you don't need to invent all the wheel, you don't need to make it all on chain. Like from scratch, you can do it with another big companies. And also these big companies needs you. So it will be nice like having them as some kind of partner. I'm talking about this while I'm thinking on IGA that I'm willing with them. And I think Mashek Block is also one of the greatest things we have in Solana.",
+          "replacement": " a bigger protocol that is you don't need to invent all the wheel, you don't need to make it all on chain. Like from scratch, you can do it with another big companies. And also these big companies needs you. So it will be nice like having them as some kind of partner. I'm talking about this while I'm thinking on Ika that I'm willing with them. And I think MagicBlock is also one of the greatest things we have in Solana."
+        },
+        {
+          "index": 33,
+          "original": " And we are watching another kind of way of using like, I don't want to call L2, but another kind of networks to improve Solana and give another possibilities that we don't have, or we need to build from scratch. So I want to know a little about how it's building with the Mashe blog, if you have support from the team. And also, since when...",
+          "replacement": " And we are watching another kind of way of using like, I don't want to call L2, but another kind of networks to improve Solana and give another possibilities that we don't have, or we need to build from scratch. So I want to know a little about how it's building with the MagicBlock, if you have support from the team. And also, since when..."
+        },
+        {
+          "index": 34,
+          "original": " you started one tap when is the one tap ball and how many people are you building alone or are you with more people? Yeah, so let me get back to the timeline. I'm building it alone and I have a doc right now who is our growth lead with helping me with the marketing stuff. But yeah, initial ideas started.",
+          "replacement": " you started 1tap when is the 1tap ball and how many people are you building alone or are you with more people? Yeah, so let me get back to the timeline. I'm building it alone and I have a doc right now who is our growth lead with helping me with the marketing stuff. But yeah, initial ideas started."
+        },
+        {
+          "index": 38,
+          "original": " paying $1000 for a pit price oracle, it's not something that I can afford as an unemployed person who wants to build my own startup. And then I discovered the Magic Block, and I will touch more on that, like what Magic Block Primities are and what they are actually offering as the product.",
+          "replacement": " paying $1000 for a pit price oracle, it's not something that I can afford as an unemployed person who wants to build my own startup. And then I discovered the MagicBlock, and I will touch more on that, like what MagicBlock Primities are and what they are actually offering as the product."
+        },
+        {
+          "index": 39,
+          "original": " The magic block fit perfectly into my idea and my philosophy. And the reason for that is it actually allows you to do way more stuff on chain. And the way how they're doing that is their validators. So their infrastructure is really, really fast, faster than Solana.",
+          "replacement": " The MagicBlock fit perfectly into my idea and my philosophy. And the reason for that is it actually allows you to do way more stuff on chain. And the way how they're doing that is their validators. So their infrastructure is really, really fast, faster than Solana."
+        },
+        {
+          "index": 40,
+          "original": " and they're like a roll up on Solana, same similar as like the Ethereum roll ups, but the Magic Block was built like really, really good and it works really fast and it allows you to have like",
+          "replacement": " and they're like a roll up on Solana, same similar as like the Ethereum roll ups, but the MagicBlock was built like really, really good and it works really fast and it allows you to have like"
+        },
+        {
+          "index": 42,
+          "original": " from the Magic Block and for a roll-up to Solana Minute. When someone starts talking about Magic Block, I want to build something again. I build something in the past with Magic Block, so to test and understand how it works, I always do that with the technologies I like. I think you should mention something that is, I was talking with a friend about gaming,",
+          "replacement": " from the MagicBlock and for a roll-up to Solana Minute. When someone starts talking about MagicBlock, I want to build something again. I build something in the past with MagicBlock, so to test and understand how it works, I always do that with the technologies I like. I think you should mention something that is, I was talking with a friend about gaming,"
+        },
+        {
+          "index": 43,
+          "original": " and how it's physically impossible to have low latency and almost less than 50 or 100 milliseconds and again worldwide. I mean people to play Asian Empire from China to Argentina, they connect both to an European server. So I think Masik Block is doing some kind of solution there. I don't want to like",
+          "replacement": " and how it's physically impossible to have low latency and almost less than 50 or 100 milliseconds and again worldwide. I mean people to play Age of Empires from China to Argentina, they connect both to an European server. So I think MagicBlock is doing some kind of solution there. I don't want to like"
+        },
+        {
+          "index": 44,
+          "original": " give all the technical details because it's hard, but I think it's really nice to what are they building. And to talk about one top, this prediction game price prediction game. Sorry. I played a few in the past, like I remember to play one that you have rounds of five minutes, and then you need to",
+          "replacement": " give all the technical details because it's hard, but I think it's really nice to what are they building. And to talk about 1tap, this prediction game price prediction game. Sorry. I played a few in the past, like I remember to play one that you have rounds of five minutes, and then you need to"
+        },
+        {
+          "index": 50,
+          "original": " in the one tab. So the idea is to, we have permissionless walls and I mean of course on the beginning from the security reasons and everything we will be only depositors let's say into that vault but the idea is like to really soon allow anyone you know like to to be actually a house of the players. So there is no actually house there are only players.",
+          "replacement": " in the 1tap. So the idea is to, we have permissionless walls and I mean of course on the beginning from the security reasons and everything we will be only depositors let's say into that vault but the idea is like to really soon allow anyone you know like to to be actually a house of the players. So there is no actually house there are only players."
+        },
+        {
+          "index": 60,
+          "original": " Well, you're cases I saw them and I wanted one but I have two of these bases also. Listen, you're about to Kenaguchi already. So it turns out I can get you an extra case if you want, until you log it, one such snippet. No worries, I'll get you one for that. Okay, and I have a lot of questions about integrating things on Finaguchi, like we saw one.",
+          "replacement": " Well, you're cases I saw them and I wanted one but I have two of these bases also. Listen, you're about to Kenaguchi already. So it turns out I can get you an extra case if you want, until you log it, one such snippet. No worries, I'll get you one for that. Okay, and I have a lot of questions about integrating things on Finagotchi, like we saw one."
+        },
+        {
+          "index": 71,
+          "original": " Umbra also we have a lot of on the onus we can see them or you you are giving like accounts with them private or something like that and also in the vouch how if they got the how they are created and Who or what can change the balance of the vouch? Yeah, 100% so currently we are using a preview for onboarding users",
+          "replacement": " Umbra also we have a lot of on the onus we can see them or you you are giving like accounts with them private or something like that and also in the vouch how if they got the how they are created and Who or what can change the balance of the vouch? Yeah, 100% so currently we are using Privy for onboarding users"
+        },
+        {
+          "index": 72,
+          "original": " and for like authentication. So we can easily add any other third party way to log in. And the other thing is everything is guestless. So when users onboard to one tab and he has no soul, he has no associated token account on the new wallet that got created through privy.",
+          "replacement": " and for like authentication. So we can easily add any other third party way to log in. And the other thing is everything is guestless. So when users onboard to 1tap and he has no soul, he has no associated token account on the new wallet that got created through privy."
+        },
+        {
+          "index": 73,
+          "original": " One tap is paying for all those fees and users just need to top up with their USDC.",
+          "replacement": " 1tap is paying for all those fees and users just need to top up with their USDC."
+        },
+        {
+          "index": 74,
+          "original": " So what goes next is that, first one top has no way to, let's say, do anything with user fonts that are deposited because they are 100% in custody of the user. And so what happens when users top up their, their previous account, there's",
+          "replacement": " So what goes next is that, first 1tap has no way to, let's say, do anything with user fonts that are deposited because they are 100% in custody of the user. And so what happens when users top up their, their previous account, there's"
+        },
+        {
+          "index": 75,
+          "original": " We are opening also their session on the Magic Block, and we are allocating their funds into their user vault, which only they have permission for. And then, like what is going on in the background is like every time when you place some bets, you're actually doing all these transactions on the Magic Block and Feral Roll-Up. And then we are committing those states periodically and syncing the state.",
+          "replacement": " We are opening also their session on the MagicBlock, and we are allocating their funds into their user vault, which only they have permission for. And then, like what is going on in the background is like every time when you place some bets, you're actually doing all these transactions on the MagicBlock and Feral Roll-Up. And then we are committing those states periodically and syncing the state."
+        },
+        {
+          "index": 76,
+          "original": " with vault. So your money is always, let's say, available on the Solana minute. So let's say Magic Block goes down, you will still be able to... and one tap and Magic Block goes down, you will be still able to withdraw your money. Okay, nice. I don't know how to say this in English, let me try to translate, but I'm going to say as it sounds.",
+          "replacement": " with vault. So your money is always, let's say, available on the Solana minute. So let's say MagicBlock goes down, you will still be able to... and 1tap and MagicBlock goes down, you will be still able to withdraw your money. Okay, nice. I don't know how to say this in English, let me try to translate, but I'm going to say as it sounds."
+        },
+        {
+          "index": 77,
+          "original": " on Spanish, it's all we say, but we say no, please, or believe here. I don't know if you're understanding what I'll say, but no, no worry. I need to say this. We already talk too much about self-custod here with David, that is the founder of ICA. We talk a lot about RIV that you just mentioned you are using. And I would love you to take a look, if you can take a look to ICA and the wallet.",
+          "replacement": " on Spanish, it's all we say, but we say no, please, or believe here. I don't know if you're understanding what I'll say, but no, no worry. I need to say this. We already talk too much about self-custod here with David, that is the founder of Ika. We talk a lot about Privy that you just mentioned you are using. And I would love you to take a look, if you can take a look to Ika and the wallet."
+        },
+        {
+          "index": 81,
+          "original": " giving up self-custaly. Yeah, my two cents here. But for the moment, I think it's really smart. Everyone is using Prave. And yeah, it's the best way to onboard people right now. But you are giving a little of self-custaly, not all, but a little. OK. You mentioned some competitors.",
+          "replacement": " giving up self-custaly. Yeah, my two cents here. But for the moment, I think it's really smart. Everyone is using Privy. And yeah, it's the best way to onboard people right now. But you are giving a little of self-custaly, not all, but a little. OK. You mentioned some competitors."
+        },
+        {
+          "index": 83,
+          "original": " I want to say that I will definitely take a look into ICA and that preview was my first choice because I did not want to spend too much time on that. I was just want to flag and play solution. I think it's pretty good. On the question, the two biggest competitors are L4A Finance on the Omega EAT.",
+          "replacement": " I want to say that I will definitely take a look into Ika and that Privy was my first choice because I did not want to spend too much time on that. I was just want to flag and play solution. I think it's pretty good. On the question, the two biggest competitors are L4A Finance on the Omega EAT."
+        },
+        {
+          "index": 85,
+          "original": " it's a little bit different to the product. It's more similar, let's say, to euphoria finance. But I believe this, like, one tap is in some ways ahead of euphoria finance. And I will explain why do I think that. So euphoria finance is also on train. But",
+          "replacement": " it's a little bit different to the product. It's more similar, let's say, to euphoria finance. But I believe this, like, 1tap is in some ways ahead of euphoria finance. And I will explain why do I think that. So euphoria finance is also on train. But"
+        },
+        {
+          "index": 87,
+          "original": " So what how one tab differentiates there is the thing that I mentioned on the beginning. Everything runs on chain, which means that you actually don't have to open one tab in order to submit that on the one tab. So because everything is on chain and the client is built actually like part of it. It's the game part of it. It's built in a web assembly and chain and the client",
+          "replacement": " So what how 1tap differentiates there is the thing that I mentioned on the beginning. Everything runs on chain, which means that you actually don't have to open 1tap in order to submit that on the 1tap. So because everything is on chain and the client is built actually like part of it. It's the game part of it. It's built in a web assembly and chain and the client"
+        },
+        {
+          "index": 88,
+          "original": " are reading the same Rust crate, which makes it like you are literally reading it from the chain through our client. And one type application is just to one of the first interfaces of this game, I hope. Okay, okay, nice answer. Okay, and I think we didn't mention this.",
+          "replacement": " are reading the same Rust crate, which makes it like you are literally reading it from the chain through our client. And 1tap application is just to one of the first interfaces of this game, I hope. Okay, okay, nice answer. Okay, and I think we didn't mention this."
+        },
+        {
+          "index": 89,
+          "original": " What is the revenue, the business model of one top, how one top earns money? And how do you see one top in the future? I mean, how is the business model but also how is the vision with this revenue? How do you want to distribute this revenue? How do you want to use this revenue in the future? This is right.",
+          "replacement": " What is the revenue, the business model of 1tap, how 1tap earns money? And how do you see 1tap in the future? I mean, how is the business model but also how is the vision with this revenue? How do you want to distribute this revenue? How do you want to use this revenue in the future? This is right."
+        },
+        {
+          "index": 92,
+          "original": " and the whole Pokemon method. So one tap is basically doing, will be doing something similar. So we'll have 2% P which we will share with product like, if you are integrating, let's say one tap into your platform, we will split that.",
+          "replacement": " and the whole Pokemon method. So 1tap is basically doing, will be doing something similar. So we'll have 2% P which we will share with product like, if you are integrating, let's say 1tap into your platform, we will split that."
+        },
+        {
+          "index": 96,
+          "original": " this revenue and how it's going to be the efficient of that? Yeah, so I will be honest with you. I did not do a lot of enough, let's say research on that part. I believe the metadata is amazing product and I really believe that it's future of fundraising and future of startups. That's 100%. I'm really bullish on that.",
+          "replacement": " this revenue and how it's going to be the efficient of that? Yeah, so I will be honest with you. I did not do a lot of enough, let's say research on that part. I believe the MetaDAO is amazing product and I really believe that it's future of fundraising and future of startups. That's 100%. I'm really bullish on that."
+        },
+        {
+          "index": 99,
+          "original": " This space is also a little for education and I'm always open to talk a little about that. You know, the most visible part of Metadao is the fundraising platform. But I think that is not the best thing that Metadao gives you. I mean...",
+          "replacement": " This space is also a little for education and I'm always open to talk a little about that. You know, the most visible part of MetaDAO is the fundraising platform. But I think that is not the best thing that MetaDAO gives you. I mean..."
+        },
+        {
+          "index": 100,
+          "original": " Anyone can build up on the racing platform. It's more than the contacts you have and how you manage the the launchpad, let's say, or the platform. But I think what Metallow gives on the governance side of the company, you are racing funds and like bringing back again this Dow Met about, you know, we are all bullish on the centralization and companies doesn't really say.",
+          "replacement": " Anyone can build up on the racing platform. It's more than the contacts you have and how you manage the the launchpad, let's say, or the platform. But I think what MetaDAO gives on the governance side of the company, you are racing funds and like bringing back again this Dow Met about, you know, we are all bullish on the centralization and companies doesn't really say."
+        },
+        {
+          "index": 103,
+          "original": " And of course, for a bigger company, it's more useful, but for small companies, it's also something that you can escalate easily with decision markets. So I think the governance model, the economics, is really the best part of metal oven bakeable. And when you are ready and you want to talk a little about these kind of things,",
+          "replacement": " And of course, for a bigger company, it's more useful, but for small companies, it's also something that you can escalate easily with decision markets. So I think the governance model, the economics, is really the best part of MetaDAO and Backable. And when you are ready and you want to talk a little about these kind of things,"
+        },
+        {
+          "index": 104,
+          "original": " I already raised it. I've been studying Medallao for one year and I think we are here. We have some kind of solution about the problems of the tokens and also the governance of the companies. So I think it really makes sense for you that prediction price, game, company,",
+          "replacement": " I already raised it. I've been studying MetaDAO for one year and I think we are here. We have some kind of solution about the problems of the tokens and also the governance of the companies. So I think it really makes sense for you that prediction price, game, company,"
+        },
+        {
+          "index": 106,
+          "original": " I think I don't have more questions, I think in what I talk, but if you think we miss something about one tap and you want to share, I don't know if you have a pre-vide beta, or at least something you want to announce. And of course, this space is always open for you to make announcements, talk with me a little about the product, feedback, anything.",
+          "replacement": " I think I don't have more questions, I think in what I talk, but if you think we miss something about 1tap and you want to share, I don't know if you have a pre-vide beta, or at least something you want to announce. And of course, this space is always open for you to make announcements, talk with me a little about the product, feedback, anything."
+        },
+        {
+          "index": 109,
+          "original": " One tap is live on DevNet. You can check it out. You can play. You don't need any funds. Everything is on the DevNet USB-C. And yeah, notifications on. We are going live really soon. So on the maintenance. I have not installed. Yeah. Thank you very much for joining for your time for sharing one tap with us. I have not installed. I'm already following back. And I'm going to not only play one tap, but",
+          "replacement": " One tap is live on DevNet. You can check it out. You can play. You don't need any funds. Everything is on the DevNet USB-C. And yeah, notifications on. We are going live really soon. So on the maintenance. I have not installed. Yeah. Thank you very much for joining for your time for sharing 1tap with us. I have not installed. I'm already following back. And I'm going to not only play 1tap, but"
+        },
+        {
+          "index": 110,
+          "original": " I'm open to you to talk about metadata, governance, decision markets and all of that. I'm going in some kind of everything up. Let's say it should be your final wallet. So I would love to have one top inside final. So let's talk a little about that how we can integrate in the future together. I don't know, like in probably three, four, five months.",
+          "replacement": " I'm open to you to talk about MetaDAO, governance, decision markets and all of that. I'm going in some kind of everything up. Let's say it should be your Final Wallet. So I would love to have 1tap inside Final. So let's talk a little about that how we can integrate in the future together. I don't know, like in probably three, four, five months."
+        },
+        {
+          "index": 111,
+          "original": " but will be really nice to have these kind of games on fine art. So yeah, thank you very much for joining and for your time brother. Okay, Mashek, are you still here with me? I think you... You guys get a long, interesting talk. I was like, well, I would just like invite God some shit on the side for the time being. Turns out I'm really, really busy when it comes to the Pinagotchi.",
+          "replacement": " but will be really nice to have these kind of games on fine art. So yeah, thank you very much for joining and for your time brother. Okay, Mashek, are you still here with me? I think you... You guys get a long, interesting talk. I was like, well, I would just like invite God some shit on the side for the time being. Turns out I'm really, really busy when it comes to the Finagotchi."
+        },
+        {
+          "index": 117,
+          "original": " I want everything to be easier. I want people to enjoy Finnego as much as I'm building it and I hope to make a really profitable business in future.",
+          "replacement": " I want everything to be easier. I want people to enjoy Finagotchi as much as I'm building it and I hope to make a really profitable business in future."
+        },
+        {
+          "index": 52,
+          "original": " people who are not familiar with the RTP. RTP is basically like gambling metric for return to player. And right now R is 95, which is like really high, but we want to strive to have it like 298 or 99 maybe if we, you know, like prove that our pricing engine works as we expect to work, you know. So.",
+          "replacement": " people who are not familiar with the RTP. RTP is basically like gambling metric for return to player. And right now R is 95, which is like really high, but we want to strive to have it like [unclear target; ASR: 298 or 99] maybe if we, you know, like prove that our pricing engine works as we expect to work, you know. So."
+        },
+        {
+          "index": 93,
+          "original": " 2% into like 50, 51% goes to you for your distribution and 1% goes to us because we provide all the liquidity, we provide all the settlements, everything that is on chain on your parties like to build an interface that you like around the application, to have leaderboard as you want and those kind of stuff. But everything else is handled by us.",
+          "replacement": " 2% into like [unclear split; ASR: 50, 51%] goes to you for your distribution and 1% goes to us because we provide all the liquidity, we provide all the settlements, everything that is on chain on your parties like to build an interface that you like around the application, to have leaderboard as you want and those kind of stuff. But everything else is handled by us."
+        },
+        {
+          "index": 122,
+          "original": " get the interest and attention of the people. I think like this is crazy. We both were on the breakpoint. We talked on telegram while we bought, we're in telegram on the breakpoint. And yeah, we meet each other in real life. That's crazy. But that's how crazy Solana and the breakpoint. But I'm very interested in Finagogy because I think",
+          "replacement": " get the interest and attention of the people. I think like this is crazy. We both were on the breakpoint. We talked on telegram while we bought, we're in telegram on the breakpoint. And yeah, we meet each other in real life. That's crazy. But that's how crazy Solana and the breakpoint. But I'm very interested in Finagotchi because I think"
+        },
+        {
+          "index": 123,
+          "original": " and I want to ask you about the basis that Solana gave to the people who assisted some kind of mobile disposal, car, I don't know. And that was pretty nice and I instantly talked in Finagochi and what you are building. Can you tell me and compare a little what...",
+          "replacement": " and I want to ask you about the basis that Solana gave to the people who assisted some kind of mobile disposal, car, I don't know. And that was pretty nice and I instantly talked in Finagotchi and what you are building. Can you tell me and compare a little what..."
+        },
+        {
+          "index": 125,
+          "original": " connect to Wi-Fi, you are maybe, I don't know, play some games and feed the Finagogy with those games that are, I don't know, maybe one tap, for example, can you give me a little refresh on that, how you think is going to be using the Finagogy? Because I already want to come on and I want to play with that. I can clarify it for you.",
+          "replacement": " connect to Wi-Fi, you are maybe, I don't know, play some games and feed the Finagotchi with those games that are, I don't know, maybe 1tap, for example, can you give me a little refresh on that, how you think is going to be using the Finagotchi? Because I already want to come on and I want to play with that. I can clarify it for you."
+        },
+        {
+          "index": 128,
+          "original": " So you get your mobile app with your own wallet, you can bring your own wallet with social logins, the same way as one tab is using Privy. I'm literally using dynamic because I'm used to them and basically they give me a sweet sweet sweet sweet author when it comes to like having pedagogy to be involved it. Hey, I keep it straight with anyone. Well, because that's no more shit than that. And it turns out they got me hooked on a dynamic, which was pretty much like the tool I'm using right now when it comes to onboard people.",
+          "replacement": " So you get your mobile app with your own wallet, you can bring your own wallet with social logins, the same way as 1tap is using Privy. I'm literally using Dynamic because I'm used to them and basically they give me a sweet sweet sweet sweet author when it comes to like having pedagogy to be involved it. Hey, I keep it straight with anyone. Well, because that's no more shit than that. And it turns out they got me hooked on a Dynamic, which was pretty much like the tool I'm using right now when it comes to onboard people."
+        },
+        {
+          "index": 130,
+          "original": " this or might not have a seeker. It's called the Modal Wallet Adapter. So it basically connects to your Seeker Vault Wallet that's on board to secure element which gives you the ability to sign with your private keys directly on the Seeker Wallet. And it turns out it's also compatible with Android which means you can easily unbolt third parties.",
+          "replacement": " this or might not have a seeker. It's called the Mobile Wallet Adapter. So it basically connects to your Seeker Vault Wallet that's on board to secure element which gives you the ability to sign with your private keys directly on the Seeker Wallet. And it turns out it's also compatible with Android which means you can easily unbolt third parties."
+        },
+        {
+          "index": 131,
+          "original": " wallets directly on an Android. It's not compatible with iOS. That's why I work extra hard when it comes to the implementation for both iOS and Android. We're currently compatible with both iOS and Android, including SQL wallets, like mobile, like SQL models, like wallet, I would say like that. And no, it's quite crazy because we went through breakpoints, I met with a lot of people that actually listening to the space too. I still remember like a book and",
+          "replacement": " wallets directly on an Android. It's not compatible with iOS. That's why I work extra hard when it comes to the implementation for both iOS and Android. We're currently compatible with both iOS and Android, including Seeker wallets, like mobile, like SQL models, like wallet, I would say like that. And no, it's quite crazy because we went through breakpoints, I met with a lot of people that actually listening to the space too. I still remember like a book and"
+        },
+        {
+          "index": 135,
+          "original": " I don't know, we'd love to see Finagotch someday on the stance. I think you really have a nice product, but one of the main things you should or you probably are worried about this because you already talked about the bottleneck you have making this thing manually yourself. You could hire more people, but that is probably more expensive.",
+          "replacement": " I don't know, we'd love to see Finagotchi someday on the stance. I think you really have a nice product, but one of the main things you should or you probably are worried about this because you already talked about the bottleneck you have making this thing manually yourself. You could hire more people, but that is probably more expensive."
+        },
+        {
+          "index": 141,
+          "original": " even though you're not even fucking San Francisco or such like that, which is literally lowers your chances to add like a huge seed round or something like that. That's why I actually poke with the metadata and the entire thing around like ownership and right nowadays like back about that used to be called footaradio. And because basically now you can raise from anywhere in the world. I mean, we all knew about",
+          "replacement": " even though you're not even fucking San Francisco or such like that, which is literally lowers your chances to add like a huge seed round or something like that. That's why I actually poke with the MetaDAO and the entire thing around like ownership and right nowadays like Backable that used to be called Futardio. And because basically now you can raise from anywhere in the world. I mean, we all knew about"
+        },
+        {
+          "index": 148,
+          "original": " They want to even have like that like company set up or some shit like that Not even an else like not even a seek or not even a fucking local company That shit is bullshit. You should literally just bet on yourself the same way as people should bet on you and not just being like being like oh It's so convenient. It's so convenient to just do a weightless. No bro. Just get the fucking money Reach out to people. I've seen so many cool projects such as one I really like back in the days that actually shut down unfortunately was pay work",
+          "replacement": " They want to even have like that like company set up or some shit like that Not even an else like not even a seek or not even a fucking local company That shit is bullshit. You should literally just bet on yourself the same way as people should bet on you and not just being like being like oh It's so convenient. It's so convenient to just do a weightless. No bro. Just get the fucking money Reach out to people. I've seen so many cool projects such as one I really like back in the days that actually shut down unfortunately was [unclear project name; ASR: pay work]"
+        },
+        {
+          "index": 157,
+          "original": " for phenagogies. Are you planning some kind of Brazil, some kind of frills, a pre-vat race, maybe going permissionless on public on bankable? Are you already talking with Michel about going on metal out? Something that you can leave share or this is not on the short times.",
+          "replacement": " for phenagogies. Are you planning some kind of Brazil, some kind of frills, a pre-vat race, maybe going permissionless on public on Backable? Are you already talking with Michel about going on MetaDAO? Something that you can leave share or this is not on the short times."
+        },
+        {
+          "index": 159,
+          "original": " My name is Jason and I'm introducing, no, I was like, yo, my name is Jason. And by the way, put a picture welcome at the end and people were like, first of all, I got pocket laughing and they said, and it was way more enjoyable than like having some kind of like bullshit like pitch or something like that. And we were talking about it and actually Mitchell was pretty interested into it, to declare it like without giving too much into having finagotchi to either lunch on back of or mittadow. So it turns out he",
+          "replacement": " My name is Jason and I'm introducing, no, I was like, yo, my name is Jason. And by the way, put a picture welcome at the end and people were like, first of all, I got pocket laughing and they said, and it was way more enjoyable than like having some kind of like bullshit like pitch or something like that. And we were talking about it and actually Mitchell was pretty interested into it, to declare it like without giving too much into having Finagotchi to either lunch on Backable or MetaDAO. So it turns out he"
+        },
+        {
+          "index": 171,
+          "original": " I'm totally with you. I'm probably the same problem. I would love to make more things about video content. Not only about me, I just have some cool videos about, I don't know, final and what I'm building. Sometimes I focus more on building the product that the world, I don't know. Distribution marketing around it.",
+          "replacement": " I'm totally with you. I'm probably the same problem. I would love to make more things about video content. Not only about me, I just have some cool videos about, I don't know, Final and what I'm building. Sometimes I focus more on building the product that the world, I don't know. Distribution marketing around it."
+        },
+        {
+          "index": 175,
+          "original": " the fields that I was going as just a metallow community member guy, then I was going like the ownership radio calls that we are having today and also like some kind of corollary of ownership. Then I started the metallow Spanish community with La Familia and Exelido and we have some of the people here actually cast",
+          "replacement": " the fields that I was going as just a MetaDAO community member guy, then I was going like the ownership radio calls that we are having today and also like some kind of corollary of ownership. Then I started the MetaDAO Spanish community with La Familia and Exelido and we have some of the people here actually cast"
+        },
+        {
+          "index": 176,
+          "original": " also is here from the, and Manos de la Mante. And then suddenly this conversation with David from Inca started and I raised his 50k for final and then I lock it in boiling all the day final and probably taking most of the time right now because I think I need to give the time it deserves. So at this point,",
+          "replacement": " also is here from the, and Manos de la Mante. And then suddenly this conversation with David from Ika started and I raised his 50k for Final and then I lock it in boiling all the day Final and probably taking most of the time right now because I think I need to give the time it deserves. So at this point,"
+        },
+        {
+          "index": 177,
+          "original": " Also, I'm from Argentina and I love the Supertino Argentina and I will always start with them and having feedback. So I don't know. I think the final logo will be pretty the best one right now because it's what I'm willing to make it succeed. But yeah, it's what I'm doing right now. When we end up this space, I'm going to look in like 5,",
+          "replacement": " Also, I'm from Argentina and I love the Superteam Argentina and I will always start with them and having feedback. So I don't know. I think the Final logo will be pretty the best one right now because it's what I'm willing to make it succeed. But yeah, it's what I'm doing right now. When we end up this space, I'm going to look in like 5,"
+        },
+        {
+          "index": 182,
+          "original": " What I mean like so fun to have like those conversation in person to it's like through a screen like cold ass fucking screen to be fair Actually, I mean to be fair everybody's like everything is pretty much that up when it comes to finaguchi I recently set up the c-corp in the door I've signed all my paperwork to pay for all the you know Incorporation fees and anything. It's not my first company. It's not my first energy at all, but you know, it's always a little bit like",
+          "replacement": " What I mean like so fun to have like those conversation in person to it's like through a screen like cold ass fucking screen to be fair Actually, I mean to be fair everybody's like everything is pretty much that up when it comes to Finagotchi I recently set up the c-corp in the door I've signed all my paperwork to pay for all the you know Incorporation fees and anything. It's not my first company. It's not my first energy at all, but you know, it's always a little bit like"
+        },
+        {
+          "index": 188,
+          "original": " So at least if it's a fan, so you can just like go like, wrestle or something, or focus, and try to get your wallet or something. So it turns out that that's why I actually fought with the final wallet to be fair. It's actually a good link to this situation. I think there is a good narrative you can surf on when it comes to your own product, in my opinion, especially like all those extortion, kidnapping attempts or successful kidnappings where people are getting sorted and shit down on money.",
+          "replacement": " So at least if it's a fan, so you can just like go like, wrestle or something, or focus, and try to get your wallet or something. So it turns out that that's why I actually fought with the Final Wallet to be fair. It's actually a good link to this situation. I think there is a good narrative you can surf on when it comes to your own product, in my opinion, especially like all those extortion, kidnapping attempts or successful kidnappings where people are getting sorted and shit down on money."
+        },
+        {
+          "index": 201,
+          "original": " Yeah, yeah, yeah. Okay. What time is it? I think we can close this in, I don't know, 10, 5 minutes, 50, probably. I don't know if you want to talk about anything. I was going to talk a little about final wallet, but I don't think it's something I want to do alone. I would love to have like...",
+          "replacement": " Yeah, yeah, yeah. Okay. What time is it? I think we can close this in, I don't know, 10, 5 minutes, 50, probably. I don't know if you want to talk about anything. I was going to talk a little about Final Wallet, but I don't think it's something I want to do alone. I would love to have like..."
+        },
+        {
+          "index": 204,
+          "original": " but without giving a search card study out. So it's going to use ICA as the protocol that is going to call and sign shares of the private key. But the private key is never stored in any place. You just need to sign with your devices and ICA needs to sign on the other side.",
+          "replacement": " but without giving a self-custody out. So it's going to use Ika as the protocol that is going to call and sign shares of the private key. But the private key is never stored in any place. You just need to sign with your devices and Ika needs to sign on the other side."
+        },
+        {
+          "index": 208,
+          "original": " with the technology of ICA offers. And yeah, I started to build probably the first days of November. We started to talk about with David from ICA here on public, you can listen the 34 chapters episodes we made with most of them with David from ICA and all through this.",
+          "replacement": " with the technology of Ika offers. And yeah, I started to build probably the first days of November. We started to talk about with David from Ika here on public, you can listen the 34 chapters episodes we made with most of them with David from Ika and all through this."
+        },
+        {
+          "index": 209,
+          "original": " chapters we talked about self-castely about ICA we probably gave the alpha of ICA coming from Sweden to Solana on the first episodes and then 34 episodes, 35 episodes later I'm boiling with them I'm testing me to learn back as a founder after one year of",
+          "replacement": " chapters we talked about self-castely about Ika we probably gave the alpha of Ika coming from Sui to Solana on the first episodes and then 34 episodes, 35 episodes later I'm boiling with them I'm testing me to learn back as a founder after one year of"
+        },
+        {
+          "index": 210,
+          "original": " researching about metalao, future, the official markets, governance, racing, liquid foods, species, everything. We will talk with every project, as if I recall Umbra, which is B2B, we have almost all the projects that race through metalao and unbakeable. Like I love how much it's...",
+          "replacement": " researching about MetaDAO, futarchy, decision markets, governance, racing, liquid foods, species, everything. We will talk with every project, as if I recall Umbra, which is B2B, we have almost all the projects that race through MetaDAO and Backable. Like I love how much it's..."
+        },
+        {
+          "index": 211,
+          "original": " pronounced for Darvio. Yeah, so I invite everyone to check final. I think everyone listening here use Wallet. I know the niche, the industry is pretty hard on the CX, Wallet and all of that, but I think I've been a user since 2020.",
+          "replacement": " pronounced Futardio. Yeah, so I invite everyone to check Final. I think everyone listening here use Wallet. I know the niche, the industry is pretty hard on the CX, Wallet and all of that, but I think I've been a user since 2020."
+        },
+        {
+          "index": 213,
+          "original": " So I'm going to try to boil it in the correct way and I think that allow brings and gives this kind of mechanics to wheel a company in the right way So yeah, that's probably everything I want to say about final I invite you everyone to check final dot x yc. We are really cut Some kind of wild list to if you are interested to test the product We are giving the opportunity to test to everyone we just want to know a little detraction",
+          "replacement": " So I'm going to try to boil it in the correct way and I think that allow brings and gives this kind of mechanics to wheel a company in the right way So yeah, that's probably everything I want to say about Final I invite you everyone to check final dot x yc. We are really cut Some kind of wild list to if you are interested to test the product We are giving the opportunity to test to everyone we just want to know a little detraction"
+        },
+        {
+          "index": 215,
+          "original": " With more and more people about final get some feedback when they have is alive we are going to have the up alive probably in less than two months We should have the private beta on death net on this month and then the next month We should have more news about ICA on my net. This is an alpha in giving to you here and then",
+          "replacement": " With more and more people about final get some feedback when they have is alive we are going to have the up alive probably in less than two months We should have the private beta on death net on this month and then the next month We should have more news about Ika on my net. This is an alpha in giving to you here and then"
+        },
+        {
+          "index": 216,
+          "original": " Of course with IGAIS online, we are going to launch and be the first project building with IGA and launching probably at the same time. So we are going to have a lot of activity in the next one, two months. Right now I'm building the all UX. And yeah, I hope to have a nice feedback about the users and holders and that's all. Thank you very much, one-dav for joining.",
+          "replacement": " Of course with Ika is online, we are going to launch and be the first project building with Ika and launching probably at the same time. So we are going to have a lot of activity in the next one, two months. Right now I'm building the all UX. And yeah, I hope to have a nice feedback about the users and holders and that's all. Thank you very much, one-dav for joining."
+        },
+        {
+          "index": 217,
+          "original": " I, like I say, I'm going to try to have a conversation with you about having one tab on final, but also I want to have you here in the future talking about mynet.",
+          "replacement": " I, like I say, I'm going to try to have a conversation with you about having 1tap on Final, but also I want to have you here in the future talking about mynet."
+        },
+        {
+          "index": 219,
+          "original": " Like nobody's listening, like if we are on a meet, we'll meet. And like I said, I'm pretty bullish about Knegachi. I already told you, I'm one of the guys that told you, hey, I want to call one of those, I want to play. And I don't care about the time you need to build. I think that is a test also for you that, okay, you have the man, now you need to figure out.",
+          "replacement": " Like nobody's listening, like if we are on a meet, we'll meet. And like I said, I'm pretty bullish about Finagotchi. I already told you, I'm one of the guys that told you, hey, I want to call one of those, I want to play. And I don't care about the time you need to build. I think that is a test also for you that, okay, you have the man, now you need to figure out."
+        },
+        {
+          "index": 221,
+          "original": " Once you know anything about final you can text me But also if you want to know anything about makeable metal out of future to the social markets You can go to future gene.info I have like a lot of hours more than 100 hours of Video's podcast the song. There's a radio is all there you have also interviews with roving fan zone with Colin with profit",
+          "replacement": " Once you know anything about Final you can text me But also if you want to know anything about Backable MetaDAO of future to the social markets You can go to futarchy.info I have like a lot of hours more than 100 hours of Video's podcast the song. There's a radio is all there you have also interviews with Robin Hanson with Kollan with Proph3t"
+        },
+        {
+          "index": 222,
+          "original": " That now is totally of metal out the founder of metal out So yeah footer q.info you have all the information about the official markets the metal ecosystem everything there is a friendly so you can give you a ration the the domain and it's going to like to find whatever you need it creates a little skill for for the anxious if you Give all information and yeah, I think that",
+          "replacement": " That now is totally of MetaDAO the founder of MetaDAO So yeah futarchy.info you have all the information about the official markets the metal ecosystem everything there is a friendly so you can give you a ration the the domain and it's going to like to find whatever you need it creates a little skill for for the anxious if you Give all information and yeah, I think that"
+        },
+        {
+          "index": 223,
+          "original": " Salut. Thank you everyone for sharing. Thank you, Bukan. I already mentioned you. Thank you for making this possible. Thank you for being my partner brother. Thank you for boiling with the metal ecosystem, but more than also to me, the founder of ownership FM that is making this possible. Thank you for metal alo and Umbra for being our partners. They also make this possible.",
+          "replacement": " Salut. Thank you everyone for sharing. Thank you, Bukan. I already mentioned you. Thank you for making this possible. Thank you for being my partner brother. Thank you for boiling with the metal ecosystem, but more than also to me, the founder of ownership FM that is making this possible. Thank you for MetaDAO and Umbra for being our partners. They also make this possible."
+        },
+        {
+          "index": 214,
+          "original": " We are going to have we have more than 3,000 requests to use the wallet Yeah, and our most 50 54 wallets supported the race 50k like I say And right now we have the double of holders and yeah, I expect to get talking",
+          "replacement": " We are going to have we have more than 3,000 requests to use the wallet Yeah, and our most 50 54 wallets supported the raise 50k like I say And right now we have the double of holders and yeah, I expect to get talking"
+        }
+      ],
+      "untranscribedIntervals": [
+        {
+          "start": 0,
+          "end": 277.04,
+          "status": "No reliable text recovered by the first ASR pass; silence, music and missed speech have not been distinguished by complete manual listening."
+        },
+        {
+          "start": 278.54,
+          "end": 333.9,
+          "status": "No reliable text recovered by the first ASR pass; silence, music and missed speech have not been distinguished by complete manual listening."
+        },
+        {
+          "start": 335.54,
+          "end": 752.94,
+          "status": "No reliable text recovered by the first ASR pass; silence, music and missed speech have not been distinguished by complete manual listening."
+        }
+      ],
+      "checks": [
+        {
+          "start": 0,
+          "end": 6859.626688,
+          "status": "contextual-text-review",
+          "note": "Generated text reviewed contextually with actor/technical spelling corrections and original figures preserved or explicitly marked unclear. No full manual listening or independent product/security/financial audit.",
+          "sources": [
+            "https://x.com/i/spaces/1YRpgvpbpNyPAd"
+          ]
+        },
+        {
+          "start": 1528.8,
+          "end": 1558.99,
+          "status": "targeted-machine-audio-recheck",
+          "note": "Different audio segmentation and beam5 ASR recovered the MagicBlock passage hidden by an initial repeated-word loop. Original text and replacement are retained in correction evidence; timestamps unchanged.",
+          "sources": [
+            "https://x.com/i/spaces/1YRpgvpbpNyPAd"
+          ]
+        },
+        {
+          "start": 2100,
+          "end": 2155,
+          "status": "uncertain-figures",
+          "note": "The target RTP figure is unclear and marked inline. RTP, fees on volume and an annualized return are different metrics; spoken yield/performance claims are not independently verified.",
+          "sources": [
+            "https://x.com/i/spaces/1YRpgvpbpNyPAd"
+          ]
+        },
+        {
+          "start": 3227.4,
+          "end": 3255.3,
+          "status": "uncertain-figures",
+          "note": "The protocol-fee split wording is unclear and marked inline rather than inferred from arithmetic.",
+          "sources": [
+            "https://x.com/i/spaces/1YRpgvpbpNyPAd"
+          ]
+        },
+        {
+          "start": 4119.9,
+          "end": 4144.3,
+          "status": "uncertain-hardware-specification",
+          "note": "Chip designation and frequency figures are unverified ASR output; no hardware model or radio specifications inferred.",
+          "sources": [
+            "https://x.com/i/spaces/1YRpgvpbpNyPAd"
+          ]
+        },
+        {
+          "start": 4559,
+          "end": 4587.6,
+          "status": "historical-reporting",
+          "note": "Ranger is discussed retrospectively as a fundraising/accountability example, not promoted as an active business. Guest recollections and criticism are not independently substantiated here.",
+          "sources": [
+            "https://x.com/i/spaces/1YRpgvpbpNyPAd"
+          ]
+        },
+        {
+          "start": 4701,
+          "end": 4759.5,
+          "status": "unresolved-project-name",
+          "note": "Past project name remains unclear; not assigned to Paystream or any registry project from contextual guesses.",
+          "sources": [
+            "https://x.com/i/spaces/1YRpgvpbpNyPAd"
+          ]
+        },
+        {
+          "start": 6498,
+          "end": 6538,
+          "status": "targeted-machine-audio-recheck",
+          "note": "Second pass renders54 wallets supporting the50K raise. The count is fundraiser participation in context, not supported app wallets or chains; first-pass hesitation retained and exact figures remain unaudited. Waitlist requests are not active users.",
+          "sources": [
+            "https://x.com/i/spaces/1YRpgvpbpNyPAd"
+          ]
+        },
+        {
+          "start": 6220,
+          "end": 6258,
+          "status": "recheck-not-accepted",
+          "note": "Second-pass self-custody wording repeats material and was not accepted as a replacement. Contextual Ika/self-custody spelling corrections are distinct from validation of signing or recovery claims.",
+          "sources": [
+            "https://x.com/i/spaces/1YRpgvpbpNyPAd"
+          ]
+        }
+      ],
+      "sourceUrl": "https://x.com/i/spaces/1YRpgvpbpNyPAd"
+    }
+  ],
+  "rechecks": [
+    {
+      "number": 33,
+      "sha256": "12cab0356650ab4523615a54f90e055795e929531639e17651ff44c344d46ec6",
+      "passes": [
+        {
+          "start": 4590,
+          "end": 4655,
+          "label": "Ika-mode-and-authentication-keys",
+          "model": "base.en / CPU int8 / beam5 / no VAD / verified terminology spelling prompt",
+          "segments": [
+            {
+              "start": 4590,
+              "end": 4597.28,
+              "text": " And that is kind of the maximum security you can achieve unless you also start thinking"
+            },
+            {
+              "start": 4597.28,
+              "end": 4598.28,
+              "text": " about cryptography."
+            },
+            {
+              "start": 4598.28,
+              "end": 4603.08,
+              "text": " And one of the things I want to put into, I mean, this is going to be like a very generic"
+            },
+            {
+              "start": 4603.08,
+              "end": 4608.32,
+              "text": " hardware wallet, but it will also have an Ika mode, which means you won't have to have"
+            },
+            {
+              "start": 4608.32,
+              "end": 4610.96,
+              "text": " the full key on the hardware wallet."
+            },
+            {
+              "start": 4610.96,
+              "end": 4617.52,
+              "text": " You'll be able to just have the user share and on authentication key, and that will only have"
+            },
+            {
+              "start": 4617.52,
+              "end": 4623.28,
+              "text": " a specific spending amount that you will define on a policy on Solana, and you'll be able to"
+            },
+            {
+              "start": 4623.28,
+              "end": 4631.04,
+              "text": " use things like Pasky's or Ubiquy's as, you know, more like 2FA's or MFA in order to have"
+            },
+            {
+              "start": 4631.04,
+              "end": 4636.32,
+              "text": " more permissions, you'll be able to use these things for recovery in case you lose the device"
+            },
+            {
+              "start": 4636.32,
+              "end": 4643.44,
+              "text": " or someone steals it. So basically taking all of the problems that you had with binary hardware"
+            },
+            {
+              "start": 4643.44,
+              "end": 4650.16,
+              "text": " wallets and making them go away with a smart policy on Solana using Eco. So that's kind of"
+            },
+            {
+              "start": 4650.16,
+              "end": 4655.12,
+              "text": " what I've been working on. Whoa, nice. A lot of things I have like three."
+            }
+          ],
+          "reviewOutcome": "Used for targeted contextual correction; machine audio review, not complete manual listening."
+        },
+        {
+          "start": 5405,
+          "end": 5453,
+          "label": "recovery-key-spending-negation",
+          "model": "base.en / CPU int8 / beam5 / no VAD / verified terminology spelling prompt",
+          "segments": [
+            {
+              "start": 5405,
+              "end": 5417,
+              "text": " This is how I'm thinking about policies. Policies shouldn't be the only layer of defense. It should be an additional layer of defense above the basic cryptography that defends your assets."
+            },
+            {
+              "start": 5417,
+              "end": 5425.6,
+              "text": " And so you could have a policy that says, if you have the YubiKey, you can't spend anything, but you can trigger a recovery, right?"
+            },
+            {
+              "start": 5425.6,
+              "end": 5431.6,
+              "text": " like any one of the keys can trigger a recovery and it has a time lock and then you can always"
+            },
+            {
+              "start": 5431.6,
+              "end": 5438.96,
+              "text": " cancel the recovery during that time lock with any of the other keys. And then what you can do"
+            },
+            {
+              "start": 5438.96,
+              "end": 5444.88,
+              "text": " is you can say any one of the past keys can spend up to $200 a day but if you want to spend more than"
+            },
+            {
+              "start": 5444.88,
+              "end": 5451.88,
+              "text": " them, then you need to add, you know, to add the other pesky as well."
+            }
+          ],
+          "reviewOutcome": "Used for targeted contextual correction; machine audio review, not complete manual listening."
+        }
+      ]
+    },
+    {
+      "number": 34,
+      "sha256": "83c9b43a89741910c834fb845ba4ae92392c28c7fc45edbc922fd65e056e9c14",
+      "passes": [
+        {
+          "start": 935,
+          "end": 983,
+          "label": "fundraise-commitments-amount",
+          "model": "base.en / CPU int8 / beam5 / no VAD / verified terminology spelling prompt",
+          "segments": [
+            {
+              "start": 935,
+              "end": 940,
+              "text": " Zorissi World, for me, was like, yeah, it's a no-brainer, it's just a no-brainer."
+            },
+            {
+              "start": 940,
+              "end": 945,
+              "text": " I don't agree with you. Yeah, MimiKrew, you want to add something?"
+            },
+            {
+              "start": 945,
+              "end": 957,
+              "text": " No, no, just for what Matisse said. But yes, as you say, the JG is a no-brainer for Mitsu, that's why I want to bring MimiKrew alive."
+            },
+            {
+              "start": 957,
+              "end": 963,
+              "text": " And for the moment, it's a really good start because we raised on Backable like two weeks ago."
+            },
+            {
+              "start": 963,
+              "end": 977.5,
+              "text": " I am asking for 20k and we are like over than 18x oversubscribe, we receive more than 3,050k if I don't, if I say right?"
+            },
+            {
+              "start": 977.5,
+              "end": 979.5,
+              "text": " Yeah, I should try to reverse that."
+            },
+            {
+              "start": 979.5,
+              "end": 983,
+              "text": " And I saw this translated a little..."
+            }
+          ],
+          "reviewOutcome": "Unresolved: amount remains ambiguous; inline marker retains original digits."
+        },
+        {
+          "start": 2884,
+          "end": 2957,
+          "label": "sellback-percentage",
+          "model": "base.en / CPU int8 / beam5 / no VAD / verified terminology spelling prompt",
+          "segments": [
+            {
+              "start": 2884,
+              "end": 2905,
+              "text": " I don't know, maybe 10% of share of this poll, and then you know how many you will get at the end when you claim you are SDC, back if you drop a good card, you can make money and that's how it works."
+            },
+            {
+              "start": 2905,
+              "end": 2912,
+              "text": " And one important thing to know, because you say if many people want to buy the same card, yes."
+            },
+            {
+              "start": 2912,
+              "end": 2920,
+              "text": " For the beginning, you have to be a file because it's first-come first-take, but one interesting thing to know is"
+            },
+            {
+              "start": 2920,
+              "end": 2932,
+              "text": " I think it's like 19% of the people who rip some pack in a crack-tock hit in Fujitara and other get-shot performance or enough"
+            },
+            {
+              "start": 2932,
+              "end": 2935.16,
+              "text": " will just solve back this card instantly."
+            },
+            {
+              "start": 2935.16,
+              "end": 2944.2,
+              "text": " So many people just want to use the gacha just to see some good cards,"
+            },
+            {
+              "start": 2944.2,
+              "end": 2946,
+              "text": " but they don't want to own the card."
+            },
+            {
+              "start": 2946,
+              "end": 2949.6,
+              "text": " So I'm not sure it's a big problem for the beginning."
+            },
+            {
+              "start": 2949.6,
+              "end": 2950.4,
+              "text": " Oh, okay."
+            },
+            {
+              "start": 2950.4,
+              "end": 2957,
+              "text": " So it's mostly people try to gamble, like..."
+            }
+          ],
+          "reviewOutcome": "Both machine passes render19%; no arithmetic-based substitution made."
+        }
+      ]
+    },
+    {
+      "number": 35,
+      "sha256": "0c52686883dfe82a4868042f7fe8810d59fc884938593df7cdc7889318bec5c1",
+      "passes": [
+        {
+          "start": 1528.8,
+          "end": 1558.99,
+          "label": "repetition-loop-recovery",
+          "model": "base.en / CPU int8 / beam5 / no VAD / verified terminology spelling prompt",
+          "segments": [
+            {
+              "start": 1528.8,
+              "end": 1535.1,
+              "text": " But I'm just like enjoying, you know, like, building it, and, yeah."
+            },
+            {
+              "start": 1537,
+              "end": 1540.1,
+              "text": " Okay, okay. Nice, nice, perfect."
+            },
+            {
+              "start": 1540.1,
+              "end": 1548.6,
+              "text": " And, okay, so you are boiling a prediction price, price creation game, sorry,"
+            },
+            {
+              "start": 1548.6,
+              "end": 1555.2,
+              "text": " on top of MagicBlock that MagicBlock gives you, we are going to talk a little about that,"
+            },
+            {
+              "start": 1555.2,
+              "end": 1558.8,
+              "text": " about the advantage, about boiling wheat."
+            }
+          ],
+          "reviewOutcome": "Used for targeted contextual correction; machine audio review, not complete manual listening."
+        },
+        {
+          "start": 750,
+          "end": 805,
+          "label": "introduction-and-project-names",
+          "model": "base.en / CPU int8 / beam5 / no VAD / verified terminology spelling prompt",
+          "segments": [
+            {
+              "start": 750,
+              "end": 759.16,
+              "text": " Okay, see you, everyone. Sorry for that. I think I have some technical issues. Welcome to"
+            },
+            {
+              "start": 759.16,
+              "end": 766.2,
+              "text": " Ownership Radio. This is the episode number 35. I'm Sir Messi, you host. Thank you to MetaDAO"
+            },
+            {
+              "start": 766.2,
+              "end": 771.32,
+              "text": " for making this possible. Thank you for Umbra, also for making this possible. And of course,"
+            },
+            {
+              "start": 771.32,
+              "end": 779.96,
+              "text": " thank you for ownership for American Sportsables. We are going to have two friends. One, it's"
+            },
+            {
+              "start": 779.96,
+              "end": 784.44,
+              "text": " one tap are really on the ground, the other one is Mashi Grett from Finagotchi, we have been talking"
+            },
+            {
+              "start": 784.44,
+              "end": 791.32,
+              "text": " a lot with them in the past episodes. Right now the market is a little bit sheet, you know everything"
+            },
+            {
+              "start": 791.32,
+              "end": 799.72,
+              "text": " damp, we don't know really why, a lot of rumors about AI, post quantum and a lot of things that"
+            },
+            {
+              "start": 799.72,
+              "end": 804.76,
+              "text": " should be updated. I don't know if all of this is real or just"
+            }
+          ],
+          "reviewOutcome": "Supports core actor spellings; one phrase remains unclear and marked inline."
+        },
+        {
+          "start": 6498,
+          "end": 6538,
+          "label": "Final-waitlist-and-raise-participation",
+          "model": "base.en / CPU int8 / beam5 / no VAD / verified terminology spelling prompt",
+          "segments": [
+            {
+              "start": 6498,
+              "end": 6509,
+              "text": " We need you to test to everyone. We just want to know a little detraction we are going to have. We have more than 3,000 requests to use the wallet."
+            },
+            {
+              "start": 6509,
+              "end": 6521,
+              "text": " Yeah, and our most 54 wallets supported the race 50k, like I say."
+            },
+            {
+              "start": 6521,
+              "end": 6528.44,
+              "text": " and right now we have the double of colors and yeah I expect to get talking"
+            },
+            {
+              "start": 6528.44,
+              "end": 6533.4,
+              "text": " with more and more people about final get some feedback when they have is"
+            },
+            {
+              "start": 6533.4,
+              "end": 6537.72,
+              "text": " alive we are going to have the"
+            }
+          ],
+          "reviewOutcome": "Context supports fundraiser participation, not app-wallet compatibility; original hesitation/count retained."
+        },
+        {
+          "start": 6220,
+          "end": 6258,
+          "label": "Final-self-custody-wording",
+          "model": "base.en / CPU int8 / beam5 / no VAD / verified terminology spelling prompt",
+          "segments": [
+            {
+              "start": 6220,
+              "end": 6246,
+              "text": " It's going to use Ika as the protocol that is going to hold and sign shares of the private key, but the private key is never stored in any place, you just need to sign with your devices, and Ika needs to use Ika as the protocol that is going to hold and sign shares of the private key."
+            },
+            {
+              "start": 6246,
+              "end": 6251.86,
+              "text": " need to sign with your devices and econins to sign on the other side to"
+            },
+            {
+              "start": 6251.86,
+              "end": 6259.36,
+              "text": " construct the transaction and that is the way you keep the"
+            }
+          ],
+          "reviewOutcome": "Not accepted: repeated material; original wording and uncertainty retained."
+        }
+      ]
+    }
+  ],
+  "remainingGaps": [
+    "Numbered Radio4 and distinct Radio13 audio remain unresolved.",
+    "Disclosed untranscribed intervals and uncertain names/numbers still need further audio review; complete downloads do not prove complete speech coverage.",
+    "Reports25-27 funding publication holds from PR157 are unaffected."
+  ],
+  "validation": {
+    "financialDigits": "Preserved in every changed segment after excluding canonical actor names1tap/Proph3t. Unclear original numbers remain inline, not inferred from arithmetic.",
+    "localProductionApi": "Passed main/detail agent discovery, transcript reader pages, text and JSON attachment downloads, exact served segment/hash comparison, homepage200 and three pending-Report gates.",
+    "check": "62 tests and TypeScript passed",
+    "build": "Production build passed"
+  }
+}

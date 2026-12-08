@@ -1,0 +1,50 @@
+{
+  "checkedAt": "2026-12-08",
+  "recordings": [
+    {
+      "number": 33,
+      "resourceId": "ownership-radio-33-recording",
+      "sourceUrl": "https://x.com/i/spaces/1nGeLMpBzaoKX",
+      "releaseTimestamp": 1792335921,
+      "audioBytes": 94117877,
+      "audioSha256": "fa32c5b898f48730ae6f4e9aa03e73dec35441f47a1f9e3497fcb161ad6b5872",
+      "manifestSha256": "871e9ed601c404beeed62bd3b1fe4e07d40f6f59def0d6ad650bcadf5d411c52",
+      "manifestSegments": 2637,
+      "manifestDurationSeconds": 7911.552,
+      "manifestHasEndMarker": true,
+      "decodedDurationSeconds": 7911.552,
+      "decodedWithoutErrors": true,
+      "method": "Full-file decoding through bundled imageio-ffmpeg; compare decoded and complete VOD manifest durations. This does not prove every spoken word is audible or transcribed."
+    },
+    {
+      "number": 34,
+      "resourceId": "ownership-radio-34-recording",
+      "sourceUrl": "https://x.com/i/spaces/1pKkOXBOmWjKj",
+      "releaseTimestamp": 1792940429,
+      "audioBytes": 50436293,
+      "audioSha256": "86f6a03948b45faf4525697573fd994a7e5bd7bcaf6f434d6185b39d1e1c93f2",
+      "manifestSha256": "1b45eeda7ea2b448e6ac6d6baa0d47d4c41876fb1ac00b79f98ecfd7b152df02",
+      "manifestSegments": 1413,
+      "manifestDurationSeconds": 4240.085,
+      "manifestHasEndMarker": true,
+      "decodedDurationSeconds": 4240.085313,
+      "decodedWithoutErrors": true,
+      "method": "Full-file decoding through bundled imageio-ffmpeg; compare decoded and complete VOD manifest durations. This does not prove every spoken word is audible or transcribed."
+    },
+    {
+      "number": 35,
+      "resourceId": "ownership-radio-35-recording",
+      "sourceUrl": "https://x.com/i/spaces/1YRpgvpbpNyPAd",
+      "releaseTimestamp": 1796572819,
+      "audioBytes": 81578604,
+      "audioSha256": "c0ad742134c1ad5226c9148de4098cbebcabd87a23172f63b96dd27c09e143c9",
+      "manifestSha256": "80445e44819ab2a8b4cf19130156ebc0b693a41052c9ff11be408000ce5031be",
+      "manifestSegments": 2286,
+      "manifestDurationSeconds": 6859.627,
+      "manifestHasEndMarker": true,
+      "decodedDurationSeconds": 6859.626688,
+      "decodedWithoutErrors": true,
+      "method": "Full-file decoding through bundled imageio-ffmpeg; compare decoded and complete VOD manifest durations. This does not prove every spoken word is audible or transcribed."
+    }
+  ]
+}

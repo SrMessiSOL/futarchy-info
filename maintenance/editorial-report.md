@@ -1,3 +1,23 @@
+# Final founder and primary coverage: December 8, 2026
+
+Extend open PR #158 with seven Final sources: SrMessi’s pre-raise article, two issuer recovery/theft explainers, rebrand/early-access thread, FINAL-001 proposal, Ika DevRel’s written account explanation, and the November9 Ika x Final replay. The replay has metadata review only; no audio/content review or third-party transcript redistribution claimed. Preserve the distinction between publication, raise opening, proposal creation, outcome and reported execution.
+
+Add Final navigation to the existing November15 01Resolved briefing; do not duplicate it. Update the registry website to final.xyz using current official profiles/site; keep the December2 funding observation date. Provider material is affiliated technical explanation, not independent audit or proof that advertised protections are live. The November4 local-date founder article is November5UTC; document both rather than silently treating its future roadmap as execution.
+
+Read the complete written sources; hold routine reminders, repeated positioning and a general Ika-only article out of this Final-specific batch. The Ika-hosted52-minute discussion remains an audio-review gap. Evidence: maintenance/final-source-review-2026-12-08/evidence.json. Earlier Radio transcript work, publication exceptions, failed-raise retention, paid-review settings and pending Report holds unchanged. Additions await reviewed merge and deployment.
+
+# Ownership Radio #33–#35 audio recovery: December 8, 2026
+
+Verified all eight public PR #157 additions in production main/detail APIs after successful merge deployment47980753953; pending Reports25–27 remain internal. Evidence: maintenance/ownership-radio-33-35-review-2026-12-08/deployment-verification.json.
+
+Recovered all three public X replay audios. Full-file decoding matches complete VOD manifests: Radio33 7911.552s, Radio34 4240.085313s, Radio35 6859.626688s (about5h17m total). No large audio files committed. Original IDs and source/event dates retained.
+
+Add665 locally generated segments (286/152/227), read all generated text in context, with targeted spelling corrections in222 segments and eight targeted machine audio rechecks. This is not full manual listening or independently audited speech/claims. Restore a MagicBlock passage hidden by a severe repeated-word loop in35; correct reversed recovery-key spending negation in33. Reject a later repeated second-pass output rather than treating every recheck as accepted. Preserve original financial digits, raw audio/research hashes and every before/after text edit. Evidence: maintenance/ownership-radio-33-35-review-2026-12-08/evidence.json and audio-integrity.json.
+
+Provide machine-transcript reader, plain text, timestamped JSON and agent download links through existing publication gates. New notes distinguish historical release/fundraising plans from execution, RTP from win probability or guaranteed yield, companion hardware from hardware wallets, and a fundraiser wallet count from app compatibility. Final is linked to its existing funded-project page; no new funded companies inferred. Ranger is retrospective criticism, not an operating-project promotion.
+
+Remaining review: four scanner-detected intervals without reliable text (one in33, three in35), a wide opening timestamp interval in34, uncertain amounts/fee splits/hardware specifications and an unidentified historical project. Radio4 and distinct Radio13 audio remain unresolved. Existing transcripts, projects, publication exceptions and the three pending Report holds are unchanged. New material awaits reviewed merge; no deployment or schedule changes.
+
 # Freshness reconciliation: December 8, 2026
 
 Extend open PR #157 rather than open a second editorial PR. Seven new main-library entries: Radio #33, #34 and #35 replays; December 6 01Resolved briefing; December 7 MetaDAO founder strategy article; Umbra's $10M-volume notice; Hanson's December 5 metric-governance article. Together with the existing Syndicate addition, PR #157 contains eight public additions. Existing records and published transcripts are preserved unchanged.

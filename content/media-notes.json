@@ -7545,8 +7545,8 @@
   {
     "resourceId": "ika-final-wallet-space-2026",
     "checkedAt": "2026-12-08",
-    "reviewMethod": "Full-file replay integrity verification; local base.en transcription; complete contextual reading of generated text; selected machine audio rechecks.",
-    "reviewBoundary": "All 104 generated segments read in context after complete audio decoding and duration verification. Local ASR and targeted machine rechecks are not full manual listening, verified verbatim transcription or independent validation of security, legal rights, funding or product delivery. The recording predates the raise closing; commitments and plans refer to November 9, 2026.",
+    "reviewMethod": "Full-file replay integrity verification; local base.en transcription; complete contextual reading of generated text; selected machine audio rechecks. Eight follow-up small.en targeted passes; original ASR timestamps retained.",
+    "reviewBoundary": "All 104 generated segments read in context after complete audio decoding and duration verification. Local ASR and targeted machine rechecks are not full manual listening, verified verbatim transcription or independent validation of security, legal rights, funding or product delivery. The recording predates the raise closing; commitments and plans refer to November 9, 2026. Follow-up on December8 uses small.en to recover the missing don't-sell negation and approximate spoken1998 date, with mic-check/name corrections. The date is a speaker recollection, not independent historical verification; percentage, milestone, price units and closing identity remain uncertain.",
     "sections": [
       {
         "start": "3:13",
@@ -7619,7 +7619,7 @@
         "start": 1611.1,
         "end": 1693.39,
         "status": "uncertain-figures",
-        "note": "Comparative launchpad percentage and futarchy origin year remain unclear after targeted machine recheck. Do not infer a precise percentage or replace spoken chronology with an external historical fact.",
+        "note": "Comparative launchpad percentage remains unclear across base.en and small.en. Larger-model recheck and earlier base.en pass agree on the spoken approximate1998 year; retained as speaker recollection, not independent origin-date verification.",
         "sources": [
           "https://x.com/i/spaces/1mdRmXZoYgzKZK"
         ]
@@ -7645,8 +7645,8 @@
       {
         "start": 2811,
         "end": 2838.4,
-        "status": "uncertain-negation",
-        "note": "Both machine passes leave possible sell/don't-sell wording unresolved. The local wording is marked inline rather than reversed from contextual inference.",
+        "status": "targeted-machine-audio-recheck",
+        "note": "Two larger-model passes, with different boundaries and one without a prompt, recover don't sell in the first hours. This corrects a meaning-changing ASR error; the historical treasury/market commentary is not independently verified or current investment guidance.",
         "sources": [
           "https://x.com/i/spaces/1mdRmXZoYgzKZK"
         ]

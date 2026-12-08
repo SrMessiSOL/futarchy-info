@@ -2001,3 +2001,7 @@ The current 754-record draft passed catalog validation, all 23 tests, TypeScript
 ## December 8, 2026: Ika x Final Wallet recording review
 
 Verified PR #158 deployment and all seven Final additions plus Radio #33-35 reader/download assets in production. Recovered and completely decoded the Ika replay (51:49.632), generated a local transcript and read all104 segments in context. Added original timed reading notes, historical fundraising context and disclosed uncertain figures. No full manual listening or independent security/funding audit claimed. The user confirmed Ika permission for this specific recording on December8; the full transcript and AI text/JSON downloads are included under separate narrow authorization, without extending OwnershipFM permission. Original IDs, dates, published transcripts and project funding status are preserved.
+
+## December 8, 2026: Ika transcript follow-up
+
+Eight larger-model targeted rechecks support corrections to five existing segments, including a meaning-changing missing don't-sell negation, mic-check wording, fesal and the approximate spoken1998 recollection. Historical year/financial claims are not independently verified. Comparative percentage, milestone duration, price units and closing identity remain explicitly uncertain. Nonzero opening signal does not prove speech or resolve its transcript gap. All original timestamps, source identity/date and other published transcripts are preserved; no full manual listening claimed. Six short local listening clips are available for any later human review.

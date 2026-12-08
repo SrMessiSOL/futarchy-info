@@ -1,0 +1,544 @@
+{
+  "checkedAt": "2026-12-08",
+  "resourceId": "ika-final-wallet-space-2026",
+  "sourceUrl": "https://x.com/i/spaces/1mdRmXZoYgzKZK",
+  "audioSha256": "6cc2c9f30af7278062b0f98e9ea982f2223ac86de3982ae904d1e51e20c46938",
+  "researchTranscriptSha256": "f1cf1caae30f4b3754a1a2148470969c290f0e7ef7e2f170e48e960bf3c33f8f",
+  "originalPublishedSegmentsSha256": "b37fa8044a936bef44435a05014e313c85d3566135b5c35fe645f11836350aea",
+  "publishedSegmentsSha256": "e8353bf1951ee1c6600f9f3fe80858576ea4e58e6faf8d112d7e9b71be25ada0",
+  "model": {
+    "name": "Systran/faster-whisper-small.en",
+    "revision": "d1d751a5f8271d482d14ca55d9e2deeebbae577f",
+    "runtime": "faster-whisper / CPU int8 /6threads / beam5",
+    "paidApi": false
+  },
+  "method": "Read every generated targeted recheck in context; spelling prompt contains verified names and no numbers. Negation confirmation has no initial prompt and a different clip boundary. Larger-model machine evidence is not complete manual listening or independent factual validation.",
+  "corrections": [
+    {
+      "index": 0,
+      "start": 193.62,
+      "end": 218.9,
+      "original": " Good evening, good evening, wherever you are. You are joining a very exciting space today with the Final Wallet team and you get to hear all about the crazy things they're building in the non-custodial space. I want to start off with a quick mic check, it's in your messy. Let's see if we can hear you bud.",
+      "replacement": " Good evening, good evening, wherever you are. You are joining a very exciting space today with the Final Wallet team and you get to hear all about the crazy things they're building in the non-custodial space. I want to start off with a quick mic check, SrMessi. Let's see if we can hear you bud.",
+      "bases": [
+        "Contextual name normalization: both ASR passes approximate SrMessi and the primary participant list identifies SrMessi."
+      ]
+    },
+    {
+      "index": 1,
+      "start": 220.75,
+      "end": 272.54,
+      "original": " And here you were allowed with beer. It's awesome. David, let's see if we can get a mic check from you. Can you hear me live from Hacker House? Yeah, I'm not clear. And a festival will try you as well. Hello, hello. All right, perfect. Great. So we've got an exciting session today on all the crazy things that Messi has been building and being alive. Messi, I'd love for you to introduce yourself. The floor is yours. To my friend, if you're speaking, we're not able to hear you. [Introductory names and mic-check wording remain uncertain.]",
+      "replacement": " And here you were allowed with beer. It's awesome. David, let's see if we can get a mic check from you. Can you hear me live from Hacker House? Yeah, loud and clear. And fesal, let's try you as well. Hello, hello. All right, perfect. Great. So we've got an exciting session today on all the crazy things that Messi has been building and bringing to life. Messi, I'd love for you to introduce yourself. The floor is yours. To my friend, if you're speaking, we're not able to hear you. [Introductory names and mic-check wording remain uncertain.]",
+      "bases": [
+        "Larger-model mic-check recheck resolves the incorrectly negated phrase.",
+        "Larger model renders Fezzin; primary participant list identifies fesal, not festival.",
+        "Larger-model contextual recheck."
+      ]
+    },
+    {
+      "index": 49,
+      "start": 1611.1,
+      "end": 1636.22,
+      "original": " is really a mess like you can become the biggest holder of a company with one hundred bucks two hundred bucks and this is not what a founder was like you don't want a person that just puts a little amount of money and calls the ten percent of the company that is probably not the way to build a serious company that is mostly the nineteen nineteen eight ninety five percent of the long class [Launchpad percentage unclear; no precise comparative statistic verified.]",
+      "replacement": " is really a mess like you can become the biggest holder of a company with one hundred bucks two hundred bucks and this is not what a founder was like you don't want a person that just puts a little amount of money and holds the ten percent of the company that is probably not the way to build a serious company that is mostly the nineteen nineteen eight ninety five percent of the long class [Launchpad percentage unclear; no precise comparative statistic verified.]",
+      "bases": [
+        "Larger-model recheck resolves verb; spoken numeric value unchanged."
+      ]
+    },
+    {
+      "index": 51,
+      "start": 1665.49,
+      "end": 1693.39,
+      "original": " with institutions but futarchy and decision markets is some kind of, if he discovered or created an economist, Robin Hanson, he's a advisor of MetaDAO and Backable. He created this in 1990-19 eggs around that and it's a way to take decisions. There are different ways to implement Q&A decision markets but it's a way to take decisions. [Spoken historical year unclear; Robin Hanson identification is contextual, not date verification.]",
+      "replacement": " with institutions but futarchy and decision markets is some kind of, it's discovered or created by an economist, Robin Hanson, he's a advisor of MetaDAO and Backable. He created this in 1998, around that and it's a way to take decisions. There are different ways to implement futarchy and decision markets but it's a way to take decisions. [1998 is the speaker's approximate historical recollection, not an independently verified origin date.]",
+      "bases": [
+        "Larger-model contextual recheck.",
+        "Both the earlier base.en targeted pass and small.en recheck agree on1998. Preserve as approximate speaker recollection, not independently verified chronology.",
+        "Larger-model terminology recheck.",
+        "Resolve spoken-year uncertainty without validating the historical claim."
+      ]
+    },
+    {
+      "index": 93,
+      "start": 2809.54,
+      "end": 2838.4,
+      "original": " initial price and i will suggest that if you are investing in this bond sale in the first hours because you are giving up the 80% of the money you invested that is going to the DAO treasury so if you see some people start selling at the same seconds is is probably the dumb best thing you can do on Backable and MetaDAO because you are giving up to the 80% because all the money will raise that for example let's say we raise [Possible missing negation in sell/don't-sell wording remains unresolved; not reliable investment guidance.]",
+      "replacement": " initial price and i will suggest that if you are investing in this, don't sell in the first hours because you are giving up the 80% of the money you invested that is going to the DAO treasury so if you see some people start selling at the same seconds is is probably the dumbest thing you can do on Backable and MetaDAO because you are giving up to the 80% because all the money will raise that for example let's say we raise [The don't-sell wording was recovered by two larger-model passes; historical speaker commentary, not present investment advice.]",
+      "bases": [
+        "Two small.en passes with different boundaries, second without prompt, agree on the missing negation.",
+        "Both larger-model rechecks agree.",
+        "Replace resolved uncertainty with narrow recovery disclosure, not validation of the financial claim."
+      ]
+    }
+  ],
+  "rechecks": [
+    {
+      "start": 192,
+      "end": 273,
+      "label": "opening-names",
+      "model": "small.en / CPU int8 / beam5 / no VAD / spelling prompt without figures",
+      "audioPcmSha256": "b37cac98f5f1532fa5290bc70a971cafa823f30bf64c7cd7673d98711d492b46",
+      "segments": [
+        {
+          "start": 192,
+          "end": 215,
+          "text": " Good morning, good afternoon, good evening, wherever you are. You are joining a very exciting space today with the Final Wallet team, and you get to hear all about the crazy things they're building in the non-custodial space. I want to start off with a quick mic check. It's in your messy. Let's see if we can hear you, bud.",
+          "avgLogprob": -0.21349486036271584
+        },
+        {
+          "start": 215,
+          "end": 222.52,
+          "text": " GMCM, can you hear you loud and clear?",
+          "avgLogprob": -0.39617532902750474
+        },
+        {
+          "start": 222.52,
+          "end": 226.68,
+          "text": " It's awesome. David, let's see if we can get a mic check from you.",
+          "avgLogprob": -0.39617532902750474
+        },
+        {
+          "start": 228.28,
+          "end": 232.92000000000002,
+          "text": " Hello, hello. Can you hear me live from Hacker House?",
+          "avgLogprob": -0.39617532902750474
+        },
+        {
+          "start": 232.92000000000002,
+          "end": 235.48000000000002,
+          "text": " Yeah, loud and clear.",
+          "avgLogprob": -0.39617532902750474
+        },
+        {
+          "start": 235.48000000000002,
+          "end": 238.8,
+          "text": " And Fezzin, let's try you as well.",
+          "avgLogprob": -0.39617532902750474
+        },
+        {
+          "start": 238.8,
+          "end": 241.04,
+          "text": " Hello, hello.",
+          "avgLogprob": -0.39617532902750474
+        },
+        {
+          "start": 241.04,
+          "end": 243.07999999999998,
+          "text": " All right, perfect.",
+          "avgLogprob": -0.39617532902750474
+        },
+        {
+          "start": 243.07999999999998,
+          "end": 243.57999999999998,
+          "text": " Great.",
+          "avgLogprob": -0.25587656418482463
+        },
+        {
+          "start": 243.57999999999998,
+          "end": 246.86,
+          "text": " So we've got an exciting session today",
+          "avgLogprob": -0.25587656418482463
+        },
+        {
+          "start": 246.86,
+          "end": 249.86,
+          "text": " on all the crazy things that Messy has been building",
+          "avgLogprob": -0.25587656418482463
+        },
+        {
+          "start": 249.86,
+          "end": 251.01999999999998,
+          "text": " and bringing to life.",
+          "avgLogprob": -0.25587656418482463
+        },
+        {
+          "start": 251.01999999999998,
+          "end": 252.92000000000002,
+          "text": " Messy, I'd love for you to introduce yourself.",
+          "avgLogprob": -0.25587656418482463
+        },
+        {
+          "start": 252.92000000000002,
+          "end": 254.01999999999998,
+          "text": " The floor is yours.",
+          "avgLogprob": -0.25587656418482463
+        },
+        {
+          "start": 270.02,
+          "end": 272.96,
+          "text": " My friend, if you're speaking, we're not able to hear you.",
+          "avgLogprob": -0.25587656418482463
+        },
+        {
+          "start": 272.96000000000004,
+          "end": 274.96000000000004,
+          "text": " Thanks for watching!",
+          "avgLogprob": -0.9470828941890171
+        }
+      ]
+    },
+    {
+      "start": 1610,
+      "end": 1640,
+      "label": "comparative-percentage",
+      "model": "small.en / CPU int8 / beam5 / no VAD / spelling prompt without figures",
+      "audioPcmSha256": "49368eb5aa10341a588a4f158f39f1ce7a3cbe91984943d25c7613844193088c",
+      "segments": [
+        {
+          "start": 1610,
+          "end": 1616.56,
+          "text": " It's really a mess. You can become the biggest holder of a company with 100 bucks, 200 bucks,",
+          "avgLogprob": -0.22346336113942133
+        },
+        {
+          "start": 1616.56,
+          "end": 1625.52,
+          "text": " and this is not what a founder was. You don't want a person that just puts a little amount of money and",
+          "avgLogprob": -0.22346336113942133
+        },
+        {
+          "start": 1625.52,
+          "end": 1631.28,
+          "text": " holds the 10% of the company. That is probably not the way to build a serious company. That is mostly",
+          "avgLogprob": -0.22346336113942133
+        },
+        {
+          "start": 1631.28,
+          "end": 1638.8,
+          "text": " the 1998, 95% of the launch bus and then you have another launch bus that are trying to create",
+          "avgLogprob": -0.5037482707731186
+        },
+        {
+          "start": 1638.8,
+          "end": 1639.84,
+          "text": " another kind of token.",
+          "avgLogprob": -0.5037482707731186
+        }
+      ]
+    },
+    {
+      "start": 1663,
+      "end": 1695,
+      "label": "hanson-history",
+      "model": "small.en / CPU int8 / beam5 / no VAD / spelling prompt without figures",
+      "audioPcmSha256": "51962ac234e755e82c26fa8096dbe2d56f26abf6e3b7ec00c22804a75f0b6e68",
+      "segments": [
+        {
+          "start": 1663,
+          "end": 1693,
+          "text": " The company that is on this cushion also I think will help with institutions, but futarchy and decision markets is some kind of, it's discovered or created by an economist, Robin Hanson, he's an advisor of MetaDAO and Backable, he created this in 1998, around that, and it's a way to take decisions, there is different ways to implement futarchy and decision markets, but it's a way to take decisions,",
+          "avgLogprob": -0.2799145664487566
+        },
+        {
+          "start": 1693,
+          "end": 1695,
+          "text": " using prediction market.",
+          "avgLogprob": -0.7841407912118095
+        }
+      ]
+    },
+    {
+      "start": 2505,
+      "end": 2540,
+      "label": "milestone",
+      "model": "small.en / CPU int8 / beam5 / no VAD / spelling prompt without figures",
+      "audioPcmSha256": "5a75c2091eb75119d8fe155fc2e2c7e9552603ce516cda85e5246045825eac61",
+      "segments": [
+        {
+          "start": 2505,
+          "end": 2512.44,
+          "text": " If you raise less and these people really believe in the product and they can hold and support",
+          "avgLogprob": -0.2468647856164623
+        },
+        {
+          "start": 2512.44,
+          "end": 2519.28,
+          "text": " the token price basically, then you are going to have more people interested in wanting the",
+          "avgLogprob": -0.2468647856164623
+        },
+        {
+          "start": 2519.28,
+          "end": 2522.96,
+          "text": " token and then you can wheel around that.",
+          "avgLogprob": -0.2468647856164623
+        },
+        {
+          "start": 2522.96,
+          "end": 2528.72,
+          "text": " So it's basically to bootstrap and test that we can wheel this product and if we pass this",
+          "avgLogprob": -0.2468647856164623
+        },
+        {
+          "start": 2528.72,
+          "end": 2539.38,
+          "text": " years eight six months ago yeah okay I'm talking too much okay yeah we are going",
+          "avgLogprob": -0.44111537818725294
+        },
+        {
+          "start": 2539.38,
+          "end": 2542,
+          "text": " to be able to",
+          "avgLogprob": -0.44111537818725294
+        }
+      ]
+    },
+    {
+      "start": 2768,
+      "end": 2811,
+      "label": "token-price",
+      "model": "small.en / CPU int8 / beam5 / no VAD / spelling prompt without figures",
+      "audioPcmSha256": "7aacdddc895df45bc39a7432eeace5e490ebda1cd522d23d95092e4a72093adb",
+      "segments": [
+        {
+          "start": 2768,
+          "end": 2773.76,
+          "text": " We have everything, and if you like to invest, I will very, very thankful for you, with you.",
+          "avgLogprob": -0.24659547610924795
+        },
+        {
+          "start": 2776.4,
+          "end": 2783.36,
+          "text": " Everyone on the race is getting the same price. The price is going to be in the middle of 0.005",
+          "avgLogprob": -0.24659547610924795
+        },
+        {
+          "start": 2783.36,
+          "end": 2792.8,
+          "text": " and one cent, so because I can take between 50k and 100k, depends on how much money is raised.",
+          "avgLogprob": -0.24659547610924795
+        },
+        {
+          "start": 2792.8,
+          "end": 2801.88,
+          "text": " Right now, we are on 40K, so if the race doesn't happen, all the money is going to be reformed.",
+          "avgLogprob": -0.2564059033476073
+        },
+        {
+          "start": 2801.88,
+          "end": 2809.64,
+          "text": " And if the race happens, everyone is going to take the same price of the token, it's the",
+          "avgLogprob": -0.2564059033476073
+        },
+        {
+          "start": 2809.64,
+          "end": 2810.64,
+          "text": " initial price.",
+          "avgLogprob": -0.2564059033476073
+        }
+      ]
+    },
+    {
+      "start": 2807,
+      "end": 2841,
+      "label": "negation",
+      "model": "small.en / CPU int8 / beam5 / no VAD / spelling prompt without figures",
+      "audioPcmSha256": "4edad428b36f73195921ae959e23619508423573674538368bddc6d970559665",
+      "segments": [
+        {
+          "start": 2807,
+          "end": 2814.08,
+          "text": " The price of the token is the initial price, and I will suggest that if you are investing",
+          "avgLogprob": -0.20714139350904867
+        },
+        {
+          "start": 2814.08,
+          "end": 2821.84,
+          "text": " in this, don't sell in the first hours because you are giving up the 80% of the money you invested",
+          "avgLogprob": -0.20714139350904867
+        },
+        {
+          "start": 2821.84,
+          "end": 2823.96,
+          "text": " that is going to the doubt treasury.",
+          "avgLogprob": -0.20714139350904867
+        },
+        {
+          "start": 2823.96,
+          "end": 2829.4,
+          "text": " So if you see some people start selling at the same seconds, this is probably the dumbest",
+          "avgLogprob": -0.20714139350904867
+        },
+        {
+          "start": 2829.4,
+          "end": 2834.96,
+          "text": " thing you can do on Backable and MetaDAO because you are giving up to the 80% because all the",
+          "avgLogprob": -0.20714139350904867
+        },
+        {
+          "start": 2834.96,
+          "end": 2841,
+          "text": " money we raise, for example, let's say we raise the 50K, 80%.",
+          "avgLogprob": -0.3946423814410255
+        }
+      ]
+    },
+    {
+      "start": 3037,
+      "end": 3065,
+      "label": "closing-name",
+      "model": "small.en / CPU int8 / beam5 / no VAD / spelling prompt without figures",
+      "audioPcmSha256": "99d11fd8ecbe6931c47408d573521594fbb5ed0828889ded31a81b9446f18670",
+      "segments": [
+        {
+          "start": 3037,
+          "end": 3043.36,
+          "text": " And Messi will be here as well, so you'll be able to meet him and talk about Final.",
+          "avgLogprob": -0.37150357932929534
+        },
+        {
+          "start": 3043.36,
+          "end": 3047.32,
+          "text": " And yeah, having said that, I think it's time to end the space.",
+          "avgLogprob": -0.37150357932929534
+        },
+        {
+          "start": 3047.32,
+          "end": 3053.16,
+          "text": " Siloumi, is there anything that you want to add?",
+          "avgLogprob": -0.37150357932929534
+        },
+        {
+          "start": 3053.16,
+          "end": 3059.56,
+          "text": " Okay, I think Siloumi is ragging.",
+          "avgLogprob": -0.37150357932929534
+        },
+        {
+          "start": 3059.56,
+          "end": 3063.12,
+          "text": " But anyway, thank you everyone for joining.",
+          "avgLogprob": -0.37150357932929534
+        },
+        {
+          "start": 3063.12,
+          "end": 3065,
+          "text": " This has been great.",
+          "avgLogprob": -0.48596348613500595
+        }
+      ]
+    },
+    {
+      "start": 2809,
+      "end": 2838.4,
+      "label": "negation-alternate-boundary",
+      "model": "small.en / CPU int8 / beam5 / no VAD / no initial prompt",
+      "audioPcmSha256": "ef5cffaf6299264f496a6fa5b1e9d5d6850ef60293c4694478e7f55a9b49f32c",
+      "segments": [
+        {
+          "start": 2809,
+          "end": 2818.06,
+          "text": " And I will suggest that if you are investing in this, don't sell in the first hours because",
+          "avgLogprob": -0.21081988016764322
+        },
+        {
+          "start": 2818.06,
+          "end": 2823.96,
+          "text": " you are giving up the 80% of the money you invested that is going to the doubt treasury.",
+          "avgLogprob": -0.21081988016764322
+        },
+        {
+          "start": 2823.96,
+          "end": 2829.4,
+          "text": " So if you see some people start selling at the same seconds, this is probably the dumbest",
+          "avgLogprob": -0.21081988016764322
+        },
+        {
+          "start": 2829.4,
+          "end": 2834.94,
+          "text": " thing you can do on bakable and metallol because you are giving up to the 80% because all the",
+          "avgLogprob": -0.21081988016764322
+        },
+        {
+          "start": 2834.94,
+          "end": 2838.22,
+          "text": " money we raise, for example, let's say we raise.",
+          "avgLogprob": -0.40579388849437237
+        }
+      ]
+    }
+  ],
+  "recheckFileHashes": {
+    "targeted": "314fcce27a1d67a73da008891e22ac42ca8382244af09e91d7cf964168564c82",
+    "negationConfirmation": "4a7e0d7835a37580b3983470b14a983c1d6f4a713be8ba447dc017f742087c5d"
+  },
+  "rejectedCandidates": [
+    {
+      "pass": "opening-names",
+      "note": "Discarded Thanks for watching hallucination beyond requested273second clip boundary. No new speech/timestamp extension added."
+    },
+    {
+      "pass": "milestone",
+      "note": "Inconsistent years/eight/six wording does not resolve the milestone; original uncertainty retained."
+    },
+    {
+      "pass": "comparative-percentage",
+      "note": "1998,95% remains garbled; no precise comparative statistic inferred."
+    },
+    {
+      "pass": "token-price",
+      "note": "Both passes render0.005 and one cent, but first-value unit remains unconfirmed; do not infer dollar units from arithmetic."
+    },
+    {
+      "pass": "closing-name",
+      "note": "Siloumi/See Lumis phonetic candidates insufficient to identify a person; no account identity assigned."
+    }
+  ],
+  "openingSignal": {
+    "sampleRate": 16000,
+    "channels": 1,
+    "encoding": "decoded16bitPCM",
+    "bins": [
+      {
+        "start": 0,
+        "end": 30,
+        "peak": 7096,
+        "nonzeroSamples": 479043
+      },
+      {
+        "start": 30,
+        "end": 60,
+        "peak": 11479,
+        "nonzeroSamples": 479868
+      },
+      {
+        "start": 60,
+        "end": 90,
+        "peak": 9184,
+        "nonzeroSamples": 479652
+      },
+      {
+        "start": 90,
+        "end": 120,
+        "peak": 9352,
+        "nonzeroSamples": 479775
+      },
+      {
+        "start": 120,
+        "end": 150,
+        "peak": 11547,
+        "nonzeroSamples": 479838
+      },
+      {
+        "start": 150,
+        "end": 180,
+        "peak": 9256,
+        "nonzeroSamples": 479597
+      },
+      {
+        "start": 180,
+        "end": 193.62,
+        "peak": 7623,
+        "nonzeroSamples": 191680
+      }
+    ]
+  },
+  "openingInterpretation": "Decoded opening has nonzero signal, not digital silence. Amplitude alone does not distinguish music from speech; original untranscribed interval remains disclosed.",
+  "preservation": "Five existing segments corrected in place; all timestamps, original source ID/event date, prior permission/audio/research hashes, and other transcripts preserved.",
+  "validation": {
+    "check": "62 tests and TypeScript passed",
+    "build": "Production build passed",
+    "preservation": "All other records/transcripts exactly equal parent; all timestamps/permissions/audio/research hashes preserved; reversing five segment edits reproduces original published hash.",
+    "localProduction": "Reader200; agent notes reflect recovered negation and remaining uncertainty; exact full JSON equality; text/JSON attachment downloads; corrected negation and historical-year disclaimer served; remaining milestone/price uncertainty served; homepage200."
+  }
+}

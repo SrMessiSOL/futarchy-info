@@ -1,0 +1,15 @@
+{
+  "checkedAt": "2026-12-08",
+  "pullRequest": 159,
+  "mergeCommit": "76bdc202a88097797e4aa93c22e96ee09591fab0",
+  "deploymentRun": 47992900250,
+  "validationRun": 47992900270,
+  "conclusion": "Both successful",
+  "production": "https://futarchy.info",
+  "checks": [
+    "Exact104 published segments, permission and provenance match the reviewed transcript JSON.",
+    "Text and JSON downloads return200 with attachment headers.",
+    "Reader returns200 with Ika attribution; agent notes include11sections and Ika-specific permission.",
+    "Homepage200."
+  ]
+}

@@ -6,14 +6,24 @@ const rows = JSON.parse(fs.readFileSync('content/resources.json'))
 const notes = JSON.parse(fs.readFileSync('content/media-notes.json'))
 const transcripts = JSON.parse(fs.readFileSync('content/transcripts.json'))
 
-test('public transcripts have explicit OwnershipFM permission, provenance and usable timed segments', () => {
+test('public transcripts have publisher-scoped permission, provenance and usable timed segments', () => {
   const ids = new Set()
   for (const transcript of transcripts) {
     assert.ok(!ids.has(transcript.resourceId)); ids.add(transcript.resourceId)
     const resource = rows.find(row => row.id === transcript.resourceId)
     assert.ok(resource && !resource.catalogOnly && !resource.duplicateOf)
-    assert.match(resource.author, /ownership/i)
-    assert.equal(transcript.permission.grantedAt, '2026-10-12')
+    if (transcript.resourceId === 'ika-final-wallet-space-2026') {
+      assert.equal(transcript.publisher, 'Ika')
+      assert.equal(resource.url, 'https://x.com/i/spaces/1mdRmXZoYgzKZK')
+      assert.match(resource.author, /^Ika /)
+      assert.equal(transcript.permission.grantedAt, '2026-12-08')
+      assert.match(transcript.permission.grantedBy, /confirming Ika permission/)
+      assert.match(transcript.permission.scope, /1mdRmXZoYgzKZK only/)
+    } else {
+      assert.equal(transcript.publisher, 'OwnershipFM')
+      assert.match(resource.author, /ownership/i)
+      assert.equal(transcript.permission.grantedAt, '2026-10-12')
+    }
     if (transcript.kind === 'publisher-auto-captions') {
       assert.equal(transcript.audioSha256, null)
       assert.match(transcript.sourceUrl, /^https:\/\/www\.youtube\.com\/watch\?v=/)

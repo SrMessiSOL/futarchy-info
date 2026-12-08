@@ -7545,12 +7545,112 @@
   {
     "resourceId": "ika-final-wallet-space-2026",
     "checkedAt": "2026-12-08",
-    "reviewMethod": "Primary publisher announcement, replay metadata and participant-list review only.",
-    "reviewBoundary": "Recording availability and identity checked, not full listening, transcription or substantive discussion review. No technical or funding claims inferred from the title or participant list.",
-    "sections": [],
+    "reviewMethod": "Full-file replay integrity verification; local base.en transcription; complete contextual reading of generated text; selected machine audio rechecks.",
+    "reviewBoundary": "All 104 generated segments read in context after complete audio decoding and duration verification. Local ASR and targeted machine rechecks are not full manual listening, verified verbatim transcription or independent validation of security, legal rights, funding or product delivery. The recording predates the raise closing; commitments and plans refer to November 9, 2026.",
+    "sections": [
+      {
+        "start": "3:13",
+        "topic": "Opening and microphone checks; technical issues precede the founder introduction."
+      },
+      {
+        "start": "5:00",
+        "topic": "Ika team context: Ownership ecosystem interest and developer outreach."
+      },
+      {
+        "start": "9:36",
+        "topic": "SrMessi introduction and plans for Final Wallet."
+      },
+      {
+        "start": "11:44",
+        "topic": "Proposed multichain user experience, self-custody and device recovery."
+      },
+      {
+        "start": "17:02",
+        "topic": "Comparison with centralized services, Phantom and institutional wallet tooling; speaker assessments, not security validation."
+      },
+      {
+        "start": "22:55",
+        "topic": "Why Backable and MetaDAO: ownership, token-holder alignment and decision markets."
+      },
+      {
+        "start": "30:28",
+        "topic": "Founder control, treasury decisions and market-based governance."
+      },
+      {
+        "start": "35:00",
+        "topic": "Possible revenue from swaps, integrations and subscriptions; not established revenue."
+      },
+      {
+        "start": "38:18",
+        "topic": "Rationale for a small raise, product validation and possible later financing."
+      },
+      {
+        "start": "45:53",
+        "topic": "Historical pre-close fundraising appeal, indicative token price and treasury/liquidity examples."
+      },
+      {
+        "start": "50:00",
+        "topic": "Closing and planned in-person meetings."
+      }
+    ],
     "transcript": {
-      "status": "not-reviewed",
-      "sha256": null
-    }
+      "status": "available",
+      "publisher": "Ika",
+      "permission": {
+        "grantedBy": "Final founder participating in this chat, confirming Ika permission",
+        "grantedAt": "2026-12-08",
+        "scope": "Full transcript and AI text/JSON downloads for Ika x Final Wallet, X Space1mdRmXZoYgzKZK only; no blanket permission for other Ika recordings."
+      },
+      "sha256": "f1cf1caae30f4b3754a1a2148470969c290f0e7ef7e2f170e48e960bf3c33f8f",
+      "textUrl": "/api/transcripts/ika-final-wallet-space-2026",
+      "jsonUrl": "/api/transcripts/ika-final-wallet-space-2026?format=json"
+    },
+    "editorialChecks": [
+      {
+        "start": 0,
+        "end": 193.62,
+        "status": "untranscribed-interval",
+        "note": "No text recognized in the first193.62seconds; silence, music and missed speech have not been distinguished by full manual listening.",
+        "sources": [
+          "https://x.com/i/spaces/1mdRmXZoYgzKZK"
+        ]
+      },
+      {
+        "start": 1611.1,
+        "end": 1693.39,
+        "status": "uncertain-figures",
+        "note": "Comparative launchpad percentage and futarchy origin year remain unclear after targeted machine recheck. Do not infer a precise percentage or replace spoken chronology with an external historical fact.",
+        "sources": [
+          "https://x.com/i/spaces/1mdRmXZoYgzKZK"
+        ]
+      },
+      {
+        "start": 2375,
+        "end": 2490,
+        "status": "historical-fundraising-figures",
+        "note": "Second machine pass supports50k minimum,100k maximum and roughly40k/80% committed at the time. No final accepted proceeds, cap-table verification or completed raise inferred.",
+        "sources": [
+          "https://x.com/i/spaces/1mdRmXZoYgzKZK"
+        ]
+      },
+      {
+        "start": 2770,
+        "end": 2875,
+        "status": "historical-pricing-example",
+        "note": "Token-price and80/20 treasury/liquidity discussion is a dated speaker explanation, not current investment guidance or independent onchain verification.",
+        "sources": [
+          "https://x.com/i/spaces/1mdRmXZoYgzKZK"
+        ]
+      },
+      {
+        "start": 2811,
+        "end": 2838.4,
+        "status": "uncertain-negation",
+        "note": "Both machine passes leave possible sell/don't-sell wording unresolved. The local wording is marked inline rather than reversed from contextual inference.",
+        "sources": [
+          "https://x.com/i/spaces/1mdRmXZoYgzKZK"
+        ]
+      }
+    ]
   }
 ]

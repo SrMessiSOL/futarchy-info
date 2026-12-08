@@ -8,7 +8,7 @@ export interface MediaNote {
   checkedAt: string
   editorialChecks?: { start: number; end: number; status: string; note: string; sources: string[] }[]
   sections: { start: string; topic: string }[]
-  transcript: { status: 'permission-required' | 'available' | 'unavailable' | 'not-reviewed'; sha256: string | null; jsonUrl?: string; textUrl?: string }
+  transcript: { status: 'permission-required' | 'available' | 'unavailable' | 'not-reviewed'; sha256: string | null; publisher?: string; jsonUrl?: string; textUrl?: string }
 }
 
 const noteMap = new Map((notes as MediaNote[]).map(note => [note.resourceId, note]))
@@ -48,7 +48,7 @@ export function mediaMarkdown(resource: Resource, note: MediaNote) {
       `Timestamped segments (JSON): ${note.transcript.jsonUrl}`,
       `Download text: /api/transcripts/${resource.id}?download=1`,
       `Download JSON: /api/transcripts/${resource.id}?format=json&download=1`,
-      'Published with OwnershipFM team permission. Machine transcription may contain invented or repeated passages, name/number errors and inaccurate timestamps, including after targeted corrections. Review boundaries above still apply.',
+      `Published with ${note.transcript.publisher ?? "OwnershipFM team"} permission. Machine transcription may contain invented or repeated passages, name/number errors and inaccurate timestamps, including after targeted corrections. Review boundaries above still apply.`,
     ] : note.transcript.status === 'unavailable' ? [
       'No transcript was recovered from this recording. Metadata and chapter descriptions are not a full transcript. Consult the original recording and its publisher transcript controls.',
     ] : note.transcript.status === 'not-reviewed' ? [

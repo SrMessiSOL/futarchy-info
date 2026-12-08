@@ -1,0 +1,493 @@
+{
+  "checkedAt": "2026-12-08",
+  "resourceId": "ika-final-wallet-space-2026",
+  "sourceUrl": "https://x.com/i/spaces/1mdRmXZoYgzKZK",
+  "publisher": "Ika",
+  "eventDate": "2026-11-09",
+  "audio": {
+    "sha256": "6cc2c9f30af7278062b0f98e9ea982f2223ac86de3982ae904d1e51e20c46938",
+    "bytes": 36988656,
+    "fragments": 1036,
+    "skippedFragments": 0,
+    "manifestDurationSeconds": 3109.632,
+    "decodedDurationSeconds": 3109.632,
+    "decodedWithoutErrors": true
+  },
+  "researchTranscript": {
+    "sha256": "f1cf1caae30f4b3754a1a2148470969c290f0e7ef7e2f170e48e960bf3c33f8f",
+    "model": "base.en / faster-whisper 1.2.1 / CPU int8 / batch16 / beam1 / five-minute chunks / VAD enabled",
+    "segments": 104,
+    "completeGeneratedTextRead": true,
+    "fullManualListening": false,
+    "publicationStatus": "Authorized for this recording by the user confirming Ika permission on December8.",
+    "publishedSegmentsSha256": "b37fa8044a936bef44435a05014e313c85d3566135b5c35fe645f11836350aea"
+  },
+  "reviewBoundary": "All 104 generated segments read in context after complete audio decoding and duration verification. Local ASR and targeted machine rechecks are not full manual listening, verified verbatim transcription or independent validation of security, legal rights, funding or product delivery. The recording predates the raise closing; commitments and plans refer to November 9, 2026.",
+  "sections": [
+    {
+      "start": 193.62,
+      "topic": "Opening and microphone checks; technical issues precede the founder introduction."
+    },
+    {
+      "start": 300,
+      "topic": "Ika team context: Ownership ecosystem interest and developer outreach."
+    },
+    {
+      "start": 576.18,
+      "topic": "SrMessi introduction and plans for Final Wallet."
+    },
+    {
+      "start": 704.59,
+      "topic": "Proposed multichain user experience, self-custody and device recovery."
+    },
+    {
+      "start": 1022.77,
+      "topic": "Comparison with centralized services, Phantom and institutional wallet tooling; speaker assessments, not security validation."
+    },
+    {
+      "start": 1375.12,
+      "topic": "Why Backable and MetaDAO: ownership, token-holder alignment and decision markets."
+    },
+    {
+      "start": 1828.67,
+      "topic": "Founder control, treasury decisions and market-based governance."
+    },
+    {
+      "start": 2100,
+      "topic": "Possible revenue from swaps, integrations and subscriptions; not established revenue."
+    },
+    {
+      "start": 2298.05,
+      "topic": "Rationale for a small raise, product validation and possible later financing."
+    },
+    {
+      "start": 2753.68,
+      "topic": "Historical pre-close fundraising appeal, indicative token price and treasury/liquidity examples."
+    },
+    {
+      "start": 3000.02,
+      "topic": "Closing and planned in-person meetings."
+    }
+  ],
+  "editorialChecks": [
+    {
+      "start": 0,
+      "end": 193.62,
+      "status": "untranscribed-interval",
+      "note": "No text recognized in the first193.62seconds; silence, music and missed speech have not been distinguished by full manual listening.",
+      "sources": [
+        "https://x.com/i/spaces/1mdRmXZoYgzKZK"
+      ]
+    },
+    {
+      "start": 1611.1,
+      "end": 1693.39,
+      "status": "uncertain-figures",
+      "note": "Comparative launchpad percentage and futarchy origin year remain unclear after targeted machine recheck. Do not infer a precise percentage or replace spoken chronology with an external historical fact.",
+      "sources": [
+        "https://x.com/i/spaces/1mdRmXZoYgzKZK"
+      ]
+    },
+    {
+      "start": 2375,
+      "end": 2490,
+      "status": "historical-fundraising-figures",
+      "note": "Second machine pass supports50k minimum,100k maximum and roughly40k/80% committed at the time. No final accepted proceeds, cap-table verification or completed raise inferred.",
+      "sources": [
+        "https://x.com/i/spaces/1mdRmXZoYgzKZK"
+      ]
+    },
+    {
+      "start": 2770,
+      "end": 2875,
+      "status": "historical-pricing-example",
+      "note": "Token-price and80/20 treasury/liquidity discussion is a dated speaker explanation, not current investment guidance or independent onchain verification.",
+      "sources": [
+        "https://x.com/i/spaces/1mdRmXZoYgzKZK"
+      ]
+    },
+    {
+      "start": 2811,
+      "end": 2838.4,
+      "status": "uncertain-negation",
+      "note": "Both machine passes leave possible sell/don't-sell wording unresolved. The local wording is marked inline rather than reversed from contextual inference.",
+      "sources": [
+        "https://x.com/i/spaces/1mdRmXZoYgzKZK"
+      ]
+    }
+  ],
+  "preservation": "All earlier transcripts and resource IDs/dates preserved. Added one Ika-authorized transcript with separate narrow permission. No audio file committed.",
+  "remainingGaps": [
+    "Uncertain introductory and closing names, launchpad percentage and historical year remain unresolved.",
+    "Initial193.62seconds have no recognized text; no claim that this proves missing speech.",
+    "Radio4 and distinct Radio13 audio remain unresolved."
+  ],
+  "permission": {
+    "grantedBy": "Final founder participating in this chat, confirming Ika permission",
+    "grantedAt": "2026-12-08",
+    "scope": "Full transcript and AI text/JSON downloads for Ika x Final Wallet, X Space1mdRmXZoYgzKZK only; no blanket permission for other Ika recordings."
+  },
+  "corrections": [
+    {
+      "index": 0,
+      "start": 193.62,
+      "end": 218.9,
+      "original": " Good evening, good evening, wherever you are. You are joining a very exciting space today with the final wallet team and you get to hear all about the crazy things they're building in the non-custodial space. I want to start off with a quick mic check, it's in your messy. Let's see if we can hear you bud.",
+      "replacement": " Good evening, good evening, wherever you are. You are joining a very exciting space today with the Final Wallet team and you get to hear all about the crazy things they're building in the non-custodial space. I want to start off with a quick mic check, it's in your messy. Let's see if we can hear you bud."
+    },
+    {
+      "index": 1,
+      "start": 220.75,
+      "end": 272.54,
+      "original": " And here you were allowed with beer. It's awesome. David, let's see if we can get a mic check from you. Can you hear me live from Hacker House? Yeah, I'm not clear. And a festival will try you as well. Hello, hello. All right, perfect. Great. So we've got an exciting session today on all the crazy things that Messi has been building and being alive. Messi, I'd love for you to introduce yourself. The floor is yours. To my friend, if you're speaking, we're not able to hear you.",
+      "replacement": " And here you were allowed with beer. It's awesome. David, let's see if we can get a mic check from you. Can you hear me live from Hacker House? Yeah, I'm not clear. And a festival will try you as well. Hello, hello. All right, perfect. Great. So we've got an exciting session today on all the crazy things that Messi has been building and being alive. Messi, I'd love for you to introduce yourself. The floor is yours. To my friend, if you're speaking, we're not able to hear you. [Introductory names and mic-check wording remain uncertain.]"
+    },
+    {
+      "index": 3,
+      "start": 300,
+      "end": 330.16,
+      "original": " about final, I mean, some of you might know that I've been, I guess, on quite a few of MESC's ownership radio episodes. I'm really fond of the ownership ecosystem. I also have questions, and I would say constructive criticism, but I think in general, it's a really interesting concept that solves a lot of problems that a lot of",
+      "replacement": " about final, I mean, some of you might know that I've been, I guess, on quite a few of Messi's ownership radio episodes. I'm really fond of the ownership ecosystem. I also have questions, and I would say constructive criticism, but I think in general, it's a really interesting concept that solves a lot of problems that a lot of"
+    },
+    {
+      "index": 4,
+      "start": 330.16,
+      "end": 359.2,
+      "original": " people in crypto have been dealing with when it comes to ownership and when it comes to value accrual tokens. And so when I started talking about Yika and about cool ideas and things that you can build with Yika and got messy interested in actually building one of those out, this was like a really exciting moment for me. It also kind of for me showed that it's about showing up and talking to developers until",
+      "replacement": " people in crypto have been dealing with when it comes to ownership and when it comes to value accrual tokens. And so when I started talking about Ika and about cool ideas and things that you can build with Ika and got messy interested in actually building one of those out, this was like a really exciting moment for me. It also kind of for me showed that it's about showing up and talking to developers until"
+    },
+    {
+      "index": 13,
+      "start": 600,
+      "end": 623.38,
+      "original": " things since there. Then 2023, I went full Solana and I was helping to build Super Team Arcantina and a little other things. And then on 2025, I started to work with Metadaro and Solana Foundation and I met David and I have documented probably how I got",
+      "replacement": " things since there. Then 2023, I went full Solana and I was helping to build Superteam Argentina and a little other things. And then on 2025, I started to work with MetaDAO and Solana Foundation and I met David and I have documented probably how I got"
+    },
+    {
+      "index": 14,
+      "start": 623.38,
+      "end": 650.29,
+      "original": " move to Solana and I met David on the spaces I cost every Sunday. I interview different projects, I give my feedback, it's some kind of call we make public. David has been supporting, we meet each other, we have been talking about self-class study, privacy, crypto, referee, AI, a lot of things. And yeah, we will",
+      "replacement": " move to Solana and I met David on the spaces I cost every Sunday. I interview different projects, I give my feedback, it's some kind of call we make public. David has been supporting, we meet each other, we have been talking about self-custody, privacy, crypto, referee, AI, a lot of things. And yeah, we will"
+    },
+    {
+      "index": 15,
+      "start": 650.29,
+      "end": 679.17,
+      "original": " I've been trying to boil some things with ICA and nicely I think we have a nice Prox here, something meaningful and I'm pretty pretty bullish. It's a crazy time for me. I'm travelling around Europe is my first year of trip in my life and at the same time we are raising funds to bootstrap the community and create the final",
+      "replacement": " I've been trying to boil some things with Ika and nicely I think we have a nice Prox here, something meaningful and I'm pretty pretty bullish. It's a crazy time for me. I'm travelling around Europe is my first year of trip in my life and at the same time we are raising funds to bootstrap the community and create the final"
+    },
+    {
+      "index": 17,
+      "start": 704.59,
+      "end": 735.36,
+      "original": " That's amazing. I'm messing. Thank you so much for the background. Would love to hear your interpretation of what the final wallet is and what sparked you to go down the path. Well, final wallets is, I think it's the way, it's the best way we are going to have to onboard more new people to Web3, but also it's going to be the best way you are going to have to manage your assets.",
+      "replacement": " That's amazing. I'm messing. Thank you so much for the background. Would love to hear your interpretation of what the Final Wallet is and what sparked you to go down the path. Well, final wallets is, I think it's the way, it's the best way we are going to have to onboard more new people to Web3, but also it's going to be the best way you are going to have to manage your assets."
+    },
+    {
+      "index": 20,
+      "start": 794.02,
+      "end": 821.25,
+      "original": " final wallet, it's the final station. Because also we saw a lot of, I think having a lot of hacks like not me by big, by nice leisure, like all the companies I normally use have been haggel and I'm more a founder that believes in the centralization and not having all your assets like you know.",
+      "replacement": " Final Wallet, it's the final station. Because also we saw a lot of, I think having a lot of hacks like not me by big, by nice leisure, like all the companies I normally use have been haggel and I'm more a founder that believes in the centralization and not having all your assets like you know."
+    },
+    {
+      "index": 21,
+      "start": 821.25,
+      "end": 856.98,
+      "original": " custodied by another team. So final wallet is that is the way to although more people in a friendly way but also to manage your assets without in moody chain without losing ownership but without having to be a professional with three user or something like that. I don't know if that's playing my vision here. Yeah and I just want to add to that that I think that",
+      "replacement": " custodied by another team. So Final Wallet is that is the way to although more people in a friendly way but also to manage your assets without in moody chain without losing ownership but without having to be a professional with three user or something like that. I don't know if that's playing my vision here. Yeah and I just want to add to that that I think that"
+    },
+    {
+      "index": 28,
+      "start": 1022.77,
+      "end": 1062.26,
+      "original": " For a regular user, how does a final differ from, let's say, something like a custodial solution like Fireblox or on the other side of the spectrum, something like Phantom? Where are you guys finding this copy balance between each of the experiences? Sorry. Do you want to take that? I see. Oh, I think if you want to take this, I got to call the something.",
+      "replacement": " For a regular user, how does a final differ from, let's say, something like a custodial solution like Fireblocks or on the other side of the spectrum, something like Phantom? Where are you guys finding this copy balance between each of the experiences? Sorry. Do you want to take that? I see. Oh, I think if you want to take this, I got to call the something."
+    },
+    {
+      "index": 29,
+      "start": 1062.26,
+      "end": 1088.35,
+      "original": " I'll just say from my point of view, very briefly, I think the difference is if we compare to something like Fireblox, it can give you, I mean obviously Fireblox is for institutional users, so it can give you the retail experience that you would expect. Maybe a better comparison would be something like Coinbase, right? So it will give you like",
+      "replacement": " I'll just say from my point of view, very briefly, I think the difference is if we compare to something like Fireblocks, it can give you, I mean obviously Fireblocks is for institutional users, so it can give you the retail experience that you would expect. Maybe a better comparison would be something like Coinbase, right? So it will give you like"
+    },
+    {
+      "index": 31,
+      "start": 1117.7,
+      "end": 1146.48,
+      "original": " or things like that. But you still don't have a centralized party that takes custody of your assets. So that's on that part. And when we compare it to something like Phantom, I think the difference is huge because to use Phantom today, you have to be a power user. And even power users can, unfortunately, lose their assets, whether it's losing access or signing a phishing transaction or having their seat-free stolen.",
+      "replacement": " or things like that. But you still don't have a centralized party that takes custody of your assets. So that's on that part. And when we compare it to something like Phantom, I think the difference is huge because to use Phantom today, you have to be a power user. And even power users can, unfortunately, lose their assets, whether it's losing access or signing a phishing transaction or having their seed phrase stolen."
+    },
+    {
+      "index": 35,
+      "start": 1229.57,
+      "end": 1259.26,
+      "original": " People really needs not only new people but also crypto sheets I've been like David and I David is it's older than me on crypto But I've been like five years and I have this problem of self-care study but having a lot of wallets in different blockchains So I think this is going to be more for the retail like like they say but also having some kind of web to experience where you don't need to be worried about if",
+      "replacement": " People really needs not only new people but also crypto sheets I've been like David and I David is it's older than me on crypto But I've been like five years and I have this problem of self-custody but having a lot of wallets in different blockchains So I think this is going to be more for the retail like like they say but also having some kind of web to experience where you don't need to be worried about if"
+    },
+    {
+      "index": 38,
+      "start": 1314.61,
+      "end": 1344.82,
+      "original": " They would say fibrops is more like for the institutional and we are trying to Snipe the retail, but yeah, that is my photo view and also I need to say that we are racing right now what we are taking so Yeah, I that is probably my photo view. Sorry. I need to say sorry. I cost this space is",
+      "replacement": " They would say Fireblocks is more like for the institutional and we are trying to Snipe the retail, but yeah, that is my photo view and also I need to say that we are racing right now what we are taking so Yeah, I that is probably my photo view. Sorry. I need to say sorry. I cost this space is"
+    },
+    {
+      "index": 39,
+      "start": 1344.82,
+      "end": 1374.8,
+      "original": " weekly but I'm a little nervous here. I don't know why. It's the first time racing and it's the first time winning this kind of things. So I'm a little nervous but sorry if you can go more or more. You've been doing a fantastic job. I'd love to pick your brains on the ownership side of things and why you went down this path and tell us a bit about back a ball and your time is better down and why ownership is so important here. Perfect, perfect. Thank you. Yeah, I can't talk a little more about that.",
+      "replacement": " weekly but I'm a little nervous here. I don't know why. It's the first time racing and it's the first time winning this kind of things. So I'm a little nervous but sorry if you can go more or more. You've been doing a fantastic job. I'd love to pick your brains on the ownership side of things and why you went down this path and tell us a bit about Backable and your time is MetaDAO and why ownership is so important here. Perfect, perfect. Thank you. Yeah, I can't talk a little more about that."
+    },
+    {
+      "index": 40,
+      "start": 1375.12,
+      "end": 1402.99,
+      "original": " So why the metal out that is a big question a complex question, but it has been a year since I've been with metal out I've been trading holding a lot of tokens from Bitcoin to mean coins to a lot of things and one of the things I've been watching in the crypto space is like we are entering or we are trying to cut",
+      "replacement": " So why the MetaDAO that is a big question a complex question, but it has been a year since I've been with MetaDAO I've been trading holding a lot of tokens from Bitcoin to mean coins to a lot of things and one of the things I've been watching in the crypto space is like we are entering or we are trying to cut"
+    },
+    {
+      "index": 42,
+      "start": 1432.51,
+      "end": 1461.17,
+      "original": " they create the tokenomics, the mechanism to launch a token, how you can become early supporter with a little amount of money. I think we don't have the mechanism, I don't want to mention all the long fast, but we don't have the real mechanism to give ownership on them. I think metadata and make it all is probably the only long fast, let's say fundraising platform that is giving founders and investors",
+      "replacement": " they create the tokenomics, the mechanism to launch a token, how you can become early supporter with a little amount of money. I think we don't have the mechanism, I don't want to mention all the long fast, but we don't have the real mechanism to give ownership on them. I think MetaDAO and Backable is probably the only long fast, let's say fundraising platform that is giving founders and investors"
+    },
+    {
+      "index": 43,
+      "start": 1461.17,
+      "end": 1489.5,
+      "original": " the way to align the goals and to provide real ownership because like those are not new but we have seen the past some problems with the dows and I think metal I will be fixing this I think it's the only and the best way to boost rapper community to answer talking but at the same time I need to say it's not easy it's like",
+      "replacement": " the way to align the goals and to provide real ownership because like those are not new but we have seen the past some problems with the dows and I think MetaDAO will be fixing this I think it's the only and the best way to boost rapper community to answer talking but at the same time I need to say it's not easy it's like"
+    },
+    {
+      "index": 47,
+      "start": 1556.62,
+      "end": 1583.92,
+      "original": " I really believe in the decision markets until Darchea and it's something that I can talk over some hours if you want. I think maybe not ours but maybe you can talk about it for a few minutes. What exactly does it mean to have ownership in the company? What are decision markets? How does it work? Why do you believe this is the best way to align founders and investors and how do you think it differs from?",
+      "replacement": " I really believe in the decision markets futarchy and it's something that I can talk over some hours if you want. I think maybe not ours but maybe you can talk about it for a few minutes. What exactly does it mean to have ownership in the company? What are decision markets? How does it work? Why do you believe this is the best way to align founders and investors and how do you think it differs from?"
+    },
+    {
+      "index": 49,
+      "start": 1611.1,
+      "end": 1636.22,
+      "original": " is really a mess like you can become the biggest holder of a company with one hundred bucks two hundred bucks and this is not what a founder was like you don't want a person that just puts a little amount of money and calls the ten percent of the company that is probably not the way to build a serious company that is mostly the nineteen nineteen eight ninety five percent of the long class",
+      "replacement": " is really a mess like you can become the biggest holder of a company with one hundred bucks two hundred bucks and this is not what a founder was like you don't want a person that just puts a little amount of money and calls the ten percent of the company that is probably not the way to build a serious company that is mostly the nineteen nineteen eight ninety five percent of the long class [Launchpad percentage unclear; no precise comparative statistic verified.]"
+    },
+    {
+      "index": 50,
+      "start": 1636.22,
+      "end": 1665.49,
+      "original": " And then you have another landfabs that are trying to create another kind of tokenomics, more serious boost rock, like metal ion makeable. And I think this is probably the best way to create a serious company. The other way is just speculation and probably that. With that say, what is future, the decision markets and why I think is the best way to manage a company. I probably don't think it's only the best way to manage a company that is on this cushion. Also, I think...",
+      "replacement": " And then you have another landfabs that are trying to create another kind of tokenomics, more serious boost rock, like MetaDAO makeable. And I think this is probably the best way to create a serious company. The other way is just speculation and probably that. With that say, what is future, the decision markets and why I think is the best way to manage a company. I probably don't think it's only the best way to manage a company that is on this cushion. Also, I think..."
+    },
+    {
+      "index": 51,
+      "start": 1665.49,
+      "end": 1693.39,
+      "original": " with institutions but future Q&A decision markets is some kind of, if he discovered or created an economist, Robin Kanzon, he's a advisor of Medallao and Beikub. He created this in 1990-19 eggs around that and it's a way to take decisions. There are different ways to implement Q&A decision markets but it's a way to take decisions.",
+      "replacement": " with institutions but futarchy and decision markets is some kind of, if he discovered or created an economist, Robin Hanson, he's a advisor of MetaDAO and Backable. He created this in 1990-19 eggs around that and it's a way to take decisions. There are different ways to implement Q&A decision markets but it's a way to take decisions. [Spoken historical year unclear; Robin Hanson identification is contextual, not date verification.]"
+    },
+    {
+      "index": 52,
+      "start": 1693.39,
+      "end": 1723.06,
+      "original": " using prediction markets to take the decisions instead. For example, on Baker and Metalow, instead of voting, you normally on a Lao, hold one token and with that token you can vote. If you hold more tokens, you have more both power and your votes, it's more valuable. And then here on Metalow, you don't vote.",
+      "replacement": " using prediction markets to take the decisions instead. For example, on Backable and MetaDAO, instead of voting, you normally on a Lao, hold one token and with that token you can vote. If you hold more tokens, you have more both power and your votes, it's more valuable. And then here on MetaDAO, you don't vote."
+    },
+    {
+      "index": 54,
+      "start": 1752.75,
+      "end": 1781.23,
+      "original": " We are watching a lot of improvements and we are watching a lot of, I don't know how to say this, but they really know what is going to happen. Like when we see the body market and the bets on the body market, you really get an accurate rate by the market and accurate, like prediction by the market of what's going to happen. And normally if the 90% is going to happen. So...",
+      "replacement": " We are watching a lot of improvements and we are watching a lot of, I don't know how to say this, but they really know what is going to happen. Like when we see the Polymarket and the bets on the Polymarket, you really get an accurate rate by the market and accurate, like prediction by the market of what's going to happen. And normally if the 90% is going to happen. So..."
+    },
+    {
+      "index": 63,
+      "start": 2007.54,
+      "end": 2036.4,
+      "original": " We don't carry your opinion basically go go to the market and put put the money where your motive is and if you are willing this to make it pass for example for a proposal put the money there and we are going to see that I I've been more and more convinced that this is the best way to Not only come from some business, but I think the social market should be tested really",
+      "replacement": " We don't carry your opinion basically go go to the market and put put the money where your motive is and if you are willing this to make it pass for example for a proposal put the money there and we are going to see that I I've been more and more convinced that this is the best way to Not only come from some business, but I think the decision market should be tested really"
+    },
+    {
+      "index": 65,
+      "start": 2061.82,
+      "end": 2091.76,
+      "original": " future is the final way of thing for me. So a company like Fanai, I think is going to take advantage and be really, really, really good using decision markets. I mean, this was very passionate and it's great to see you talking about Future Gia as a founder and not just talking to founders about Future Gia, but you mentioned revenue.",
+      "replacement": " future is the final way of thing for me. So a company like Final, I think is going to take advantage and be really, really, really good using decision markets. I mean, this was very passionate and it's great to see you talking about futarchy as a founder and not just talking to founders about futarchy, but you mentioned revenue."
+    },
+    {
+      "index": 67,
+      "start": 2100,
+      "end": 2124.46,
+      "original": " by decision markets. So the same treasury that receives funds from the fund raise from the ICO also receives all the revenue from the product. So I'm curious how you see that when it comes to final wallet, like how do you see the business model? How do you see revenue flowing? How soon do you think the product can actually start to come in profitable?",
+      "replacement": " by decision markets. So the same treasury that receives funds from the fund raise from the ICO also receives all the revenue from the product. So I'm curious how you see that when it comes to Final Wallet, like how do you see the business model? How do you see revenue flowing? How soon do you think the product can actually start to come in profitable?"
+    },
+    {
+      "index": 69,
+      "start": 2155.47,
+      "end": 2185.42,
+      "original": " swaps and fees when you swap, but this is not the main revenue model. Also, we already talk a lot with David and I passionate about the metadata ownership ecosystem. We have like 20 different business already races and running with metadata. So I think we you could integrate different companies, features and have a little percentage of the revenue they",
+      "replacement": " swaps and fees when you swap, but this is not the main revenue model. Also, we already talk a lot with David and I passionate about the MetaDAO ownership ecosystem. We have like 20 different business already races and running with MetaDAO. So I think we you could integrate different companies, features and have a little percentage of the revenue they"
+    },
+    {
+      "index": 72,
+      "start": 2239.36,
+      "end": 2268.69,
+      "original": " all the revenue that the final company is going to make is going to feed the Dowd treasury and of course the Monlea Loas but any amount of money above the Monlea Loas we need a proposal to take out the money of the Dowd treasury and again there is I think where the social markets is also a feature when you need to defend we are ready so",
+      "replacement": " all the revenue that the final company is going to make is going to feed the DAO treasury and of course the monthly allowance but any amount of money above the monthly allowance we need a proposal to take out the money of the DAO treasury and again there is I think where the social markets is also a feature when you need to defend we are ready so"
+    },
+    {
+      "index": 73,
+      "start": 2268.69,
+      "end": 2298.05,
+      "original": " some kind of attacks with the bank Dao and the Umbra and I think we saw this probably a powerful proposal. I think the social markets are the best way to defend about this kind of proposal. We can tell later but yeah. I don't know if I'm missing something about we talked David but we can add of course about the revenue but I think I probably mentioned most of them. No I mean look I think",
+      "replacement": " some kind of attacks with the bank Dao and the Umbra and I think we saw this probably a powerful proposal. I think the decision markets are the best way to defend about this kind of proposal. We can tell later but yeah. I don't know if I'm missing something about we talked David but we can add of course about the revenue but I think I probably mentioned most of them. No I mean look I think"
+    },
+    {
+      "index": 76,
+      "start": 2353.07,
+      "end": 2382.43,
+      "original": " Yeah, thank you, thank you for the question because I think this is really important, more on the bike ecosystem and the metal aisle. And this has been based on my one year of experience watching hundreds of projects right to launch, around 20 that did it successfully. And I think that with a product like a company like final, we need this because if you have already a product",
+      "replacement": " Yeah, thank you, thank you for the question because I think this is really important, more on the Backable ecosystem and the MetaDAO. And this has been based on my one year of experience watching hundreds of projects right to launch, around 20 that did it successfully. And I think that with a product like a company like final, we need this because if you have already a product"
+    },
+    {
+      "index": 78,
+      "start": 2400,
+      "end": 2425.42,
+      "original": " of the minimum race complete. There is five hours to end the race. You can go to bacable.biz and there is a final race there. So why 50K and none more? I think we don't need more. We need like that amount of money to boil and it's like a fierce tech. Like if...",
+      "replacement": " of the minimum race complete. There is five hours to end the race. You can go to Backable.biz and there is a final race there. So why 50K and none more? I think we don't need more. We need like that amount of money to boil and it's like a fierce tech. Like if..."
+    },
+    {
+      "index": 79,
+      "start": 2425.42,
+      "end": 2453.09,
+      "original": " If we can prove with this little amount of money that we can boil this product, we can launch a private beta and we can like provide a product like that people are going to use, we make use and allow gives you the opportunity to race later through meeting the token of course with the proposal.",
+      "replacement": " If we can prove with this little amount of money that we can boil this product, we can launch a private beta and we can like provide a product like that people are going to use, we MetaDAO gives you the opportunity to race later through minting the token of course with the proposal."
+    },
+    {
+      "index": 82,
+      "start": 2511.34,
+      "end": 2537.78,
+      "original": " the token price basically, then you are going to have more people interested and wanting the token and then you can move around that. So it's basically to bootstrap and test that we can do this product and if we pass this year's A6 month goal, yeah, okay, I'm talking too much. Okay.",
+      "replacement": " the token price basically, then you are going to have more people interested and wanting the token and then you can move around that. So it's basically to bootstrap and test that we can do this product and if we pass this year's A6 month goal, yeah, okay, I'm talking too much. Okay. [Milestone duration wording unclear.]"
+    },
+    {
+      "index": 87,
+      "start": 2651.07,
+      "end": 2676.67,
+      "original": " in general if anyone by the way in the audience wants to hop on and ask a quick question then you can request and maybe we'll have time for a question or two. But yes, messy if there's anything that you want to add before we close up the space then the stage is yours. Well, I mean there is a lot of things I want to say first of all again thank you for to you and Anika for like",
+      "replacement": " in general if anyone by the way in the audience wants to hop on and ask a quick question then you can request and maybe we'll have time for a question or two. But yes, messy if there's anything that you want to add before we close up the space then the stage is yours. Well, I mean there is a lot of things I want to say first of all again thank you for to you and Ika for like"
+    },
+    {
+      "index": 88,
+      "start": 2676.67,
+      "end": 2700,
+      "original": " Like I said, I've been documented, you come into Solana and we have been with this great relationship. I don't know what it is, but something like about ICA and you and how you, we create this kind of friendship partnership, I don't know how to say. So basically, I'm going to give my best to",
+      "replacement": " Like I said, I've been documented, you come into Solana and we have been with this great relationship. I don't know what it is, but something like about Ika and you and how you, we create this kind of friendship partnership, I don't know how to say. So basically, I'm going to give my best to"
+    },
+    {
+      "index": 89,
+      "start": 2700,
+      "end": 2728.94,
+      "original": " I've been searching for this kind of opportunities. I know how the metalal, unbreakable ownership coins ecosystem works. And I think we need more people like you, the nicotine. You are really compromised with the space. You are building some kind of",
+      "replacement": " I've been searching for this kind of opportunities. I know how the MetaDAO, unbreakable ownership coins ecosystem works. And I think we need more people like you, the nicotine. You are really compromised with the space. You are building some kind of"
+    },
+    {
+      "index": 91,
+      "start": 2753.68,
+      "end": 2780.51,
+      "original": " If we top up in the space, you can see the post or the final ICO is live. You have the link there. You can go to the link and look at the viable site, read everything. And if you like to invest, I will very, very thankful for you, with you. Everyone on the race is getting the same price. The price is going to be",
+      "replacement": " If we top up in the space, you can see the post or the final ICO is live. You have the link there. You can go to the link and look at the Backable site, read everything. And if you like to invest, I will very, very thankful for you, with you. Everyone on the race is getting the same price. The price is going to be"
+    },
+    {
+      "index": 92,
+      "start": 2780.51,
+      "end": 2809.54,
+      "original": " in the middle of 0.005 and 1 cent. So because I can take between 50k and 100k depends on how much money is raised. Right now we are on 40k so if the race doesn't happen, all the money is going to be reformed and if the race happens, everyone is going to take the same price of the token.",
+      "replacement": " in the middle of 0.005 and 1 cent. So because I can take between 50k and 100k depends on how much money is raised. Right now we are on 40k so if the race doesn't happen, all the money is going to be reformed and if the race happens, everyone is going to take the same price of the token. [Indicative token-price units remain uncertain after recheck; do not infer precise terms.]"
+    },
+    {
+      "index": 93,
+      "start": 2809.54,
+      "end": 2838.4,
+      "original": " initial price and i will suggest that if you are investing in this bond sale in the first hours because you are giving up the 80% of the money you invested that is going to the doubt treasury so if you see some people start selling at the same seconds is is probably the dumb best thing you can do on bankable and metal out because you are giving up to the 80% because all the money will raise that for example let's say we raise",
+      "replacement": " initial price and i will suggest that if you are investing in this bond sale in the first hours because you are giving up the 80% of the money you invested that is going to the DAO treasury so if you see some people start selling at the same seconds is is probably the dumb best thing you can do on Backable and MetaDAO because you are giving up to the 80% because all the money will raise that for example let's say we raise [Possible missing negation in sell/don't-sell wording remains unresolved; not reliable investment guidance.]"
+    },
+    {
+      "index": 94,
+      "start": 2838.4,
+      "end": 2867.41,
+      "original": " the 50k, 80% of the 50k is going to go to the doubt treasury, that is 40k and then that 10k is going to be to the initial liquidity pool that is going to set up the initial price that everybody is going to receive. So basically investing before the sense on the next 5 hours, you are going to probably take one of the best prices of final and I'm going to work hard.",
+      "replacement": " the 50k, 80% of the 50k is going to go to the DAO treasury, that is 40k and then that 10k is going to be to the initial liquidity pool that is going to set up the initial price that everybody is going to receive. So basically investing before the sense on the next 5 hours, you are going to probably take one of the best prices of final and I'm going to work hard."
+    },
+    {
+      "index": 96,
+      "start": 2897.15,
+      "end": 2927.06,
+      "original": " We need to make easier for all these people, the more, but we also, like David said, we need to give Oshee's crypto, she's the way to not have the trade off of crypto, have set ghost study, but also with user experience, that is what they need. So that is probably everything. Thank you very much for everyone listening. I really, really, really appreciate your time here.",
+      "replacement": " We need to make easier for all these people, the more, but we also, like David said, we need to give Oshee's crypto, she's the way to not have the trade off of crypto, have self-custody, but also with user experience, that is what they need. So that is probably everything. Thank you very much for everyone listening. I really, really, really appreciate your time here."
+    },
+    {
+      "index": 98,
+      "start": 2955.71,
+      "end": 2985.84,
+      "original": " and give back to the community. So if everyone is listening to me, I invite you to invest on the final ICO on Beikable. And yeah, thank you very much to the EKATIN for this. This is a big opportunity for me. I'm going to take advantage of this. So thank you very much for this space. Thank you so much for joining us. My seat was a pleasure. There was a request from N.B. Crypto, but I think he dropped off. So I don't know.",
+      "replacement": " and give back to the community. So if everyone is listening to me, I invite you to invest on the final ICO on Backable. And yeah, thank you very much to the Ika for this. This is a big opportunity for me. I'm going to take advantage of this. So thank you very much for this space. Thank you so much for joining us. My seat was a pleasure. There was a request from N.B. Crypto, but I think he dropped off. So I don't know."
+    },
+    {
+      "index": 100,
+      "start": 3000.02,
+      "end": 3029.97,
+      "original": " probably connectivity issues. Anyway, thank you so much for being with us. Messi is very available on X and on Telegram. And so if you have any other questions or you want to talk to him about final, about decision markets and future key that he's very passionate about, then feel free to reach out. And if you happen to be in London for Hacker House or next week,",
+      "replacement": " probably connectivity issues. Anyway, thank you so much for being with us. Messi is very available on X and on Telegram. And so if you have any other questions or you want to talk to him about final, about decision markets and futarchy that he's very passionate about, then feel free to reach out. And if you happen to be in London for Hacker House or next week,"
+    },
+    {
+      "index": 101,
+      "start": 3029.97,
+      "end": 3063.18,
+      "original": " for breakpoint and come visit us. We're going to have a booth for Ika and Messi will be here as well. So you'll be able to meet him and talk about final. And yeah, having said that, I think it's time to end the space. See Lumis, is there anything that you want to add? OK, I think he's doing his rogging. But anyway, thank you, everyone, for joining.",
+      "replacement": " for breakpoint and come visit us. We're going to have a booth for Ika and Messi will be here as well. So you'll be able to meet him and talk about final. And yeah, having said that, I think it's time to end the space. See Lumis, is there anything that you want to add? OK, I think he's doing his rogging. But anyway, thank you, everyone, for joining. [Closing name unclear.]"
+    },
+    {
+      "index": 102,
+      "start": 3063.18,
+      "end": 3092.99,
+      "original": " This has been great. We are very excited about final and the journey ahead. I think this is one of the most exciting use cases of the ICA. And I think once final goes live, people are going to really see the power and the value that ICA brings to the space, which is super exciting for me after working on this infrastructure for over four years, almost five years now. Thank you very much, everyone.",
+      "replacement": " This has been great. We are very excited about final and the journey ahead. I think this is one of the most exciting use cases of the Ika. And I think once final goes live, people are going to really see the power and the value that Ika brings to the space, which is super exciting for me after working on this infrastructure for over four years, almost five years now. Thank you very much, everyone."
+    }
+  ],
+  "targetedRechecks": {
+    "sha256": "c6670e92d456b51ee4468201a89a4547ee4cca41b178e917b51e0e5d0d7350aa",
+    "model": "base.en CPU int8, beam5, no VAD, altered clip boundaries; verified spelling prompt, no numeric prompt.",
+    "passes": [
+      {
+        "start": 1600,
+        "end": 1710,
+        "outcome": "Hanson name corrected contextually; percentage and historical year unresolved."
+      },
+      {
+        "start": 2375,
+        "end": 2490,
+        "outcome": "Second pass supports50k minimum/100k maximum and roughly40k/80% committed at recording time; not final proceeds."
+      },
+      {
+        "start": 2770,
+        "end": 2875,
+        "outcome": "Recheck corrupts price units and does not recover negation; rejected as wholesale replacement. Uncertainty marked inline."
+      },
+      {
+        "start": 3000,
+        "end": 3109.632,
+        "outcome": "Closing name still unclear; isolated final You token rejected as insufficient speech evidence."
+      }
+    ]
+  },
+  "validation": {
+    "check": "62 tests and TypeScript passed",
+    "build": "Production build passed",
+    "localProduction": "Ika reader200, correct publisher label,11 original sections, available transcript in agent index, exact JSON segments/provenance, text/JSON attachment downloads, inline uncertainty and original timestamp guide; homepage200 and Radio33-35 assets200.",
+    "preservation": "Exact equality for all previous resource/note/transcript records except the existing Ika metadata and note deliberately upgraded. Original Ika ID/date retained."
+  }
+}

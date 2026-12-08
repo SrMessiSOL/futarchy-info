@@ -1,0 +1,34 @@
+{
+  "checkedAt": "2026-12-08",
+  "mergeCommit": "f43c68b6115be4f6fccd34429b7b4e035016ea86",
+  "deploymentRun": 47980753953,
+  "deploymentConclusion": "success",
+  "libraryValidationRun": 47980753917,
+  "validationConclusion": "success",
+  "production": "https://futarchy.info",
+  "verifiedMainAndDetailFields": [
+    "title",
+    "date",
+    "dateKind",
+    "url",
+    "sourceUrl",
+    "description",
+    "evidenceNote"
+  ],
+  "verifiedResourceIds": [
+    "research-01resolved-weekly-2026-12-06",
+    "metadao-proph3t-consumer-app-strategy-2026",
+    "umbra-ten-million-private-volume-2026",
+    "hanson-low-vibes-metric-governance-2026",
+    "ownership-radio-33-recording",
+    "ownership-radio-34-recording",
+    "ownership-radio-35-recording",
+    "syndicate-seeker-solana-mobile-announcement-2026"
+  ],
+  "heldReportIds": [
+    "ownership-report-25-recording",
+    "ownership-report-26-recording",
+    "ownership-report-27-recording"
+  ],
+  "homepageStatus": 200
+}

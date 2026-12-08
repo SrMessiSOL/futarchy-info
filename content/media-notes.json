@@ -7196,5 +7196,350 @@
       "textUrl": "/api/transcripts/ownership-report-24-recording",
       "jsonUrl": "/api/transcripts/ownership-report-24-recording?format=json"
     }
+  },
+  {
+    "resourceId": "ownership-radio-33-recording",
+    "checkedAt": "2026-12-08",
+    "reviewMethod": "base.en / faster-whisper 1.2.1 / CPU int8 / batch16 / beam1 / five-minute chunks / VAD enabled; contextual text review; full-file integrity check; selected audio rechecks documented separately.",
+    "reviewBoundary": "All recovered machine-generated text read in context on December 8, 2026, with targeted terminology edits. Full audio decoded and its duration compared with the complete replay manifest. This is not full manual listening, a verified verbatim record, independent validation of names/numbers, financial reporting, legal rights, product delivery or security. Uncertain passages and intervals without recognized text remain disclosed. Sendr fundraising, licensing and operating metrics are attributed October statements, not current verified status. Ika security descriptions and proposed developer tools are speaker claims, not an implementation audit.",
+    "sections": [
+      {
+        "start": "05:00",
+        "topic": "Opening and MetaDAO proposal discussion"
+      },
+      {
+        "start": "14:15",
+        "topic": "Sendr team and remittance problem"
+      },
+      {
+        "start": "18:20",
+        "topic": "Fiat-to-stablecoin settlement rails and target users"
+      },
+      {
+        "start": "37:48",
+        "topic": "Proposed raise and token utility"
+      },
+      {
+        "start": "42:30",
+        "topic": "Token rights, treasury revenue and possible equity financing"
+      },
+      {
+        "start": "01:11:20",
+        "topic": "Ika, self-custody and hardware-wallet supply chains"
+      },
+      {
+        "start": "01:24:00",
+        "topic": "Passkeys, YubiKeys and recovery policies"
+      },
+      {
+        "start": "01:42:00",
+        "topic": "Developer tools and mainnet preparation"
+      },
+      {
+        "start": "01:52:20",
+        "topic": "Ownership ecosystem and business-development incentives"
+      }
+    ],
+    "transcript": {
+      "status": "available",
+      "permission": {
+        "grantedBy": "OwnershipFM team member in this chat",
+        "grantedAt": "2026-10-12",
+        "scope": "Existing OwnershipFM recordings and transcripts; excludes other publishers"
+      },
+      "sha256": "e5a9f164d7bcd91d2fd448915f247b7c9b0ab4e5bdec9ade0371e56f7a7688b2",
+      "textUrl": "/api/transcripts/ownership-radio-33-recording",
+      "jsonUrl": "/api/transcripts/ownership-radio-33-recording?format=json"
+    },
+    "editorialChecks": [
+      {
+        "start": 0,
+        "end": 7911.552,
+        "status": "contextual-text-review",
+        "note": "All generated text read. Core MetaDAO, Backable, Areal Finance, Ika and authentication terminology corrected contextually. Personal names, regulatory statements and financial figures are not independently verified.",
+        "sources": [
+          "https://x.com/i/spaces/1nGeLMpBzaoKX"
+        ]
+      },
+      {
+        "start": 5405,
+        "end": 5453,
+        "status": "targeted-machine-audio-recheck",
+        "note": "A second ASR pass with different segmentation and decoding supports “cannot spend anything” for the recovery-only YubiKey, correcting the first pass’s reversed negation. This is a machine audio recheck, not manual listening or verification of an implemented policy.",
+        "sources": [
+          "https://x.com/i/spaces/1nGeLMpBzaoKX"
+        ]
+      },
+      {
+        "start": 4590,
+        "end": 4655,
+        "status": "targeted-machine-audio-recheck",
+        "note": "Second ASR pass supports Ika mode. Authentication-key spellings normalized; complete implementation and security guarantees not verified.",
+        "sources": [
+          "https://x.com/i/spaces/1nGeLMpBzaoKX"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "ownership-radio-34-recording",
+    "checkedAt": "2026-12-08",
+    "reviewMethod": "base.en / faster-whisper 1.2.1 / CPU int8 / batch16 / beam1 / five-minute chunks / VAD enabled; contextual text review; full-file integrity check; selected audio rechecks documented separately.",
+    "reviewBoundary": "All recovered machine-generated text read in context on December 8, 2026, with targeted terminology edits. Full audio decoded and its duration compared with the complete replay manifest. This is not full manual listening, a verified verbatim record, independent validation of names/numbers, financial reporting, legal rights, product delivery or security. Uncertain passages and intervals without recognized text remain disclosed. October plans are not treated as current December launch announcements. The fundraising commitments total remains unclear after two machine passes and is marked inline. Hypothetical pool arithmetic, vesting, fees/referrals and possible Umbra, Solomon, Rip Cars or Omnipair collaborations are not independently verified or confirmed integrations.",
+    "sections": [
+      {
+        "start": "07:09",
+        "topic": "MimiKrew and Pokémon collecting"
+      },
+      {
+        "start": "12:20",
+        "topic": "Spark curation and working with MetaDAO"
+      },
+      {
+        "start": "15:50",
+        "topic": "Earlier raise and planned alpha"
+      },
+      {
+        "start": "22:50",
+        "topic": "Allowance and team-token discussion"
+      },
+      {
+        "start": "30:00",
+        "topic": "Collector Crypt inventory and collective openings"
+      },
+      {
+        "start": "34:00",
+        "topic": "Pooling USDC and sharing card-sale proceeds"
+      },
+      {
+        "start": "36:00",
+        "topic": "Fees, treasury and referral discussion"
+      },
+      {
+        "start": "45:00",
+        "topic": "Buying a card from the pool"
+      },
+      {
+        "start": "50:00",
+        "topic": "Private-pool plans"
+      },
+      {
+        "start": "01:00:00",
+        "topic": "Solana, decision markets and potential ecosystem collaborations"
+      }
+    ],
+    "transcript": {
+      "status": "available",
+      "permission": {
+        "grantedBy": "OwnershipFM team member in this chat",
+        "grantedAt": "2026-10-12",
+        "scope": "Existing OwnershipFM recordings and transcripts; excludes other publishers"
+      },
+      "sha256": "c5b71327d41e812a79881a08808f184083d88818704a60443332253d6173b635",
+      "textUrl": "/api/transcripts/ownership-radio-34-recording",
+      "jsonUrl": "/api/transcripts/ownership-radio-34-recording?format=json"
+    },
+    "editorialChecks": [
+      {
+        "start": 0,
+        "end": 4240.0853125,
+        "status": "contextual-text-review",
+        "note": "All generated text read. MimiKrew, Mathis, Collector Crypt, MetaDAO, Backable and Robin Hanson spellings corrected where context supports them. The Mimikyu Pokémon reference is distinct from the project name.",
+        "sources": [
+          "https://x.com/i/spaces/1pKkOXBOmWjKj"
+        ]
+      },
+      {
+        "start": 935,
+        "end": 983,
+        "status": "unresolved-amount",
+        "note": "Two machine audio passes leave the total commitments amount unclear (ASR:3050k). Do not infer a precise total from the separately stated target or approximate oversubscription; original digits retained with an uncertainty marker.",
+        "sources": [
+          "https://x.com/i/spaces/1pKkOXBOmWjKj"
+        ]
+      },
+      {
+        "start": 2657,
+        "end": 2789,
+        "status": "uncertain-example",
+        "note": "The hypothetical pool contributions and percentages are internally inconsistent or unclear; no corrected payout arithmetic is inferred.",
+        "sources": [
+          "https://x.com/i/spaces/1pKkOXBOmWjKj"
+        ]
+      },
+      {
+        "start": 2186,
+        "end": 2246,
+        "status": "attributed-fee-claim",
+        "note": "Guest describes5% total fees split between opening/sellback. Referral statements and the host’s later interpretation are not reconciled into independently verified current rates.",
+        "sources": [
+          "https://x.com/i/spaces/1pKkOXBOmWjKj"
+        ]
+      },
+      {
+        "start": 4200,
+        "end": 4240.0853125,
+        "status": "episode-identity",
+        "note": "Closing ASR says Radio24; primary Space metadata and opening identify this recording as Radio34. Original closing words retained pending listening; no duplicate Radio24 entry created.",
+        "sources": [
+          "https://x.com/i/spaces/1pKkOXBOmWjKj"
+        ]
+      },
+      {
+        "start": 7.98,
+        "end": 271.15,
+        "status": "uncertain-timing",
+        "note": "Opening ASR segment spans more than four minutes. Its wide interval may include pauses or inaccurate boundary alignment; absence of a scanner gap does not establish continuous speech. Original timestamps retained pending dedicated alignment/listening.",
+        "sources": [
+          "https://x.com/i/spaces/1pKkOXBOmWjKj"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "ownership-radio-35-recording",
+    "checkedAt": "2026-12-08",
+    "reviewMethod": "base.en / faster-whisper 1.2.1 / CPU int8 / batch16 / beam1 / five-minute chunks / VAD enabled; contextual text review; full-file integrity check; selected audio rechecks documented separately.",
+    "reviewBoundary": "All recovered machine-generated text read in context on December 8, 2026, with targeted terminology edits. Full audio decoded and its duration compared with the complete replay manifest. This is not full manual listening, a verified verbatim record, independent validation of names/numbers, financial reporting, legal rights, product delivery or security. Uncertain passages and intervals without recognized text remain disclosed. 1tap is described as devnet-only in this December6 discussion; Finagotchi fundraising and integrations with Final are prospective. RTP is not a player’s chance of winning or a guaranteed vault yield. Ranger is a brief retrospective example, not a promotional update about an operating business. Long opening gaps, unclear figures, hardware specifications and third-party project names remain disclosed.",
+    "sections": [
+      {
+        "start": "12:33",
+        "topic": "Opening after technical issues"
+      },
+      {
+        "start": "23:44",
+        "topic": "1tap and building on MagicBlock"
+      },
+      {
+        "start": "32:30",
+        "topic": "Devnet game mechanics and vault risk"
+      },
+      {
+        "start": "43:30",
+        "topic": "Custody, onboarding and withdrawal claims"
+      },
+      {
+        "start": "52:20",
+        "topic": "Proposed protocol fees and distribution"
+      },
+      {
+        "start": "55:00",
+        "topic": "MetaDAO fundraising and decision-market governance"
+      },
+      {
+        "start": "01:02:30",
+        "topic": "Finagotchi preorders and manufacturing"
+      },
+      {
+        "start": "01:07:10",
+        "topic": "Hardware companion, wallets and onboarding"
+      },
+      {
+        "start": "01:22:20",
+        "topic": "Possible fundraising and shipment delays"
+      },
+      {
+        "start": "01:30:40",
+        "topic": "Host’s Final update and building in public"
+      },
+      {
+        "start": "01:42:10",
+        "topic": "Final product plans and prospective beta timeline"
+      }
+    ],
+    "transcript": {
+      "status": "available",
+      "permission": {
+        "grantedBy": "OwnershipFM team member in this chat",
+        "grantedAt": "2026-10-12",
+        "scope": "Existing OwnershipFM recordings and transcripts; excludes other publishers"
+      },
+      "sha256": "b1d8180839a8c57bb8d9229d6a2d1a446011a04c566e73d93ad092cb9d237afa",
+      "textUrl": "/api/transcripts/ownership-radio-35-recording",
+      "jsonUrl": "/api/transcripts/ownership-radio-35-recording?format=json"
+    },
+    "editorialChecks": [
+      {
+        "start": 0,
+        "end": 6859.626688,
+        "status": "contextual-text-review",
+        "note": "Generated text reviewed contextually with actor/technical spelling corrections and original figures preserved or explicitly marked unclear. No full manual listening or independent product/security/financial audit.",
+        "sources": [
+          "https://x.com/i/spaces/1YRpgvpbpNyPAd"
+        ]
+      },
+      {
+        "start": 1528.8,
+        "end": 1558.99,
+        "status": "targeted-machine-audio-recheck",
+        "note": "Different audio segmentation and beam5 ASR recovered the MagicBlock passage hidden by an initial repeated-word loop. Original text and replacement are retained in correction evidence; timestamps unchanged.",
+        "sources": [
+          "https://x.com/i/spaces/1YRpgvpbpNyPAd"
+        ]
+      },
+      {
+        "start": 2100,
+        "end": 2155,
+        "status": "uncertain-figures",
+        "note": "The target RTP figure is unclear and marked inline. RTP, fees on volume and an annualized return are different metrics; spoken yield/performance claims are not independently verified.",
+        "sources": [
+          "https://x.com/i/spaces/1YRpgvpbpNyPAd"
+        ]
+      },
+      {
+        "start": 3227.4,
+        "end": 3255.3,
+        "status": "uncertain-figures",
+        "note": "The protocol-fee split wording is unclear and marked inline rather than inferred from arithmetic.",
+        "sources": [
+          "https://x.com/i/spaces/1YRpgvpbpNyPAd"
+        ]
+      },
+      {
+        "start": 4119.9,
+        "end": 4144.3,
+        "status": "uncertain-hardware-specification",
+        "note": "Chip designation and frequency figures are unverified ASR output; no hardware model or radio specifications inferred.",
+        "sources": [
+          "https://x.com/i/spaces/1YRpgvpbpNyPAd"
+        ]
+      },
+      {
+        "start": 4559,
+        "end": 4587.6,
+        "status": "historical-reporting",
+        "note": "Ranger is discussed retrospectively as a fundraising/accountability example, not promoted as an active business. Guest recollections and criticism are not independently substantiated here.",
+        "sources": [
+          "https://x.com/i/spaces/1YRpgvpbpNyPAd"
+        ]
+      },
+      {
+        "start": 4701,
+        "end": 4759.5,
+        "status": "unresolved-project-name",
+        "note": "Past project name remains unclear; not assigned to Paystream or any registry project from contextual guesses.",
+        "sources": [
+          "https://x.com/i/spaces/1YRpgvpbpNyPAd"
+        ]
+      },
+      {
+        "start": 6498,
+        "end": 6538,
+        "status": "targeted-machine-audio-recheck",
+        "note": "Second pass renders54 wallets supporting the50K raise. The count is fundraiser participation in context, not supported app wallets or chains; first-pass hesitation retained and exact figures remain unaudited. Waitlist requests are not active users.",
+        "sources": [
+          "https://x.com/i/spaces/1YRpgvpbpNyPAd"
+        ]
+      },
+      {
+        "start": 6220,
+        "end": 6258,
+        "status": "recheck-not-accepted",
+        "note": "Second-pass self-custody wording repeats material and was not accepted as a replacement. Contextual Ika/self-custody spelling corrections are distinct from validation of signing or recovery claims.",
+        "sources": [
+          "https://x.com/i/spaces/1YRpgvpbpNyPAd"
+        ]
+      }
+    ]
   }
 ]

@@ -22394,17 +22394,17 @@
     "addedAt": "2026-12-08",
     "checkedAt": "2026-12-08",
     "id": "ownership-radio-33-recording",
-    "title": "Ownership Radio #33",
+    "title": "Ownership Radio #33: Sendr, Ika and Ownership",
     "author": "Ownership Radio",
     "date": "2026-10-18",
     "type": "podcast",
     "url": "https://x.com/i/spaces/1nGeLMpBzaoKX",
-    "description": "Official X Space replay with Sendr among the listed speakers. The publisher announcement also advertised MimiKrew; the replay’s speaker list alone does not establish every advertised guest attended. Replay metadata reviewed; discussion content has not yet been transcribed or fully listened to.",
+    "description": "Sendr’s team discusses stablecoin remittance rails, target users, a proposed raise and token utility. The host questions how revenue, the DAO and possible equity financing relate. A later Ika conversation covers self-custody, hardware-wallet supply chains, passkeys and recovery policies. These are October discussions and guest claims; licensing, funding, releases and security are not independently verified.",
     "tags": [
       "MetaDAO",
       "Ownership Radio"
     ],
-    "evidenceNote": "Normal browser shows ended Space and Play recording control; approximate displayed duration two hours. Public primary Space metadata release_timestamp 1792335921 establishes the October 18 broadcast start, separate from the announcement on October 17. No complete listening, transcript or discussion summary claimed. Advertised guest lists are not treated as confirmed attendance.",
+    "evidenceNote": "Recovered public replay audio, fully decoded (7911.552 seconds) and matched to the complete VOD manifest. All generated text read in context with documented terminology corrections and structural quality triage. Machine audio rechecks are distinct from manual listening. Audio/research/published-segment hashes, corrections, unresolved wording and source limits are in maintenance/ownership-radio-33-35-review-2026-12-08/evidence.json. Sendr fundraising, licensing and operating metrics are attributed October statements, not current verified status. Ika security descriptions and proposed developer tools are speaker claims, not an implementation audit.",
     "sourceUrl": "https://x.com/i/spaces/1nGeLMpBzaoKX"
   },
   {
@@ -22419,13 +22419,13 @@
     "date": "2026-10-25",
     "type": "podcast",
     "url": "https://x.com/i/spaces/1pKkOXBOmWjKj",
-    "description": "Official X Space replay listing MimiKrew as a speaker, following an announcement also advertising Artisan and Walletor. The announcement is not evidence that every advertised guest attended. Replay metadata reviewed; the recording still needs transcription and substantive discussion review.",
+    "description": "MimiKrew and Spark discuss collective Pokémon pack openings, using Collector Crypt’s inventory, pooling USDC and distributing card-sale proceeds. They describe fees, referrals, a previous raise and plans for an alpha and private pools. The October 25 interview’s “tomorrow” rollout and later features remain plans in this historical account; live operation, returns and exact financial terms are not independently verified.",
     "tags": [
       "MetaDAO",
       "Ownership Radio",
       "project:mimikrew"
     ],
-    "evidenceNote": "Normal browser shows ended Space and Play recording control; approximate displayed duration one hour. Public primary Space metadata release_timestamp 1792940429 establishes the October 25 broadcast start, separate from the announcement on October 24. No complete listening, transcript or discussion summary claimed. Advertised guest lists are not treated as confirmed attendance.",
+    "evidenceNote": "Recovered public replay audio, fully decoded (4240.085 seconds) and matched to the complete VOD manifest. All generated text read in context with documented terminology corrections and structural quality triage. Machine audio rechecks are distinct from manual listening. Audio/research/published-segment hashes, corrections, unresolved wording and source limits are in maintenance/ownership-radio-33-35-review-2026-12-08/evidence.json. October plans are not treated as current December launch announcements. The fundraising commitments total remains unclear after two machine passes and is marked inline. Hypothetical pool arithmetic, vesting, fees/referrals and possible Umbra, Solomon, Rip Cars or Omnipair collaborations are not independently verified or confirmed integrations.",
     "sourceUrl": "https://x.com/i/spaces/1pKkOXBOmWjKj"
   },
   {
@@ -22435,17 +22435,20 @@
     "addedAt": "2026-12-08",
     "checkedAt": "2026-12-08",
     "id": "ownership-radio-35-recording",
-    "title": "Ownership Radio #35",
+    "title": "Ownership Radio #35: 1tap, Finagotchi and Final",
     "author": "Ownership Radio",
     "date": "2026-12-06",
     "type": "podcast",
     "url": "https://x.com/i/spaces/1YRpgvpbpNyPAd",
-    "description": "Official X Space replay shown as ended, with 1tap among the listed speakers. The publisher advertised Finagotchi, 1tap and Final for Sunday’s show. These are announced topics, not a reviewed account of the conversation or proof that all advertised guests attended. Transcription and full discussion review remain pending.",
+    "description": "1tap discusses its devnet price-prediction game, MagicBlock integration, vault risk and planned fee-sharing model. Finagotchi discusses its financial-habit hardware companion, delayed preorders, manufacturing and possible future fundraising. The host shares a Final update, alongside MetaDAO governance and self-custody discussion. Product, funding and security statements remain attributed claims; proposed launches and integrations are not verified execution.",
     "tags": [
       "MetaDAO",
-      "Ownership Radio"
+      "Ownership Radio",
+      "1tap",
+      "Finagotchi",
+      "project:final-wallet"
     ],
-    "evidenceNote": "Normal browser shows ended Space, approximately one hour, host/speaker list and Play recording control. Public platform metadata release_timestamp 1796572819 establishes December 6, 2026 at 16:00:19 UTC, distinct from the announced 15:00 UTC schedule. Existing extractor only accepted 13-character IDs; a temporary in-memory parser adjustment allowed the actual 14-character ID and recovered primary metadata without changing authentication or protections. No audio recovered, full listening or discussion review claimed.",
+    "evidenceNote": "Recovered public replay audio, fully decoded (6859.627 seconds) and matched to the complete VOD manifest. All generated text read in context with documented terminology corrections and structural quality triage. Machine audio rechecks are distinct from manual listening. Audio/research/published-segment hashes, corrections, unresolved wording and source limits are in maintenance/ownership-radio-33-35-review-2026-12-08/evidence.json. 1tap is described as devnet-only in this December6 discussion; Finagotchi fundraising and integrations with Final are prospective. RTP is not a player’s chance of winning or a guaranteed vault yield. Ranger is a brief retrospective example, not a promotional update about an operating business. Long opening gaps, unclear figures, hardware specifications and third-party project names remain disclosed.",
     "sourceUrl": "https://x.com/i/spaces/1YRpgvpbpNyPAd"
   },
   {

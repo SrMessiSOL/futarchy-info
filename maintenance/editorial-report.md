@@ -1,3 +1,15 @@
+# Ownership Radio #33–#35 audio recovery: December 8, 2026
+
+Verified all eight public PR #157 additions in production main/detail APIs after successful merge deployment47980753953; pending Reports25–27 remain internal. Evidence: maintenance/ownership-radio-33-35-review-2026-12-08/deployment-verification.json.
+
+Recovered all three public X replay audios. Full-file decoding matches complete VOD manifests: Radio33 7911.552s, Radio34 4240.085313s, Radio35 6859.626688s (about5h17m total). No large audio files committed. Original IDs and source/event dates retained.
+
+Add665 locally generated segments (286/152/227), read all generated text in context, with targeted spelling corrections in222 segments and eight targeted machine audio rechecks. This is not full manual listening or independently audited speech/claims. Restore a MagicBlock passage hidden by a severe repeated-word loop in35; correct reversed recovery-key spending negation in33. Reject a later repeated second-pass output rather than treating every recheck as accepted. Preserve original financial digits, raw audio/research hashes and every before/after text edit. Evidence: maintenance/ownership-radio-33-35-review-2026-12-08/evidence.json and audio-integrity.json.
+
+Provide machine-transcript reader, plain text, timestamped JSON and agent download links through existing publication gates. New notes distinguish historical release/fundraising plans from execution, RTP from win probability or guaranteed yield, companion hardware from hardware wallets, and a fundraiser wallet count from app compatibility. Final is linked to its existing funded-project page; no new funded companies inferred. Ranger is retrospective criticism, not an operating-project promotion.
+
+Remaining review: four scanner-detected intervals without reliable text (one in33, three in35), a wide opening timestamp interval in34, uncertain amounts/fee splits/hardware specifications and an unidentified historical project. Radio4 and distinct Radio13 audio remain unresolved. Existing transcripts, projects, publication exceptions and the three pending Report holds are unchanged. New material awaits reviewed merge; no deployment or schedule changes.
+
 # Freshness reconciliation: December 8, 2026
 
 Extend open PR #157 rather than open a second editorial PR. Seven new main-library entries: Radio #33, #34 and #35 replays; December 6 01Resolved briefing; December 7 MetaDAO founder strategy article; Umbra's $10M-volume notice; Hanson's December 5 metric-governance article. Together with the existing Syndicate addition, PR #157 contains eight public additions. Existing records and published transcripts are preserved unchanged.

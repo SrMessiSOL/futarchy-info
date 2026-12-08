@@ -1,0 +1,125 @@
+{
+  "checkedAt": "2026-12-08",
+  "scope": "Focused Final founder, issuer, governance and provider coverage; not an exhaustive web or founder archive claim.",
+  "existingPr": 158,
+  "added": [
+    {
+      "id": "final-srmessi-self-custody-not-enough-2026",
+      "url": "https://x.com/0xSrMessi/status/2118164856649977919",
+      "date": "2026-11-04",
+      "dateKind": "publication",
+      "review": "written-source-read"
+    },
+    {
+      "id": "final-lost-device-recovery-explainer-2026",
+      "url": "https://x.com/finaldotxyz/status/2120176863838343555",
+      "date": "2026-11-10",
+      "dateKind": "publication",
+      "review": "written-source-read"
+    },
+    {
+      "id": "final-rebrand-early-access-fin-2026",
+      "url": "https://x.com/finaldotxyz/status/2122281206008136103",
+      "date": "2026-11-16",
+      "dateKind": "publication",
+      "review": "written-source-read"
+    },
+    {
+      "id": "final-theft-spending-policy-explainer-2026",
+      "url": "https://x.com/finaldotxyz/status/2124633371644973317",
+      "date": "2026-11-22",
+      "dateKind": "publication",
+      "review": "written-source-read"
+    },
+    {
+      "id": "proposal-final-001",
+      "url": "https://backable.biz/decision/FRNt6dd1wATu1EgvEUq5yjEgvdf9msC3nyNTGdbb2rjA",
+      "date": "2026-11-19",
+      "dateKind": "event",
+      "review": "written-source-read"
+    },
+    {
+      "id": "ika-final-wallet-space-2026",
+      "url": "https://x.com/i/spaces/1mdRmXZoYgzKZK",
+      "date": "2026-11-09",
+      "dateKind": "event",
+      "review": "metadata-only"
+    },
+    {
+      "id": "final-ika-devrel-dwallet-explanation-2026",
+      "url": "https://x.com/iamknownasfesal/status/2120109192987963779",
+      "date": "2026-11-10",
+      "dateKind": "publication",
+      "review": "written-source-read"
+    }
+  ],
+  "founderArticleInventory": {
+    "url": "https://x.com/0xSrMessi/articles",
+    "visibleArticleCount": 4,
+    "finalSpecificArticle": "final-srmessi-self-custody-not-enough-2026",
+    "otherVisibleTitles": [
+      "MetaDAO > L2s",
+      "Why you shouldn’t sell your ownership coins",
+      "Futardio. The permissionless launchpad that protects capital and enforces smart decisions on Solana."
+    ],
+    "boundary": "Other titles are outside this Final-specific pass; not added unread or claimed exhausted."
+  },
+  "sourceBoundaries": {
+    "founderArticle": "November4 23:13 BuenosAires display / November5 UTC; historical pre-raise roadmap and proposed terms, not current metrics or production status.",
+    "threads": "All written numbered continuations read. Embedded media and outside crime/loss statistics not audited.",
+    "governance": "Passed platform outcome and separately attributed November29 execution report; instructions/transaction not inspected.",
+    "site": "Live final.xyz early-access page and Free/Pro plans read. Pricing at launch and advertised policy/security claims not independently verified.",
+    "provider": "Affiliated Ika DevRel, not independent press. November19 thesis contains no Final mention and is used only as dated architecture/status background, not added as a Final article."
+  },
+  "replay": {
+    "id": "1mdRmXZoYgzKZK",
+    "title": "Ika x Final Wallet",
+    "timestamp": 1794170600,
+    "release_timestamp": 1794247185,
+    "description": "Twitter Space participated by SrMessi.sol 🇦🇷 「🦑」, fesal 🚬, Final",
+    "uploader": "Ika「🦑」",
+    "sourceUrl": "https://x.com/i/spaces/1mdRmXZoYgzKZK",
+    "manifestDurationSeconds": 3109.632,
+    "endMarker": true,
+    "manifestSha256": "81df6fe370cdb3edfdaf546784aa11e6f02412e232dcfcfc183632665ff01b06",
+    "audioDownloaded": false,
+    "transcriptPublished": false,
+    "review": "Metadata only; future audio review pending."
+  },
+  "navigationFix": {
+    "id": "research-01resolved-weekly-2026-11-15",
+    "reason": "Full November15 briefing already covered Final, but its project tag was missing; add tag, preserve original ID/date/source."
+  },
+  "registryFix": {
+    "id": "final-wallet",
+    "field": "website",
+    "from": "https://finalwallet.app/",
+    "to": "https://final.xyz/",
+    "fundingCheckedAtUnchanged": "2026-12-02"
+  },
+  "omitted": [
+    {
+      "url": "https://x.com/0xSrMessi/status/2127819894318084413",
+      "reason": "December1 positioning restatement read; no materially new product facts beyond the longer founder article and issuer sources."
+    },
+    {
+      "url": "https://x.com/ikadotxyz/status/2119532154464112840",
+      "reason": "November8 reminder superseded by the recording entry, not a second media source."
+    },
+    {
+      "url": "https://x.com/iamknownasfesal/status/2123484904759394331",
+      "reason": "General Ika thesis read; no direct Final mention, kept as background rather than expanding the Final catalog."
+    }
+  ],
+  "remainingGaps": [
+    "Ika-hosted November9 discussion content/audio still unreviewed; no OwnershipFM permission assumed for third-party redistribution.",
+    "Bounded archive/search results do not prove exhaustive Final coverage.",
+    "No independent wallet/contract/security, legal, execution or business-metric audit."
+  ],
+  "validation": {
+    "check": "62 tests and TypeScript passed",
+    "build": "Production build passed",
+    "localApi": "Seven sources match main/detail APIs and Final tags; existing weekly article linked; Ika transcript correctly absent; Radio33-35 transcripts remain available; pending Report holds preserved; homepage200.",
+    "preservation": "Previously prepared sources/transcripts preserved; only existing weekly article navigation and canonical Final website intentionally updated."
+  }
+}

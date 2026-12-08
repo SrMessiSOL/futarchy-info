@@ -20834,13 +20834,14 @@
       "project:jurassic-finance",
       "project:umbra",
       "project:p2p-protocol",
-      "project:mori-finance"
+      "project:mori-finance",
+      "project:final-wallet"
     ],
     "verification": "source-checked",
     "sourceUrl": "https://01resolved.com/research/mori-finance-draws-7-7m-in-commitments-and-jurassic-approves-sale-of-up-to-6m-rawr/",
-    "evidenceNote": "Full briefing read December 1, 2026. November 15 is publication. Underlying transaction execution, business metrics, contractual rights and reported control transfers were not independently audited.",
+    "evidenceNote": "Full briefing read December 1, 2026. November 15 is publication. Underlying transaction execution, business metrics, contractual rights and reported control transfers were not independently audited. Final section rechecked December8: the publisher reports about51K accepted from54 backers and describes private development; linked to Final navigation without duplicating the article. No new independent transaction or current-NAV audit.",
     "addedAt": "2026-12-01",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-08"
   },
   {
     "id": "research-01resolved-weekly-2026-11-22",
@@ -22516,5 +22517,157 @@
     ],
     "evidenceNote": "Full publisher description and all available automatic caption text read December 8. Original YouTube upload date used, distinct from December 8 X amplification. Official MetaDAO December 7 notice says live until December 11 at 19:00 UTC. Directory labels Live; displayed contributions are not accepted proceeds. Kept internal pending completed-raise evidence, consistent with the existing funded-project publication rule; Report appearance is not Ownership Radio participation. Raw captions recovered with permission and hashed in maintenance/freshness-review-2026-12-08/evidence.json; no public transcript endpoint until eligibility established. Audio/names/numbers not fully verified.",
     "sourceUrl": "https://www.youtube.com/watch?v=Lq53HD139rY"
+  },
+  {
+    "type": "article",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "addedAt": "2026-12-08",
+    "checkedAt": "2026-12-08",
+    "id": "final-srmessi-self-custody-not-enough-2026",
+    "title": "Final Wallet: Self-Custody Is Not Enough",
+    "author": "SrMessi",
+    "date": "2026-11-04",
+    "url": "https://x.com/0xSrMessi/status/2118164856649977919",
+    "description": "Final’s founder explains the intended Ika dWallet account, onboarding and recovery model, pre-raise roadmap, token allocation, treasury controls and risks. Written before fundraising, the article describes a private early build with no public customers or revenue at publication. Its milestones and economic terms are historical plans and issuer statements, not current product availability, verified security or a legal classification of the token.",
+    "tags": [
+      "MetaDAO",
+      "project:final-wallet",
+      "Founder",
+      "Research"
+    ],
+    "evidenceNote": "Full six-minute written X article, roadmap, token/governance sections and disclosures read in normal browser. Publication displays November4,2026 at23:13 BuenosAires (November5 UTC); catalog uses the displayed local publication day. November6 raise opening and December2026–February2027 milestones are announced future events in this source, not publication dates or confirmed execution. Ika participation, token rights, legal assertions and security protections not independently verified.",
+    "sourceUrl": "https://x.com/0xSrMessi/status/2118164856649977919"
+  },
+  {
+    "type": "article",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "addedAt": "2026-12-08",
+    "checkedAt": "2026-12-08",
+    "id": "final-lost-device-recovery-explainer-2026",
+    "title": "Final Wallet: Losing Things and Recovering Access",
+    "author": "Final",
+    "date": "2026-11-10",
+    "url": "https://x.com/finaldotxyz/status/2120176863838343555",
+    "description": "Official recovery explainer describes user/network signing shares and a policy that lets a service initiate recovery without spending authority. Its lost-device scenario uses passkeys, a security key and long cancellation windows. The timelines are examples of intended configuration, not tested defaults, a recovery guarantee or proof that the product was production-ready.",
+    "tags": [
+      "MetaDAO",
+      "project:final-wallet",
+      "Product Explainer",
+      "Ika"
+    ],
+    "evidenceNote": "Complete written numbered thread, including the final unnumbered conclusion, read November10 publication timestamp confirmed. Hypothetical12-month/30-day waits are illustrative, not independently verified deployed rules. Embedded media and linked third-party loss statistics not audited; no account/key import, recovery test or implementation/security review performed.",
+    "sourceUrl": "https://x.com/finaldotxyz/status/2120176863838343555"
+  },
+  {
+    "type": "article",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "addedAt": "2026-12-08",
+    "checkedAt": "2026-12-08",
+    "id": "final-rebrand-early-access-fin-2026",
+    "title": "Final Wallet Becomes Final and Opens Early Access Registration",
+    "author": "Final",
+    "date": "2026-11-16",
+    "url": "https://x.com/finaldotxyz/status/2122281206008136103",
+    "description": "Final announces its shorter name, final.xyz website and Fin mascot, and opens early-access registration. The eight-post thread restates the intended seedless, multi-device recovery and freeze experience. A live registration page is not a public wallet release; custody and protection statements remain company claims.",
+    "tags": [
+      "MetaDAO",
+      "project:final-wallet",
+      "Company Update"
+    ],
+    "evidenceNote": "All eight written posts and November16 publication timestamp read in normal browser. Official founder/project profile and final.xyz site reconfirm canonical domain December8. Embedded video/animations not reviewed; no wallet installation or freeze/recovery test. Rebrand announcement is separate from later governed token-metadata changes and third-party listing refreshes.",
+    "sourceUrl": "https://x.com/finaldotxyz/status/2122281206008136103"
+  },
+  {
+    "type": "article",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "addedAt": "2026-12-08",
+    "checkedAt": "2026-12-08",
+    "id": "final-theft-spending-policy-explainer-2026",
+    "title": "Final Wallet: Theft, Spending Limits and Account Freeze",
+    "author": "Final",
+    "date": "2026-11-22",
+    "url": "https://x.com/finaldotxyz/status/2124633371644973317",
+    "description": "Official theft-protection explainer describes a stolen-phone scenario with small single-device spending limits, second-device approval, freezing and replacement-device authorization. These are proposed policy protections and illustrative amounts; the thread does not independently establish deployed safeguards, support availability or protection against every theft scenario.",
+    "tags": [
+      "MetaDAO",
+      "project:final-wallet",
+      "Product Explainer",
+      "Ika"
+    ],
+    "evidenceNote": "Full written thread, numbered posts and final conclusion read with November22 publication timestamp. Quoted November10 recovery thread not duplicated as another new record. Hypothetical amounts and safety waits are not measured outcomes or guaranteed defaults. External crime reporting and product code, custody model, upgrade permissions, hotline and security not independently audited.",
+    "sourceUrl": "https://x.com/finaldotxyz/status/2124633371644973317"
+  },
+  {
+    "type": "article",
+    "dateKind": "event",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "addedAt": "2026-12-08",
+    "checkedAt": "2026-12-08",
+    "id": "proposal-final-001",
+    "title": "FINAL-001: Update the Token Image and Rebrand Links",
+    "author": "Final / Backable",
+    "date": "2026-11-19",
+    "url": "https://backable.biz/decision/FRNt6dd1wATu1EgvEUq5yjEgvdf9msC3nyNTGdbb2rjA",
+    "description": "Proposal to update the FINAL token’s Metaplex metadata URI with the new image and project links while retaining the current update authority, name, symbol and description. The summary proposes no mint, supply, allocation or treasury changes; external token listings are separate. Backable records Passed. November19 is creation, while SrMessi’s November29 post separately reports execution, which was not independently inspected.",
+    "tags": [
+      "MetaDAO",
+      "project:final-wallet",
+      "Governance"
+    ],
+    "evidenceNote": "Full rendered proposal summary, November19 creation date and final Passed status reviewed. Instructions and the Solana execution transaction were not inspected. Founder execution report read at https://x.com/0xSrMessi/status/2126882715945312349 (November29); this is attributed reporting, not an independent execution audit. Creation date is not the market-launch, outcome or execution date. Separate third-party listing caches are outside the proposed URI-only action.",
+    "sourceUrl": "https://backable.biz/decision/FRNt6dd1wATu1EgvEUq5yjEgvdf9msC3nyNTGdbb2rjA"
+  },
+  {
+    "type": "podcast",
+    "dateKind": "event",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "addedAt": "2026-12-08",
+    "checkedAt": "2026-12-08",
+    "id": "ika-final-wallet-space-2026",
+    "title": "Ika x Final Wallet",
+    "author": "Ika / SrMessi, d3h3d and fesal",
+    "date": "2026-11-09",
+    "url": "https://x.com/i/spaces/1mdRmXZoYgzKZK",
+    "description": "Ika-hosted X Space titled Ika x Final Wallet, with SrMessi among the listed speakers, alongside Ika representatives and the Final account. The ended replay is available. This entry is based on recording metadata and the participant list; its approximately52-minute discussion has not yet been transcribed or substantively reviewed.",
+    "tags": [
+      "MetaDAO",
+      "project:final-wallet",
+      "Interview",
+      "Ika"
+    ],
+    "evidenceNote": "Normal browser shows ended Ika-hosted replay with Play recording control, d3h3d co-hosting and SrMessi/fesal/Final listed as speakers. Public Space broadcast-start metadata establishes November9, distinct from the November8 reminder. Complete VOD manifest sums3109.632seconds; audio not downloaded/decoded and no full discussion review claimed. OwnershipFM transcript permission is not assumed to cover this Ika recording; no third-party transcript republished.",
+    "sourceUrl": "https://x.com/i/spaces/1mdRmXZoYgzKZK"
+  },
+  {
+    "type": "article",
+    "dateKind": "publication",
+    "datePrecision": "day",
+    "verification": "source-checked",
+    "addedAt": "2026-12-08",
+    "checkedAt": "2026-12-08",
+    "id": "final-ika-devrel-dwallet-explanation-2026",
+    "title": "Ika DevRel Explains Final’s Proposed Multichain Account",
+    "author": "fesal / Ika DevRel",
+    "date": "2026-11-10",
+    "url": "https://x.com/iamknownasfesal/status/2120109192987963779",
+    "description": "Ika’s DevRel lead uses Final to explain the intended dWallet account, configurable authentication and recovery, with user and network participation in signing. This is a technical provider’s explanation, not independent reporting, a product test or proof of production readiness. It does not establish Ika ownership of Final or a completed financial arrangement.",
+    "tags": [
+      "MetaDAO",
+      "project:final-wallet",
+      "Technical Explainer",
+      "Ika"
+    ],
+    "evidenceNote": "Complete written primary post and November10 timestamp read in normal browser; profile identifies author as Ika head of DevRel. Same-day reply says support is not a special deal for Final. Author’s separate November19 Ika thesis was read as dated background: it explicitly labels Solana signing mocked in devnet pre-alpha, not the full MPC security model. That is not assumed to establish December8 infrastructure status. No code, deployment, custody/security or partnership audit.",
+    "sourceUrl": "https://x.com/iamknownasfesal/status/2120109192987963779"
   }
 ]

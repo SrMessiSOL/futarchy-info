@@ -7541,5 +7541,16 @@
         ]
       }
     ]
+  },
+  {
+    "resourceId": "ika-final-wallet-space-2026",
+    "checkedAt": "2026-12-08",
+    "reviewMethod": "Primary publisher announcement, replay metadata and participant-list review only.",
+    "reviewBoundary": "Recording availability and identity checked, not full listening, transcription or substantive discussion review. No technical or funding claims inferred from the title or participant list.",
+    "sections": [],
+    "transcript": {
+      "status": "not-reviewed",
+      "sha256": null
+    }
   }
 ]

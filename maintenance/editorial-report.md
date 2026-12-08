@@ -1,3 +1,11 @@
+# Final founder and primary coverage: December 8, 2026
+
+Extend open PR #158 with seven Final sources: SrMessi’s pre-raise article, two issuer recovery/theft explainers, rebrand/early-access thread, FINAL-001 proposal, Ika DevRel’s written account explanation, and the November9 Ika x Final replay. The replay has metadata review only; no audio/content review or third-party transcript redistribution claimed. Preserve the distinction between publication, raise opening, proposal creation, outcome and reported execution.
+
+Add Final navigation to the existing November15 01Resolved briefing; do not duplicate it. Update the registry website to final.xyz using current official profiles/site; keep the December2 funding observation date. Provider material is affiliated technical explanation, not independent audit or proof that advertised protections are live. The November4 local-date founder article is November5UTC; document both rather than silently treating its future roadmap as execution.
+
+Read the complete written sources; hold routine reminders, repeated positioning and a general Ika-only article out of this Final-specific batch. The Ika-hosted52-minute discussion remains an audio-review gap. Evidence: maintenance/final-source-review-2026-12-08/evidence.json. Earlier Radio transcript work, publication exceptions, failed-raise retention, paid-review settings and pending Report holds unchanged. Additions await reviewed merge and deployment.
+
 # Ownership Radio #33–#35 audio recovery: December 8, 2026
 
 Verified all eight public PR #157 additions in production main/detail APIs after successful merge deployment47980753953; pending Reports25–27 remain internal. Evidence: maintenance/ownership-radio-33-35-review-2026-12-08/deployment-verification.json.

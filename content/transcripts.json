@@ -332196,19 +332196,19 @@
     "audioSha256": "6cc2c9f30af7278062b0f98e9ea982f2223ac86de3982ae904d1e51e20c46938",
     "researchTranscriptSha256": "f1cf1caae30f4b3754a1a2148470969c290f0e7ef7e2f170e48e960bf3c33f8f",
     "warning": "Machine transcript with contextual spelling corrections. May contain omitted or invented speech, inaccurate names, numbers and timestamps; not a verified verbatim record.",
-    "reviewBoundary": "All 104 generated segments read in context after complete audio decoding and duration verification. Local ASR and targeted machine rechecks are not full manual listening, verified verbatim transcription or independent validation of security, legal rights, funding or product delivery. The recording predates the raise closing; commitments and plans refer to November 9, 2026.",
+    "reviewBoundary": "All 104 generated segments read in context after complete audio decoding and duration verification. Local ASR and targeted machine rechecks are not full manual listening, verified verbatim transcription or independent validation of security, legal rights, funding or product delivery. The recording predates the raise closing; commitments and plans refer to November 9, 2026. Follow-up on December8 uses small.en to recover the missing don't-sell negation and approximate spoken1998 date, with mic-check/name corrections. The date is a speaker recollection, not independent historical verification; percentage, milestone, price units and closing identity remain uncertain.",
     "timestampAdjustments": "Original ASR timestamps retained; no alignment or silence classification inferred from ASR intervals.",
     "omittedOutOfRangeSegments": 0,
     "segments": [
       {
         "start": 193.62,
         "end": 218.9,
-        "text": " Good evening, good evening, wherever you are. You are joining a very exciting space today with the Final Wallet team and you get to hear all about the crazy things they're building in the non-custodial space. I want to start off with a quick mic check, it's in your messy. Let's see if we can hear you bud."
+        "text": " Good evening, good evening, wherever you are. You are joining a very exciting space today with the Final Wallet team and you get to hear all about the crazy things they're building in the non-custodial space. I want to start off with a quick mic check, SrMessi. Let's see if we can hear you bud."
       },
       {
         "start": 220.75,
         "end": 272.54,
-        "text": " And here you were allowed with beer. It's awesome. David, let's see if we can get a mic check from you. Can you hear me live from Hacker House? Yeah, I'm not clear. And a festival will try you as well. Hello, hello. All right, perfect. Great. So we've got an exciting session today on all the crazy things that Messi has been building and being alive. Messi, I'd love for you to introduce yourself. The floor is yours. To my friend, if you're speaking, we're not able to hear you. [Introductory names and mic-check wording remain uncertain.]"
+        "text": " And here you were allowed with beer. It's awesome. David, let's see if we can get a mic check from you. Can you hear me live from Hacker House? Yeah, loud and clear. And fesal, let's try you as well. Hello, hello. All right, perfect. Great. So we've got an exciting session today on all the crazy things that Messi has been building and bringing to life. Messi, I'd love for you to introduce yourself. The floor is yours. To my friend, if you're speaking, we're not able to hear you. [Introductory names and mic-check wording remain uncertain.]"
       },
       {
         "start": 272.54,
@@ -332448,7 +332448,7 @@
       {
         "start": 1611.1,
         "end": 1636.22,
-        "text": " is really a mess like you can become the biggest holder of a company with one hundred bucks two hundred bucks and this is not what a founder was like you don't want a person that just puts a little amount of money and calls the ten percent of the company that is probably not the way to build a serious company that is mostly the nineteen nineteen eight ninety five percent of the long class [Launchpad percentage unclear; no precise comparative statistic verified.]"
+        "text": " is really a mess like you can become the biggest holder of a company with one hundred bucks two hundred bucks and this is not what a founder was like you don't want a person that just puts a little amount of money and holds the ten percent of the company that is probably not the way to build a serious company that is mostly the nineteen nineteen eight ninety five percent of the long class [Launchpad percentage unclear; no precise comparative statistic verified.]"
       },
       {
         "start": 1636.22,
@@ -332458,7 +332458,7 @@
       {
         "start": 1665.49,
         "end": 1693.39,
-        "text": " with institutions but futarchy and decision markets is some kind of, if he discovered or created an economist, Robin Hanson, he's a advisor of MetaDAO and Backable. He created this in 1990-19 eggs around that and it's a way to take decisions. There are different ways to implement Q&A decision markets but it's a way to take decisions. [Spoken historical year unclear; Robin Hanson identification is contextual, not date verification.]"
+        "text": " with institutions but futarchy and decision markets is some kind of, it's discovered or created by an economist, Robin Hanson, he's a advisor of MetaDAO and Backable. He created this in 1998, around that and it's a way to take decisions. There are different ways to implement futarchy and decision markets but it's a way to take decisions. [1998 is the speaker's approximate historical recollection, not an independently verified origin date.]"
       },
       {
         "start": 1693.39,
@@ -332668,7 +332668,7 @@
       {
         "start": 2809.54,
         "end": 2838.4,
-        "text": " initial price and i will suggest that if you are investing in this bond sale in the first hours because you are giving up the 80% of the money you invested that is going to the DAO treasury so if you see some people start selling at the same seconds is is probably the dumb best thing you can do on Backable and MetaDAO because you are giving up to the 80% because all the money will raise that for example let's say we raise [Possible missing negation in sell/don't-sell wording remains unresolved; not reliable investment guidance.]"
+        "text": " initial price and i will suggest that if you are investing in this, don't sell in the first hours because you are giving up the 80% of the money you invested that is going to the DAO treasury so if you see some people start selling at the same seconds is is probably the dumbest thing you can do on Backable and MetaDAO because you are giving up to the 80% because all the money will raise that for example let's say we raise [The don't-sell wording was recovered by two larger-model passes; historical speaker commentary, not present investment advice.]"
       },
       {
         "start": 2838.4,
@@ -332722,7 +332722,7 @@
       }
     ],
     "qualityAudit": {
-      "method": "Structural timing and repetition scan; complete contextual text review; four selected machine audio rechecks. Not full manual listening or independent factual validation.",
+      "method": "Structural timing and repetition scan; complete contextual text review; four selected machine audio rechecks. Not full manual listening or independent factual validation. Follow-up: eight small.en targeted passes, including a no-prompt negation confirmation; not manual listening.",
       "checkedAt": "2026-12-08",
       "untranscribedIntervals": [
         {
@@ -332733,7 +332733,7 @@
       ],
       "chronologySorted": false,
       "repairedIntervals": [],
-      "publishedSegmentsSha256": "b37fa8044a936bef44435a05014e313c85d3566135b5c35fe645f11836350aea"
+      "publishedSegmentsSha256": "e8353bf1951ee1c6600f9f3fe80858576ea4e58e6faf8d112d7e9b71be25ada0"
     },
     "editorialChecks": [
       {
@@ -332749,7 +332749,7 @@
         "start": 1611.1,
         "end": 1693.39,
         "status": "uncertain-figures",
-        "note": "Comparative launchpad percentage and futarchy origin year remain unclear after targeted machine recheck. Do not infer a precise percentage or replace spoken chronology with an external historical fact.",
+        "note": "Comparative launchpad percentage remains unclear across base.en and small.en. Larger-model recheck and earlier base.en pass agree on the spoken approximate1998 year; retained as speaker recollection, not independent origin-date verification.",
         "sources": [
           "https://x.com/i/spaces/1mdRmXZoYgzKZK"
         ]
@@ -332775,8 +332775,8 @@
       {
         "start": 2811,
         "end": 2838.4,
-        "status": "uncertain-negation",
-        "note": "Both machine passes leave possible sell/don't-sell wording unresolved. The local wording is marked inline rather than reversed from contextual inference.",
+        "status": "targeted-machine-audio-recheck",
+        "note": "Two larger-model passes, with different boundaries and one without a prompt, recover don't sell in the first hours. This corrects a meaning-changing ASR error; the historical treasury/market commentary is not independently verified or current investment guidance.",
         "sources": [
           "https://x.com/i/spaces/1mdRmXZoYgzKZK"
         ]

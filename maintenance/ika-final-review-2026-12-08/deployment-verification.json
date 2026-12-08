@@ -1,0 +1,35 @@
+{
+  "checkedAt": "2026-12-08",
+  "pullRequest": 158,
+  "mergeCommit": "843d8aa39aadd694dd3115d1cc25ecc70a57069f",
+  "deployment": {
+    "run": 47990254184,
+    "conclusion": "success"
+  },
+  "validation": {
+    "run": 47990254161,
+    "conclusion": "success"
+  },
+  "production": "https://futarchy.info",
+  "finalSources": "All seven additions present in production main API with exact local title, date, canonical URL and description.",
+  "radioTranscripts": [
+    {
+      "resourceId": "ownership-radio-33-recording",
+      "json": "HTTP200; all segments match local published transcript",
+      "downloads": "Text and JSON HTTP200 with attachment headers",
+      "reader": "HTTP200"
+    },
+    {
+      "resourceId": "ownership-radio-34-recording",
+      "json": "HTTP200; all segments match local published transcript",
+      "downloads": "Text and JSON HTTP200 with attachment headers",
+      "reader": "HTTP200"
+    },
+    {
+      "resourceId": "ownership-radio-35-recording",
+      "json": "HTTP200; all segments match local published transcript",
+      "downloads": "Text and JSON HTTP200 with attachment headers",
+      "reader": "HTTP200"
+    }
+  ]
+}

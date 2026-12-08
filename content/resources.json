@@ -22638,14 +22638,14 @@
     "author": "Ika / SrMessi, d3h3d and fesal",
     "date": "2026-11-09",
     "url": "https://x.com/i/spaces/1mdRmXZoYgzKZK",
-    "description": "Ika-hosted X Space titled Ika x Final Wallet, with SrMessi among the listed speakers, alongside Ika representatives and the Final account. The ended replay is available. This entry is based on recording metadata and the participant list; its approximately52-minute discussion has not yet been transcribed or substantively reviewed.",
+    "description": "Ika-hosted founder interview with SrMessi about Final Wallet: a proposed multichain self-custody experience, device recovery, and the choice of Backable fundraising and decision-market governance. The conversation covers possible swap, integration and subscription revenue, a small initial raise and potential later financing. Product features, revenue and fundraising figures are speakers' plans or statements at the time, not verified delivery or final proceeds.",
     "tags": [
       "MetaDAO",
       "project:final-wallet",
       "Interview",
       "Ika"
     ],
-    "evidenceNote": "Normal browser shows ended Ika-hosted replay with Play recording control, d3h3d co-hosting and SrMessi/fesal/Final listed as speakers. Public Space broadcast-start metadata establishes November9, distinct from the November8 reminder. Complete VOD manifest sums3109.632seconds; audio not downloaded/decoded and no full discussion review claimed. OwnershipFM transcript permission is not assumed to cover this Ika recording; no third-party transcript republished.",
+    "evidenceNote": "Complete public replay recovered from all 1036 HLS fragments and decoded without errors: 3109.632 seconds, matching the complete manifest. All 104 generated segments read contextually; selected passages rechecked with different ASR decoding. November9 remains the original broadcast event date, not the November8 reminder. Technical/product claims are not audited; the discussion reports roughly40k committed toward a50k minimum/100k maximum before closing, not accepted final proceeds. Historical fundraising promotion is described as historical, not a current offer. Original source ID retained. The user confirms Ika permission on December8 for this specific full transcript and AI downloads; separate from existing OwnershipFM permission. See maintenance/ika-final-review-2026-12-08/evidence.json.",
     "sourceUrl": "https://x.com/i/spaces/1mdRmXZoYgzKZK"
   },
   {

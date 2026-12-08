@@ -13,7 +13,7 @@ export default async function TranscriptPage({ params }: { params: Promise<{ id:
   return <main className="mx-auto max-w-4xl px-5 py-8 sm:px-8 sm:py-12">
     <a href="/#library" className="text-sm text-muted-foreground hover:text-primary">← Back to the library</a>
     <header className="mt-10">
-      <p className="text-xs font-semibold uppercase tracking-widest text-primary">OwnershipFM · Machine transcript</p>
+      <p className="text-xs font-semibold uppercase tracking-widest text-primary">{transcript.publisher} · Machine transcript</p>
       <h1 className="mt-4 text-3xl font-semibold leading-tight tracking-tight sm:text-5xl">{resource.title}</h1>
       <p className="mt-4 text-sm text-muted-foreground">{resource.author} · {formatResourceDate(resource)}</p>
       <div className="mt-6 flex flex-wrap gap-3 text-sm">

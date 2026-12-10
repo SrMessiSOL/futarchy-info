@@ -325,22 +325,29 @@
       "sourceId": "01resolved",
       "discoveredAt": "2026-12-06",
       "status": "pending"
+    },
+    {
+      "url": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S2-E07-Mikail-Folio-e3tth85",
+      "title": "Ownership Podcast S2 E07: Mikail (Folio)",
+      "sourceId": "ownership-feed",
+      "discoveredAt": "2026-12-10",
+      "status": "pending"
     }
   ],
   "sources": {
     "01resolved": {
       "status": "ok",
-      "lastSuccess": "2026-12-08",
+      "lastSuccess": "2026-12-10",
       "links": 5
     },
     "metadao-decisions": {
       "status": "unavailable",
-      "lastAttempt": "2026-12-08",
+      "lastAttempt": "2026-12-10",
       "reason": "HTTP 429"
     },
     "metadao-blog": {
       "status": "unavailable",
-      "lastAttempt": "2026-12-08",
+      "lastAttempt": "2026-12-10",
       "reason": "HTTP 403"
     },
     "hanson": {
@@ -350,18 +357,18 @@
     },
     "01resolved-rss": {
       "status": "ok",
-      "lastSuccess": "2026-12-08",
+      "lastSuccess": "2026-12-10",
       "links": 15
     },
     "01resolved-archive": {
       "status": "ok",
-      "lastSuccess": "2026-12-08",
+      "lastSuccess": "2026-12-10",
       "links": 63
     },
     "ownership-feed": {
       "status": "ok",
-      "lastSuccess": "2026-12-08",
-      "links": 19
+      "lastSuccess": "2026-12-10",
+      "links": 20
     },
     "kleros-feed": {
       "status": "ok",
@@ -390,17 +397,17 @@
     },
     "loyal-updates": {
       "status": "ok",
-      "lastSuccess": "2026-12-08",
+      "lastSuccess": "2026-12-10",
       "links": 9
     },
     "umbra-updates": {
       "status": "ok",
-      "lastSuccess": "2026-12-08",
+      "lastSuccess": "2026-12-10",
       "links": 7
     },
     "solomon-updates": {
       "status": "ok",
-      "lastSuccess": "2026-12-08",
+      "lastSuccess": "2026-12-10",
       "links": 14
     }
   }

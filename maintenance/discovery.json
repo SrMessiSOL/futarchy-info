@@ -332,22 +332,29 @@
       "sourceId": "ownership-feed",
       "discoveredAt": "2026-12-10",
       "status": "pending"
+    },
+    {
+      "url": "https://01resolved.com/research/the-bear-and-bull-case-for-rip-cars-cars/",
+      "title": "The Bull and Bear Case for Rip Cars ($CARS)",
+      "sourceId": "01resolved",
+      "discoveredAt": "2026-12-11",
+      "status": "pending"
     }
   ],
   "sources": {
     "01resolved": {
       "status": "ok",
-      "lastSuccess": "2026-12-10",
+      "lastSuccess": "2026-12-11",
       "links": 5
     },
     "metadao-decisions": {
       "status": "unavailable",
-      "lastAttempt": "2026-12-10",
+      "lastAttempt": "2026-12-11",
       "reason": "HTTP 429"
     },
     "metadao-blog": {
       "status": "unavailable",
-      "lastAttempt": "2026-12-10",
+      "lastAttempt": "2026-12-11",
       "reason": "HTTP 403"
     },
     "hanson": {
@@ -357,17 +364,17 @@
     },
     "01resolved-rss": {
       "status": "ok",
-      "lastSuccess": "2026-12-10",
+      "lastSuccess": "2026-12-11",
       "links": 15
     },
     "01resolved-archive": {
       "status": "ok",
-      "lastSuccess": "2026-12-10",
-      "links": 63
+      "lastSuccess": "2026-12-11",
+      "links": 64
     },
     "ownership-feed": {
       "status": "ok",
-      "lastSuccess": "2026-12-10",
+      "lastSuccess": "2026-12-11",
       "links": 20
     },
     "kleros-feed": {
@@ -397,17 +404,17 @@
     },
     "loyal-updates": {
       "status": "ok",
-      "lastSuccess": "2026-12-10",
+      "lastSuccess": "2026-12-11",
       "links": 9
     },
     "umbra-updates": {
       "status": "ok",
-      "lastSuccess": "2026-12-10",
+      "lastSuccess": "2026-12-11",
       "links": 7
     },
     "solomon-updates": {
       "status": "ok",
-      "lastSuccess": "2026-12-10",
+      "lastSuccess": "2026-12-11",
       "links": 14
     }
   }

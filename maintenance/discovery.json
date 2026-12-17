@@ -344,17 +344,17 @@
   "sources": {
     "01resolved": {
       "status": "ok",
-      "lastSuccess": "2026-12-16",
+      "lastSuccess": "2026-12-17",
       "links": 5
     },
     "metadao-decisions": {
       "status": "unavailable",
-      "lastAttempt": "2026-12-16",
+      "lastAttempt": "2026-12-17",
       "reason": "HTTP 429"
     },
     "metadao-blog": {
       "status": "unavailable",
-      "lastAttempt": "2026-12-16",
+      "lastAttempt": "2026-12-17",
       "reason": "HTTP 403"
     },
     "hanson": {
@@ -364,17 +364,19 @@
     },
     "01resolved-rss": {
       "status": "ok",
-      "lastSuccess": "2026-12-16",
+      "lastSuccess": "2026-12-17",
       "links": 15
     },
     "01resolved-archive": {
-      "status": "ok",
+      "status": "unavailable",
       "lastSuccess": "2026-12-16",
-      "links": 64
+      "links": 64,
+      "lastAttempt": "2026-12-17",
+      "reason": "The operation was aborted"
     },
     "ownership-feed": {
       "status": "ok",
-      "lastSuccess": "2026-12-16",
+      "lastSuccess": "2026-12-17",
       "links": 20
     },
     "kleros-feed": {
@@ -404,17 +406,17 @@
     },
     "loyal-updates": {
       "status": "ok",
-      "lastSuccess": "2026-12-16",
+      "lastSuccess": "2026-12-17",
       "links": 9
     },
     "umbra-updates": {
       "status": "ok",
-      "lastSuccess": "2026-12-16",
+      "lastSuccess": "2026-12-17",
       "links": 7
     },
     "solomon-updates": {
       "status": "ok",
-      "lastSuccess": "2026-12-16",
+      "lastSuccess": "2026-12-17",
       "links": 14
     }
   }

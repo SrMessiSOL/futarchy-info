@@ -339,22 +339,29 @@
       "sourceId": "01resolved",
       "discoveredAt": "2026-12-11",
       "status": "pending"
+    },
+    {
+      "url": "https://podcasters.spotify.com/pod/show/ownership9/episodes/Ownership-Podcast-S2-E08-Treggs-seedplex_io-e3ufkuq",
+      "title": "Ownership Podcast S2 E08: Treggs (@seedplex_io)",
+      "sourceId": "ownership-feed",
+      "discoveredAt": "2026-12-18",
+      "status": "pending"
     }
   ],
   "sources": {
     "01resolved": {
       "status": "ok",
-      "lastSuccess": "2026-12-17",
+      "lastSuccess": "2026-12-18",
       "links": 5
     },
     "metadao-decisions": {
       "status": "unavailable",
-      "lastAttempt": "2026-12-17",
+      "lastAttempt": "2026-12-18",
       "reason": "HTTP 429"
     },
     "metadao-blog": {
       "status": "unavailable",
-      "lastAttempt": "2026-12-17",
+      "lastAttempt": "2026-12-18",
       "reason": "HTTP 403"
     },
     "hanson": {
@@ -364,20 +371,18 @@
     },
     "01resolved-rss": {
       "status": "ok",
-      "lastSuccess": "2026-12-17",
+      "lastSuccess": "2026-12-18",
       "links": 15
     },
     "01resolved-archive": {
-      "status": "unavailable",
-      "lastSuccess": "2026-12-16",
-      "links": 64,
-      "lastAttempt": "2026-12-17",
-      "reason": "The operation was aborted"
+      "status": "ok",
+      "lastSuccess": "2026-12-18",
+      "links": 64
     },
     "ownership-feed": {
       "status": "ok",
-      "lastSuccess": "2026-12-17",
-      "links": 20
+      "lastSuccess": "2026-12-18",
+      "links": 21
     },
     "kleros-feed": {
       "status": "ok",
@@ -406,17 +411,17 @@
     },
     "loyal-updates": {
       "status": "ok",
-      "lastSuccess": "2026-12-17",
+      "lastSuccess": "2026-12-18",
       "links": 9
     },
     "umbra-updates": {
       "status": "ok",
-      "lastSuccess": "2026-12-17",
+      "lastSuccess": "2026-12-18",
       "links": 7
     },
     "solomon-updates": {
       "status": "ok",
-      "lastSuccess": "2026-12-17",
+      "lastSuccess": "2026-12-18",
       "links": 14
     }
   }

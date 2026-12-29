@@ -346,22 +346,36 @@
       "sourceId": "ownership-feed",
       "discoveredAt": "2026-12-18",
       "status": "pending"
+    },
+    {
+      "url": "https://01resolved.com/research/omnipair-plans-176-33k-in-reimbursements-folio-raises-250k-and-umbra-launches-nimbus/",
+      "title": "Omnipair Plans $176.33K in Reimbursements, Folio Raises $250K and Umbra Launches Nimbus",
+      "sourceId": "01resolved",
+      "discoveredAt": "2026-12-29",
+      "status": "pending"
+    },
+    {
+      "url": "https://01resolved.com/research/gardenly-closes-its-50k-apps-program-raise-and-folio-is-metadaos-next-curated-launch/",
+      "title": "Gardenly Closes Its $50K Apps Program Raise and Folio Is MetaDAO’s Next Curated Launch",
+      "sourceId": "01resolved",
+      "discoveredAt": "2026-12-29",
+      "status": "pending"
     }
   ],
   "sources": {
     "01resolved": {
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "links": 5
     },
     "metadao-decisions": {
       "status": "unavailable",
-      "lastAttempt": "2026-12-28",
+      "lastAttempt": "2026-12-29",
       "reason": "HTTP 429"
     },
     "metadao-blog": {
       "status": "unavailable",
-      "lastAttempt": "2026-12-28",
+      "lastAttempt": "2026-12-29",
       "reason": "HTTP 403"
     },
     "hanson": {
@@ -371,17 +385,17 @@
     },
     "01resolved-rss": {
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "links": 15
     },
     "01resolved-archive": {
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "links": 64
+      "lastSuccess": "2026-12-29",
+      "links": 66
     },
     "ownership-feed": {
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "links": 21
     },
     "kleros-feed": {
@@ -411,17 +425,17 @@
     },
     "loyal-updates": {
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "links": 9
     },
     "umbra-updates": {
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "links": 7
     },
     "solomon-updates": {
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "links": 14
     }
   }
